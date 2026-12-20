@@ -1,0 +1,116 @@
+"""Run source and rendered-output quality gates from a repository checkout."""
+import argparse
+from contextlib import ExitStack
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+from uuid import uuid4
+
+from check_route_locations import check_route_locations
+
+ROOT = Path(__file__).resolve().parents[1]
+CATALOG = 'content-planning/04_CATALOG.json'
+TEMPLATE_CATALOG = 'workflow/FIXTURES/04_CATALOG.json'
+OUTPUT = '.quartz-runtime/public'
+
+
+def run_cli(*args):
+    catalog = CATALOG if (ROOT / CATALOG).exists() else TEMPLATE_CATALOG
+    subprocess.run(
+        [sys.executable, 'workflow/SCRIPTS/03-07_travel_cli.py',
+         '--root', '.', '--catalog', catalog, *args],
+        cwd=ROOT,
+        check=True,
+    )
+
+
+def check_route_map_fixture(runtime, environment):
+    """Exercise the template renderer even when the destination has no routes."""
+    with TemporaryDirectory() as temp:
+        fixture = Path(temp)
+        content = fixture / 'content'
+        content.mkdir()
+        (content / 'route-location-check.md').write_text("""---
+title: Route location check
+type: route
+route_map:
+  verified: false
+  stops:
+    - {label: First test station, lat: 41.875, lon: 12.375}
+    - {label: Second test station, lat: 41.9375, lon: 12.5}
+---
+CI fixture for the route map renderer.
+""", encoding='utf-8')
+        output = fixture / 'public'
+        subprocess.run(
+            ['node', 'quartz/bootstrap-cli.mjs', 'build', '--concurrency', '1',
+             '--directory', str(content), '--output', str(output)],
+            cwd=runtime, env=environment, check=True,
+        )
+        if check_route_locations(output) != 2:
+            raise ValueError('Expected two stations in the rendered route map fixture')
+
+
+def check_build():
+    repository = os.environ.get('GITHUB_REPOSITORY', 'example/travel')
+    owner, name = repository.split('/', 1)
+    host = f'{owner.lower()}.github.io'
+    base_url = host if name.casefold() == host else f'{host}/{name}'
+    environment = dict(os.environ, QUARTZ_BASE_URL=base_url,
+                       QUARTZ_VERSION=(ROOT / 'QUARTZ_VERSION').read_text(encoding='utf-8').strip())
+    command = (['pwsh', '-NoProfile', '-File', 'scripts/build-site.ps1'] if os.name == 'nt'
+               else ['bash', 'scripts/build-site.sh'])
+
+    runtime = ROOT / '.quartz-runtime'
+    if runtime.exists():
+        shutil.rmtree(runtime)
+
+    nonce = uuid4().hex
+    draft = f'CI_DRAFT_{nonce}'
+    private = f'CI_PRIVATE_{nonce}'
+    with ExitStack() as cleanup:
+        # These never belong in the repository or output. Use distinct source paths
+        # to exercise draft metadata, private metadata, and both privacy boundaries.
+        probes = {
+            f'01-Destination/ci-draft-{nonce}.md': f'---\ndraft: true\n---\n{draft}\n',
+            f'01-Destination/ci-private-{nonce}.md': f'---\nprivate: true\n---\n{private}\n',
+            f'assets/private-ci-{nonce}/private/asset.txt': private,
+            f'.travel-private/ci-{nonce}/note.md': private,
+            f'content-planning/ci-{nonce}/note.md': private,
+            # Deliberately no draft front matter: exclusion must come from the storage boundary.
+            f'content-planning/drafts/archived-{draft}.md': f'# {draft}\n{draft}\n',
+            f'content-planning/drafts/objects/{draft}.json': f'{{"value": "{draft}"}}',
+            f'assets/content-planning/drafts/copy-{draft}.json': f'{{"value": "{draft}"}}',
+            f'workflow/ci-{nonce}/note.md': private,
+        }
+        for relative, value in probes.items():
+            path = ROOT / relative
+            missing_parents = []
+            for parent in path.parents:
+                if parent.is_dir():
+                    break
+                missing_parents.append(parent)
+            for parent in reversed(missing_parents):
+                cleanup.callback(parent.rmdir)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open('x', encoding='utf-8') as file:
+                cleanup.callback(path.unlink)
+                file.write(value)
+
+        subprocess.run([*command, '--concurrency', '1'], cwd=ROOT, env=environment, check=True)
+        run_cli('check-build', '--output', OUTPUT, '--base-url', f'https://{base_url}/',
+                '--draft-canary', draft, '--private-canary', private)
+        check_route_locations(ROOT / OUTPUT)
+        check_route_map_fixture(runtime, environment)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('gate', choices=['validate', 'build'])
+    if parser.parse_args().gate == 'validate':
+        run_cli('validate', '--pages', '--links', '--registry')
+    else:
+        check_build()
