@@ -1,0 +1,1634 @@
+{
+  "title": "לונדון | ריכוז תוצאות שלב 04",
+  "date": "2026-12-20",
+  "base_commit": "b8103f287a9aaaecd36cd22893eccf06a569c054",
+  "status": "partial",
+  "notes": [
+    "תיעוד מנורמל של שלושת הפלטים. הדבקות חוזרות נשמרו פעם אחת. קישורי Markdown הומרו לכתובות והערות חוזרות קוצרו.",
+    "המידע מסבבי Gemini הוא דיווח חיצוני. מצב פתיחה רגעי אינו לוח ביקורים. אין אישור Q1.",
+    "מכסת הכלים בסבב הראשון מוצתה. PLACE-0027 מפנה לבית פרויד PLACE-0042 ואינו משימה חסרה.",
+    "ההמרות מבדיקת Wikidata מתייחסות למבנים בלבד. הכניסות לא אומתו. יש להבחין בין גילדהול לגלריה."
+  ],
+  "missing": [
+    {
+      "id": "PLACE-0041",
+      "name": "Imperial War Museum"
+    },
+    {
+      "id": "PLACE-0042",
+      "name": "Freud Museum London"
+    },
+    {
+      "id": "PLACE-0043",
+      "name": "Kenwood House"
+    },
+    {
+      "id": "PLACE-0044",
+      "name": "Highgate Cemetery"
+    },
+    {
+      "id": "PLACE-0045",
+      "name": "William Morris Gallery"
+    },
+    {
+      "id": "PLACE-0046",
+      "name": "Chiswick House"
+    },
+    {
+      "id": "PLACE-0047",
+      "name": "Museum of London Docklands"
+    },
+    {
+      "id": "PLACE-0048",
+      "name": "Royal Observatory Greenwich"
+    },
+    {
+      "id": "PLACE-0049",
+      "name": "National Maritime Museum"
+    },
+    {
+      "id": "PLACE-0051",
+      "name": "Queen’s House"
+    },
+    {
+      "id": "PLACE-0050",
+      "name": "Royal Botanic Gardens, Kew"
+    }
+  ],
+  "gemini_index": [
+    {
+      "id": "PLACE-0001",
+      "official_name": "מגדל לונדון",
+      "aliases": [
+        "Tower of London"
+      ],
+      "type": "historical_site_fortress",
+      "borough": "Tower Hamlets",
+      "entrance_address": "London EC3N 4AB, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.hrp.org.uk/tower-of-london/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ3TgfM0kDdkgRZ2TV4d1Jv6g?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "זיקה לתכשיטי הכתר לא אומתה בנפרד"
+      ]
+    },
+    {
+      "id": "PLACE-0002",
+      "official_name": "קתדרלת סנט פול",
+      "aliases": [
+        "St Paul's Cathedral",
+        "St. Paul’s Cathedral"
+      ],
+      "type": "religious_building",
+      "borough": "City of London",
+      "entrance_address": "St. Paul's Churchyard, London EC4M 8AD, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.stpauls.co.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJh7wHoqwEdkgR3l-vqQE1HTo?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "כפילות אפשרית ChIJmVrwLwAFdkgRYyDrLc_8J68"
+      ]
+    },
+    {
+      "id": "PLACE-0003",
+      "official_name": "Bank of England Museum",
+      "aliases": [],
+      "type": "museum",
+      "borough": "City of London",
+      "entrance_address": "Bartholomew Ln, London EC2R 8AH, בריטניה",
+      "open_status": "CLOSED_FOR_REST_OF_TODAY",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.bankofengland.co.uk/museum",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ08o_oFQDdkgRDZ6tiQDJXOc?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0004",
+      "official_name": "Royal Courts of Justice",
+      "aliases": [
+        "The Royal Courts of Justice"
+      ],
+      "type": "courthouse",
+      "borough": "City of Westminster",
+      "entrance_address": "Strand, London WC2A 2LL, בריטניה",
+      "open_status": "CLOSED_FOR_REST_OF_TODAY",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.find-court-tribunal.service.gov.uk/courts/royal-courts-of-justice",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJheMywLQEdkgRbEEwYwdUwxc?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "כפילויות אפשריות ChIJpVEH5bQEdkgRzDPwHntZvqU ו-ChIJNUmkxbQEdkgRnQrgmge8ozo"
+      ]
+    },
+    {
+      "id": "PLACE-0005",
+      "official_name": "גילדהול",
+      "aliases": [
+        "Guildhall"
+      ],
+      "type": "civic_building",
+      "borough": "City of London",
+      "entrance_address": "71 Basinghall St, London EC2V 7HH, בריטניה",
+      "open_status": "UNKNOWN_IF_OPEN",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://onecitylondon.com/directory/guildhall-great-hall/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJH08KIlUbdkgRsAqh3GUSyT4?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם וכתובת"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "מצב פתיחה חסר",
+        "אינדקס עירוני בלבד. זיקה למוזיאון ולספרייה לא אומתה"
+      ]
+    },
+    {
+      "id": "PLACE-0006",
+      "official_name": "London's Roman Amphitheatre",
+      "aliases": [
+        "London’s Roman Amphitheatre"
+      ],
+      "type": "archaeological_site",
+      "borough": "City of London",
+      "entrance_address": "Guildhall Yard, London EC2V 5AE, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://onecitylondon.com/directory/londons-roman-amphitheatre/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ48rSzqocdkgRH9x2NZRo6_M?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "זיקה ל-Guildhall Art Gallery / London Museum לא אומתה"
+      ]
+    },
+    {
+      "id": "PLACE-0007",
+      "official_name": "מוזיאון לונדון",
+      "aliases": [
+        "London Museum"
+      ],
+      "type": "museum",
+      "borough": "City of London",
+      "entrance_address": "150 London Wall, Barbican, London EC2Y 5HN, בריטניה",
+      "open_status": "PERMANENTLY_CLOSED",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": null,
+          "date": "2026-12-20",
+          "verified": "חסר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ68vBCFUbdkgR5CUqlcHifUA?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "הסגירה המדווחת מתייחסת לברביקן. חסר מפעיל ומעבר לסמית'פילד לא נבדק"
+      ]
+    },
+    {
+      "id": "PLACE-0008",
+      "official_name": "מקדש מיתרס",
+      "aliases": [
+        "London Mithraeum"
+      ],
+      "type": "archaeological_site_museum",
+      "borough": "City of London",
+      "entrance_address": "12 Walbrook, London EC4N 8AA, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.londonmithraeum.com/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJB9JfU60cdkgR4Sf2_6-NZ4w?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0009",
+      "official_name": "גשר לונדון מילניום",
+      "aliases": [
+        "Millennium Bridge"
+      ],
+      "type": "bridge",
+      "borough": "City of London / Southwark",
+      "entrance_address": "Thames Embankment, London EC4V 3QH, בריטניה",
+      "open_status": "UNKNOWN_IF_OPEN",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.cityoflondon.gov.uk/things-to-do/architecture/bridges",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJkYISzKsEdkgRHE5RL_zqXL0?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם וכתובת"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "מצב פתיחה חסר"
+      ]
+    },
+    {
+      "id": "PLACE-0010",
+      "official_name": "Shakespeare's Globe",
+      "aliases": [],
+      "type": "theatre",
+      "borough": "Southwark",
+      "entrance_address": "21 New Globe Walk, London SE1 9DT, בריטניה",
+      "open_status": "UNKNOWN_IF_OPEN",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.shakespearesglobe.com/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJIRauBakEdkgRjoeyuI53AOc?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם וכתובת"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "מצב פתיחה חסר"
+      ]
+    },
+    {
+      "id": "PLACE-0011",
+      "official_name": "ארמון וסטמינסטר",
+      "aliases": [
+        "Palace of Westminster"
+      ],
+      "type": "government_building_landmark",
+      "borough": "City of Westminster",
+      "entrance_address": "London SW1A 0AA, בריטניה",
+      "open_status": "UNKNOWN_IF_OPEN",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.parliament.uk/about/living-heritage/building/palace/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJmZuNDMQEdkgRfB9O9456eQc?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם וכתובת"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "מצב פתיחה חסר"
+      ]
+    },
+    {
+      "id": "PLACE-0012",
+      "official_name": "מנזר וסטמינסטר",
+      "aliases": [
+        "Westminster Abbey"
+      ],
+      "type": "religious_building",
+      "borough": "City of Westminster",
+      "entrance_address": "Dean's Yard, London SW1P 3PA, בריטניה",
+      "open_status": "UNKNOWN_IF_OPEN",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.westminster-abbey.org/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJLzVDusQEdkgRelObBaL_jto?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם וכתובת"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "מצב פתיחה חסר"
+      ]
+    },
+    {
+      "id": "PLACE-0013",
+      "official_name": "מוזיאון צ'רצ'יל וחדרי המלחמה של הקבינט",
+      "aliases": [
+        "Churchill War Rooms"
+      ],
+      "type": "museum",
+      "borough": "City of Westminster",
+      "entrance_address": "King Charles St, London SW1A 2AQ, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.iwm.org.uk/visits/churchill-war-rooms",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJq4lX1doEdkgR5JXPstgQjc0?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0014",
+      "official_name": "גלריית הדיוקנאות הלאומית",
+      "aliases": [
+        "National Portrait Gallery"
+      ],
+      "type": "museum_gallery",
+      "borough": "City of Westminster",
+      "entrance_address": "St. Martin's Pl, London WC2H 0HE, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.npg.org.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJeclqF84EdkgRYkL4mtJ7rLM?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0015",
+      "official_name": "הגלריה הלאומית",
+      "aliases": [
+        "National Gallery"
+      ],
+      "type": "museum_gallery",
+      "borough": "City of Westminster",
+      "entrance_address": "Trafalgar Square, London WC2N 5DN, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.nationalgallery.org.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJeclqF84EdkgRtKAjTmWFr0I?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0016",
+      "official_name": "The Courtauld Gallery",
+      "aliases": [],
+      "type": "museum_gallery",
+      "borough": "City of Westminster",
+      "entrance_address": "Somerset House, Strand, London WC2R 0RN, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "http://courtauld.ac.uk/gallery",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJJUQ-d8oEdkgR-JVIDfRa6aY?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "במתחם PLACE-0017"
+      ]
+    },
+    {
+      "id": "PLACE-0017",
+      "official_name": "בית סומרסט",
+      "aliases": [
+        "Somerset House"
+      ],
+      "type": "cultural_complex",
+      "borough": "City of Westminster",
+      "entrance_address": "Strand, London WC2R 1LA, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.somersethouse.org.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJcWfE87UEdkgRoYClOMTsOQQ?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0018",
+      "official_name": "ארמון בקינגהאם",
+      "aliases": [
+        "Buckingham Palace"
+      ],
+      "type": "royal_residence",
+      "borough": "City of Westminster",
+      "entrance_address": "London SW1A 1AA, בריטניה",
+      "open_status": "UNKNOWN_IF_OPEN",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.rct.uk/visit/buckingham-palace",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJtV5bzSAFdkgRpwLZFPWrJgo?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם וכתובת"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "מצב פתיחה חסר"
+      ]
+    },
+    {
+      "id": "PLACE-0019",
+      "official_name": "The Royal Institution",
+      "aliases": [
+        "Royal Institution"
+      ],
+      "type": "institution",
+      "borough": "City of Westminster",
+      "entrance_address": "21 Albemarle St, London W1S 4BS, בריטניה",
+      "open_status": "CLOSED_FOR_REST_OF_TODAY",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "http://www.rigb.org/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJa9Rq9SkFdkgRGy5tSyuTM3s?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "בכתובת PLACE-0020"
+      ]
+    },
+    {
+      "id": "PLACE-0020",
+      "official_name": "Faraday Museum at The Royal Institution",
+      "aliases": [
+        "Faraday Museum"
+      ],
+      "type": "museum",
+      "borough": "City of Westminster",
+      "entrance_address": "21 Albemarle St, London W1S 4BS, בריטניה",
+      "open_status": "CLOSED_FOR_REST_OF_TODAY",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.rigb.org/visit-us/faraday-museum",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJzfGiISoFdkgRQi68A4o6qsA?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "בכתובת PLACE-0019"
+      ]
+    },
+    {
+      "id": "PLACE-0021",
+      "official_name": "המוזיאון הבריטי",
+      "aliases": [
+        "British Museum"
+      ],
+      "type": "museum",
+      "borough": "Camden",
+      "entrance_address": "Great Russell St, London WC1B 3DG, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.britishmuseum.org/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJB9OTMDIbdkgRp0JWbQGZsS8?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0022",
+      "official_name": "מוזיאון סואן",
+      "aliases": [
+        "Sir John Soane's Museum"
+      ],
+      "type": "museum",
+      "borough": "Camden",
+      "entrance_address": "13 Lincoln's Inn Fields, London WC2A 3BP, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.soane.org/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJaQQ3lEobdkgRmauadcnji9s?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0023",
+      "official_name": "הספרייה הבריטית",
+      "aliases": [
+        "British Library"
+      ],
+      "type": "library",
+      "borough": "Camden",
+      "entrance_address": "96 Euston Rd., London NW1 2DB, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.bl.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJlRMXcDsbdkgRJdsP3nlUkBg?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0024",
+      "official_name": "מוזיאון פיטרי לארכאולוגיה מצרית",
+      "aliases": [
+        "Petrie Museum"
+      ],
+      "type": "university_museum",
+      "borough": "Camden",
+      "entrance_address": "Malet Pl, London WC1E 6BT, בריטניה",
+      "open_status": "CLOSED_FOR_REST_OF_TODAY",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.ucl.ac.uk/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJXzsYqi8bdkgR2wmXF6YbzBU?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0025",
+      "official_name": "אוסף ולקם",
+      "aliases": [
+        "Wellcome Collection"
+      ],
+      "type": "museum_library",
+      "borough": "Camden",
+      "entrance_address": "183 Euston Rd., London NW1 2BE, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://wellcomecollection.org/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJjwAL8SUbdkgRigNbhm-sUe0?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0026",
+      "official_name": "St Bride Foundation",
+      "aliases": [],
+      "type": "cultural_foundation_library",
+      "borough": "City of London",
+      "entrance_address": "14 Bride Ln, London EC4Y 8EQ, בריטניה",
+      "open_status": "CLOSED_FOR_REST_OF_TODAY",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "http://www.sbf.org.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJO4sxR1wFdkgRB5-PL1H0PBQ?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0028",
+      "official_name": "Jewish Museum London",
+      "aliases": [],
+      "type": "museum",
+      "borough": "Camden",
+      "entrance_address": "Top Floor of JW3, Finchley Rd, London NW3 6ET, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "http://www.jewishmuseum.org.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJHUn3beAadkgR5XeJPAO9z0M?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "המעבר ל-JW3 טעון אימות"
+      ]
+    },
+    {
+      "id": "PLACE-0029",
+      "official_name": "מוזיאון ויקטוריה ואלברט",
+      "aliases": [
+        "V&A",
+        "Victoria and Albert Museum"
+      ],
+      "type": "museum",
+      "borough": "Kensington and Chelsea",
+      "entrance_address": "Cromwell Rd, London SW7 2RL, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.vam.ac.uk/south-kensington",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJw1d-sUMFdkgRH2XN_U0Jt54?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0030",
+      "official_name": "מוזיאון המדע",
+      "aliases": [
+        "Science Museum"
+      ],
+      "type": "museum",
+      "borough": "Kensington and Chelsea",
+      "entrance_address": "Exhibition Rd, South Kensington, London SW7 2DD, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.sciencemuseum.org.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJP9oAE0MFdkgR3iKGFKZO1SE?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0031",
+      "official_name": "המוזיאון להיסטוריה של הטבע",
+      "aliases": [
+        "Natural History Museum"
+      ],
+      "type": "museum",
+      "borough": "Kensington and Chelsea",
+      "entrance_address": "Cromwell Rd, London SW7 5BD, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.nhm.ac.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJPy8Y5kIFdkgRxGSXw4Xjt3s?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0032",
+      "official_name": "החברה הגאוגרפית המלכותית",
+      "aliases": [
+        "Royal Geographical Society"
+      ],
+      "type": "learned_society",
+      "borough": "Kensington and Chelsea",
+      "entrance_address": "1 Kensington Gore, South Kensington, London SW7 2AR, בריטניה",
+      "open_status": "CLOSED_FOR_REST_OF_TODAY",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.rgs.org/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJRfFU2UQFdkgRUF7TqMpcnlU?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0033",
+      "official_name": "אלברט הול",
+      "aliases": [
+        "Royal Albert Hall"
+      ],
+      "type": "concert_hall",
+      "borough": "Kensington and Chelsea",
+      "entrance_address": "Kensington Gore, South Kensington, London SW7 2AP, בריטניה",
+      "open_status": "UNKNOWN_IF_OPEN",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.royalalberthall.com/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ0XqGIVsFdkgR2S_aNe6c_l4?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם וכתובת"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "מצב פתיחה חסר"
+      ]
+    },
+    {
+      "id": "PLACE-0034",
+      "official_name": "מוזיאון העיצוב",
+      "aliases": [
+        "Design Museum"
+      ],
+      "type": "museum",
+      "borough": "Kensington and Chelsea",
+      "entrance_address": "224-238 Kensington High St, London W8 6AG, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://designmuseum.org/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJs0HnpkcDdkgRJjUYVf4jca4?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0035",
+      "official_name": "ארמון קנזינגטון",
+      "aliases": [
+        "Kensington Palace"
+      ],
+      "type": "royal_residence",
+      "borough": "Kensington and Chelsea",
+      "entrance_address": "Kensington Gardens, London W8 4PX, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "http://www.hrp.org.uk/kensington-palace/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7w-V58oNdkgRhz8svCpc5ok?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0036",
+      "official_name": "Leighton House",
+      "aliases": [],
+      "type": "historic_house_museum",
+      "borough": "Kensington and Chelsea",
+      "entrance_address": "12 Holland Park Rd, London W14 8LZ, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.rbkc.gov.uk/museums/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJWcdBO-wPdkgRlEc3EZWbCvo?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0037",
+      "official_name": "מוזיאון טייט מודרן",
+      "aliases": [
+        "Tate Modern"
+      ],
+      "type": "museum_gallery",
+      "borough": "Southwark",
+      "entrance_address": "Bankside, London SE1 9TG, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.tate.org.uk/visit/tate-modern",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJlRl2MakEdkgR55tr4CNv_B8?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0038",
+      "official_name": "BFI Southbank",
+      "aliases": [],
+      "type": "cinema_cultural_venue",
+      "borough": "Lambeth",
+      "entrance_address": "Belvedere Rd, London SE1 8XT, בריטניה",
+      "open_status": "UNKNOWN_IF_OPEN",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.bfi.org.uk/bfi-southbank",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJEYfH57cEdkgRvTdhVI3xJzQ?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם וכתובת"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "מצב פתיחה חסר"
+      ]
+    },
+    {
+      "id": "PLACE-0039",
+      "official_name": "מוזיאון הגינון",
+      "aliases": [
+        "Garden Museum"
+      ],
+      "type": "museum",
+      "borough": "Lambeth",
+      "entrance_address": "5 Lambeth Palace Rd, London SE1 7LB, בריטניה",
+      "open_status": "OPEN_NOW",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.gardenmuseum.org.uk/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJBUDOGcAEdkgRoQKLoxgPtWg?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל"
+      ]
+    },
+    {
+      "id": "PLACE-0040",
+      "official_name": "Lambeth Palace",
+      "aliases": [],
+      "type": "historic_residence",
+      "borough": "Lambeth",
+      "entrance_address": "Lambeth Palace, London SE1 7JU, בריטניה",
+      "open_status": "UNKNOWN_IF_OPEN",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "https://www.archbishopofcanterbury.org/about-lambeth-palace",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJJoeMzysEEdkgRF8t3uM9I5gw?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם וכתובת"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "מצב פתיחה חסר",
+        "במתחם PLACE-0052"
+      ]
+    },
+    {
+      "id": "PLACE-0052",
+      "official_name": "Lambeth Palace Library",
+      "aliases": [],
+      "type": "library",
+      "borough": "Lambeth",
+      "entrance_address": "15 Lambeth Palace Rd, London SE1 7JT, בריטניה",
+      "open_status": "CLOSED_FOR_REST_OF_TODAY",
+      "lat": null,
+      "lon": null,
+      "point_type": "place_centroid",
+      "precision": "approximate",
+      "sources": [
+        {
+          "role": "operator",
+          "url": "http://www.lambethpalacelibrary.info/",
+          "date": "2026-12-20",
+          "verified": "קישור מרשומת מיקום בלבד. אין אימות ישיר"
+        },
+        {
+          "role": "location",
+          "url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJJoeMzysEEdkgRQ829_KQcaQo?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+          "date": "2026-12-20",
+          "verified": "שם, כתובת וסטטוס מדווח"
+        }
+      ],
+      "gaps": [
+        "WGS84",
+        "אימות ישיר מול המפעיל",
+        "במתחם PLACE-0040"
+      ]
+    }
+  ],
+  "gemini_visitor_info": [
+    {
+      "id": "PLACE-0001",
+      "official_name_en": "Tower of London",
+      "visitor_entrance_address": "EC3N 4AB, London, United Kingdom",
+      "wgs84_coordinates": {
+        "lat": null,
+        "lon": null,
+        "source": null,
+        "status": "missing"
+      },
+      "official_website": "https://www.hrp.org.uk/tower-of-london/",
+      "visitor_info_url": "https://www.hrp.org.uk/tower-of-london/visit/",
+      "active_and_accepting_visitors": true,
+      "visit_restrictions_and_booking": {
+        "static": [
+          "Includes Crown Jewels, White Tower, Battlements, Bloody Tower, Yeoman Warder Tour (subject to availability); no on-site car parking; no luggage/bag storage for suitcases or large bags."
+        ],
+        "dynamic": [
+          "Advance online booking or on-day purchase at ticket office; seasonal opening times (Mar-Oct vs Nov-Feb); special experiences require upgrades/separate dates."
+        ]
+      },
+      "verification_date": "2026-12-20",
+      "opened_sources": [
+        {
+          "url": "https://www.hrp.org.uk/tower-of-london/visit/",
+          "date": "2026-12-20",
+          "verified": "Visitor navigation, included areas, luggage/parking rules, links to tickets and opening times"
+        }
+      ]
+    },
+    {
+      "id": "PLACE-0002",
+      "official_name_en": "St Paul's Cathedral",
+      "visitor_entrance_address": "St Paul's Churchyard, London, EC4M 8AD, United Kingdom",
+      "wgs84_coordinates": {
+        "lat": null,
+        "lon": null,
+        "source": null,
+        "status": "missing"
+      },
+      "official_website": "https://www.stpauls.co.uk/",
+      "visitor_info_url": "https://www.stpauls.co.uk/planning-your-visit",
+      "active_and_accepting_visitors": true,
+      "visit_restrictions_and_booking": {
+        "static": [
+          "Dome Galleries accessed by stairs only (257/376/528 steps); bags larger than 45cm x 30cm x 25cm not permitted; no cloakroom."
+        ],
+        "dynamic": [
+          "Free for services; sightseeing ticketed (Mon-Sat typically 8:30am, last entry 4pm; seasonal Sunday Dome Gallery access; check calendar for changes)."
+        ]
+      },
+      "verification_date": "2026-12-20",
+      "opened_sources": [
+        {
+          "url": "https://www.stpauls.co.uk/planning-your-visit",
+          "date": "2026-12-20",
+          "verified": "Address, bag size limit, gallery step counts, booking/ticketing rules, general opening times"
+        }
+      ]
+    },
+    {
+      "id": "PLACE-0003",
+      "official_name_en": "Bank of England Museum",
+      "visitor_entrance_address": "Bartholomew Lane, London, EC2R 8AH, United Kingdom",
+      "wgs84_coordinates": {
+        "lat": null,
+        "lon": null,
+        "source": null,
+        "status": "missing"
+      },
+      "official_website": "https://www.bankofengland.co.uk/museum",
+      "visitor_info_url": "https://www.bankofengland.co.uk/museum/plan-your-visit",
+      "active_and_accepting_visitors": true,
+      "visit_restrictions_and_booking": {
+        "static": [
+          "No lockers or storage for bags/luggage/prams; no cafe; no eating/drinking in museum; no flash photography/video of others."
+        ],
+        "dynamic": [
+          "Free, no booking needed for individuals; groups larger than 15 asked to notify in advance; Mon-Fri 10am-5pm (last entry 4:30pm), late third Thursday until 8pm; closed weekends/Bank Holidays; planned closure notices listed on page."
+        ]
+      },
+      "verification_date": "2026-12-20",
+      "opened_sources": [
+        {
+          "url": "https://www.bankofengland.co.uk/museum/plan-your-visit",
+          "date": "2026-12-20",
+          "verified": "Bartholomew Lane entrance, hours, free entry/group notice, no bag storage, contact details"
+        }
+      ]
+    },
+    {
+      "id": "PLACE-0004",
+      "official_name_en": "Royal Courts of Justice",
+      "visitor_entrance_address": null,
+      "wgs84_coordinates": {
+        "lat": null,
+        "lon": null,
+        "source": null,
+        "status": "missing"
+      },
+      "official_website": null,
+      "visitor_info_url": null,
+      "active_and_accepting_visitors": null,
+      "visit_restrictions_and_booking": {
+        "static": [],
+        "dynamic": []
+      },
+      "verification_date": "2026-12-20",
+      "opened_sources": []
+    },
+    {
+      "id": "PLACE-0005",
+      "official_name_en": "Guildhall and Guildhall Art Gallery",
+      "visitor_entrance_address": "Guildhall Yard, London, EC2V 5AE, United Kingdom",
+      "wgs84_coordinates": {
+        "lat": null,
+        "lon": null,
+        "source": null,
+        "status": "missing"
+      },
+      "official_website": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery",
+      "visitor_info_url": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery",
+      "active_and_accepting_visitors": true,
+      "visit_restrictions_and_booking": {
+        "static": [
+          "Lockers require refundable £1 deposit (max 32 x 53 x 42cm); includes access/view of London's Roman Amphitheatre."
+        ],
+        "dynamic": [
+          "Free admission, booking recommended (walk-ins allowed); Mon-Sun 10am-5pm (last admission 4:45pm); special and Christmas 2026 / Jan 2027 closure dates published."
+        ]
+      },
+      "verification_date": "2026-12-20",
+      "opened_sources": [
+        {
+          "url": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery",
+          "date": "2026-12-20",
+          "verified": "Guildhall Yard address, hours, free admission, booking guidance, lockers, closure dates"
+        }
+      ]
+    }
+  ],
+  "gemini_coordinates": [
+    {
+      "id": "PLACE-0001",
+      "latitude": 51.5082,
+      "longitude": -0.076198,
+      "point_type": "location",
+      "note": "building/complex coordinates only; visitor entrance not explicitly verified",
+      "source_url": "https://www.wikidata.org/wiki/Q62378",
+      "verification_date": "2026-12-20"
+    },
+    {
+      "id": "PLACE-0002",
+      "latitude": null,
+      "longitude": null,
+      "point_type": "location",
+      "note": "DMS not converted by Gemini (Q2942418 is London Ontario)",
+      "source_url": "https://www.wikidata.org/wiki/Q173882",
+      "verification_date": "2026-12-20"
+    },
+    {
+      "id": "PLACE-0003",
+      "latitude": null,
+      "longitude": null,
+      "point_type": "location",
+      "note": "DMS not converted by Gemini",
+      "source_url": "https://www.wikidata.org/wiki/Q1893754",
+      "verification_date": "2026-12-20"
+    },
+    {
+      "id": "PLACE-0004",
+      "latitude": null,
+      "longitude": null,
+      "point_type": "location",
+      "note": "DMS not converted by Gemini",
+      "source_url": "https://www.wikidata.org/wiki/Q609835",
+      "verification_date": "2026-12-20"
+    },
+    {
+      "id": "PLACE-0005",
+      "latitude": null,
+      "longitude": null,
+      "point_type": "location",
+      "note": "DMS not converted by Gemini",
+      "source_url": "https://www.wikidata.org/wiki/Q4968030",
+      "verification_date": "2026-12-20"
+    }
+  ],
+  "review": {
+    "wikidata_locations": [
+      {
+        "id": "PLACE-0001",
+        "latitude": 51.5082,
+        "longitude": -0.076198,
+        "point_type": "location",
+        "note": "Tower of London",
+        "source_url": "https://www.wikidata.org/wiki/Q62378",
+        "verification_date": "2026-12-20",
+        "dms": "51°30'29.52\"N, 0°4'34.313\"W"
+      },
+      {
+        "id": "PLACE-0002",
+        "latitude": 51.513778,
+        "longitude": -0.098306,
+        "point_type": "location",
+        "note": "St Paul’s Cathedral",
+        "source_url": "https://www.wikidata.org/wiki/Q173882",
+        "verification_date": "2026-12-20",
+        "dms": "51°30'49.6\"N, 0°5'53.9\"W"
+      },
+      {
+        "id": "PLACE-0003",
+        "latitude": 51.514111,
+        "longitude": -0.088111,
+        "point_type": "location",
+        "note": "Bank of England Museum",
+        "source_url": "https://www.wikidata.org/wiki/Q1893754",
+        "verification_date": "2026-12-20",
+        "dms": "51°30'50.8\"N, 0°5'17.2\"W"
+      },
+      {
+        "id": "PLACE-0004",
+        "latitude": 51.513611,
+        "longitude": -0.113333,
+        "point_type": "location",
+        "note": "Royal Courts of Justice - Wikidata ללא אסמכתה נוספת בשדה המיקום",
+        "source_url": "https://www.wikidata.org/wiki/Q609835",
+        "verification_date": "2026-12-20",
+        "dms": "51°30'49\"N, 0°6'48\"W"
+      },
+      {
+        "id": "PLACE-0005",
+        "latitude": 51.5155,
+        "longitude": -0.091389,
+        "point_type": "location",
+        "note": "Guildhall Art Gallery בלבד",
+        "source_url": "https://www.wikidata.org/wiki/Q4968030",
+        "verification_date": "2026-12-20",
+        "dms": "51°30'55.8\"N, 0°5'29\"W"
+      }
+    ],
+    "additional_source": {
+      "id": "PLACE-0004",
+      "url": "https://www.find-court-tribunal.service.gov.uk/courts/royal-courts-of-justice",
+      "date": "2026-12-20",
+      "verified": "דף GOV.UK נפתח ומזהה את בית המשפט ב-Strand, London. תנאי ביקור לא אומתו."
+    }
+  }
+}
