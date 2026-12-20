@@ -1,4 +1,8 @@
-# Vacation Travel Guide Template
+# לונדון | מדריך טיולים
+
+[מסמך מוביל](content-planning/LONDON_MASTER.md) · [משימות המחקר](content-planning/TODO.md) · [מצב העבודה](content-planning/WORK_STATE.md)
+
+## Vacation Travel Guide Template
 
 **לפני הקמת אתר חדש:** קראו ואשרו את [מדריך התהליך V2](workflow/00_START_HERE.html). מסמכי השלבים והפרומפטים הממוספרים נמצאים בתיקיית `workflow/`.
 
