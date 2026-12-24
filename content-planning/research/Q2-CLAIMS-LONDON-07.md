@@ -1,0 +1,84 @@
+## מזהה ושם
+PLACE-0007 | מוזיאון לונדון / מרכז המורשת העירונית | London Museum (בסמית׳פילד)
+
+גרסת קלט: 4a9a78ef96c8070a1ba8884db1daa0b617b7ca98. תאריך גישה לכל המקורות: 2026-12-24. לא ניתן ליצור קובץ הורדה, ולכן הפלט מובא כבלוק Markdown להעתקה בשם Q2-CLAIMS-LONDON-07.md. הבקרה אינה כוללת שעות, מיקום או רישוי. טענות ביקור משתנות מסומנות "ביקור-משתנה".
+
+## טבלת טענות
+
+המקורות מקוצרים כך: SW = stantonwilliams.com/en/works/london-museum-smithfield. CoL-2023 = news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/. Arup = arup.com/projects/london-museum/. CoL-2025 = news.cityoflondon.gov.uk/london-museum-receives-20-million-donation-from-bloomberg-philanthropies/. LD-open = londonist.com/london/london-museum-announces-reopening-date. LD-25 = londonist.com/london/museums-and-galleries/london-museum-open-november-2026-best-objects. LD-train = londonist.com/london/transport/london-museum-train-window-tv.
+
+| מזהה | טענה / מיקום | מסקנה | ראיה ישירה | מקור (קיים/חדש), תאריך | תיקון | חומרה |
+|---|---|---|---|---|---|---|
+| C01 | "פיצסטיבן… 1174… שדה… סוסים בימי שישי למעט חגים" (היסטוריה §1) | supported | פיצסטיבן מתאר ב-1174 "שדה חלק" ושוק סוסים בכל יום שישי, ובצד אחר חזירים, פרות ושוורים.  [cityoflondon.gov](https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/smithfield-market/history-of-the-market) | חדש: cityoflondon.gov.uk/…/history-of-the-market (2024); londonmuseum.org.uk/collections/london-stories/history-smithfield-market/ (2026-11-24) | להוסיף "בערך 1174". מקור חיצוני נוסף מציין "כ-1174/1183" (regulaysewijn.substack.com, לא רשמי). | minor |
+| C02 | "בני אצולה ותושבים… כבשים… כלי עבודה לחקלאות" (§1) | partial | הציטוטים הרשמיים מזכירים סוסים, חזירים, פרות ושוורים. כבשים וכלי עבודה לא הופיעו במקור שנפתח.  [cityoflondon.gov](https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/smithfield-market/history-of-the-market) | ld7-3 נפתח חלקית בלבד (ראו חסימות) | להשמיט "כבשים וכלי עבודה לחקלאות", או לאמת מול התרגום המלא של פיצסטיבן. | major |
+| C03 | "פיצסטיבן כתב בלטינית… מאט בראון מביא גרסה" | partial | המחבר מאט בראון אושר בגרסת ה-Substack של Londonist (2024-12-04). הלטינית אושרה רק בבלוג חיצוני שאינו רשמי.  [londonist.substack](https://londonist.substack.com/p/smithfield-how-it-all-began) | ld7-3 (גרסת Substack) | להוסיף מקור אקדמי לתרגום ולטינית. | minor |
+| C04 | "המועד שבו התכנסו הסוחרים לראשונה אינו ידוע" | partial | משמעות המקורות היא שהמסחר קדם ל-1174. LM ו-CoL מזכירים שוק משנת 1100 או מהמאה ה-10, כלומר כמה מועדי פתיחה שונים.  [londonmuseum.org](https://www.londonmuseum.org.uk/collections/london-stories/history-smithfield-market/) | חדש | לכתוב "השוק קדם ל-1174; התחלתו המדויקת אינה ידועה, והמקורות מציעים מועדים מהמאה ה-10 ואילך". | minor |
+| C05 | "ממערב… עמק הפליט… בצפון יובל… מדרום חפיר החומה… גישה למים" (§2) | partial | LM: השטח נמתח מערבה עד נהר הפליט, הוא היה מחוץ לחומה, ובעלי החיים נחו והושמנו שם.  [londonmuseum.org](https://www.londonmuseum.org.uk/collections/london-stories/history-smithfield-market/) "יובל בצפון" ו"חפיר בדרום" לא נמצאו. | חדש: LM 2026-11-24 | להשמיט יובל וחפיר, או לצטט מקור גאוגרפי נפרד. | major |
+| C06 | "שוק הצרכנים הגדול… עדרים ברחובות הצרים" | unverified | לא נמצאה ראיה. זו הדמיה פרשנית, לא עדות מתועדת. | — | לסמן כ"המחשה", או להשמיט. | minor |
+| C07 | "בניין השוק הכללי… הוראס ג׳ונס… לידנהול וטאואר ברידג׳… 1883… למעלה ממאה שנה… נסגר בשנות ה-90" (§3) | supported | Arup: נפתח ב-1883, נסגר בשנות ה-90, הוא "מסחר מעל מאה שנה" ונשאר שומם.  [arup](https://www.arup.com/projects/london-museum/) | קיים (ld7-4), נפתח 2026-12-24 | — | — |
+| C08 | "מסחר בבשר בחלקים אחרים של המתחם" | supported (לא ישיר) | השוק ממשיך לפעול ומיועד לסגירה.  [londonist.substack](https://londonist.substack.com/p/smithfield-how-it-all-began) | חדש: BBC / Londonist substack | להוסיף ציטוט ספציפי, כי המקור הקיים (Arup) אינו מכסה זאת. | minor |
+| C09 | "שני הבניינים: השוק הכללי ושוק העופות" | supported | SW: השוק הכללי הוויקטוריאני ושוק העופות משנות ה-60.  [stantonwilliams](https://stantonwilliams.com/en/works/london-museum-smithfield) | קיים | הערה: SW כותב "Grade II*", ואילו CoL-2023 ו-Arup כותבים "Grade II". הטיוטה לא קובעת דרגה, ולכן אין לציין אותה בלי בדיקה במאגר המורשת. | minor |
+| C10 | "תחרות 2016; המשימה הייתה המרתף בלבד; צורף כל הבניין; חללים תת-קרקעיים לא ידועים" (§אדריכלות) | supported | SW: תחרות בינלאומית ב-2016, "vast subterranean chambers, unknown at competition stage", ושוק העופות כולו במקום המרתף בלבד.  [stantonwilliams](https://stantonwilliams.com/en/works/london-museum-smithfield) | קיים (ld7-1) | — | — |
+| C11 | "ארופ… כ-800 מ״ר מקומרים" | supported | Arup: "rediscovered 800m² network of underground vaults", ובגלריות Past Time יש מרתפים מקומרים.  [arup](https://www.arup.com/projects/london-museum/) | קיים (ld7-4) | להבהיר ש"התגלו במהלך העבודה" הוא ניסוח של SW, ואילו Arup כותב "הוחזרו לשימוש". | minor |
+| C12 | "כל גילוי שינה את תוכנית הביקור… פתאום היה צריך לשאול…" | unverified | אין מקור. זו פרשנות של הכותב. | — | להשמיט, או לסמן כפרשנות. | minor |
+| C13 | "וסט פולטרי אווניו כניסה ראשית… רחוב מקורה" | supported | SW: "former West Poultry Avenue the main entrance… covered market street".  [stantonwilliams](https://stantonwilliams.com/en/works/london-museum-smithfield) | קיים | ביקור-משתנה: SW כותב שהכניסה תשתנה עם שלב 2 (טענה זו לא נבדקה). | — |
+| C14 | "פתחי זכוכית… חלונות גבוהים… אוויר טרי… חם יוצא בגג… CO₂… חימום מתחת לרצפה… מאווררים" | supported | Arup: "fresh air flows through this central space", "warm air rises and escapes through roof vents and windows", "ventilation responding to CO₂", "underfloor heating and cooling, and boost fans". SW: "glazed portals".  [arup](https://www.arup.com/projects/london-museum/) | קיים | "חלונות גבוהים" ו"בקצוות" לא אומתו; להשמיט. | minor |
+| C15 | "כמחצית מהחללים באוורור טבעי" | supported | Arup ו-SW: "around half".  [arup](https://www.arup.com/projects/london-museum/) | קיים | — | — |
+| C16 | "לוחות ויקטוריאניים, צפחה… יותר מ-70% נשמרו ותוקנו" | supported | Arup: ריצוף ויקטוריאני, צפחה, לבנים ועץ שימשו שוב. נשמרו ותוקנו "over 70%", ובמקום אחר "72%". SW: "over 70% … retained and repaired".  [arup](https://www.arup.com/projects/london-museum/) | קיים | להבחין: 70% הוא שיעור מהמרקם המקורי של הבניין. המספר "לפי אומדן הצוות" נכון. | minor |
+| C17 | "תצלומי אותו רחוב… להבדיל קורה ישנה מאלמנט מודרני" | unverified / partial | ל-SW יש תצלומי "לפני/אחרי". אין מקור לטענה שאפשר להבחין בין חלק מקורי לחדש לפי צבע או תצלום. | SW | להחליף ב"השוו לתצלומי לפני/אחרי של SW". להשמיט את הטענה על הבחנה בין קורה ישנה לחדשה, כי אינה מבוססת. | major |
+| C18 | "גג שוק העופות 70×40 מ׳" | supported | CoL-2023: ממדים פנימיים 70×40 מ׳, "largest single-span concrete roof in Europe" (בזמן בנייתו).  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/) | קיים (ld7-2) | להוסיף "פנימיים". המקור מזכיר גם שיא אירופי שחסר בטיוטה. | minor |
+| C19 | "כיפת בטון דקה… כדי לא לקטוע את המסחר בעמודים" | partial | המקור מתאר גג ("dome roof"), תכנון בתחילת שנות ה-60 והשלמת הנחושת ב-1963. Londonist-open מתאר "hyperbolic parabola roof". המניע ("בלי עמודים") אינו במקור, ו"דקה" לא נמצא.  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/) | קיים | להשמיט "דקה" ואת הנימוק. להשתמש בשם "גג" או "כיפה" בעקביות. | major |
+| C20 | "שיפוץ ארבע שנים; 0.5→0.7 מ״מ; זיגוג כפול" | supported | CoL-2023: "four-year-long", "0.5mm … 0.7mm", "double-glazed rooflights".  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/) | קיים | — | — |
+| C21 | "6 בדצמבר 2023; כריס ג׳ונסון, 83; חניך בשנות ה-60; פיסת הנחושת האחרונה" | supported | CoL-2023, 2023-12-06: "Chris Johnson (83yrs)… apprenticed… 1960s", "last copper sheet circle".  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/) | קיים | — | — |
+| C22 | "מטבע פני וגזיר על הנשים הראשונות בענף הבנייה נמצאו מתחת לכתר" | supported | נמצאו "an original penny coin, and a newspaper article on the first women in the construction industry, discovered under the old crown".  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/) | קיים | — | — |
+| C23 | "מטבע 1963 + מטבע חדש בלשון עתיד" | supported | המקור כולל מטבע 1963, מטבע הכתרה של 2023, תצלום הצוות ועיתון 2023 בלשון עתיד.  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/) | קיים | אם אין ראיה לביצוע, להשאיר "נותר לברר". זו עדות מתועדת על תוכנית, לא על ביצוע. | minor |
+| C24 | "פתיחה 28.11.2026; שלב 1 פתוח; שלב 2 ב-2028" | supported | LD-open: שבת 28 בנובמבר 2026. SW: שלב 1 נפתח ב-2026 ושלב 2 ב-2028. LD-25: פתוח 10:00–17:00, כניסה חינם, מומלץ להזמין.  [londonist](https://londonist.com/london/london-museum-announces-reopening-date) | קיים | ביקור-משתנה: תנאי כניסה, הזמנה ואולמות פעילים חייבים בדיקה לפני פרסום. | minor |
+| C25 | "כתבה מדצמבר כבר מתארת ביקורי קהל" | contradicted / unverified | LD-25 עודכנה ב-27 בנובמבר 2026 ומתארת "sneak peek". LD-train אינה מתוארכת. כתבה מדצמבר לא נמצאה.  [londonist](https://londonist.com/london/museums-and-galleries/london-museum-open-november-2026-best-objects) | קיים | להחליף ל"כתבות מסוף נובמבר 2026". | major |
+| C26 | "אוסף כשבעה מיליון פריטים" | supported | Arup, SW, CoL-2025: 7 מיליון פריטים, 450,000 שנה.  [arup](https://www.arup.com/projects/london-museum/) | קיים | להבחין בין אוסף למוצג: Arup מציין "iconic and never-before-seen objects", כלומר מבחר. | minor |
+| C27 | "מרץ 2025; יותר מ-14,000 ממצאים רומיים; מטה בלומברג" | supported | CoL-2025, 2025-03-18: "more than 14,000 Roman artefacts", חפירות 2012–2014, "single largest archive of archaeological material ever received".  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/london-museum-receives-20-million-donation-from-bloomberg-philanthropies/) | קיים (ld7-7) | — | — |
+| C28 | "תוכנית להציג בגלריות התת-קרקעיות" | supported | המקור כולל תוכנית להציג, "subterranean galleries… at Roman street level". LD-open מציין "archaeological treasures… from beneath the Bloomberg building".  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/london-museum-receives-20-million-donation-from-bloomberg-philanthropies/) | קיים | ביקור-משתנה: האם החפצים מוצגים בפועל לא אומת. | minor |
+| C29 | "מקדש מיתרס ברחוב וולברוק" | partial | CoL-2025 מזכיר מקדש מיתרס מהמאה ה-3 באתר בלומברג (London Mithraeum Bloomberg SPACE, ~600 חפצים מאז 2017). "ברחוב וולברוק" לא מופיע במקור.  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/london-museum-receives-20-million-donation-from-bloomberg-philanthropies/) | קיים | להשמיט "ברחוב וולברוק" או להוסיף מקור כתובת רשמי. | minor |
+| C30 | "פעמון… וייטצ׳אפל… האחרון שיצקו… סגירה 2017" | supported | LD-25: פעמון "We Are London" הוזמן במיוחד והיה האחרון בבית היציקה, שנסגר ב-2017. הוא הדבר הראשון בכניסה.  [londonist](https://londonist.com/london/museums-and-galleries/london-museum-open-november-2026-best-objects) | קיים (ld7-8) | ביקור-משתנה. המקור הוא Londonist, לא אתר המוזיאון. | minor |
+| C31 | "דוכן הקפה של סיד… יותר ממאה שנה עד 2019" | supported | LD-25: מוצג בפועל, שירת מעל מאה שנה ברחוב Calvert Avenue, והפסיק ב-2019. הלחמנייה עולה £1.10.  [londonist](https://londonist.com/london/museums-and-galleries/london-museum-open-november-2026-best-objects) | קיים | הצירוף "ביום שבו נעצר הזמן" אינו במקור, כי לא צוין תאריך. להשמיט. | minor |
+| C32 | "תמזלינק בין פרינגדון לסיטי תמזלינק" | supported | LD-train: סיטי תמזלינק לכיוון צפון ופארינגדון לכיוון דרום. Arup: חלון של 6 מ׳ ומסילות פעילות.  [londonist](https://londonist.com/london/transport/london-museum-train-window-tv) | קיים | אות הכתיב: "פארינגדון" (Farringdon). | minor |
+| C33 | "פייר אנג׳לי… 10 דקות… נתוני תנועה… לוח שידורים" | supported | LD-train: המתין 10 דקות ויצר אפליקציה עם ספירה לאחור מנתוני רכבות חיים.  [londonist](https://londonist.com/london/transport/london-museum-train-window-tv) | קיים | להוסיף שמדובר באפליקציה, לא בלוח פיזי ליד החלון. LD-25 מזכיר שיקוף בזכוכית. | minor |
+| C34 | "TP Bennet + ארופ תכננו את גג שוק העופות; סטנטון ויליאמס ושרון אמנט" | supported | CoL-2023: "TP Bennet & Son… Ove Arup & Partners". SW: ציטוט של שרון אמנט כמנהלת.  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/) | קיים | — | — |
+| C35 | "ההפניה הישנה לאתר ברביקן… סניף הרציפים נפרד" | partial | CoL-2025: האתר הישן ב-London Wall נסגר, ו-London Museum Docklands "remains open". "ברביקן" לא מופיע.  [news.cityoflondon.gov](https://news.cityoflondon.gov.uk/london-museum-receives-20-million-donation-from-bloomberg-philanthropies/) | חדש: CoL-2025 | להחליף ל"אתר London Wall הישן". ביקור-משתנה: סטטוס Docklands נכון למרץ 2025 בלבד. | minor |
+
+## מקורות שלא נפתחו במלואם או נחסמו
+- ld7-3 (Londonist, "How Old Is Smithfield Meat Market?"): fetch_url נכשל פעמיים. נראו רק קטעי חיפוש ומקבילות (גרסת Substack, אתר LM, אתר CoL). כל מה שמיוחס לבראון במקור 3 אינו מאומת מהעמוד עצמו (C02, C05, C06). זו חסימה חלקית.
+- כל שאר המקורות (ld7-1, 2, 4, 5, 6, 7, 8) נפתחו במלואם. ld7-5 מתאר הכרזה, לא ביקור בפועל.
+- לא נבדקו: אתר londonmuseum.org.uk לגבי גלריות פתוחות כעת, ומאגר המורשת (דרגת הרישום).
+
+## טענות מהותיות שלא כוסו
+- C05–C06: הנימוקים הגאוגרפיים והכלכליים להקמת השוק (חפיר, יובל, "שוק הצרכנים הגדול") ללא מקור.
+- דרגת הרישום של שוק העופות נתונה בסתירה בין המקורות (II או II*), ולא ננקטה עמדה.
+- אין אימות לכך שחפצי בלומברג (חוץ ממה שמוצג) מוצגים כעת.
+
+## פערי תבנית מהותיים
+- שלושה פרטי שטח: מזוהים (פעמון הכניסה, דוכן סיד, חלון הרכבת, רחוב וסט פולטרי אווניו). עמידה בדרישה.
+- שאלת המחקר והקשר היסטורי: חסרה שאלת מחקר מפורשת אחת, כי הטיוטה מציגה כמה "שאלות להמשך" מפוזרות.
+- פולקלור וסיפורים: חסרים סיפורי סמית׳פילד התרבותיים (יריד ברתולומיאו 1123–1855, הוצאות להורג פומביות). ראו מקורות ב-. [londonist](https://londonist.com/2016/10/how-london-s-markets-got-their-names)
+- אזהרת תוכן למבוגרים: מומלצת. LD-25 מזכיר, בין היתר, שלט של סאונה גאה ("Chariots") ו"Lily Pond" כנקודת מפגש קווירית מ-1909 עד שנות ה-50, חפץ הקשור להוצאה להורג של צ׳רלס הראשון, ופריטי הפגנות סופרג׳יסטיות. הטיוטה אינה מזכירה אותם, אך מי שיוסיף אותם יצטרך אזהרת תוכן. [londonist](https://londonist.com/london/london-museum-announces-reopening-date)
+- הבחנה בין עדות, פרשנות והמחשה: הטיוטה אינה מסמנת (דוגמאות: C06, C12, C17, C19).
+- ביקור-משתנה: תנאי כניסה והזמנה, אולמות פתוחים, פעמון ודוכן סיד כמוצגים כעת, מצב Docklands, ושינוי הכניסה בשלב 2.
+
+## הצעת השלמה מינימלית
+1. להשמיט C02 (כבשים וכלי עבודה), C05 (יובל וחפיר), C12, C17 ו-C19 ("דקה" ונימוק העמודים).
+2. לתקן C25 ל"כתבות מסוף נובמבר 2026", ו-C35 ל-London Wall.
+3. להוסיף משפט אחד על יריד ברתולומיאו, והערת תוכן למבוגרים אם יתווספו הפריטים לעיל.
+4. לצרף מקור רשמי לדרגת הרישום ולהחליף את ld7-3 במקור הרשמי של LM כשמקור זה אינו נפתח.
+
+## מקורות פתוחים (נגישים 2026-12-24)
+- [https://stantonwilliams.com/en/works/london-museum-smithfield](https://stantonwilliams.com/en/works/london-museum-smithfield)
+- [https://news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/](https://news.cityoflondon.gov.uk/smithfields-poultry-market-dome-restoration-signals-progress--for-new-london-museum/)
+- [https://www.arup.com/projects/london-museum/](https://www.arup.com/projects/london-museum/)
+- [https://londonist.com/london/london-museum-announces-reopening-date](https://londonist.com/london/london-museum-announces-reopening-date)
+- [https://londonist.com/london/transport/london-museum-train-window-tv](https://londonist.com/london/transport/london-museum-train-window-tv)
+- [https://news.cityoflondon.gov.uk/london-museum-receives-20-million-donation-from-bloomberg-philanthropies/](https://news.cityoflondon.gov.uk/london-museum-receives-20-million-donation-from-bloomberg-philanthropies/)
+- [https://londonist.com/london/museums-and-galleries/london-museum-open-november-2026-best-objects](https://londonist.com/london/museums-and-galleries/london-museum-open-november-2026-best-objects)
+- [https://www.londonmuseum.org.uk/collections/london-stories/history-smithfield-market/](https://www.londonmuseum.org.uk/collections/london-stories/history-smithfield-market/) (תוצאת חיפוש בלבד)
+- [https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/smithfield-market/history-of-the-market](https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/smithfield-market/history-of-the-market) (תוצאת חיפוש בלבד)
+
+## סיכום coverage
+partial. כל המקורות נפתחו מלבד ld7-3 (חסימה), ולכן חלק מטענות הפרק ההיסטורי נשארו חלקיות או לא מאומתות. אין כאן הכרזת Q2 pass.
