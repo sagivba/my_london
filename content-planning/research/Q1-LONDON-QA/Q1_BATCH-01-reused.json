@@ -1,0 +1,416 @@
+{
+  "base_commit": "afb0ded5fbadfff81d9798a196a385458629c045",
+  "checked_at": "2026-12-24",
+  "entries": {
+    "PLACE-0001": {
+      "entry_id": "PLACE-0001",
+      "area": "Tower Hamlets",
+      "category": "historic fortress",
+      "note": "HRP identifies the castle and publishes EC3N 4AB. NHLE identifies the scheduled enclosure.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 33585 80570",
+        "easting": 533585,
+        "northing": 180570,
+        "lat": 51.508278,
+        "lon": -0.076516,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1002061",
+        "checked_at": "2026-12-24",
+        "method": "NGR; prior report records a direct source read",
+        "verified_claim": "Registered site point TQ 33585 80570 (E 533585, N 180570)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.hrp.org.uk/tower-of-london/visit/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "HRP identifies the castle and publishes EC3N 4AB. NHLE identifies the scheduled enclosure."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-09.md",
+          "line": 15
+        },
+        {
+          "file": "Q1-VISIT-LONDON-01.md",
+          "line": 24
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 24
+        }
+      ]
+    },
+    "PLACE-0002": {
+      "entry_id": "PLACE-0002",
+      "area": "City of London",
+      "category": "cathedral",
+      "note": "Operator identifies the cathedral at St Paul's Churchyard EC4M 8AD.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 32042 81141",
+        "easting": 532042,
+        "northing": 181141,
+        "lat": 51.513771,
+        "lon": -0.098523,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079157",
+        "checked_at": "2026-12-24",
+        "method": "NGR; prior report records a direct source read",
+        "verified_claim": "Registered site point TQ 32042 81141 (E 532042, N 181141)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.stpauls.co.uk/planning-your-visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator identifies the cathedral at St Paul's Churchyard EC4M 8AD."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-09.md",
+          "line": 23
+        },
+        {
+          "file": "Q1-VISIT-LONDON-01.md",
+          "line": 61
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 51
+        }
+      ]
+    },
+    "PLACE-0003": {
+      "entry_id": "PLACE-0003",
+      "area": "City of London",
+      "category": "museum in a host building",
+      "note": "The Bank of England houses its museum. The published museum entrance is Bartholomew Lane EC2R 8AH. The registry point represents the bank building.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 32730 81211",
+        "easting": 532730,
+        "northing": 181211,
+        "lat": 51.514239,
+        "lon": -0.088588,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079134",
+        "checked_at": "2026-12-24",
+        "method": "NGR; prior report records a direct source read",
+        "verified_claim": "Registered site point TQ 32730 81211 (E 532730, N 181211)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.bankofengland.co.uk/museum/plan-your-visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "The Bank of England houses its museum. The published museum entrance is Bartholomew Lane EC2R 8AH. The registry point represents the bank building."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-09.md",
+          "line": 31
+        },
+        {
+          "file": "Q1-VISIT-LONDON-01.md",
+          "line": 97
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 78
+        }
+      ]
+    },
+    "PLACE-0004": {
+      "entry_id": "PLACE-0004",
+      "area": "Westminster, Strand",
+      "category": "courthouse",
+      "note": "HMCTS gives Strand WC2A 2LL. Historic England places the courts in Westminster.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 31003 81157",
+        "easting": 531003,
+        "northing": 181157,
+        "lat": 51.514157,
+        "lon": -0.113482,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1264258",
+        "checked_at": "2026-12-24",
+        "method": "NGR; prior report records a direct source read",
+        "verified_claim": "Registered site point TQ 31003 81157 (E 531003, N 181157)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.find-court-tribunal.service.gov.uk/courts/royal-courts-of-justice",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "HMCTS gives Strand WC2A 2LL. Historic England places the courts in Westminster."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-09.md",
+          "line": 39
+        },
+        {
+          "file": "Q1-VISIT-LONDON-01.md",
+          "line": 132
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 105
+        }
+      ]
+    },
+    "PLACE-0005": {
+      "entry_id": "PLACE-0005",
+      "area": "City of London",
+      "category": "historic civic hall",
+      "note": "NHLE names Guildhall, Guildhall Yard EC2. This record tracks the civic hall. Location field differs by about 5 m from the legacy listing NGR. The neighbouring gallery houses PLACE-0006.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 32485 81384",
+        "easting": 532485,
+        "northing": 181384,
+        "lat": 51.515852,
+        "lon": -0.092052,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1064675",
+        "checked_at": "2026-12-24",
+        "method": "NGR; prior report records a direct source read",
+        "verified_claim": "Registered site point TQ 32485 81384 (E 532485, N 181384)."
+      },
+      "additional_sources": [],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-09.md",
+          "line": 47
+        },
+        {
+          "file": "Q1-VISIT-LONDON-01.md",
+          "line": 174
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 132
+        }
+      ]
+    },
+    "PLACE-0029": {
+      "entry_id": "PLACE-0029",
+      "area": "South Kensington",
+      "category": "museum",
+      "note": "Operator gives Cromwell Road SW7 2RL. The direct cross-check documents the museum's registered location point.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 26985 79096",
+        "easting": 526985,
+        "northing": 179096,
+        "lat": 51.496552,
+        "lon": -0.172095,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1190187",
+        "checked_at": "2026-12-24",
+        "method": "NGR; prior report records a direct source read",
+        "verified_claim": "Registered site point TQ 26985 79096 (E 526985, N 179096)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.vam.ac.uk/south-kensington",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator gives Cromwell Road SW7 2RL. The direct cross-check documents the museum's registered location point."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-04-DOT-CROSSCHECK.md",
+          "line": 12
+        },
+        {
+          "file": "Q1-GEO-04.md",
+          "line": 12
+        },
+        {
+          "file": "Q1-VISIT-LONDON-06.md",
+          "line": 39
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 755
+        }
+      ]
+    },
+    "PLACE-0031": {
+      "entry_id": "PLACE-0031",
+      "area": "South Kensington, Cromwell Road",
+      "category": "museum",
+      "note": "Operator gives Cromwell Road SW7 5BD. Cross-check confirms the listed property includes the main museum, gatehouse, gates and railings. The selected point is for that combined property.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 26682 78986",
+        "easting": 526682,
+        "northing": 178986,
+        "lat": 51.495631,
+        "lon": -0.176497,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1080675",
+        "checked_at": "2026-12-24",
+        "method": "NGR; prior report records a direct source read",
+        "verified_claim": "Registered site point TQ 26682 78986 (E 526682, N 178986)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.nhm.ac.uk/visit.html",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator gives Cromwell Road SW7 5BD. Cross-check confirms the listed property includes the main museum, gatehouse, gates and railings. The selected point is for that combined property."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-04-DOT-CROSSCHECK.md",
+          "line": 28
+        },
+        {
+          "file": "Q1-GEO-04.md",
+          "line": 30
+        },
+        {
+          "file": "Q1-VISIT-LONDON-06.md",
+          "line": 89
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 809
+        }
+      ]
+    },
+    "PLACE-0032": {
+      "entry_id": "PLACE-0032",
+      "area": "South Kensington, Kensington Gore",
+      "category": "learned society headquarters",
+      "note": "Headquarters at 1 Kensington Gore SW7 2AR. The entrance on Exhibition Road is identified in words. The prior direct cross-check provides the property NGR.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 26759 79634",
+        "easting": 526759,
+        "northing": 179634,
+        "lat": 51.501437,
+        "lon": -0.175156,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1217774",
+        "checked_at": "2026-12-24",
+        "method": "NGR; prior report records a direct source read",
+        "verified_claim": "Registered site point TQ 26759 79634 (E 526759, N 179634)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.rgs.org/about-us/visit-us",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Headquarters at 1 Kensington Gore SW7 2AR. The entrance on Exhibition Road is identified in words. The prior direct cross-check provides the property NGR."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-04-DOT-CROSSCHECK.md",
+          "line": 36
+        },
+        {
+          "file": "Q1-GEO-04.md",
+          "line": 39
+        },
+        {
+          "file": "Q1-VISIT-LONDON-06.md",
+          "line": 114
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 836
+        }
+      ]
+    },
+    "PLACE-0046": {
+      "entry_id": "PLACE-0046",
+      "area": "Chiswick, Burlington Lane",
+      "category": "historic villa",
+      "note": "The prior full listing contains Chiswick House NGR. The operator's W4 2QN satnav coordinates are for vehicle approach, so use the house location.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 21008 77524",
+        "easting": 521008,
+        "northing": 177524,
+        "lat": 51.483733,
+        "lon": -0.258692,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079607",
+        "checked_at": "2026-12-24",
+        "method": "NGR; prior report records a direct source read",
+        "verified_claim": "Registered site point TQ 21008 77524 (E 521008, N 177524)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://chiswickhouseandgardens.org.uk/plan-your-visit/opening-times-and-prices/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "The prior full listing contains Chiswick House NGR. The operator's W4 2QN satnav coordinates are for vehicle approach, so use the house location."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-08.md",
+          "line": 54
+        },
+        {
+          "file": "Q1-VISIT-LONDON-09.md",
+          "line": 119
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1211
+        }
+      ]
+    }
+  }
+}

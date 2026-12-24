@@ -1,0 +1,1632 @@
+{
+  "base_commit": "afb0ded5fbadfff81d9798a196a385458629c045",
+  "checked_at": "2026-12-24",
+  "entries": {
+    "PLACE-0006": {
+      "entry_id": "PLACE-0006",
+      "area": "City of London",
+      "category": "archaeological site inside gallery",
+      "note": "Operator confirms the amphitheatre under Guildhall Art Gallery at Guildhall Yard EC2V 5AE. The gallery footprint is the host location, separate from the civic hall.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.515556,
+        "lon": -0.0914143,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/156172966/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "c68da7cdfde99777a7ad5e39d2898dcea04e09f731e7bf75df2f9d0c3306fd2a",
+        "title": null,
+        "vertices": [
+          [
+            51.5156737,
+            -0.0911192
+          ],
+          [
+            51.5156499,
+            -0.0910873
+          ],
+          [
+            51.5156109,
+            -0.091088
+          ],
+          [
+            51.5156081,
+            -0.0910581
+          ],
+          [
+            51.5154497,
+            -0.091071
+          ],
+          [
+            51.515431,
+            -0.0911063
+          ],
+          [
+            51.5154126,
+            -0.0911408
+          ],
+          [
+            51.5154156,
+            -0.0913392
+          ],
+          [
+            51.5154439,
+            -0.0913373
+          ],
+          [
+            51.5154441,
+            -0.0913485
+          ],
+          [
+            51.515445,
+            -0.0913886
+          ],
+          [
+            51.515446,
+            -0.0914362
+          ],
+          [
+            51.5154191,
+            -0.0914412
+          ],
+          [
+            51.5154256,
+            -0.0916179
+          ],
+          [
+            51.515428,
+            -0.0916843
+          ],
+          [
+            51.5154579,
+            -0.0916848
+          ],
+          [
+            51.5154578,
+            -0.0917114
+          ],
+          [
+            51.5154577,
+            -0.0917469
+          ],
+          [
+            51.515565,
+            -0.0917495
+          ],
+          [
+            51.515703,
+            -0.0917489
+          ],
+          [
+            51.5157015,
+            -0.0915038
+          ],
+          [
+            51.5156793,
+            -0.0915015
+          ],
+          [
+            51.5156737,
+            -0.0911192
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/156172966",
+        "version": 15,
+        "tags": {
+          "addr:postcode": "EC2V 5AE",
+          "addr:street": "Guildhall Yard",
+          "building": "civic",
+          "name": "Guildhall Art Gallery",
+          "tourism": "gallery",
+          "website": "https://www.thecityofldn.com/directory/guildhall-art-gallery/"
+        },
+        "verified_claim": "Named mapped object way/156172966 (Guildhall Art Gallery). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator confirms the amphitheatre under Guildhall Art Gallery at Guildhall Yard EC2V 5AE. The gallery footprint is the host location, separate from the civic hall."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-10.md",
+          "line": 13
+        },
+        {
+          "file": "Q1-VISIT-LONDON-02.md",
+          "line": 14
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 159
+        }
+      ]
+    },
+    "PLACE-0007": {
+      "entry_id": "PLACE-0007",
+      "area": "City of London, Smithfield",
+      "category": "museum development site",
+      "note": "London Museum's Smithfield project is the indexed site. The mapped construction footprint has the site name, construction tag and operator URL. Visit report gives the project address EC1A 9AG. Opening and entrances require operator confirmation.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.518707,
+        "lon": -0.1033112,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/1546132387/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "3b91d2bfc4de1373b90b341a8331d805ac104227f5cb2259e3180b6214a580e8",
+        "title": null,
+        "vertices": [
+          [
+            51.5188692,
+            -0.104126
+          ],
+          [
+            51.5191889,
+            -0.1031127
+          ],
+          [
+            51.5191278,
+            -0.1030645
+          ],
+          [
+            51.5191445,
+            -0.1030084
+          ],
+          [
+            51.5186083,
+            -0.1025797
+          ],
+          [
+            51.51859,
+            -0.1026357
+          ],
+          [
+            51.5185274,
+            -0.1025831
+          ],
+          [
+            51.5183035,
+            -0.1032388
+          ],
+          [
+            51.5182028,
+            -0.1035677
+          ],
+          [
+            51.5182254,
+            -0.1036055
+          ],
+          [
+            51.5182537,
+            -0.1036285
+          ],
+          [
+            51.5182694,
+            -0.1036411
+          ],
+          [
+            51.5182895,
+            -0.1036573
+          ],
+          [
+            51.5182919,
+            -0.1036593
+          ],
+          [
+            51.5183157,
+            -0.1036787
+          ],
+          [
+            51.5183329,
+            -0.1036244
+          ],
+          [
+            51.5187805,
+            -0.1039784
+          ],
+          [
+            51.5187605,
+            -0.1040415
+          ],
+          [
+            51.5187841,
+            -0.1040612
+          ],
+          [
+            51.5187865,
+            -0.1040634
+          ],
+          [
+            51.5188234,
+            -0.104092
+          ],
+          [
+            51.5188538,
+            -0.1041166
+          ],
+          [
+            51.5188692,
+            -0.104126
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/1546132387",
+        "version": 7,
+        "tags": {
+          "landuse": "construction",
+          "name": "London Museum Smithfield",
+          "website": "https://www.londonmuseum.org.uk/smithfield"
+        },
+        "verified_claim": "Named mapped object way/1546132387 (London Museum Smithfield). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.londonmuseum.org.uk/smithfield",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "London Museum's Smithfield project is the indexed site. The mapped construction footprint has the site name, construction tag and operator URL. Visit report gives the project address EC1A 9AG. Opening and entrances require operator confirmation."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-10.md",
+          "line": 22
+        },
+        {
+          "file": "Q1-VISIT-LONDON-02.md",
+          "line": 84
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 186
+        }
+      ]
+    },
+    "PLACE-0009": {
+      "entry_id": "PLACE-0009",
+      "area": "City of London / Southwark",
+      "category": "pedestrian bridge",
+      "note": "Bridge way spans the Thames between Peter's Hill and Bankside. Representative point on the bridge footprint. The two approaches remain separate.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.509752,
+        "lon": -0.0985164,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "waypoint"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/659424463/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "9b1fd4e223681869d17d71279304ffe7156a8216219e51f23d9d48159b163531",
+        "title": null,
+        "vertices": [
+          [
+            51.511057,
+            -0.098464
+          ],
+          [
+            51.5110567,
+            -0.0984311
+          ],
+          [
+            51.5110562,
+            -0.0983984
+          ],
+          [
+            51.5087161,
+            -0.09855
+          ],
+          [
+            51.5086084,
+            -0.098554
+          ],
+          [
+            51.5085183,
+            -0.098554
+          ],
+          [
+            51.5084891,
+            -0.098554
+          ],
+          [
+            51.5084726,
+            -0.0985532
+          ],
+          [
+            51.5084733,
+            -0.0985881
+          ],
+          [
+            51.5085699,
+            -0.098591
+          ],
+          [
+            51.5085698,
+            -0.0985961
+          ],
+          [
+            51.5084752,
+            -0.0986112
+          ],
+          [
+            51.5084768,
+            -0.0986477
+          ],
+          [
+            51.5084902,
+            -0.0986451
+          ],
+          [
+            51.5086076,
+            -0.0986237
+          ],
+          [
+            51.5087203,
+            -0.0986184
+          ],
+          [
+            51.511057,
+            -0.098464
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/659424463",
+        "version": 5,
+        "tags": {
+          "man_made": "bridge",
+          "name": "Millennium Bridge"
+        },
+        "verified_claim": "Named mapped object way/659424463 (Millennium Bridge). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.citybridgefoundation.org.uk/what-we-do/bridges",
+          "checked_at": "2026-12-24",
+          "sha256": "479a362928353a67828601093227aa7d239bb7d08f85fe974b364d88cc1fac06",
+          "title": "City Bridge Foundation | Our bridges",
+          "method": "Direct identity or address check",
+          "verified_claim": "Bridge way spans the Thames between Peter's Hill and Bankside. Representative point on the bridge footprint. The two approaches remain separate."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-10.md",
+          "line": 41
+        },
+        {
+          "file": "Q1-VISIT-LONDON-02.md",
+          "line": 211
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 240
+        }
+      ]
+    },
+    "PLACE-0010": {
+      "entry_id": "PLACE-0010",
+      "area": "Southwark, Bankside",
+      "category": "theatre",
+      "note": "Operator gives 21 New Globe Walk SE1 9DT. The mapped theatre has a named exterior and a courtyard hole. Point uses its exterior ring as a whole.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.5081073,
+        "lon": -0.0971125,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/relation/1239793/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "c6604bf0c5b1d96186ce17fec028cf81ea317811ca63476a911dd3d631a0f6d5",
+        "title": null,
+        "outer_way": 24642603,
+        "vertices": [
+          [
+            51.5080671,
+            -0.0973448
+          ],
+          [
+            51.5080248,
+            -0.0973135
+          ],
+          [
+            51.5079931,
+            -0.0972699
+          ],
+          [
+            51.507971,
+            -0.0972181
+          ],
+          [
+            51.5079592,
+            -0.0971348
+          ],
+          [
+            51.5079628,
+            -0.0970665
+          ],
+          [
+            51.5079799,
+            -0.0969996
+          ],
+          [
+            51.5080105,
+            -0.0969424
+          ],
+          [
+            51.5080443,
+            -0.0969083
+          ],
+          [
+            51.5080363,
+            -0.096842
+          ],
+          [
+            51.5080637,
+            -0.0968337
+          ],
+          [
+            51.5080665,
+            -0.0968328
+          ],
+          [
+            51.5080911,
+            -0.0968254
+          ],
+          [
+            51.5080932,
+            -0.096843
+          ],
+          [
+            51.5080985,
+            -0.0968882
+          ],
+          [
+            51.5081176,
+            -0.0968916
+          ],
+          [
+            51.5081397,
+            -0.0968955
+          ],
+          [
+            51.50818,
+            -0.0969233
+          ],
+          [
+            51.5082155,
+            -0.0969738
+          ],
+          [
+            51.508238,
+            -0.0970358
+          ],
+          [
+            51.5082427,
+            -0.0970668
+          ],
+          [
+            51.5082471,
+            -0.0970964
+          ],
+          [
+            51.5082742,
+            -0.0970998
+          ],
+          [
+            51.5082871,
+            -0.0971014
+          ],
+          [
+            51.5082839,
+            -0.0971468
+          ],
+          [
+            51.5082807,
+            -0.0971921
+          ],
+          [
+            51.5082419,
+            -0.0971858
+          ],
+          [
+            51.5082255,
+            -0.0972442
+          ],
+          [
+            51.50821,
+            -0.0972722
+          ],
+          [
+            51.5081945,
+            -0.0973001
+          ],
+          [
+            51.5081546,
+            -0.0973371
+          ],
+          [
+            51.5081114,
+            -0.0973518
+          ],
+          [
+            51.5080671,
+            -0.0973448
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "relation/1239793",
+        "version": 26,
+        "tags": {
+          "addr:housenumber": "21",
+          "addr:postcode": "SE1 9DT",
+          "addr:street": "New Globe Walk",
+          "amenity": "theatre",
+          "building": "yes",
+          "name": "Shakespeare's Globe",
+          "tourism": "attraction",
+          "website": "https://www.shakespearesglobe.com/"
+        },
+        "verified_claim": "Named mapped object relation/1239793 (Shakespeare's Globe). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.shakespearesglobe.com/visit/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator gives 21 New Globe Walk SE1 9DT. The mapped theatre has a named exterior and a courtyard hole. Point uses its exterior ring as a whole."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-10.md",
+          "line": 49
+        },
+        {
+          "file": "Q1-VISIT-LONDON-02.md",
+          "line": 269
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 267
+        }
+      ]
+    },
+    "PLACE-0011": {
+      "entry_id": "PLACE-0011",
+      "area": "Westminster, Parliament Square",
+      "category": "parliamentary complex",
+      "note": "NHLE gives Parliament Square SW1A 0AA. Portcullis House SW1A 2LW is the separately addressed ticket office. Location NGR differs from legacy text by roughly 39 m.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 30267 79504",
+        "easting": 530267,
+        "northing": 179504,
+        "lat": 51.499472,
+        "lon": -0.124692,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1226284",
+        "checked_at": "2026-12-24",
+        "sha256": "50d254c51511b024442deff668f4c4c437d1b3d1234dae39ba63429b33c774e5",
+        "title": "Houses of Parliament and The Palace of Westminster, Non Civil Parish - 1226284 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "legacy_text_ngr": "TQ 30263 79543",
+        "verified_claim": "Registered site point TQ 30267 79504 (E 530267, N 179504)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.parliament.uk/visiting/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "NHLE gives Parliament Square SW1A 0AA. Portcullis House SW1A 2LW is the separately addressed ticket office. Location NGR differs from legacy text by roughly 39 m."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-01.md",
+          "line": 14
+        },
+        {
+          "file": "Q1-VISIT-LONDON-03.md",
+          "line": 15
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 294
+        }
+      ]
+    },
+    "PLACE-0012": {
+      "entry_id": "PLACE-0012",
+      "area": "Westminster, Parliament Square",
+      "category": "abbey",
+      "note": "Operator specifies North Entrance on Parliament Square. The NHLE point represents the Abbey listed at 20 Dean's Yard.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 30082 79490",
+        "easting": 530082,
+        "northing": 179490,
+        "lat": 51.499389,
+        "lon": -0.127361,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1291494",
+        "checked_at": "2026-12-24",
+        "sha256": "5250b0759c32365bb6dc4ae187bbf5146afaca269495798ff77318b568f01be1",
+        "title": "Westminster Abbey (The Collegiate Church of St Peter), Non Civil Parish - 1291494 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "legacy_text_ngr": "TQ 30083 79495",
+        "verified_claim": "Registered site point TQ 30082 79490 (E 530082, N 179490)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.westminster-abbey.org/visit-us",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator specifies North Entrance on Parliament Square. The NHLE point represents the Abbey listed at 20 Dean's Yard."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-01.md",
+          "line": 23
+        },
+        {
+          "file": "Q1-VISIT-LONDON-03.md",
+          "line": 43
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 321
+        }
+      ]
+    },
+    "PLACE-0013": {
+      "entry_id": "PLACE-0013",
+      "area": "Westminster, Whitehall",
+      "category": "museum in a host building",
+      "note": "NHLE identifies the War Rooms in the basement of HM Treasury. The IWM gives Clive Steps, King Charles Street, SW1A 2AQ. The point represents the verified host building.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 29956 79753",
+        "easting": 529956,
+        "northing": 179753,
+        "lat": 51.501781,
+        "lon": -0.129078,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066103",
+        "checked_at": "2026-12-24",
+        "sha256": "282ba47d1ae811e6952799daad9eb82cfbba4fbf0530f546b5b6553b7d710cda",
+        "title": "New Government Offices (HM Treasury) and archway link with Foreign Office at east end of King Charles Street, Non Civil Parish - 1066103 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 29956 79753 (E 529956, N 179753)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.iwm.org.uk/visits/churchill-war-rooms/whats-here",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "NHLE identifies the War Rooms in the basement of HM Treasury. The IWM gives Clive Steps, King Charles Street, SW1A 2AQ. The point represents the verified host building."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-01.md",
+          "line": 32
+        },
+        {
+          "file": "Q1-VISIT-LONDON-03.md",
+          "line": 68
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 348
+        }
+      ]
+    },
+    "PLACE-0014": {
+      "entry_id": "PLACE-0014",
+      "area": "Westminster, St Martin's Place",
+      "category": "portrait gallery",
+      "note": "Operator gives St Martin's Place WC2H 0HE and main entrance at Ross Place. The statutory address uses Charing Cross Road.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 29995 80611",
+        "easting": 529995,
+        "northing": 180611,
+        "lat": 51.509483,
+        "lon": -0.128201,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066285",
+        "checked_at": "2026-12-24",
+        "sha256": "5824055de573c51056acb2de5121319a70a6676125b1f1b826df5677ee507baf",
+        "title": "National Portrait Gallery, Non Civil Parish - 1066285 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 29995 80611 (E 529995, N 180611)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.npg.org.uk/visit/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator gives St Martin's Place WC2H 0HE and main entrance at Ross Place. The statutory address uses Charing Cross Road."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-01.md",
+          "line": 40
+        },
+        {
+          "file": "Q1-VISIT-LONDON-03.md",
+          "line": 93
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 375
+        }
+      ]
+    },
+    "PLACE-0015": {
+      "entry_id": "PLACE-0015",
+      "area": "Westminster, Trafalgar Square",
+      "category": "art gallery",
+      "note": "Operator gives Trafalgar Square WC2N 5DN and Sainsbury Wing entrance. Location is the main listed gallery.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 29961 80544",
+        "easting": 529961,
+        "northing": 180544,
+        "lat": 51.508889,
+        "lon": -0.128715,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066236",
+        "checked_at": "2026-12-24",
+        "sha256": "575d40b0b7764b39cc85697f8587d46008d0f7acc8e6aefc25b88c12c2ebaeda",
+        "title": "National Gallery, Non Civil Parish - 1066236 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 29961 80544 (E 529961, N 180544)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.nationalgallery.org.uk/visiting/plan-your-visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator gives Trafalgar Square WC2N 5DN and Sainsbury Wing entrance. Location is the main listed gallery."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-01.md",
+          "line": 48
+        },
+        {
+          "file": "Q1-VISIT-LONDON-03.md",
+          "line": 118
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 402
+        }
+      ]
+    },
+    "PLACE-0016": {
+      "entry_id": "PLACE-0016",
+      "area": "Westminster, Strand",
+      "category": "art gallery inside Somerset House",
+      "note": "The gallery operator gives Somerset House, Strand WC2R 0RN. The named gallery node shares its website. Use the operator postcode for the gallery and disregard the mapped WC2R 1LA postcode for that gallery address.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.5116244,
+        "lon": -0.1177002,
+        "accuracy": "Representative OSM geometry (named OSM point). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2647639741.json",
+        "checked_at": "2026-12-24",
+        "sha256": "d3e40b8ebfb21dbfba3b28e750df14e28a8e65d93ec41add39dd41af7e0d4b30",
+        "title": null,
+        "method": "named OSM point",
+        "object": "node/2647639741",
+        "version": 11,
+        "tags": {
+          "addr:postcode": "WC2R 1LA",
+          "addr:street": "Strand",
+          "amenity": "art_gallery",
+          "name": "The Courtauld Gallery",
+          "tourism": "gallery",
+          "website": "https://courtauld.ac.uk/gallery/"
+        },
+        "verified_claim": "Named mapped object node/2647639741 (The Courtauld Gallery). Point method: named OSM point."
+      },
+      "additional_sources": [
+        {
+          "url": "https://courtauld.ac.uk/gallery/plan-your-visit/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "The gallery operator gives Somerset House, Strand WC2R 0RN. The named gallery node shares its website. Use the operator postcode for the gallery and disregard the mapped WC2R 1LA postcode for that gallery address."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-02.md",
+          "line": 12
+        },
+        {
+          "file": "Q1-VISIT-LONDON-04.md",
+          "line": 16
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 429
+        }
+      ]
+    },
+    "PLACE-0017": {
+      "entry_id": "PLACE-0017",
+      "area": "Westminster, Strand",
+      "category": "historic cultural complex",
+      "note": "The complex is separately listed with King's College Old Building. The Courtauld has an independently identified location and address. The Location NGR differs from legacy text by about 116 m and supplies the selected representative point.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 30725 80870",
+        "easting": 530725,
+        "northing": 180870,
+        "lat": 51.511642,
+        "lon": -0.117592,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1237041",
+        "checked_at": "2026-12-24",
+        "sha256": "31e8327ff9bcb9cfea160ee4ee11c19597be276948c0eab485ecc3efb04badb6",
+        "title": "Somerset House and King's College Old Building, Non Civil Parish - 1237041 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "legacy_text_ngr": "TQ 30778 80767",
+        "verified_claim": "Registered site point TQ 30725 80870 (E 530725, N 180870)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.somersethouse.org.uk/visit-us",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "The complex is separately listed with King's College Old Building. The Courtauld has an independently identified location and address. The Location NGR differs from legacy text by about 116 m and supplies the selected representative point."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-02.md",
+          "line": 21
+        },
+        {
+          "file": "Q1-VISIT-LONDON-04.md",
+          "line": 45
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 456
+        }
+      ]
+    },
+    "PLACE-0018": {
+      "entry_id": "PLACE-0018",
+      "area": "Westminster, The Mall",
+      "category": "royal palace",
+      "note": "Historic England lists The Mall SW1A 1AA. Royal Collection Trust identifies the Palace visit. The coach pickup in Grosvenor Place is a separate access detail.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 28997 79614",
+        "easting": 528997,
+        "northing": 179614,
+        "lat": 51.500752,
+        "lon": -0.142938,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1239087",
+        "checked_at": "2026-12-24",
+        "sha256": "f4963afc323273425c18e915392d6888f5de05b3310339f94c5d863c414b9501",
+        "title": "Buckingham Palace, Non Civil Parish - 1239087 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 28997 79614 (E 528997, N 179614)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.rct.uk/visit/buckingham-palace",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Historic England lists The Mall SW1A 1AA. Royal Collection Trust identifies the Palace visit. The coach pickup in Grosvenor Place is a separate access detail."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-02.md",
+          "line": 31
+        },
+        {
+          "file": "Q1-VISIT-LONDON-04.md",
+          "line": 73
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 483
+        }
+      ]
+    },
+    "PLACE-0019": {
+      "entry_id": "PLACE-0019",
+      "area": "Westminster, Mayfair",
+      "category": "scientific institution",
+      "note": "NHLE and the operator identify the institution at 21 Albemarle Street. Operator postcode W1S 4BS. Shared building with PLACE-0020.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 29004 80621",
+        "easting": 529004,
+        "northing": 180621,
+        "lat": 51.5098,
+        "lon": -0.142469,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066521",
+        "checked_at": "2026-12-24",
+        "sha256": "455bcb58fd262537035f6aabe9e187cb33c373c7c41d2d32bcd483491a6707ef",
+        "title": "The Royal Institution, Non Civil Parish - 1066521 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 29004 80621 (E 529004, N 180621)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.rigb.org/visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "NHLE and the operator identify the institution at 21 Albemarle Street. Operator postcode W1S 4BS. Shared building with PLACE-0020."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-02.md",
+          "line": 41
+        },
+        {
+          "file": "Q1-VISIT-LONDON-04.md",
+          "line": 99
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 510
+        }
+      ]
+    },
+    "PLACE-0020": {
+      "entry_id": "PLACE-0020",
+      "area": "Westminster, Mayfair",
+      "category": "museum in the Royal Institution",
+      "note": "The museum occupies space in the Royal Institution at 21 Albemarle Street. Uses the same verified host point with an explicit dependency on PLACE-0019.",
+      "status": "pass",
+      "depends_on": [
+        "PLACE-0019"
+      ],
+      "location": {
+        "ngr": "TQ 29004 80621",
+        "easting": 529004,
+        "northing": 180621,
+        "lat": 51.5098,
+        "lon": -0.142469,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066521",
+        "checked_at": "2026-12-24",
+        "sha256": "455bcb58fd262537035f6aabe9e187cb33c373c7c41d2d32bcd483491a6707ef",
+        "title": "The Royal Institution, Non Civil Parish - 1066521 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 29004 80621 (E 529004, N 180621)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.rigb.org/visit/faraday-museum",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "The museum occupies space in the Royal Institution at 21 Albemarle Street. Uses the same verified host point with an explicit dependency on PLACE-0019."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-02.md",
+          "line": 51
+        },
+        {
+          "file": "Q1-VISIT-LONDON-04.md",
+          "line": 125
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 537
+        }
+      ]
+    },
+    "PLACE-0021": {
+      "entry_id": "PLACE-0021",
+      "area": "Bloomsbury, Great Russell Street",
+      "category": "museum",
+      "note": "The operator's Getting here map exposes data-lat/data-lng and marker=true next to the named museum and its main and secondary addresses. Use it as the site's own representative marker. The unrelated NHLE 1130400 and retired OSM way 44827220 were discarded.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.519413,
+        "lon": -0.126957,
+        "accuracy": "Operator map marker. Map datum assumed WGS84 for decimal longitude and latitude. Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://www.britishmuseum.org/visit",
+        "checked_at": "2026-12-24",
+        "sha256": "df50a1c7dccb6d4f37d4601d8349a94f9da4a13759b90212be23cb051ada814b",
+        "title": "Visit | British Museum",
+        "method": "Operator map marker, Getting here",
+        "verified_claim": "Museum representative map marker in Getting here."
+      },
+      "additional_sources": [],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-03.md",
+          "line": 52
+        },
+        {
+          "file": "Q1-VISIT-LONDON-04.md",
+          "line": 152
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 564
+        }
+      ]
+    },
+    "PLACE-0022": {
+      "entry_id": "PLACE-0022",
+      "area": "Holborn, Lincoln's Inn Fields",
+      "category": "house museum",
+      "note": "Operator gives 13 Lincoln's Inn Fields WC2A 3BP. The named museum footprint has the same street, postcode and website.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.5170768,
+        "lon": -0.1174651,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/61453261/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "09d5cce7a7853c0e6bc7f812f2876c8ec4c20443e8513e00d282c1bdc432cc56",
+        "title": null,
+        "vertices": [
+          [
+            51.5172129,
+            -0.1173194
+          ],
+          [
+            51.5171175,
+            -0.1172643
+          ],
+          [
+            51.5171057,
+            -0.117337
+          ],
+          [
+            51.517121,
+            -0.1173449
+          ],
+          [
+            51.5171143,
+            -0.1173772
+          ],
+          [
+            51.5169919,
+            -0.1173103
+          ],
+          [
+            51.5169374,
+            -0.1175522
+          ],
+          [
+            51.5170759,
+            -0.1176351
+          ],
+          [
+            51.5170748,
+            -0.1176419
+          ],
+          [
+            51.517084,
+            -0.1176476
+          ],
+          [
+            51.5170832,
+            -0.1176513
+          ],
+          [
+            51.5171246,
+            -0.1176737
+          ],
+          [
+            51.5172129,
+            -0.1173194
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/61453261",
+        "version": 16,
+        "tags": {
+          "addr:housenumber": "13",
+          "addr:postcode": "WC2A 3BP",
+          "addr:street": "Lincoln's Inn Fields",
+          "building": "yes",
+          "name": "Sir John Soane's Museum",
+          "tourism": "museum",
+          "website": "https://www.soane.org/"
+        },
+        "verified_claim": "Named mapped object way/61453261 (Sir John Soane's Museum). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.soane.org/your-visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator gives 13 Lincoln's Inn Fields WC2A 3BP. The named museum footprint has the same street, postcode and website."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-03.md",
+          "line": 16
+        },
+        {
+          "file": "Q1-VISIT-LONDON-05.md",
+          "line": 12
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 591
+        }
+      ]
+    },
+    "PLACE-0024": {
+      "entry_id": "PLACE-0024",
+      "area": "Bloomsbury, UCL",
+      "category": "university museum",
+      "note": "Malet Place WC1E 6BT and university museum identity match the mapped building. Use UCL's current scope covering Egyptian and Sudanese archaeology.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.5235782,
+        "lon": -0.1329843,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/27703085/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "b09c65eb95add67b435115ee696f6bd5638e56c0ca6c071277e5d01d0e366103",
+        "title": null,
+        "vertices": [
+          [
+            51.5234356,
+            -0.1331
+          ],
+          [
+            51.5235679,
+            -0.1332406
+          ],
+          [
+            51.5235742,
+            -0.1332255
+          ],
+          [
+            51.5236025,
+            -0.1331565
+          ],
+          [
+            51.5237209,
+            -0.1328686
+          ],
+          [
+            51.523627,
+            -0.1327689
+          ],
+          [
+            51.5236201,
+            -0.1327615
+          ],
+          [
+            51.5235886,
+            -0.132728
+          ],
+          [
+            51.5235555,
+            -0.1328084
+          ],
+          [
+            51.5234356,
+            -0.1331
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/27703085",
+        "version": 15,
+        "tags": {
+          "addr:postcode": "WC1E 6BT",
+          "addr:street": "Malet Place",
+          "building": "university",
+          "name": "Petrie Museum of Egyptian Archeology",
+          "tourism": "museum",
+          "website": "http://www.ucl.ac.uk/museums/petrie"
+        },
+        "verified_claim": "Named mapped object way/27703085 (Petrie Museum of Egyptian Archeology). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Malet Place WC1E 6BT and university museum identity match the mapped building. Use UCL's current scope covering Egyptian and Sudanese archaeology."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-03.md",
+          "line": 25
+        },
+        {
+          "file": "Q1-VISIT-LONDON-05.md",
+          "line": 69
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 647
+        }
+      ]
+    },
+    "PLACE-0025": {
+      "entry_id": "PLACE-0025",
+      "area": "St Pancras, Euston Road",
+      "category": "museum and library",
+      "note": "The operator and named museum node both identify 183 Euston Road NW1 2BE.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.5259739,
+        "lon": -0.1340195,
+        "accuracy": "Representative OSM geometry (named OSM point). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2617821322.json",
+        "checked_at": "2026-12-24",
+        "sha256": "edf13662dca8e35129dab212d11b447f69bd8b1775a191f5c7675e948f305abc",
+        "title": null,
+        "method": "named OSM point",
+        "object": "node/2617821322",
+        "version": 19,
+        "tags": {
+          "addr:housenumber": "183",
+          "addr:postcode": "NW1 2BE",
+          "addr:street": "Euston Road",
+          "name": "Wellcome Collection",
+          "tourism": "museum",
+          "website": "http://www.wellcomecollection.org"
+        },
+        "verified_claim": "Named mapped object node/2617821322 (Wellcome Collection). Point method: named OSM point."
+      },
+      "additional_sources": [
+        {
+          "url": "https://wellcomecollection.org/visit-us",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "The operator and named museum node both identify 183 Euston Road NW1 2BE."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-03.md",
+          "line": 34
+        },
+        {
+          "file": "Q1-VISIT-LONDON-05.md",
+          "line": 96
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 674
+        }
+      ]
+    },
+    "PLACE-0026": {
+      "entry_id": "PLACE-0026",
+      "area": "City of London, Fleet Street",
+      "category": "cultural foundation and venue",
+      "note": "The Foundation gives 14 Bride Lane EC4Y 8EQ and advertises the Bridewell Theatre. The named theatre footprint at the same address supplies a shared venue point only.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.5134178,
+        "lon": -0.105053,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/107643531/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "4c7d7af33ae32931e7753120825088d6a136c7baa9e73e4b390646b6f5d220da",
+        "title": null,
+        "vertices": [
+          [
+            51.5132979,
+            -0.1051764
+          ],
+          [
+            51.5132964,
+            -0.1050288
+          ],
+          [
+            51.5133612,
+            -0.1050077
+          ],
+          [
+            51.5133573,
+            -0.1048122
+          ],
+          [
+            51.5133979,
+            -0.1047944
+          ],
+          [
+            51.5134713,
+            -0.1047669
+          ],
+          [
+            51.5135453,
+            -0.1051718
+          ],
+          [
+            51.5135482,
+            -0.1052378
+          ],
+          [
+            51.513506,
+            -0.1052471
+          ],
+          [
+            51.5134929,
+            -0.1052484
+          ],
+          [
+            51.513473,
+            -0.1052503
+          ],
+          [
+            51.5134583,
+            -0.1052518
+          ],
+          [
+            51.5134455,
+            -0.1051687
+          ],
+          [
+            51.5134008,
+            -0.1051836
+          ],
+          [
+            51.5133966,
+            -0.1052746
+          ],
+          [
+            51.5133132,
+            -0.105262
+          ],
+          [
+            51.5133107,
+            -0.1052833
+          ],
+          [
+            51.513291,
+            -0.1052806
+          ],
+          [
+            51.5132853,
+            -0.1052798
+          ],
+          [
+            51.5132836,
+            -0.105215
+          ],
+          [
+            51.5132924,
+            -0.1052157
+          ],
+          [
+            51.5132925,
+            -0.1051772
+          ],
+          [
+            51.5132979,
+            -0.1051764
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/107643531",
+        "version": 10,
+        "tags": {
+          "addr:housenumber": "14",
+          "addr:postcode": "EC4Y 8EQ",
+          "addr:street": "Bride Lane",
+          "amenity": "theatre",
+          "building": "yes",
+          "name": "Bridewell Theatre"
+        },
+        "verified_claim": "Named mapped object way/107643531 (Bridewell Theatre). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://sbf.org.uk/",
+          "checked_at": "2026-12-24",
+          "sha256": "4bd05d9e90b98c525e96f9189162a2a0f69997b09369477411582d288bccab02",
+          "title": "Print, Design & Performance - St Bride Foundation",
+          "method": "Direct identity or address check",
+          "verified_claim": "The Foundation gives 14 Bride Lane EC4Y 8EQ and advertises the Bridewell Theatre. The named theatre footprint at the same address supplies a shared venue point only."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-03.md",
+          "line": 43
+        },
+        {
+          "file": "Q1-VISIT-LONDON-05.md",
+          "line": 123
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 701
+        }
+      ]
+    },
+    "PLACE-0028": {
+      "entry_id": "PLACE-0028",
+      "area": "Finchley Road, JW3",
+      "category": "temporary museum exhibition space",
+      "note": "The Jewish Museum London identifies Two Rooms as its interim exhibition space at JW3 while it works towards a permanent home. The catalog covers this temporary venue under the existing ID. OSM way 110521967 identifies the host building at 341–351 Finchley Road, London NW3 6ET. Its footprint centroid represents the host location.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.550995,
+        "lon": -0.1847597,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified. JW3 temporary host for Two Rooms.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/110521967/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "81c7bce208e7a8b915fcd71b3380c114f0cf4c5f9a5f34cc55f342bb1efb0e7e",
+        "title": null,
+        "vertices": [
+          [
+            51.5507005,
+            -0.1845454
+          ],
+          [
+            51.5507469,
+            -0.1844823
+          ],
+          [
+            51.5507949,
+            -0.184367
+          ],
+          [
+            51.5510936,
+            -0.1848012
+          ],
+          [
+            51.5512162,
+            -0.1846107
+          ],
+          [
+            51.551304,
+            -0.184743
+          ],
+          [
+            51.5510634,
+            -0.1851345
+          ],
+          [
+            51.5507005,
+            -0.1845454
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/110521967",
+        "version": 5,
+        "tags": {
+          "addr:housenumber": "341-351",
+          "addr:postcode": "NW3 6ET",
+          "addr:street": "Finchley Road",
+          "amenity": "community_centre",
+          "building": "yes",
+          "name": "JW3"
+        },
+        "verified_claim": "Named mapped object way/110521967 (JW3). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://jewishmuseum.org.uk/whats-on/two-rooms/",
+          "checked_at": "2026-12-24",
+          "sha256": "1cecb649c1cafeb282b84d92f9184f5e01e9d56f7d8e6e44f60ec3630dcbc767",
+          "title": "Two Rooms - The Jewish Museum London",
+          "method": "Direct identity or address check",
+          "verified_claim": "The Jewish Museum London identifies Two Rooms as its interim exhibition space at JW3 while it works towards a permanent home."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-08.md",
+          "line": 64
+        },
+        {
+          "file": "Q1-VISIT-LONDON-06.md",
+          "line": 11
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 728
+        }
+      ],
+      "catalog_name": "Two Rooms by Jewish Museum London",
+      "catalog_name_he": "Two Rooms - חלל התצוגה הזמני של המוזיאון היהודי בלונדון"
+    }
+  }
+}

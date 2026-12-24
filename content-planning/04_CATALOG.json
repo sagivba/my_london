@@ -1,0 +1,2495 @@
+{
+  "schema_version": 1,
+  "scopes": [
+    {
+      "id": "LONDON",
+      "description": "מועמדים מרשימת Gemini בלבד",
+      "denominator_known": true,
+      "entry_ids": [
+        "PLACE-0001",
+        "PLACE-0002",
+        "PLACE-0003",
+        "PLACE-0004",
+        "PLACE-0005",
+        "PLACE-0006",
+        "PLACE-0007",
+        "PLACE-0008",
+        "PLACE-0009",
+        "PLACE-0010",
+        "PLACE-0011",
+        "PLACE-0012",
+        "PLACE-0013",
+        "PLACE-0014",
+        "PLACE-0015",
+        "PLACE-0016",
+        "PLACE-0017",
+        "PLACE-0018",
+        "PLACE-0019",
+        "PLACE-0020",
+        "PLACE-0021",
+        "PLACE-0022",
+        "PLACE-0023",
+        "PLACE-0024",
+        "PLACE-0025",
+        "PLACE-0026",
+        "PLACE-0028",
+        "PLACE-0029",
+        "PLACE-0030",
+        "PLACE-0031",
+        "PLACE-0032",
+        "PLACE-0033",
+        "PLACE-0034",
+        "PLACE-0035",
+        "PLACE-0036",
+        "PLACE-0037",
+        "PLACE-0038",
+        "PLACE-0039",
+        "PLACE-0040",
+        "PLACE-0041",
+        "PLACE-0042",
+        "PLACE-0043",
+        "PLACE-0044",
+        "PLACE-0045",
+        "PLACE-0046",
+        "PLACE-0047",
+        "PLACE-0048",
+        "PLACE-0049",
+        "PLACE-0050",
+        "PLACE-0051",
+        "PLACE-0052"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "Q1-0001-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1002061",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 33585 80570 (E 533585, N 180570)."
+    },
+    {
+      "id": "Q1-0001-S2",
+      "url": "https://www.hrp.org.uk/tower-of-london/visit/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "HRP identifies the castle and publishes EC3N 4AB. NHLE identifies the scheduled enclosure."
+    },
+    {
+      "id": "Q1-0002-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079157",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 32042 81141 (E 532042, N 181141)."
+    },
+    {
+      "id": "Q1-0002-S2",
+      "url": "https://www.stpauls.co.uk/planning-your-visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator identifies the cathedral at St Paul's Churchyard EC4M 8AD."
+    },
+    {
+      "id": "Q1-0003-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079134",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 32730 81211 (E 532730, N 181211)."
+    },
+    {
+      "id": "Q1-0003-S2",
+      "url": "https://www.bankofengland.co.uk/museum/plan-your-visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The Bank of England houses its museum. The published museum entrance is Bartholomew Lane EC2R 8AH. The registry point represents the bank building."
+    },
+    {
+      "id": "Q1-0004-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1264258",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 31003 81157 (E 531003, N 181157)."
+    },
+    {
+      "id": "Q1-0004-S2",
+      "url": "https://www.find-court-tribunal.service.gov.uk/courts/royal-courts-of-justice",
+      "checked_at": "2026-12-24",
+      "verified_claim": "HMCTS gives Strand WC2A 2LL. Historic England places the courts in Westminster."
+    },
+    {
+      "id": "Q1-0005-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1064675",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 32485 81384 (E 532485, N 181384)."
+    },
+    {
+      "id": "Q1-0006-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/156172966/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/156172966 (Guildhall Art Gallery). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0006-S2",
+      "url": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator confirms the amphitheatre under Guildhall Art Gallery at Guildhall Yard EC2V 5AE. The gallery footprint is the host location, separate from the civic hall."
+    },
+    {
+      "id": "Q1-0007-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/1546132387/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/1546132387 (London Museum Smithfield). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0007-S2",
+      "url": "https://www.londonmuseum.org.uk/smithfield",
+      "checked_at": "2026-12-24",
+      "verified_claim": "London Museum's Smithfield project is the indexed site. The mapped construction footprint has the site name, construction tag and operator URL. Visit report gives the project address EC1A 9AG. Opening and entrances require operator confirmation."
+    },
+    {
+      "id": "Q1-0008-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/512846335/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/512846335 (London Mithraeum). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0008-S2",
+      "url": "https://www.londonmithraeum.com/visit/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives 12 Walbrook EC4N 8AA. Exact OSM way identifies the ruins at level -1, with moved=yes and matching address. It represents the displayed remains."
+    },
+    {
+      "id": "Q1-0009-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/659424463/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/659424463 (Millennium Bridge). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0009-S2",
+      "url": "https://www.citybridgefoundation.org.uk/what-we-do/bridges",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Bridge way spans the Thames between Peter's Hill and Bankside. Representative point on the bridge footprint. The two approaches remain separate."
+    },
+    {
+      "id": "Q1-0010-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1239793/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object relation/1239793 (Shakespeare's Globe). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0010-S2",
+      "url": "https://www.shakespearesglobe.com/visit/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives 21 New Globe Walk SE1 9DT. The mapped theatre has a named exterior and a courtyard hole. Point uses its exterior ring as a whole."
+    },
+    {
+      "id": "Q1-0011-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1226284",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 30267 79504 (E 530267, N 179504)."
+    },
+    {
+      "id": "Q1-0011-S2",
+      "url": "https://www.parliament.uk/visiting/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "NHLE gives Parliament Square SW1A 0AA. Portcullis House SW1A 2LW is the separately addressed ticket office. Location NGR differs from legacy text by roughly 39 m."
+    },
+    {
+      "id": "Q1-0012-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1291494",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 30082 79490 (E 530082, N 179490)."
+    },
+    {
+      "id": "Q1-0012-S2",
+      "url": "https://www.westminster-abbey.org/visit-us",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator specifies North Entrance on Parliament Square. The NHLE point represents the Abbey listed at 20 Dean's Yard."
+    },
+    {
+      "id": "Q1-0013-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066103",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 29956 79753 (E 529956, N 179753)."
+    },
+    {
+      "id": "Q1-0013-S2",
+      "url": "https://www.iwm.org.uk/visits/churchill-war-rooms/whats-here",
+      "checked_at": "2026-12-24",
+      "verified_claim": "NHLE identifies the War Rooms in the basement of HM Treasury. The IWM gives Clive Steps, King Charles Street, SW1A 2AQ. The point represents the verified host building."
+    },
+    {
+      "id": "Q1-0014-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066285",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 29995 80611 (E 529995, N 180611)."
+    },
+    {
+      "id": "Q1-0014-S2",
+      "url": "https://www.npg.org.uk/visit/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives St Martin's Place WC2H 0HE and main entrance at Ross Place. The statutory address uses Charing Cross Road."
+    },
+    {
+      "id": "Q1-0015-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066236",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 29961 80544 (E 529961, N 180544)."
+    },
+    {
+      "id": "Q1-0015-S2",
+      "url": "https://www.nationalgallery.org.uk/visiting/plan-your-visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives Trafalgar Square WC2N 5DN and Sainsbury Wing entrance. Location is the main listed gallery."
+    },
+    {
+      "id": "Q1-0016-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/node/2647639741.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object node/2647639741 (The Courtauld Gallery). Point method: named OSM point."
+    },
+    {
+      "id": "Q1-0016-S2",
+      "url": "https://courtauld.ac.uk/gallery/plan-your-visit/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The gallery operator gives Somerset House, Strand WC2R 0RN. The named gallery node shares its website. Use the operator postcode for the gallery and disregard the mapped WC2R 1LA postcode for that gallery address."
+    },
+    {
+      "id": "Q1-0017-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1237041",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 30725 80870 (E 530725, N 180870)."
+    },
+    {
+      "id": "Q1-0017-S2",
+      "url": "https://www.somersethouse.org.uk/visit-us",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The complex is separately listed with King's College Old Building. The Courtauld has an independently identified location and address. The Location NGR differs from legacy text by about 116 m and supplies the selected representative point."
+    },
+    {
+      "id": "Q1-0018-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1239087",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 28997 79614 (E 528997, N 179614)."
+    },
+    {
+      "id": "Q1-0018-S2",
+      "url": "https://www.rct.uk/visit/buckingham-palace",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Historic England lists The Mall SW1A 1AA. Royal Collection Trust identifies the Palace visit. The coach pickup in Grosvenor Place is a separate access detail."
+    },
+    {
+      "id": "Q1-0019-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066521",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 29004 80621 (E 529004, N 180621)."
+    },
+    {
+      "id": "Q1-0019-S2",
+      "url": "https://www.rigb.org/visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "NHLE and the operator identify the institution at 21 Albemarle Street. Operator postcode W1S 4BS. Shared building with PLACE-0020."
+    },
+    {
+      "id": "Q1-0020-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066521",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 29004 80621 (E 529004, N 180621)."
+    },
+    {
+      "id": "Q1-0020-S2",
+      "url": "https://www.rigb.org/visit/faraday-museum",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The museum occupies space in the Royal Institution at 21 Albemarle Street. Uses the same verified host point with an explicit dependency on PLACE-0019."
+    },
+    {
+      "id": "Q1-0021-S1",
+      "url": "https://www.britishmuseum.org/visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Museum representative map marker in Getting here."
+    },
+    {
+      "id": "Q1-0022-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/61453261/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/61453261 (Sir John Soane's Museum). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0022-S2",
+      "url": "https://www.soane.org/your-visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives 13 Lincoln's Inn Fields WC2A 3BP. The named museum footprint has the same street, postcode and website."
+    },
+    {
+      "id": "Q1-0023-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1426345",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 29970 82897 (E 529970, N 182897)."
+    },
+    {
+      "id": "Q1-0023-S2",
+      "url": "https://www.bl.uk/visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "NHLE 1426345 covers the library, piazza, wall and railings. The visit report gives the operator's 96 Euston Road NW1 2DB address. The NGR is the registered property point."
+    },
+    {
+      "id": "Q1-0024-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/27703085/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/27703085 (Petrie Museum of Egyptian Archeology). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0024-S2",
+      "url": "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Malet Place WC1E 6BT and university museum identity match the mapped building. Use UCL's current scope covering Egyptian and Sudanese archaeology."
+    },
+    {
+      "id": "Q1-0025-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/node/2617821322.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object node/2617821322 (Wellcome Collection). Point method: named OSM point."
+    },
+    {
+      "id": "Q1-0025-S2",
+      "url": "https://wellcomecollection.org/visit-us",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The operator and named museum node both identify 183 Euston Road NW1 2BE."
+    },
+    {
+      "id": "Q1-0026-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/107643531/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/107643531 (Bridewell Theatre). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0026-S2",
+      "url": "https://sbf.org.uk/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The Foundation gives 14 Bride Lane EC4Y 8EQ and advertises the Bridewell Theatre. The named theatre footprint at the same address supplies a shared venue point only."
+    },
+    {
+      "id": "Q1-0028-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/110521967/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/110521967 (JW3). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0028-S2",
+      "url": "https://jewishmuseum.org.uk/whats-on/two-rooms/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The Jewish Museum London identifies Two Rooms as its interim exhibition space at JW3 while it works towards a permanent home."
+    },
+    {
+      "id": "Q1-0029-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1190187",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 26985 79096 (E 526985, N 179096)."
+    },
+    {
+      "id": "Q1-0029-S2",
+      "url": "https://www.vam.ac.uk/south-kensington",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives Cromwell Road SW7 2RL. The direct cross-check documents the museum's registered location point."
+    },
+    {
+      "id": "Q1-0030-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/27765411/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/27765411 (Science Museum). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0030-S2",
+      "url": "https://www.sciencemuseum.org.uk/visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives Exhibition Road SW7 2DD. The direct OSM building feature names Science Museum and links the operator. Earlier Wikidata and map estimates are superseded by the actual footprint."
+    },
+    {
+      "id": "Q1-0031-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1080675",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 26682 78986 (E 526682, N 178986)."
+    },
+    {
+      "id": "Q1-0031-S2",
+      "url": "https://www.nhm.ac.uk/visit.html",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives Cromwell Road SW7 5BD. Cross-check confirms the listed property includes the main museum, gatehouse, gates and railings. The selected point is for that combined property."
+    },
+    {
+      "id": "Q1-0032-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1217774",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 26759 79634 (E 526759, N 179634)."
+    },
+    {
+      "id": "Q1-0032-S2",
+      "url": "https://www.rgs.org/about-us/visit-us",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Headquarters at 1 Kensington Gore SW7 2AR. The entrance on Exhibition Road is identified in words. The prior direct cross-check provides the property NGR."
+    },
+    {
+      "id": "Q1-0033-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1217742",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 26602 79585 (E 526602, N 179585)."
+    },
+    {
+      "id": "Q1-0033-S2",
+      "url": "https://www.royalalberthall.com/tickets/tours-and-exhibitions/royal-albert-hall-tour",
+      "checked_at": "2026-12-24",
+      "verified_claim": "NHLE gives Kensington Gore SW7 2AP in City of Westminster. Door 12 relates to the tour meeting point in the visit report. The NGR is for the hall."
+    },
+    {
+      "id": "Q1-0034-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/640554759/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/640554759 (Design Museum). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0034-S2",
+      "url": "https://designmuseum.org/plan-your-visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Mapped Design Museum and operator agree on 224–238 Kensington High Street W8 6AG. Former Commonwealth Institute is the building's former use."
+    },
+    {
+      "id": "Q1-0035-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1223861",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 25844 80027 (E 525844, N 180027)."
+    },
+    {
+      "id": "Q1-0035-S2",
+      "url": "https://www.hrp.org.uk/kensington-palace/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "HRP gives Kensington Gardens W8 4PX. Historic England locates the palace separately from the Orangery and scheduled remains."
+    },
+    {
+      "id": "Q1-0036-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1191541",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 24822 79271 (E 524822, N 179271)."
+    },
+    {
+      "id": "Q1-0036-S2",
+      "url": "https://www.rbkc.gov.uk/museums/plan-your-visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "RBKC gives 12 Holland Park Road W14 8LZ. NHLE locates the same house. Sambourne House is a different building in a joint ticket offer."
+    },
+    {
+      "id": "Q1-0037-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/24642569/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/24642569 (Tate Modern). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0037-S2",
+      "url": "https://www.tate.org.uk/visit/tate-modern",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Mapped Tate Modern matches Bankside SE1 9TG and Tate's website. The point represents the mapped former power station footprint."
+    },
+    {
+      "id": "Q1-0038-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/150702283/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/150702283 (BFI Southbank). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0038-S2",
+      "url": "https://www.bfi.org.uk/bfi-southbank",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The operator gives Belvedere Road SE1 8XT. The mapped named venue links BFI and carries a different address on Charlie Chaplin Walk SE1 8XR. Use operator address and mapped geometry with separate attribution."
+    },
+    {
+      "id": "Q1-0039-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/117047225/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/117047225 (Garden Museum). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0039-S2",
+      "url": "https://www.gardenmuseum.org.uk/visit/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives Lambeth Palace Road SE1 7LB. The named museum footprint links the museum. Use the operator address for the museum. The church is distinct from palace and library."
+    },
+    {
+      "id": "Q1-0040-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1116399",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 30607 79093 (E 530607, N 179093)."
+    },
+    {
+      "id": "Q1-0040-S2",
+      "url": "https://www.archbishopofcanterbury.org/lambeth-palace/visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "NHLE names Lambeth Palace, Lambeth Palace Road. The Location field is the selected point. The legacy NGR differs by about 46 m. The library address and point belong to PLACE-0052."
+    },
+    {
+      "id": "Q1-0041-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/8614496/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/8614496 (Imperial War Museum London). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0041-S2",
+      "url": "https://www.iwm.org.uk/visits/iwm-london",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator and mapped museum agree on Lambeth Road SE1 6HZ. The museum formerly housed Bethlem Royal Hospital. Churchill War Rooms is a separate IWM venue."
+    },
+    {
+      "id": "Q1-0042-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1113113",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 26482 84855 (E 526482, N 184855)."
+    },
+    {
+      "id": "Q1-0042-S2",
+      "url": "https://www.freud.org.uk/visit/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Museum operator gives 20 Maresfield Gardens NW3 5SX. NHLE confirms the house at that number. This covers the Freud Museum once in the frozen scope."
+    },
+    {
+      "id": "Q1-0043-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1379242",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 27085 87418 (E 527085, N 187418)."
+    },
+    {
+      "id": "Q1-0043-S2",
+      "url": "https://www.english-heritage.org.uk/visit/places/kenwood/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "English Heritage gives Hampstead Lane NW3 7JR. NHLE names Kenwood House (Iveagh Bequest)."
+    },
+    {
+      "id": "Q1-0044-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000810",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 28414 87057 (E 528414, N 187057)."
+    },
+    {
+      "id": "Q1-0044-S2",
+      "url": "https://highgatecemetery.org/visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The single indexed cemetery has two separately listed grid points. The first is used as the representative site location and the second is preserved as an alternative for the eastern side. Neither is assigned to a gate."
+    },
+    {
+      "id": "Q1-0045-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065620",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 37229 89902 (E 537229, N 189902)."
+    },
+    {
+      "id": "Q1-0045-S2",
+      "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/arts-and-culture/william-morris-gallery",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Council gives Lloyd Park, Forest Road E17 4PP. NHLE explicitly names the Water House (William Morris Gallery)."
+    },
+    {
+      "id": "Q1-0046-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079607",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 21008 77524 (E 521008, N 177524)."
+    },
+    {
+      "id": "Q1-0046-S2",
+      "url": "https://chiswickhouseandgardens.org.uk/plan-your-visit/opening-times-and-prices/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "The prior full listing contains Chiswick House NGR. The operator's W4 2QN satnav coordinates are for vehicle approach, so use the house location."
+    },
+    {
+      "id": "Q1-0047-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/140144139/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/140144139 (London Museum Docklands). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0047-S2",
+      "url": "https://www.londonmuseum.org.uk/docklands/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives No. 1 Warehouse, West India Quay E14 4AL and current name London Museum Docklands. Exact OSM building matches its postcode and site. This is separate from Smithfield."
+    },
+    {
+      "id": "Q1-0048-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1002036",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 38905 77314 (E 538905, N 177314)."
+    },
+    {
+      "id": "Q1-0048-S2",
+      "url": "https://www.rmg.co.uk/royal-observatory",
+      "checked_at": "2026-12-24",
+      "verified_claim": "NHLE 1002036 gives Blackheath Avenue SE10 8XJ. RMG says Whole site closed from 2 November 2026 for First Light. The project page gives summer 2027 for Meridian Courtyard as a forecast, with visit access to recheck."
+    },
+    {
+      "id": "Q1-0048-S3",
+      "url": "https://www.rmg.co.uk/royal-observatory/plan-your-visit/closures",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Closure table: Whole site, 2 November 2026 onwards, First Light transformation."
+    },
+    {
+      "id": "Q1-0048-S4",
+      "url": "https://www.rmg.co.uk/royal-observatory/transformation",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Project page: The Meridian Courtyard will re-open in summer 2027. Forecast for part of the site."
+    },
+    {
+      "id": "Q1-0049-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/183090506/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/183090506 (National Maritime Museum). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0049-S2",
+      "url": "https://www.rmg.co.uk/national-maritime-museum/plan-your-visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "RMG identifies the National Maritime Museum. Exact mapped museum way has its own footprint, operator URL and Romney Road SE10 9NF attribution. It is separate from the Queen's House relation."
+    },
+    {
+      "id": "Q1-0050-S1",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000830",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Registered site point TQ 17937 76087 (E 517937, N 176087)."
+    },
+    {
+      "id": "Q1-0050-S2",
+      "url": "https://www.kew.org/kew-gardens/visit-kew-gardens",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives Kew, Richmond TW9 3AE. NHLE identifies the registered gardens and supplies a site point. This does not identify a gate or the Kew Gardens station."
+    },
+    {
+      "id": "Q1-0051-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/relation/15327162/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object relation/15327162 (Queen's House). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0051-S2",
+      "url": "https://www.rmg.co.uk/queens-house/plan-your-visit",
+      "checked_at": "2026-12-24",
+      "verified_claim": "RMG identifies the Queen's House. The exact Queen's House building relation has a different footprint and operator URL from the National Maritime Museum. Shared SE10 9NF postcode does not identify the building."
+    },
+    {
+      "id": "Q1-0052-S1",
+      "url": "https://api.openstreetmap.org/api/0.6/way/998276956/full.json",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Named mapped object way/998276956 (Lambeth Palace Library). Point method: outer-ring centroid."
+    },
+    {
+      "id": "Q1-0052-S2",
+      "url": "https://www.lambethpalacelibrary.info/using-the-library/",
+      "checked_at": "2026-12-24",
+      "verified_claim": "Operator gives 15 Lambeth Palace Road SE1 7JT. The named library footprint is separate from Lambeth Palace and the Garden Museum."
+    }
+  ],
+  "entries": [
+    {
+      "id": "PLACE-0001",
+      "kind": "place",
+      "name_he": "מגדל לונדון",
+      "name": "Tower of London",
+      "name_local": "Tower of London",
+      "aliases": [],
+      "area": "Tower Hamlets",
+      "path": "01-Destination/PLACE-0001.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.508278,
+        "lon": -0.076516,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0001-S1"
+      },
+      "source_refs": [
+        "Q1-0001-S1",
+        "Q1-0001-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0002",
+      "kind": "place",
+      "name_he": "קתדרלת סנט פול",
+      "name": "St Paul's Cathedral",
+      "name_local": "St Paul's Cathedral",
+      "aliases": [
+        "Cathedral Church of St Paul"
+      ],
+      "area": "City of London",
+      "path": "01-Destination/PLACE-0002.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.513771,
+        "lon": -0.098523,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0002-S1"
+      },
+      "source_refs": [
+        "Q1-0002-S1",
+        "Q1-0002-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0003",
+      "kind": "place",
+      "name_he": "בנק אנגליה והמוזיאון שלו",
+      "name": "Bank of England Museum",
+      "name_local": "Bank of England Museum",
+      "aliases": [],
+      "area": "City of London",
+      "path": "01-Destination/PLACE-0003.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.514239,
+        "lon": -0.088588,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "source_ref": "Q1-0003-S1"
+      },
+      "source_refs": [
+        "Q1-0003-S1",
+        "Q1-0003-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0004",
+      "kind": "place",
+      "name_he": "בית המשפט המלכותי",
+      "name": "Royal Courts of Justice",
+      "name_local": "Royal Courts of Justice",
+      "aliases": [],
+      "area": "Westminster, Strand",
+      "path": "01-Destination/PLACE-0004.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.514157,
+        "lon": -0.113482,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0004-S1"
+      },
+      "source_refs": [
+        "Q1-0004-S1",
+        "Q1-0004-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0005",
+      "kind": "place",
+      "name_he": "גילדהול והגלריה לאמנות",
+      "name": "Guildhall",
+      "name_local": "Guildhall",
+      "aliases": [],
+      "area": "City of London",
+      "path": "01-Destination/PLACE-0005.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.515852,
+        "lon": -0.092052,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0005-S1"
+      },
+      "source_refs": [
+        "Q1-0005-S1"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0006",
+      "kind": "place",
+      "name_he": "האמפיתיאטרון הרומי בגילדהול",
+      "name": "London’s Roman Amphitheatre",
+      "name_local": "London’s Roman Amphitheatre",
+      "aliases": [],
+      "area": "City of London",
+      "path": "01-Destination/PLACE-0006.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.515556,
+        "lon": -0.0914143,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "source_ref": "Q1-0006-S1"
+      },
+      "source_refs": [
+        "Q1-0006-S1",
+        "Q1-0006-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0007",
+      "kind": "place",
+      "name_he": "מוזיאון לונדון / מרכז המורשת העירונית",
+      "name": "London Museum",
+      "name_local": "London Museum",
+      "aliases": [],
+      "area": "City of London, Smithfield",
+      "path": "01-Destination/PLACE-0007.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.518707,
+        "lon": -0.1033112,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0007-S1"
+      },
+      "source_refs": [
+        "Q1-0007-S1",
+        "Q1-0007-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0008",
+      "kind": "place",
+      "name_he": "מוזיאון המיתרידאום של לונדון",
+      "name": "London Mithraeum",
+      "name_local": "London Mithraeum",
+      "aliases": [
+        "London Mithraeum Bloomberg SPACE",
+        "Temple of Mithras, Walbrook"
+      ],
+      "area": "City of London, Walbrook",
+      "path": "01-Destination/PLACE-0008.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.512379,
+        "lon": -0.0906751,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0008-S1"
+      },
+      "source_refs": [
+        "Q1-0008-S1",
+        "Q1-0008-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0009",
+      "kind": "place",
+      "name_he": "גשר המילניום",
+      "name": "Millennium Bridge",
+      "name_local": "Millennium Bridge",
+      "aliases": [],
+      "area": "City of London / Southwark",
+      "path": "01-Destination/PLACE-0009.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.509752,
+        "lon": -0.0985164,
+        "point_type": "waypoint",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0009-S1"
+      },
+      "source_refs": [
+        "Q1-0009-S1",
+        "Q1-0009-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0010",
+      "kind": "place",
+      "name_he": "תיאטרון הגלוב של שייקספיר",
+      "name": "Shakespeare's Globe",
+      "name_local": "Shakespeare's Globe",
+      "aliases": [],
+      "area": "Southwark, Bankside",
+      "path": "01-Destination/PLACE-0010.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.5081073,
+        "lon": -0.0971125,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0010-S1"
+      },
+      "source_refs": [
+        "Q1-0010-S1",
+        "Q1-0010-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0011",
+      "kind": "place",
+      "name_he": "ארמון ווסטמינסטר – הביג בן והפרלמנט",
+      "name": "Palace of Westminster",
+      "name_local": "Palace of Westminster",
+      "aliases": [
+        "Houses of Parliament",
+        "Palace of Westminster and Big Ben"
+      ],
+      "area": "Westminster, Parliament Square",
+      "path": "01-Destination/PLACE-0011.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.499472,
+        "lon": -0.124692,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0011-S1"
+      },
+      "source_refs": [
+        "Q1-0011-S1",
+        "Q1-0011-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0012",
+      "kind": "place",
+      "name_he": "מנזר ווסטמינסטר",
+      "name": "Westminster Abbey",
+      "name_local": "Westminster Abbey",
+      "aliases": [
+        "The Collegiate Church of St Peter"
+      ],
+      "area": "Westminster, Parliament Square",
+      "path": "01-Destination/PLACE-0012.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.499389,
+        "lon": -0.127361,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0012-S1"
+      },
+      "source_refs": [
+        "Q1-0012-S1",
+        "Q1-0012-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0013",
+      "kind": "place",
+      "name_he": "חדרי המלחמה של צ'רצ'יל",
+      "name": "Churchill War Rooms",
+      "name_local": "Churchill War Rooms",
+      "aliases": [],
+      "area": "Westminster, Whitehall",
+      "path": "01-Destination/PLACE-0013.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.501781,
+        "lon": -0.129078,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "source_ref": "Q1-0013-S1"
+      },
+      "source_refs": [
+        "Q1-0013-S1",
+        "Q1-0013-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0014",
+      "kind": "place",
+      "name_he": "הגלריה הלאומית לפורטרטים",
+      "name": "National Portrait Gallery",
+      "name_local": "National Portrait Gallery",
+      "aliases": [],
+      "area": "Westminster, St Martin's Place",
+      "path": "01-Destination/PLACE-0014.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.509483,
+        "lon": -0.128201,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0014-S1"
+      },
+      "source_refs": [
+        "Q1-0014-S1",
+        "Q1-0014-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0015",
+      "kind": "place",
+      "name_he": "הגלריה הלאומית",
+      "name": "National Gallery",
+      "name_local": "National Gallery",
+      "aliases": [],
+      "area": "Westminster, Trafalgar Square",
+      "path": "01-Destination/PLACE-0015.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.508889,
+        "lon": -0.128715,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0015-S1"
+      },
+      "source_refs": [
+        "Q1-0015-S1",
+        "Q1-0015-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0016",
+      "kind": "place",
+      "name_he": "קורטולד גלרי",
+      "name": "The Courtauld Gallery",
+      "name_local": "The Courtauld Gallery",
+      "aliases": [],
+      "area": "Westminster, Strand",
+      "path": "01-Destination/PLACE-0016.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.5116244,
+        "lon": -0.1177002,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (named OSM point). Survey accuracy unspecified.",
+        "source_ref": "Q1-0016-S1"
+      },
+      "source_refs": [
+        "Q1-0016-S1",
+        "Q1-0016-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0017",
+      "kind": "place",
+      "name_he": "סומרסט האוס",
+      "name": "Somerset House",
+      "name_local": "Somerset House",
+      "aliases": [],
+      "area": "Westminster, Strand",
+      "path": "01-Destination/PLACE-0017.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.511642,
+        "lon": -0.117592,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0017-S1"
+      },
+      "source_refs": [
+        "Q1-0017-S1",
+        "Q1-0017-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0018",
+      "kind": "place",
+      "name_he": "ארמון בקינגהאם",
+      "name": "Buckingham Palace",
+      "name_local": "Buckingham Palace",
+      "aliases": [],
+      "area": "Westminster, The Mall",
+      "path": "01-Destination/PLACE-0018.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.500752,
+        "lon": -0.142938,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0018-S1"
+      },
+      "source_refs": [
+        "Q1-0018-S1",
+        "Q1-0018-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0019",
+      "kind": "place",
+      "name_he": "המכון המלכותי של בריטניה",
+      "name": "Royal Institution",
+      "name_local": "Royal Institution",
+      "aliases": [
+        "The Royal Institution",
+        "Royal Institution of Great Britain"
+      ],
+      "area": "Westminster, Mayfair",
+      "path": "01-Destination/PLACE-0019.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.5098,
+        "lon": -0.142469,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0019-S1"
+      },
+      "source_refs": [
+        "Q1-0019-S1",
+        "Q1-0019-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0020",
+      "kind": "place",
+      "name_he": "מוזיאון פאראדיי",
+      "name": "Faraday Museum",
+      "name_local": "Faraday Museum",
+      "aliases": [],
+      "area": "Westminster, Mayfair",
+      "path": "01-Destination/PLACE-0020.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.5098,
+        "lon": -0.142469,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "source_ref": "Q1-0020-S1"
+      },
+      "source_refs": [
+        "Q1-0020-S1",
+        "Q1-0020-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0021",
+      "kind": "place",
+      "name_he": "המוזיאון הבריטי",
+      "name": "British Museum",
+      "name_local": "British Museum",
+      "aliases": [],
+      "area": "Bloomsbury, Great Russell Street",
+      "path": "01-Destination/PLACE-0021.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.519413,
+        "lon": -0.126957,
+        "point_type": "location",
+        "accuracy": "Operator map marker. Map datum assumed WGS84 for decimal longitude and latitude. Survey accuracy unspecified.",
+        "source_ref": "Q1-0021-S1"
+      },
+      "source_refs": [
+        "Q1-0021-S1"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0022",
+      "kind": "place",
+      "name_he": "אוסף סר ג'ון סואן",
+      "name": "Sir John Soane's Museum",
+      "name_local": "Sir John Soane's Museum",
+      "aliases": [],
+      "area": "Holborn, Lincoln's Inn Fields",
+      "path": "01-Destination/PLACE-0022.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.5170768,
+        "lon": -0.1174651,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0022-S1"
+      },
+      "source_refs": [
+        "Q1-0022-S1",
+        "Q1-0022-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0023",
+      "kind": "place",
+      "name_he": "הספרייה הבריטית",
+      "name": "British Library",
+      "name_local": "British Library",
+      "aliases": [],
+      "area": "Camden, St Pancras",
+      "path": "01-Destination/PLACE-0023.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.530032,
+        "lon": -0.127719,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0023-S1"
+      },
+      "source_refs": [
+        "Q1-0023-S1",
+        "Q1-0023-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0024",
+      "kind": "place",
+      "name_he": "מוזיאון פטרי לארכיאולוגיה מצרית",
+      "name": "Petrie Museum",
+      "name_local": "Petrie Museum",
+      "aliases": [
+        "Petrie Museum of Egyptian and Sudanese Archaeology"
+      ],
+      "area": "Bloomsbury, UCL",
+      "path": "01-Destination/PLACE-0024.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.5235782,
+        "lon": -0.1329843,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0024-S1"
+      },
+      "source_refs": [
+        "Q1-0024-S1",
+        "Q1-0024-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0025",
+      "kind": "place",
+      "name_he": "מוזיאון וולקום",
+      "name": "Wellcome Collection",
+      "name_local": "Wellcome Collection",
+      "aliases": [],
+      "area": "St Pancras, Euston Road",
+      "path": "01-Destination/PLACE-0025.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.5259739,
+        "lon": -0.1340195,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (named OSM point). Survey accuracy unspecified.",
+        "source_ref": "Q1-0025-S1"
+      },
+      "source_refs": [
+        "Q1-0025-S1",
+        "Q1-0025-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0026",
+      "kind": "place",
+      "name_he": "קרן סנט ברייד",
+      "name": "St Bride Foundation",
+      "name_local": "St Bride Foundation",
+      "aliases": [],
+      "area": "City of London, Fleet Street",
+      "path": "01-Destination/PLACE-0026.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.5134178,
+        "lon": -0.105053,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified. Shared venue or host structure; see the scope of the mapped entity in the evidence.",
+        "source_ref": "Q1-0026-S1"
+      },
+      "source_refs": [
+        "Q1-0026-S1",
+        "Q1-0026-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0028",
+      "kind": "place",
+      "name_he": "Two Rooms - חלל התצוגה הזמני של המוזיאון היהודי בלונדון",
+      "name": "Two Rooms by Jewish Museum London",
+      "name_local": "Two Rooms by Jewish Museum London",
+      "aliases": [
+        "Two Rooms",
+        "Two Rooms at JW3"
+      ],
+      "area": "Finchley Road, JW3",
+      "path": "01-Destination/PLACE-0028.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.550995,
+        "lon": -0.1847597,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified. JW3 temporary host for Two Rooms.",
+        "source_ref": "Q1-0028-S1"
+      },
+      "source_refs": [
+        "Q1-0028-S1",
+        "Q1-0028-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0029",
+      "kind": "place",
+      "name_he": "מוזיאון ויקטוריה ואלברט",
+      "name": "V&A",
+      "name_local": "V&A",
+      "aliases": [
+        "Victoria and Albert Museum",
+        "V&A South Kensington"
+      ],
+      "area": "South Kensington",
+      "path": "01-Destination/PLACE-0029.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.496552,
+        "lon": -0.172095,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0029-S1"
+      },
+      "source_refs": [
+        "Q1-0029-S1",
+        "Q1-0029-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0030",
+      "kind": "place",
+      "name_he": "מוזיאון המדע",
+      "name": "Science Museum",
+      "name_local": "Science Museum",
+      "aliases": [],
+      "area": "South Kensington, Exhibition Road",
+      "path": "01-Destination/PLACE-0030.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.4972933,
+        "lon": -0.1760845,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0030-S1"
+      },
+      "source_refs": [
+        "Q1-0030-S1",
+        "Q1-0030-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0031",
+      "kind": "place",
+      "name_he": "המוזיאון להיסטוריה של הטבע",
+      "name": "Natural History Museum",
+      "name_local": "Natural History Museum",
+      "aliases": [],
+      "area": "South Kensington, Cromwell Road",
+      "path": "01-Destination/PLACE-0031.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.495631,
+        "lon": -0.176497,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0031-S1"
+      },
+      "source_refs": [
+        "Q1-0031-S1",
+        "Q1-0031-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0032",
+      "kind": "place",
+      "name_he": "האגודה הגיאוגרפית המלכותית",
+      "name": "Royal Geographical Society",
+      "name_local": "Royal Geographical Society",
+      "aliases": [],
+      "area": "South Kensington, Kensington Gore",
+      "path": "01-Destination/PLACE-0032.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.501437,
+        "lon": -0.175156,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0032-S1"
+      },
+      "source_refs": [
+        "Q1-0032-S1",
+        "Q1-0032-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0033",
+      "kind": "place",
+      "name_he": "הול אלברט המלכותי",
+      "name": "Royal Albert Hall",
+      "name_local": "Royal Albert Hall",
+      "aliases": [],
+      "area": "Westminster, Kensington Gore",
+      "path": "01-Destination/PLACE-0033.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.501032,
+        "lon": -0.177434,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0033-S1"
+      },
+      "source_refs": [
+        "Q1-0033-S1",
+        "Q1-0033-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0034",
+      "kind": "place",
+      "name_he": "מוזיאון העיצוב",
+      "name": "Design Museum",
+      "name_local": "Design Museum",
+      "aliases": [],
+      "area": "Kensington High Street",
+      "path": "01-Destination/PLACE-0034.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.4998875,
+        "lon": -0.2001738,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0034-S1"
+      },
+      "source_refs": [
+        "Q1-0034-S1",
+        "Q1-0034-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0035",
+      "kind": "place",
+      "name_he": "ארמון קנזינגטון",
+      "name": "Kensington Palace",
+      "name_local": "Kensington Palace",
+      "aliases": [],
+      "area": "Kensington Gardens",
+      "path": "01-Destination/PLACE-0035.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.505173,
+        "lon": -0.188191,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0035-S1"
+      },
+      "source_refs": [
+        "Q1-0035-S1",
+        "Q1-0035-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0036",
+      "kind": "place",
+      "name_he": "בית לייטון",
+      "name": "Leighton House",
+      "name_local": "Leighton House",
+      "aliases": [
+        "Leighton House Museum"
+      ],
+      "area": "Holland Park, Kensington",
+      "path": "01-Destination/PLACE-0036.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.498606,
+        "lon": -0.203176,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0036-S1"
+      },
+      "source_refs": [
+        "Q1-0036-S1",
+        "Q1-0036-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0037",
+      "kind": "place",
+      "name_he": "טייט מודרן",
+      "name": "Tate Modern",
+      "name_local": "Tate Modern",
+      "aliases": [],
+      "area": "Southwark, Bankside",
+      "path": "01-Destination/PLACE-0037.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.5075455,
+        "lon": -0.0995125,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0037-S1"
+      },
+      "source_refs": [
+        "Q1-0037-S1",
+        "Q1-0037-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0038",
+      "kind": "place",
+      "name_he": "המכון הבריטי לקולנוע",
+      "name": "BFI Southbank",
+      "name_local": "BFI Southbank",
+      "aliases": [],
+      "area": "Lambeth, South Bank",
+      "path": "01-Destination/PLACE-0038.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.5066897,
+        "lon": -0.1151948,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0038-S1"
+      },
+      "source_refs": [
+        "Q1-0038-S1",
+        "Q1-0038-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0039",
+      "kind": "place",
+      "name_he": "מוזיאון הגנים",
+      "name": "Garden Museum",
+      "name_local": "Garden Museum",
+      "aliases": [],
+      "area": "Lambeth Palace Road",
+      "path": "01-Destination/PLACE-0039.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.4949081,
+        "lon": -0.1200163,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0039-S1"
+      },
+      "source_refs": [
+        "Q1-0039-S1",
+        "Q1-0039-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0040",
+      "kind": "place",
+      "name_he": "ארמון למבת'",
+      "name": "Lambeth Palace",
+      "name_local": "Lambeth Palace",
+      "aliases": [],
+      "area": "Lambeth Palace Road",
+      "path": "01-Destination/PLACE-0040.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.4957,
+        "lon": -0.119949,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0040-S1"
+      },
+      "source_refs": [
+        "Q1-0040-S1",
+        "Q1-0040-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0041",
+      "kind": "place",
+      "name_he": "המוזיאון האימפריאלי למלחמה",
+      "name": "Imperial War Museum",
+      "name_local": "Imperial War Museum",
+      "aliases": [
+        "IWM London"
+      ],
+      "area": "Lambeth Road, Southwark",
+      "path": "01-Destination/PLACE-0041.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.4958202,
+        "lon": -0.108594,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0041-S1"
+      },
+      "source_refs": [
+        "Q1-0041-S1",
+        "Q1-0041-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0042",
+      "kind": "place",
+      "name_he": "בית פרויד",
+      "name": "Freud Museum London",
+      "name_local": "Freud Museum London",
+      "aliases": [],
+      "area": "Hampstead, Maresfield Gardens",
+      "path": "01-Destination/PLACE-0042.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.54842,
+        "lon": -0.177272,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0042-S1"
+      },
+      "source_refs": [
+        "Q1-0042-S1",
+        "Q1-0042-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0043",
+      "kind": "place",
+      "name_he": "קנווד האוס",
+      "name": "Kenwood House",
+      "name_local": "Kenwood House",
+      "aliases": [],
+      "area": "Hampstead, Hampstead Lane",
+      "path": "01-Destination/PLACE-0043.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.571317,
+        "lon": -0.167654,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0043-S1"
+      },
+      "source_refs": [
+        "Q1-0043-S1",
+        "Q1-0043-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0044",
+      "kind": "place",
+      "name_he": "הייגייט סמטרי",
+      "name": "Highgate Cemetery",
+      "name_local": "Highgate Cemetery",
+      "aliases": [],
+      "area": "Highgate, Swain's Lane",
+      "path": "01-Destination/PLACE-0044.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.567772,
+        "lon": -0.148621,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0044-S1"
+      },
+      "source_refs": [
+        "Q1-0044-S1",
+        "Q1-0044-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0045",
+      "kind": "place",
+      "name_he": "בית וויליאם מוריס",
+      "name": "William Morris Gallery",
+      "name_local": "William Morris Gallery",
+      "aliases": [
+        "The Water House, Lloyd Park"
+      ],
+      "area": "Walthamstow, Lloyd Park",
+      "path": "01-Destination/PLACE-0045.md",
+      "priority": "low",
+      "location": {
+        "lat": 51.591263,
+        "lon": -0.020405,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0045-S1"
+      },
+      "source_refs": [
+        "Q1-0045-S1",
+        "Q1-0045-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0046",
+      "kind": "place",
+      "name_he": "בית צ'יזוויק",
+      "name": "Chiswick House",
+      "name_local": "Chiswick House",
+      "aliases": [],
+      "area": "Chiswick, Burlington Lane",
+      "path": "01-Destination/PLACE-0046.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.483733,
+        "lon": -0.258692,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0046-S1"
+      },
+      "source_refs": [
+        "Q1-0046-S1",
+        "Q1-0046-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0047",
+      "kind": "place",
+      "name_he": "מוזיאון הרציפים של לונדון",
+      "name": "London Museum Docklands",
+      "name_local": "London Museum Docklands",
+      "aliases": [
+        "Museum of London Docklands"
+      ],
+      "area": "West India Quay, Docklands",
+      "path": "01-Destination/PLACE-0047.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.5076054,
+        "lon": -0.0238585,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0047-S1"
+      },
+      "source_refs": [
+        "Q1-0047-S1",
+        "Q1-0047-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0048",
+      "kind": "place",
+      "name_he": "מצפה גריניץ' המלכותי והמרידיאן",
+      "name": "Royal Observatory Greenwich",
+      "name_local": "Royal Observatory Greenwich",
+      "aliases": [],
+      "area": "Greenwich Park, Blackheath Avenue",
+      "path": "01-Destination/PLACE-0048.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.477738,
+        "lon": -0.001188,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0048-S1"
+      },
+      "source_refs": [
+        "Q1-0048-S1",
+        "Q1-0048-S2",
+        "Q1-0048-S3",
+        "Q1-0048-S4"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור. המצפה בסגירה זמנית לפי RMG. יש לבדוק את מועדי הפתיחה לפני ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0049",
+      "kind": "place",
+      "name_he": "המוזיאון הימי הלאומי",
+      "name": "National Maritime Museum",
+      "name_local": "National Maritime Museum",
+      "aliases": [],
+      "area": "Greenwich, Romney Road",
+      "path": "01-Destination/PLACE-0049.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.4807745,
+        "lon": -0.005414,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0049-S1"
+      },
+      "source_refs": [
+        "Q1-0049-S1",
+        "Q1-0049-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0050",
+      "kind": "place",
+      "name_he": "הגנים הבוטניים המלכותיים בקיו",
+      "name": "Royal Botanic Gardens, Kew",
+      "name_local": "Royal Botanic Gardens, Kew",
+      "aliases": [
+        "Kew Gardens"
+      ],
+      "area": "Kew, Richmond",
+      "path": "01-Destination/PLACE-0050.md",
+      "priority": "high",
+      "location": {
+        "lat": 51.471466,
+        "lon": -0.303377,
+        "point_type": "location",
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "source_ref": "Q1-0050-S1"
+      },
+      "source_refs": [
+        "Q1-0050-S1",
+        "Q1-0050-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0051",
+      "kind": "place",
+      "name_he": "בית המלכה בגריניץ'",
+      "name": "Queen’s House",
+      "name_local": "Queen’s House",
+      "aliases": [],
+      "area": "Greenwich, Romney Road",
+      "path": "01-Destination/PLACE-0051.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.4811892,
+        "lon": -0.003749,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0051-S1"
+      },
+      "source_refs": [
+        "Q1-0051-S1",
+        "Q1-0051-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0052",
+      "kind": "place",
+      "name_he": "ספריית ארמון למבת'",
+      "name": "Lambeth Palace Library",
+      "name_local": "Lambeth Palace Library",
+      "aliases": [],
+      "area": "Lambeth Palace Road",
+      "path": "01-Destination/PLACE-0052.md",
+      "priority": "medium",
+      "location": {
+        "lat": 51.4977198,
+        "lon": -0.118175,
+        "point_type": "location",
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "source_ref": "Q1-0052-S1"
+      },
+      "source_refs": [
+        "Q1-0052-S1",
+        "Q1-0052-S2"
+      ],
+      "scope_id": "LONDON",
+      "research_status": "partial",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "לא אומתה נקודת כניסה או גישה. יש לבדוק לפני ניתוב או ביקור."
+      ],
+      "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    }
+  ]
+}

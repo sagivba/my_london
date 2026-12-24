@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "stage": "Q1",
+  "scope_ids": [
+    "PLACE-0001",
+    "PLACE-0002",
+    "PLACE-0003",
+    "PLACE-0004",
+    "PLACE-0005",
+    "PLACE-0006",
+    "PLACE-0007",
+    "PLACE-0008",
+    "PLACE-0009",
+    "PLACE-0010",
+    "PLACE-0011",
+    "PLACE-0012",
+    "PLACE-0013",
+    "PLACE-0014",
+    "PLACE-0015",
+    "PLACE-0016",
+    "PLACE-0017",
+    "PLACE-0018",
+    "PLACE-0019",
+    "PLACE-0020",
+    "PLACE-0021",
+    "PLACE-0022",
+    "PLACE-0023",
+    "PLACE-0024",
+    "PLACE-0025",
+    "PLACE-0026",
+    "PLACE-0028",
+    "PLACE-0029",
+    "PLACE-0030",
+    "PLACE-0031",
+    "PLACE-0032",
+    "PLACE-0033",
+    "PLACE-0034",
+    "PLACE-0035",
+    "PLACE-0036",
+    "PLACE-0037",
+    "PLACE-0038",
+    "PLACE-0039",
+    "PLACE-0040",
+    "PLACE-0041",
+    "PLACE-0042",
+    "PLACE-0043",
+    "PLACE-0044",
+    "PLACE-0045",
+    "PLACE-0046",
+    "PLACE-0047",
+    "PLACE-0048",
+    "PLACE-0049",
+    "PLACE-0050",
+    "PLACE-0051",
+    "PLACE-0052"
+  ],
+  "results": [
+    {
+      "entry_id": "PLACE-0001",
+      "status": "pass",
+      "evidence": "Q1_BATCH-01-reused.json #PLACE-0001. HRP identifies the castle and publishes EC3N 4AB. NHLE identifies the scheduled enclosure. https://historicengland.org.uk/listing/the-list/list-entry/1002061 https://www.hrp.org.uk/tower-of-london/visit/"
+    },
+    {
+      "entry_id": "PLACE-0002",
+      "status": "pass",
+      "evidence": "Q1_BATCH-01-reused.json #PLACE-0002. Operator identifies the cathedral at St Paul's Churchyard EC4M 8AD. https://historicengland.org.uk/listing/the-list/list-entry/1079157 https://www.stpauls.co.uk/planning-your-visit"
+    },
+    {
+      "entry_id": "PLACE-0003",
+      "status": "pass",
+      "evidence": "Q1_BATCH-01-reused.json #PLACE-0003. The Bank of England houses its museum. The published museum entrance is Bartholomew Lane EC2R 8AH. The registry point represents the bank building. https://historicengland.org.uk/listing/the-list/list-entry/1079134 https://www.bankofengland.co.uk/museum/plan-your-visit"
+    },
+    {
+      "entry_id": "PLACE-0004",
+      "status": "pass",
+      "evidence": "Q1_BATCH-01-reused.json #PLACE-0004. HMCTS gives Strand WC2A 2LL. Historic England places the courts in Westminster. https://historicengland.org.uk/listing/the-list/list-entry/1264258 https://www.find-court-tribunal.service.gov.uk/courts/royal-courts-of-justice"
+    },
+    {
+      "entry_id": "PLACE-0005",
+      "status": "pass",
+      "evidence": "Q1_BATCH-01-reused.json #PLACE-0005. NHLE names Guildhall, Guildhall Yard EC2. This record tracks the civic hall. Location field differs by about 5 m from the legacy listing NGR. The neighbouring gallery houses PLACE-0006. https://historicengland.org.uk/listing/the-list/list-entry/1064675"
+    },
+    {
+      "entry_id": "PLACE-0006",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0006. Operator confirms the amphitheatre under Guildhall Art Gallery at Guildhall Yard EC2V 5AE. The gallery footprint is the host location, separate from the civic hall. https://api.openstreetmap.org/api/0.6/way/156172966/full.json https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery"
+    },
+    {
+      "entry_id": "PLACE-0007",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0007. London Museum's Smithfield project is the indexed site. The mapped construction footprint has the site name, construction tag and operator URL. Visit report gives the project address EC1A 9AG. Opening and entrances require operator confirmation. https://api.openstreetmap.org/api/0.6/way/1546132387/full.json https://www.londonmuseum.org.uk/smithfield"
+    },
+    {
+      "entry_id": "PLACE-0008",
+      "status": "pass",
+      "evidence": "Q1_BATCH-02-priority.json #PLACE-0008. Operator gives 12 Walbrook EC4N 8AA. Exact OSM way identifies the ruins at level -1, with moved=yes and matching address. It represents the displayed remains. https://api.openstreetmap.org/api/0.6/way/512846335/full.json https://www.londonmithraeum.com/visit/"
+    },
+    {
+      "entry_id": "PLACE-0009",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0009. Bridge way spans the Thames between Peter's Hill and Bankside. Representative point on the bridge footprint. The two approaches remain separate. https://api.openstreetmap.org/api/0.6/way/659424463/full.json https://www.citybridgefoundation.org.uk/what-we-do/bridges"
+    },
+    {
+      "entry_id": "PLACE-0010",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0010. Operator gives 21 New Globe Walk SE1 9DT. The mapped theatre has a named exterior and a courtyard hole. Point uses its exterior ring as a whole. https://api.openstreetmap.org/api/0.6/relation/1239793/full.json https://www.shakespearesglobe.com/visit/"
+    },
+    {
+      "entry_id": "PLACE-0011",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0011. NHLE gives Parliament Square SW1A 0AA. Portcullis House SW1A 2LW is the separately addressed ticket office. Location NGR differs from legacy text by roughly 39 m. https://historicengland.org.uk/listing/the-list/list-entry/1226284 https://www.parliament.uk/visiting/"
+    },
+    {
+      "entry_id": "PLACE-0012",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0012. Operator specifies North Entrance on Parliament Square. The NHLE point represents the Abbey listed at 20 Dean's Yard. https://historicengland.org.uk/listing/the-list/list-entry/1291494 https://www.westminster-abbey.org/visit-us"
+    },
+    {
+      "entry_id": "PLACE-0013",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0013. NHLE identifies the War Rooms in the basement of HM Treasury. The IWM gives Clive Steps, King Charles Street, SW1A 2AQ. The point represents the verified host building. https://historicengland.org.uk/listing/the-list/list-entry/1066103 https://www.iwm.org.uk/visits/churchill-war-rooms/whats-here"
+    },
+    {
+      "entry_id": "PLACE-0014",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0014. Operator gives St Martin's Place WC2H 0HE and main entrance at Ross Place. The statutory address uses Charing Cross Road. https://historicengland.org.uk/listing/the-list/list-entry/1066285 https://www.npg.org.uk/visit/"
+    },
+    {
+      "entry_id": "PLACE-0015",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0015. Operator gives Trafalgar Square WC2N 5DN and Sainsbury Wing entrance. Location is the main listed gallery. https://historicengland.org.uk/listing/the-list/list-entry/1066236 https://www.nationalgallery.org.uk/visiting/plan-your-visit"
+    },
+    {
+      "entry_id": "PLACE-0016",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0016. The gallery operator gives Somerset House, Strand WC2R 0RN. The named gallery node shares its website. Use the operator postcode for the gallery and disregard the mapped WC2R 1LA postcode for that gallery address. https://api.openstreetmap.org/api/0.6/node/2647639741.json https://courtauld.ac.uk/gallery/plan-your-visit/"
+    },
+    {
+      "entry_id": "PLACE-0017",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0017. The complex is separately listed with King's College Old Building. The Courtauld has an independently identified location and address. The Location NGR differs from legacy text by about 116 m and supplies the selected representative point. https://historicengland.org.uk/listing/the-list/list-entry/1237041 https://www.somersethouse.org.uk/visit-us"
+    },
+    {
+      "entry_id": "PLACE-0018",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0018. Historic England lists The Mall SW1A 1AA. Royal Collection Trust identifies the Palace visit. The coach pickup in Grosvenor Place is a separate access detail. https://historicengland.org.uk/listing/the-list/list-entry/1239087 https://www.rct.uk/visit/buckingham-palace"
+    },
+    {
+      "entry_id": "PLACE-0019",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0019. NHLE and the operator identify the institution at 21 Albemarle Street. Operator postcode W1S 4BS. Shared building with PLACE-0020. https://historicengland.org.uk/listing/the-list/list-entry/1066521 https://www.rigb.org/visit"
+    },
+    {
+      "entry_id": "PLACE-0020",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0020. The museum occupies space in the Royal Institution at 21 Albemarle Street. Uses the same verified host point with an explicit dependency on PLACE-0019. https://historicengland.org.uk/listing/the-list/list-entry/1066521 https://www.rigb.org/visit/faraday-museum",
+      "depends_on": [
+        "PLACE-0019"
+      ]
+    },
+    {
+      "entry_id": "PLACE-0021",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0021. The operator's Getting here map exposes data-lat/data-lng and marker=true next to the named museum and its main and secondary addresses. Use it as the site's own representative marker. The unrelated NHLE 1130400 and retired OSM way 44827220 were discarded. https://www.britishmuseum.org/visit"
+    },
+    {
+      "entry_id": "PLACE-0022",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0022. Operator gives 13 Lincoln's Inn Fields WC2A 3BP. The named museum footprint has the same street, postcode and website. https://api.openstreetmap.org/api/0.6/way/61453261/full.json https://www.soane.org/your-visit"
+    },
+    {
+      "entry_id": "PLACE-0023",
+      "status": "pass",
+      "evidence": "Q1_BATCH-02-priority.json #PLACE-0023. NHLE 1426345 covers the library, piazza, wall and railings. The visit report gives the operator's 96 Euston Road NW1 2DB address. The NGR is the registered property point. https://historicengland.org.uk/listing/the-list/list-entry/1426345 https://www.bl.uk/visit"
+    },
+    {
+      "entry_id": "PLACE-0024",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0024. Malet Place WC1E 6BT and university museum identity match the mapped building. Use UCL's current scope covering Egyptian and Sudanese archaeology. https://api.openstreetmap.org/api/0.6/way/27703085/full.json https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology"
+    },
+    {
+      "entry_id": "PLACE-0025",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0025. The operator and named museum node both identify 183 Euston Road NW1 2BE. https://api.openstreetmap.org/api/0.6/node/2617821322.json https://wellcomecollection.org/visit-us"
+    },
+    {
+      "entry_id": "PLACE-0026",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0026. The Foundation gives 14 Bride Lane EC4Y 8EQ and advertises the Bridewell Theatre. The named theatre footprint at the same address supplies a shared venue point only. https://api.openstreetmap.org/api/0.6/way/107643531/full.json https://sbf.org.uk/"
+    },
+    {
+      "entry_id": "PLACE-0028",
+      "status": "pass",
+      "evidence": "Q1_BATCH-03-central-north.json #PLACE-0028. The Jewish Museum London identifies Two Rooms as its interim exhibition space at JW3 while it works towards a permanent home. The catalog covers this temporary venue under the existing ID. OSM way 110521967 identifies the host building at 341–351 Finchley Road, London NW3 6ET. Its footprint centroid represents the host location. https://api.openstreetmap.org/api/0.6/way/110521967/full.json https://jewishmuseum.org.uk/whats-on/two-rooms/"
+    },
+    {
+      "entry_id": "PLACE-0029",
+      "status": "pass",
+      "evidence": "Q1_BATCH-01-reused.json #PLACE-0029. Operator gives Cromwell Road SW7 2RL. The direct cross-check documents the museum's registered location point. https://historicengland.org.uk/listing/the-list/list-entry/1190187 https://www.vam.ac.uk/south-kensington"
+    },
+    {
+      "entry_id": "PLACE-0030",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0030. Operator gives Exhibition Road SW7 2DD. The direct OSM building feature names Science Museum and links the operator. Earlier Wikidata and map estimates are superseded by the actual footprint. https://api.openstreetmap.org/api/0.6/way/27765411/full.json https://www.sciencemuseum.org.uk/visit"
+    },
+    {
+      "entry_id": "PLACE-0031",
+      "status": "pass",
+      "evidence": "Q1_BATCH-01-reused.json #PLACE-0031. Operator gives Cromwell Road SW7 5BD. Cross-check confirms the listed property includes the main museum, gatehouse, gates and railings. The selected point is for that combined property. https://historicengland.org.uk/listing/the-list/list-entry/1080675 https://www.nhm.ac.uk/visit.html"
+    },
+    {
+      "entry_id": "PLACE-0032",
+      "status": "pass",
+      "evidence": "Q1_BATCH-01-reused.json #PLACE-0032. Headquarters at 1 Kensington Gore SW7 2AR. The entrance on Exhibition Road is identified in words. The prior direct cross-check provides the property NGR. https://historicengland.org.uk/listing/the-list/list-entry/1217774 https://www.rgs.org/about-us/visit-us"
+    },
+    {
+      "entry_id": "PLACE-0033",
+      "status": "pass",
+      "evidence": "Q1_BATCH-02-priority.json #PLACE-0033. NHLE gives Kensington Gore SW7 2AP in City of Westminster. Door 12 relates to the tour meeting point in the visit report. The NGR is for the hall. https://historicengland.org.uk/listing/the-list/list-entry/1217742 https://www.royalalberthall.com/tickets/tours-and-exhibitions/royal-albert-hall-tour"
+    },
+    {
+      "entry_id": "PLACE-0034",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0034. Mapped Design Museum and operator agree on 224–238 Kensington High Street W8 6AG. Former Commonwealth Institute is the building's former use. https://api.openstreetmap.org/api/0.6/way/640554759/full.json https://designmuseum.org/plan-your-visit"
+    },
+    {
+      "entry_id": "PLACE-0035",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0035. HRP gives Kensington Gardens W8 4PX. Historic England locates the palace separately from the Orangery and scheduled remains. https://historicengland.org.uk/listing/the-list/list-entry/1223861 https://www.hrp.org.uk/kensington-palace/"
+    },
+    {
+      "entry_id": "PLACE-0036",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0036. RBKC gives 12 Holland Park Road W14 8LZ. NHLE locates the same house. Sambourne House is a different building in a joint ticket offer. https://historicengland.org.uk/listing/the-list/list-entry/1191541 https://www.rbkc.gov.uk/museums/plan-your-visit"
+    },
+    {
+      "entry_id": "PLACE-0037",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0037. Mapped Tate Modern matches Bankside SE1 9TG and Tate's website. The point represents the mapped former power station footprint. https://api.openstreetmap.org/api/0.6/way/24642569/full.json https://www.tate.org.uk/visit/tate-modern"
+    },
+    {
+      "entry_id": "PLACE-0038",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0038. The operator gives Belvedere Road SE1 8XT. The mapped named venue links BFI and carries a different address on Charlie Chaplin Walk SE1 8XR. Use operator address and mapped geometry with separate attribution. https://api.openstreetmap.org/api/0.6/way/150702283/full.json https://www.bfi.org.uk/bfi-southbank"
+    },
+    {
+      "entry_id": "PLACE-0039",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0039. Operator gives Lambeth Palace Road SE1 7LB. The named museum footprint links the museum. Use the operator address for the museum. The church is distinct from palace and library. https://api.openstreetmap.org/api/0.6/way/117047225/full.json https://www.gardenmuseum.org.uk/visit/"
+    },
+    {
+      "entry_id": "PLACE-0040",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0040. NHLE names Lambeth Palace, Lambeth Palace Road. The Location field is the selected point. The legacy NGR differs by about 46 m. The library address and point belong to PLACE-0052. https://historicengland.org.uk/listing/the-list/list-entry/1116399 https://www.archbishopofcanterbury.org/lambeth-palace/visit"
+    },
+    {
+      "entry_id": "PLACE-0041",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0041. Operator and mapped museum agree on Lambeth Road SE1 6HZ. The museum formerly housed Bethlem Royal Hospital. Churchill War Rooms is a separate IWM venue. https://api.openstreetmap.org/api/0.6/way/8614496/full.json https://www.iwm.org.uk/visits/iwm-london"
+    },
+    {
+      "entry_id": "PLACE-0042",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0042. Museum operator gives 20 Maresfield Gardens NW3 5SX. NHLE confirms the house at that number. This covers the Freud Museum once in the frozen scope. https://historicengland.org.uk/listing/the-list/list-entry/1113113 https://www.freud.org.uk/visit/"
+    },
+    {
+      "entry_id": "PLACE-0043",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0043. English Heritage gives Hampstead Lane NW3 7JR. NHLE names Kenwood House (Iveagh Bequest). https://historicengland.org.uk/listing/the-list/list-entry/1379242 https://www.english-heritage.org.uk/visit/places/kenwood/"
+    },
+    {
+      "entry_id": "PLACE-0044",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0044. The single indexed cemetery has two separately listed grid points. The first is used as the representative site location and the second is preserved as an alternative for the eastern side. Neither is assigned to a gate. https://historicengland.org.uk/listing/the-list/list-entry/1000810 https://highgatecemetery.org/visit"
+    },
+    {
+      "entry_id": "PLACE-0045",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0045. Council gives Lloyd Park, Forest Road E17 4PP. NHLE explicitly names the Water House (William Morris Gallery). https://historicengland.org.uk/listing/the-list/list-entry/1065620 https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/arts-and-culture/william-morris-gallery"
+    },
+    {
+      "entry_id": "PLACE-0046",
+      "status": "pass",
+      "evidence": "Q1_BATCH-01-reused.json #PLACE-0046. The prior full listing contains Chiswick House NGR. The operator's W4 2QN satnav coordinates are for vehicle approach, so use the house location. https://historicengland.org.uk/listing/the-list/list-entry/1079607 https://chiswickhouseandgardens.org.uk/plan-your-visit/opening-times-and-prices/"
+    },
+    {
+      "entry_id": "PLACE-0047",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0047. Operator gives No. 1 Warehouse, West India Quay E14 4AL and current name London Museum Docklands. Exact OSM building matches its postcode and site. This is separate from Smithfield. https://api.openstreetmap.org/api/0.6/way/140144139/full.json https://www.londonmuseum.org.uk/docklands/"
+    },
+    {
+      "entry_id": "PLACE-0048",
+      "status": "pass",
+      "evidence": "Q1_BATCH-02-priority.json #PLACE-0048. NHLE 1002036 gives Blackheath Avenue SE10 8XJ. RMG says Whole site closed from 2 November 2026 for First Light. The project page gives summer 2027 for Meridian Courtyard as a forecast, with visit access to recheck. https://historicengland.org.uk/listing/the-list/list-entry/1002036 https://www.rmg.co.uk/royal-observatory https://www.rmg.co.uk/royal-observatory/plan-your-visit/closures https://www.rmg.co.uk/royal-observatory/transformation"
+    },
+    {
+      "entry_id": "PLACE-0049",
+      "status": "pass",
+      "evidence": "Q1_BATCH-02-priority.json #PLACE-0049. RMG identifies the National Maritime Museum. Exact mapped museum way has its own footprint, operator URL and Romney Road SE10 9NF attribution. It is separate from the Queen's House relation. https://api.openstreetmap.org/api/0.6/way/183090506/full.json https://www.rmg.co.uk/national-maritime-museum/plan-your-visit"
+    },
+    {
+      "entry_id": "PLACE-0050",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0050. Operator gives Kew, Richmond TW9 3AE. NHLE identifies the registered gardens and supplies a site point. This does not identify a gate or the Kew Gardens station. https://historicengland.org.uk/listing/the-list/list-entry/1000830 https://www.kew.org/kew-gardens/visit-kew-gardens"
+    },
+    {
+      "entry_id": "PLACE-0051",
+      "status": "pass",
+      "evidence": "Q1_BATCH-02-priority.json #PLACE-0051. RMG identifies the Queen's House. The exact Queen's House building relation has a different footprint and operator URL from the National Maritime Museum. Shared SE10 9NF postcode does not identify the building. https://api.openstreetmap.org/api/0.6/relation/15327162/full.json https://www.rmg.co.uk/queens-house/plan-your-visit"
+    },
+    {
+      "entry_id": "PLACE-0052",
+      "status": "pass",
+      "evidence": "Q1_BATCH-04-west-south-east.json #PLACE-0052. Operator gives 15 Lambeth Palace Road SE1 7JT. The named library footprint is separate from Lambeth Palace and the Garden Museum. https://api.openstreetmap.org/api/0.6/way/998276956/full.json https://www.lambethpalacelibrary.info/using-the-library/"
+    }
+  ],
+  "systemic_findings": [],
+  "input_sha256": "aae34523bbee9ef8de1e0d33b5b50934ba39cb418104ebaf92dfb2e509c0b4f5"
+}

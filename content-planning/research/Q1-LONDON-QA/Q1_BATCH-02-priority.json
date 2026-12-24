@@ -1,0 +1,797 @@
+{
+  "base_commit": "afb0ded5fbadfff81d9798a196a385458629c045",
+  "checked_at": "2026-12-24",
+  "entries": {
+    "PLACE-0008": {
+      "entry_id": "PLACE-0008",
+      "area": "City of London, Walbrook",
+      "category": "archaeological remains and exhibition space",
+      "note": "Operator gives 12 Walbrook EC4N 8AA. Exact OSM way identifies the ruins at level -1, with moved=yes and matching address. It represents the displayed remains.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.512379,
+        "lon": -0.0906751,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/512846335/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "cb199121a6c68b41b9352312b849765891b961f38c228e6158860c53510923a0",
+        "title": null,
+        "vertices": [
+          [
+            51.5123716,
+            -0.0909127
+          ],
+          [
+            51.5122727,
+            -0.0905079
+          ],
+          [
+            51.5123694,
+            -0.0904489
+          ],
+          [
+            51.5123866,
+            -0.0904384
+          ],
+          [
+            51.5124851,
+            -0.0908411
+          ],
+          [
+            51.5123716,
+            -0.0909127
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/512846335",
+        "version": 14,
+        "tags": {
+          "addr:housenumber": "12",
+          "addr:postcode": "EC4N 8AA",
+          "addr:street": "Walbrook",
+          "building:part": "yes",
+          "historic": "ruins",
+          "level": "-1",
+          "moved": "yes",
+          "name": "London Mithraeum",
+          "website": "https://www.londonmithraeum.com/"
+        },
+        "verified_claim": "Named mapped object way/512846335 (London Mithraeum). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.londonmithraeum.com/visit/",
+          "checked_at": "2026-12-24",
+          "sha256": "535ffc4995b6338f4146bb505de158af74d344b9def21f7672aba0383d840354",
+          "title": "Visit | London Mithraeum",
+          "method": "Direct identity or address check",
+          "verified_claim": "Operator gives 12 Walbrook EC4N 8AA. Exact OSM way identifies the ruins at level -1, with moved=yes and matching address. It represents the displayed remains."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-10.md",
+          "line": 32
+        },
+        {
+          "file": "Q1-VISIT-LONDON-02.md",
+          "line": 153
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 213
+        }
+      ]
+    },
+    "PLACE-0023": {
+      "entry_id": "PLACE-0023",
+      "area": "Camden, St Pancras",
+      "category": "library",
+      "note": "NHLE 1426345 covers the library, piazza, wall and railings. The visit report gives the operator's 96 Euston Road NW1 2DB address. The NGR is the registered property point.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 29970 82897",
+        "easting": 529970,
+        "northing": 182897,
+        "lat": 51.530032,
+        "lon": -0.127719,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1426345",
+        "checked_at": "2026-12-24",
+        "sha256": "a52ec8184acf02a0bff7327878f3841d280fa2ecc5428c76de2ef0e4c36501fa",
+        "title": "The British Library, piazza, boundary wall and railings to Ossulston Street, Euston Road and Midland Road, Non Civil Parish - 1426345 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 29970 82897 (E 529970, N 182897)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.bl.uk/visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "NHLE 1426345 covers the library, piazza, wall and railings. The visit report gives the operator's 96 Euston Road NW1 2DB address. The NGR is the registered property point."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-VISIT-LONDON-05.md",
+          "line": 41
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 618
+        }
+      ]
+    },
+    "PLACE-0033": {
+      "entry_id": "PLACE-0033",
+      "area": "Westminster, Kensington Gore",
+      "category": "concert hall",
+      "note": "NHLE gives Kensington Gore SW7 2AP in City of Westminster. Door 12 relates to the tour meeting point in the visit report. The NGR is for the hall.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 26602 79585",
+        "easting": 526602,
+        "northing": 179585,
+        "lat": 51.501032,
+        "lon": -0.177434,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1217742",
+        "checked_at": "2026-12-24",
+        "sha256": "6cdbb0b6a75dd87001593e9b7ba71873ae3dfeb91294e7ff7c04767fcc168fb9",
+        "title": "Royal Albert Hall, Non Civil Parish - 1217742 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 26602 79585 (E 526602, N 179585)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.royalalberthall.com/tickets/tours-and-exhibitions/royal-albert-hall-tour",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "NHLE gives Kensington Gore SW7 2AP in City of Westminster. Door 12 relates to the tour meeting point in the visit report. The NGR is for the hall."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-VISIT-LONDON-07.md",
+          "line": 16
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 863
+        }
+      ]
+    },
+    "PLACE-0048": {
+      "entry_id": "PLACE-0048",
+      "area": "Greenwich Park, Blackheath Avenue",
+      "category": "historic observatory",
+      "note": "NHLE 1002036 gives Blackheath Avenue SE10 8XJ. RMG says Whole site closed from 2 November 2026 for First Light. The project page gives summer 2027 for Meridian Courtyard as a forecast, with visit access to recheck.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 38905 77314",
+        "easting": 538905,
+        "northing": 177314,
+        "lat": 51.477738,
+        "lon": -0.001188,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1002036",
+        "checked_at": "2026-12-24",
+        "sha256": "13fecfc82eb7c8881b5eb7d62e1b1d11f4f6aaa7423d7799cd74ad463b631286",
+        "title": "Royal Observatory Greenwich, Non Civil Parish - 1002036 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 38905 77314 (E 538905, N 177314)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.rmg.co.uk/royal-observatory",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "NHLE 1002036 gives Blackheath Avenue SE10 8XJ. RMG says Whole site closed from 2 November 2026 for First Light. The project page gives summer 2027 for Meridian Courtyard as a forecast, with visit access to recheck."
+        },
+        {
+          "url": "https://www.rmg.co.uk/royal-observatory/plan-your-visit/closures",
+          "checked_at": "2026-12-24",
+          "sha256": "db2e7331951f64a35981cc296f9687e04b05af85ad4139d01ab41837f23502b2",
+          "title": "Royal Observatory closures | Royal Museums Greenwich",
+          "method": "Direct operator page check",
+          "verified_claim": "Closure table: Whole site, 2 November 2026 onwards, First Light transformation."
+        },
+        {
+          "url": "https://www.rmg.co.uk/royal-observatory/transformation",
+          "checked_at": "2026-12-24",
+          "sha256": "c58c7d79136f886617168bd345798a94e2074426d64673b9d3f0ebaeec0dee92",
+          "title": "Royal Observatory Greenwich Transformation Project",
+          "method": "Direct operator page check",
+          "verified_claim": "Project page: The Meridian Courtyard will re-open in summer 2027. Forecast for part of the site."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-VISIT-LONDON-10.md",
+          "line": 47
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1264
+        },
+        {
+          "file": "Q1-VISIT-PLACE-0048-FOLLOWUP.md",
+          "line": 10
+        }
+      ]
+    },
+    "PLACE-0049": {
+      "entry_id": "PLACE-0049",
+      "area": "Greenwich, Romney Road",
+      "category": "maritime museum",
+      "note": "RMG identifies the National Maritime Museum. Exact mapped museum way has its own footprint, operator URL and Romney Road SE10 9NF attribution. It is separate from the Queen's House relation.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.4807745,
+        "lon": -0.005414,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/183090506/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "3c8b6522231e8a4cfc133dceeaa594d4ce19b8e687f2a66a890d17a63110b68d",
+        "title": null,
+        "vertices": [
+          [
+            51.4806408,
+            -0.0055445
+          ],
+          [
+            51.4810563,
+            -0.005906
+          ],
+          [
+            51.481054,
+            -0.0059126
+          ],
+          [
+            51.4811463,
+            -0.0059923
+          ],
+          [
+            51.4811503,
+            -0.0059805
+          ],
+          [
+            51.4812038,
+            -0.0058212
+          ],
+          [
+            51.4811261,
+            -0.0057513
+          ],
+          [
+            51.4811243,
+            -0.0057564
+          ],
+          [
+            51.481075,
+            -0.0057139
+          ],
+          [
+            51.4810992,
+            -0.005642
+          ],
+          [
+            51.4811669,
+            -0.0056972
+          ],
+          [
+            51.4812022,
+            -0.0055948
+          ],
+          [
+            51.4812146,
+            -0.005606
+          ],
+          [
+            51.4812294,
+            -0.0055636
+          ],
+          [
+            51.4812207,
+            -0.0055561
+          ],
+          [
+            51.4812298,
+            -0.0055298
+          ],
+          [
+            51.4812423,
+            -0.0054939
+          ],
+          [
+            51.4812509,
+            -0.0055018
+          ],
+          [
+            51.4812651,
+            -0.0054611
+          ],
+          [
+            51.4812526,
+            -0.0054493
+          ],
+          [
+            51.4812872,
+            -0.0053493
+          ],
+          [
+            51.4812361,
+            -0.0053051
+          ],
+          [
+            51.4812429,
+            -0.0052857
+          ],
+          [
+            51.4812207,
+            -0.0052661
+          ],
+          [
+            51.4812514,
+            -0.0051756
+          ],
+          [
+            51.4813058,
+            -0.0052239
+          ],
+          [
+            51.481293,
+            -0.005261
+          ],
+          [
+            51.4813686,
+            -0.005326
+          ],
+          [
+            51.4814424,
+            -0.0051127
+          ],
+          [
+            51.4813656,
+            -0.0050456
+          ],
+          [
+            51.4813534,
+            -0.0050808
+          ],
+          [
+            51.4810327,
+            -0.0048055
+          ],
+          [
+            51.4810442,
+            -0.0047687
+          ],
+          [
+            51.4809681,
+            -0.0046998
+          ],
+          [
+            51.480964,
+            -0.0047126
+          ],
+          [
+            51.4809556,
+            -0.0047391
+          ],
+          [
+            51.4808849,
+            -0.0046788
+          ],
+          [
+            51.4808026,
+            -0.0046066
+          ],
+          [
+            51.4807255,
+            -0.0045383
+          ],
+          [
+            51.480736,
+            -0.0045019
+          ],
+          [
+            51.4806607,
+            -0.0044361
+          ],
+          [
+            51.4806381,
+            -0.0045038
+          ],
+          [
+            51.4806473,
+            -0.0045121
+          ],
+          [
+            51.4806205,
+            -0.00459
+          ],
+          [
+            51.4806116,
+            -0.0045824
+          ],
+          [
+            51.4805903,
+            -0.004647
+          ],
+          [
+            51.4805885,
+            -0.0046525
+          ],
+          [
+            51.4806506,
+            -0.0047052
+          ],
+          [
+            51.4806652,
+            -0.0047176
+          ],
+          [
+            51.4806744,
+            -0.0046918
+          ],
+          [
+            51.4807491,
+            -0.0047542
+          ],
+          [
+            51.4807061,
+            -0.0048822
+          ],
+          [
+            51.4806969,
+            -0.0048753
+          ],
+          [
+            51.4806251,
+            -0.0050817
+          ],
+          [
+            51.4806064,
+            -0.0050655
+          ],
+          [
+            51.480558,
+            -0.0052105
+          ],
+          [
+            51.4805763,
+            -0.0052263
+          ],
+          [
+            51.4805068,
+            -0.0054314
+          ],
+          [
+            51.4804667,
+            -0.0053981
+          ],
+          [
+            51.4804266,
+            -0.0053648
+          ],
+          [
+            51.4803889,
+            -0.0053335
+          ],
+          [
+            51.4803727,
+            -0.00532
+          ],
+          [
+            51.480302,
+            -0.0055307
+          ],
+          [
+            51.4801227,
+            -0.0060657
+          ],
+          [
+            51.4801386,
+            -0.0060798
+          ],
+          [
+            51.4801491,
+            -0.0060891
+          ],
+          [
+            51.4801856,
+            -0.0061214
+          ],
+          [
+            51.4803038,
+            -0.006226
+          ],
+          [
+            51.4803141,
+            -0.0062351
+          ],
+          [
+            51.4802974,
+            -0.0062853
+          ],
+          [
+            51.4803977,
+            -0.0063736
+          ],
+          [
+            51.4806458,
+            -0.0056402
+          ],
+          [
+            51.4806172,
+            -0.0056158
+          ],
+          [
+            51.4806408,
+            -0.0055445
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/183090506",
+        "version": 35,
+        "tags": {
+          "addr:postcode": "SE10 9NF",
+          "addr:street": "Romney Road",
+          "building": "yes",
+          "name": "National Maritime Museum",
+          "tourism": "museum",
+          "website": "https://www.rmg.co.uk/national-maritime-museum"
+        },
+        "verified_claim": "Named mapped object way/183090506 (National Maritime Museum). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.rmg.co.uk/national-maritime-museum/plan-your-visit",
+          "checked_at": "2026-12-24",
+          "sha256": "2dc16159bcf77f8b54c7da5b9fdab23aada3183ae8940b59bb5f4fe34dfd9f78",
+          "title": "Plan your visit | National Maritime Museum",
+          "method": "Direct identity or address check",
+          "verified_claim": "RMG identifies the National Maritime Museum. Exact mapped museum way has its own footprint, operator URL and Romney Road SE10 9NF attribution. It is separate from the Queen's House relation."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-07.md",
+          "line": 10
+        },
+        {
+          "file": "Q1-VISIT-LONDON-10.md",
+          "line": 73
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1294
+        }
+      ]
+    },
+    "PLACE-0051": {
+      "entry_id": "PLACE-0051",
+      "area": "Greenwich, Romney Road",
+      "category": "historic house and art gallery",
+      "note": "RMG identifies the Queen's House. The exact Queen's House building relation has a different footprint and operator URL from the National Maritime Museum. Shared SE10 9NF postcode does not identify the building.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.4811892,
+        "lon": -0.003749,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/relation/15327162/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "296d01b1fb6ca9f401a65bff48c5ccc0f00d1c5283fa0b9c74bc7b53eb055fb8",
+        "title": null,
+        "outer_way": 1127317650,
+        "vertices": [
+          [
+            51.4812882,
+            -0.0041197
+          ],
+          [
+            51.4812216,
+            -0.0040631
+          ],
+          [
+            51.4811984,
+            -0.0040431
+          ],
+          [
+            51.4811856,
+            -0.0040322
+          ],
+          [
+            51.4811229,
+            -0.003979
+          ],
+          [
+            51.4811207,
+            -0.0039857
+          ],
+          [
+            51.481077,
+            -0.0039483
+          ],
+          [
+            51.4810381,
+            -0.0039151
+          ],
+          [
+            51.4810401,
+            -0.0039091
+          ],
+          [
+            51.4809389,
+            -0.0038225
+          ],
+          [
+            51.4809855,
+            -0.0036829
+          ],
+          [
+            51.4810412,
+            -0.0035158
+          ],
+          [
+            51.4810878,
+            -0.0033761
+          ],
+          [
+            51.4811891,
+            -0.0034627
+          ],
+          [
+            51.4811912,
+            -0.0034563
+          ],
+          [
+            51.4812325,
+            -0.0034917
+          ],
+          [
+            51.4812738,
+            -0.0035269
+          ],
+          [
+            51.4812719,
+            -0.0035324
+          ],
+          [
+            51.4813722,
+            -0.0036182
+          ],
+          [
+            51.4814369,
+            -0.0036737
+          ],
+          [
+            51.4813807,
+            -0.0038422
+          ],
+          [
+            51.4813732,
+            -0.0038647
+          ],
+          [
+            51.4813806,
+            -0.0038716
+          ],
+          [
+            51.4813937,
+            -0.0038835
+          ],
+          [
+            51.4813946,
+            -0.0038845
+          ],
+          [
+            51.4813913,
+            -0.0038944
+          ],
+          [
+            51.4813903,
+            -0.0038936
+          ],
+          [
+            51.4813841,
+            -0.0039124
+          ],
+          [
+            51.4813778,
+            -0.0039312
+          ],
+          [
+            51.4813788,
+            -0.003932
+          ],
+          [
+            51.4813755,
+            -0.0039419
+          ],
+          [
+            51.4813744,
+            -0.003941
+          ],
+          [
+            51.4813617,
+            -0.0039303
+          ],
+          [
+            51.4813536,
+            -0.0039233
+          ],
+          [
+            51.4813474,
+            -0.0039425
+          ],
+          [
+            51.4812882,
+            -0.0041197
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "relation/15327162",
+        "version": 5,
+        "tags": {
+          "addr:postcode": "SE10 9NF",
+          "building": "yes",
+          "historic": "building",
+          "name": "Queen's House",
+          "tourism": "museum",
+          "website": "https://www.rmg.co.uk/queens-house"
+        },
+        "verified_claim": "Named mapped object relation/15327162 (Queen's House). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.rmg.co.uk/queens-house/plan-your-visit",
+          "checked_at": "2026-12-24",
+          "sha256": "059c424c2e84c5e7f7acdda8170f4ec9309d106283f44752bdeb2a9d32a90aef",
+          "title": "Plan your visit | Queen's House",
+          "method": "Direct identity or address check",
+          "verified_claim": "RMG identifies the Queen's House. The exact Queen's House building relation has a different footprint and operator URL from the National Maritime Museum. Shared SE10 9NF postcode does not identify the building."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-07.md",
+          "line": 22
+        },
+        {
+          "file": "Q1-VISIT-LONDON-10.md",
+          "line": 99
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1321
+        }
+      ]
+    }
+  }
+}

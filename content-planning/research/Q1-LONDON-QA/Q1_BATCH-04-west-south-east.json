@@ -1,0 +1,1830 @@
+{
+  "base_commit": "afb0ded5fbadfff81d9798a196a385458629c045",
+  "checked_at": "2026-12-24",
+  "entries": {
+    "PLACE-0030": {
+      "entry_id": "PLACE-0030",
+      "area": "South Kensington, Exhibition Road",
+      "category": "museum",
+      "note": "Operator gives Exhibition Road SW7 2DD. The direct OSM building feature names Science Museum and links the operator. Earlier Wikidata and map estimates are superseded by the actual footprint.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.4972933,
+        "lon": -0.1760845,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/27765411/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "03338b872a53d850ac20518778c64ad433f8ae3835427914f38cf252e2ef4a14",
+        "title": null,
+        "vertices": [
+          [
+            51.4969551,
+            -0.1782508
+          ],
+          [
+            51.4973377,
+            -0.1783304
+          ],
+          [
+            51.4974091,
+            -0.1774457
+          ],
+          [
+            51.4972757,
+            -0.1774179
+          ],
+          [
+            51.4972838,
+            -0.1773178
+          ],
+          [
+            51.4973143,
+            -0.1772981
+          ],
+          [
+            51.4973195,
+            -0.1772824
+          ],
+          [
+            51.4973231,
+            -0.1772599
+          ],
+          [
+            51.4973194,
+            -0.177235
+          ],
+          [
+            51.4973077,
+            -0.17721
+          ],
+          [
+            51.4972938,
+            -0.1771932
+          ],
+          [
+            51.4973739,
+            -0.1761287
+          ],
+          [
+            51.4973871,
+            -0.1761251
+          ],
+          [
+            51.4974011,
+            -0.1761155
+          ],
+          [
+            51.4974093,
+            -0.1760955
+          ],
+          [
+            51.4974107,
+            -0.1760714
+          ],
+          [
+            51.4974059,
+            -0.1760503
+          ],
+          [
+            51.4973845,
+            -0.1760178
+          ],
+          [
+            51.4973559,
+            -0.1760123
+          ],
+          [
+            51.4973698,
+            -0.175827
+          ],
+          [
+            51.4973475,
+            -0.1758227
+          ],
+          [
+            51.4973954,
+            -0.1751819
+          ],
+          [
+            51.4974677,
+            -0.1751959
+          ],
+          [
+            51.4974755,
+            -0.1750919
+          ],
+          [
+            51.4976935,
+            -0.1751339
+          ],
+          [
+            51.4977042,
+            -0.17499
+          ],
+          [
+            51.4977128,
+            -0.1748759
+          ],
+          [
+            51.4977197,
+            -0.1747831
+          ],
+          [
+            51.4977462,
+            -0.1744294
+          ],
+          [
+            51.4978245,
+            -0.1744445
+          ],
+          [
+            51.4978392,
+            -0.1742478
+          ],
+          [
+            51.4977643,
+            -0.1742334
+          ],
+          [
+            51.4977207,
+            -0.1742249
+          ],
+          [
+            51.4975494,
+            -0.1741919
+          ],
+          [
+            51.4972776,
+            -0.1741395
+          ],
+          [
+            51.4972343,
+            -0.1741311
+          ],
+          [
+            51.4972322,
+            -0.1741603
+          ],
+          [
+            51.4972049,
+            -0.1745387
+          ],
+          [
+            51.4971967,
+            -0.1746505
+          ],
+          [
+            51.4971883,
+            -0.174746
+          ],
+          [
+            51.4971734,
+            -0.1747432
+          ],
+          [
+            51.4971426,
+            -0.1751563
+          ],
+          [
+            51.4971585,
+            -0.1751594
+          ],
+          [
+            51.4971201,
+            -0.1756742
+          ],
+          [
+            51.4971513,
+            -0.1756801
+          ],
+          [
+            51.4971291,
+            -0.1759787
+          ],
+          [
+            51.4971043,
+            -0.1759739
+          ],
+          [
+            51.4970938,
+            -0.1759935
+          ],
+          [
+            51.4970902,
+            -0.1760401
+          ],
+          [
+            51.4970941,
+            -0.1760726
+          ],
+          [
+            51.4970639,
+            -0.1760665
+          ],
+          [
+            51.4970416,
+            -0.1760619
+          ],
+          [
+            51.4970368,
+            -0.1761316
+          ],
+          [
+            51.4970889,
+            -0.1761422
+          ],
+          [
+            51.4970492,
+            -0.1766486
+          ],
+          [
+            51.497015,
+            -0.1770746
+          ],
+          [
+            51.4970056,
+            -0.1772007
+          ],
+          [
+            51.4970042,
+            -0.1772185
+          ],
+          [
+            51.497008,
+            -0.1772449
+          ],
+          [
+            51.4970241,
+            -0.1772581
+          ],
+          [
+            51.4970156,
+            -0.177363
+          ],
+          [
+            51.497003,
+            -0.1773604
+          ],
+          [
+            51.496972,
+            -0.1777458
+          ],
+          [
+            51.4969955,
+            -0.1777507
+          ],
+          [
+            51.4969551,
+            -0.1782508
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/27765411",
+        "version": 32,
+        "tags": {
+          "building": "public",
+          "name": "Science Museum",
+          "tourism": "museum",
+          "website": "https://www.sciencemuseum.org.uk/"
+        },
+        "verified_claim": "Named mapped object way/27765411 (Science Museum). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.sciencemuseum.org.uk/visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator gives Exhibition Road SW7 2DD. The direct OSM building feature names Science Museum and links the operator. Earlier Wikidata and map estimates are superseded by the actual footprint."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-04-DOT-CROSSCHECK.md",
+          "line": 20
+        },
+        {
+          "file": "Q1-GEO-04.md",
+          "line": 21
+        },
+        {
+          "file": "Q1-VISIT-LONDON-06.md",
+          "line": 64
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 782
+        }
+      ]
+    },
+    "PLACE-0034": {
+      "entry_id": "PLACE-0034",
+      "area": "Kensington High Street",
+      "category": "museum",
+      "note": "Mapped Design Museum and operator agree on 224–238 Kensington High Street W8 6AG. Former Commonwealth Institute is the building's former use.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.4998875,
+        "lon": -0.2001738,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/640554759/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "e7a1c5cce3427f11eaee4843569fcbb37d0aa85c6be3ee396a224e2d37c9be58",
+        "title": null,
+        "vertices": [
+          [
+            51.5001998,
+            -0.2003995
+          ],
+          [
+            51.5000247,
+            -0.1996698
+          ],
+          [
+            51.4998059,
+            -0.1998052
+          ],
+          [
+            51.4997467,
+            -0.1998418
+          ],
+          [
+            51.4996075,
+            -0.199928
+          ],
+          [
+            51.4995752,
+            -0.199948
+          ],
+          [
+            51.4997503,
+            -0.2006778
+          ],
+          [
+            51.5001998,
+            -0.2003995
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/640554759",
+        "version": 11,
+        "tags": {
+          "addr:housenumber": "224-238",
+          "addr:postcode": "W8 6AG",
+          "addr:street": "Kensington High Street",
+          "building": "yes",
+          "name": "Design Museum",
+          "tourism": "museum",
+          "website": "https://designmuseum.org/"
+        },
+        "verified_claim": "Named mapped object way/640554759 (Design Museum). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://designmuseum.org/plan-your-visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Mapped Design Museum and operator agree on 224–238 Kensington High Street W8 6AG. Former Commonwealth Institute is the building's former use."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-05.md",
+          "line": 12
+        },
+        {
+          "file": "Q1-VISIT-LONDON-07.md",
+          "line": 42
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 889
+        }
+      ]
+    },
+    "PLACE-0035": {
+      "entry_id": "PLACE-0035",
+      "area": "Kensington Gardens",
+      "category": "royal palace",
+      "note": "HRP gives Kensington Gardens W8 4PX. Historic England locates the palace separately from the Orangery and scheduled remains.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 25844 80027",
+        "easting": 525844,
+        "northing": 180027,
+        "lat": 51.505173,
+        "lon": -0.188191,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1223861",
+        "checked_at": "2026-12-24",
+        "sha256": "5a09fa0a0003828d9031b527c86317e25af68f689c1563ed01869005d39822e0",
+        "title": "Kensington Palace, Non Civil Parish - 1223861 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 25844 80027 (E 525844, N 180027)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.hrp.org.uk/kensington-palace/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "HRP gives Kensington Gardens W8 4PX. Historic England locates the palace separately from the Orangery and scheduled remains."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-05.md",
+          "line": 23
+        },
+        {
+          "file": "Q1-VISIT-LONDON-07.md",
+          "line": 64
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 912
+        }
+      ]
+    },
+    "PLACE-0036": {
+      "entry_id": "PLACE-0036",
+      "area": "Holland Park, Kensington",
+      "category": "house museum",
+      "note": "RBKC gives 12 Holland Park Road W14 8LZ. NHLE locates the same house. Sambourne House is a different building in a joint ticket offer.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 24822 79271",
+        "easting": 524822,
+        "northing": 179271,
+        "lat": 51.498606,
+        "lon": -0.203176,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1191541",
+        "checked_at": "2026-12-24",
+        "sha256": "531a42d631e6d57c4313e58f2aba4a04227cc317102768332b89cd7451ca9522",
+        "title": "Leighton House, Non Civil Parish - 1191541 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 24822 79271 (E 524822, N 179271)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/museums/plan-your-visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "RBKC gives 12 Holland Park Road W14 8LZ. NHLE locates the same house. Sambourne House is a different building in a joint ticket offer."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-05.md",
+          "line": 35
+        },
+        {
+          "file": "Q1-VISIT-LONDON-07.md",
+          "line": 85
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 934
+        }
+      ]
+    },
+    "PLACE-0037": {
+      "entry_id": "PLACE-0037",
+      "area": "Southwark, Bankside",
+      "category": "art museum",
+      "note": "Mapped Tate Modern matches Bankside SE1 9TG and Tate's website. The point represents the mapped former power station footprint.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.5075455,
+        "lon": -0.0995125,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/24642569/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "08c06a79216eb083a5753e7e2a702b89b66ecf08df114ece2c1ddd2e86602027",
+        "title": null,
+        "vertices": [
+          [
+            51.5076327,
+            -0.1005523
+          ],
+          [
+            51.5076715,
+            -0.1005467
+          ],
+          [
+            51.5077232,
+            -0.1005412
+          ],
+          [
+            51.5077471,
+            -0.1005382
+          ],
+          [
+            51.5079077,
+            -0.1005169
+          ],
+          [
+            51.5079806,
+            -0.1005076
+          ],
+          [
+            51.5079742,
+            -0.1003939
+          ],
+          [
+            51.5079302,
+            -0.0996079
+          ],
+          [
+            51.5079224,
+            -0.0994677
+          ],
+          [
+            51.5079198,
+            -0.0994165
+          ],
+          [
+            51.5079576,
+            -0.0994116
+          ],
+          [
+            51.507949,
+            -0.0992443
+          ],
+          [
+            51.5079125,
+            -0.0992492
+          ],
+          [
+            51.5079036,
+            -0.0990614
+          ],
+          [
+            51.5078601,
+            -0.098144
+          ],
+          [
+            51.5077906,
+            -0.0981542
+          ],
+          [
+            51.5076564,
+            -0.098174
+          ],
+          [
+            51.5074297,
+            -0.098205
+          ],
+          [
+            51.5073608,
+            -0.0982141
+          ],
+          [
+            51.5073848,
+            -0.098664
+          ],
+          [
+            51.507225,
+            -0.098686
+          ],
+          [
+            51.5072629,
+            -0.0994383
+          ],
+          [
+            51.5072684,
+            -0.0995635
+          ],
+          [
+            51.507277,
+            -0.0997424
+          ],
+          [
+            51.5071327,
+            -0.0998832
+          ],
+          [
+            51.5069267,
+            -0.1000844
+          ],
+          [
+            51.5068778,
+            -0.1000907
+          ],
+          [
+            51.5070697,
+            -0.1005721
+          ],
+          [
+            51.5070724,
+            -0.1006284
+          ],
+          [
+            51.5074289,
+            -0.1004783
+          ],
+          [
+            51.507455,
+            -0.1004747
+          ],
+          [
+            51.5074733,
+            -0.1004725
+          ],
+          [
+            51.5074775,
+            -0.1005673
+          ],
+          [
+            51.5074999,
+            -0.100565
+          ],
+          [
+            51.5076327,
+            -0.1005523
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/24642569",
+        "version": 99,
+        "tags": {
+          "addr:postcode": "SE1 9TG",
+          "addr:street": "Bankside",
+          "amenity": "arts_centre",
+          "building": "yes",
+          "name": "Tate Modern",
+          "tourism": "gallery",
+          "website": "https://www.tate.org.uk/visit/tate-modern"
+        },
+        "verified_claim": "Named mapped object way/24642569 (Tate Modern). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.tate.org.uk/visit/tate-modern",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Mapped Tate Modern matches Bankside SE1 9TG and Tate's website. The point represents the mapped former power station footprint."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-06.md",
+          "line": 12
+        },
+        {
+          "file": "Q1-VISIT-LONDON-07.md",
+          "line": 105
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 955
+        }
+      ]
+    },
+    "PLACE-0038": {
+      "entry_id": "PLACE-0038",
+      "area": "Lambeth, South Bank",
+      "category": "cinema and film centre",
+      "note": "The operator gives Belvedere Road SE1 8XT. The mapped named venue links BFI and carries a different address on Charlie Chaplin Walk SE1 8XR. Use operator address and mapped geometry with separate attribution.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.5066897,
+        "lon": -0.1151948,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/150702283/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "5ae0b349a44b7ef909e067c67426c6c2466fe7f72ae06249633cd5714c1e771a",
+        "title": null,
+        "vertices": [
+          [
+            51.5072228,
+            -0.1154566
+          ],
+          [
+            51.5072471,
+            -0.1153867
+          ],
+          [
+            51.5073231,
+            -0.1154536
+          ],
+          [
+            51.5071699,
+            -0.1158895
+          ],
+          [
+            51.5070989,
+            -0.1158252
+          ],
+          [
+            51.5071142,
+            -0.1157793
+          ],
+          [
+            51.5070022,
+            -0.1156786
+          ],
+          [
+            51.5068761,
+            -0.1155702
+          ],
+          [
+            51.5068711,
+            -0.1155839
+          ],
+          [
+            51.5066972,
+            -0.1154288
+          ],
+          [
+            51.5066608,
+            -0.1153985
+          ],
+          [
+            51.5066497,
+            -0.1154323
+          ],
+          [
+            51.5065338,
+            -0.1153404
+          ],
+          [
+            51.5065196,
+            -0.1153786
+          ],
+          [
+            51.5062889,
+            -0.1151751
+          ],
+          [
+            51.5063018,
+            -0.1151327
+          ],
+          [
+            51.5062111,
+            -0.1150495
+          ],
+          [
+            51.5061972,
+            -0.1149674
+          ],
+          [
+            51.5061359,
+            -0.1149062
+          ],
+          [
+            51.5062728,
+            -0.1145342
+          ],
+          [
+            51.5065021,
+            -0.1147367
+          ],
+          [
+            51.5065135,
+            -0.1147044
+          ],
+          [
+            51.5065559,
+            -0.1147403
+          ],
+          [
+            51.5065454,
+            -0.1147761
+          ],
+          [
+            51.506773,
+            -0.1149867
+          ],
+          [
+            51.5067571,
+            -0.11503
+          ],
+          [
+            51.5069967,
+            -0.1152364
+          ],
+          [
+            51.5069921,
+            -0.1152492
+          ],
+          [
+            51.5071149,
+            -0.1153595
+          ],
+          [
+            51.5072228,
+            -0.1154566
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/150702283",
+        "version": 17,
+        "tags": {
+          "addr:housenumber": "1",
+          "addr:postcode": "SE1 8XR",
+          "addr:street": "Charlie Chaplin Walk",
+          "amenity": "cinema",
+          "building": "yes",
+          "name": "BFI Southbank",
+          "website": "https://www.bfi.org.uk/bfi-southbank"
+        },
+        "verified_claim": "Named mapped object way/150702283 (BFI Southbank). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.bfi.org.uk/bfi-southbank",
+          "checked_at": "2026-12-24",
+          "sha256": "3bfe20771063580231a30336ae0a26c8a00fa35cbce140140bc6c805ce9a5d93",
+          "title": "What's on at BFI Southbank | BFI",
+          "method": "Direct identity or address check",
+          "verified_claim": "The operator gives Belvedere Road SE1 8XT. The mapped named venue links BFI and carries a different address on Charlie Chaplin Walk SE1 8XR. Use operator address and mapped geometry with separate attribution."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-06.md",
+          "line": 21
+        },
+        {
+          "file": "Q1-VISIT-LONDON-08.md",
+          "line": 14
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 977
+        }
+      ]
+    },
+    "PLACE-0039": {
+      "entry_id": "PLACE-0039",
+      "area": "Lambeth Palace Road",
+      "category": "museum in a former church",
+      "note": "Operator gives Lambeth Palace Road SE1 7LB. The named museum footprint links the museum. Use the operator address for the museum. The church is distinct from palace and library.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.4949081,
+        "lon": -0.1200163,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/117047225/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "7bdad6ff2c15a4e42e17352380904ffca924b7a05976ed0cddbc9a856618baf3",
+        "title": null,
+        "vertices": [
+          [
+            51.4951227,
+            -0.120359
+          ],
+          [
+            51.4950086,
+            -0.1204187
+          ],
+          [
+            51.4949996,
+            -0.1204344
+          ],
+          [
+            51.4948549,
+            -0.1204698
+          ],
+          [
+            51.4947868,
+            -0.1204809
+          ],
+          [
+            51.4946992,
+            -0.1204952
+          ],
+          [
+            51.4946669,
+            -0.1204393
+          ],
+          [
+            51.4947612,
+            -0.119788
+          ],
+          [
+            51.4948095,
+            -0.1194546
+          ],
+          [
+            51.4948346,
+            -0.1194606
+          ],
+          [
+            51.4950339,
+            -0.1195079
+          ],
+          [
+            51.4950624,
+            -0.1196524
+          ],
+          [
+            51.4950972,
+            -0.1198294
+          ],
+          [
+            51.4951078,
+            -0.1199214
+          ],
+          [
+            51.4951156,
+            -0.1201568
+          ],
+          [
+            51.4951235,
+            -0.1203165
+          ],
+          [
+            51.4951227,
+            -0.120359
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/117047225",
+        "version": 18,
+        "tags": {
+          "level": "0",
+          "name": "Garden Museum",
+          "tourism": "museum",
+          "website": "https://www.gardenmuseum.org.uk/"
+        },
+        "verified_claim": "Named mapped object way/117047225 (Garden Museum). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.gardenmuseum.org.uk/visit/",
+          "checked_at": "2026-12-24",
+          "sha256": "139dfd9efb49b67d88bab2fca9edadd1afd66e061dfec350ee815f29eca0c9ab",
+          "title": "Visit - Garden Museum",
+          "method": "Direct identity or address check",
+          "verified_claim": "Operator gives Lambeth Palace Road SE1 7LB. The named museum footprint links the museum. Use the operator address for the museum. The church is distinct from palace and library."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-06.md",
+          "line": 29
+        },
+        {
+          "file": "Q1-VISIT-LONDON-08.md",
+          "line": 41
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1003
+        }
+      ]
+    },
+    "PLACE-0040": {
+      "entry_id": "PLACE-0040",
+      "area": "Lambeth Palace Road",
+      "category": "historic palace and residence",
+      "note": "NHLE names Lambeth Palace, Lambeth Palace Road. The Location field is the selected point. The legacy NGR differs by about 46 m. The library address and point belong to PLACE-0052.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 30607 79093",
+        "easting": 530607,
+        "northing": 179093,
+        "lat": 51.4957,
+        "lon": -0.119949,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1116399",
+        "checked_at": "2026-12-24",
+        "sha256": "445db41ad1d7abf6f0aab021fe1e84a4c58b4735ed92c5471e4183b5b08fe7fb",
+        "title": "Lambeth Palace, Non Civil Parish - 1116399 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "legacy_text_ngr": "TQ 30594 79049",
+        "verified_claim": "Registered site point TQ 30607 79093 (E 530607, N 179093)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.archbishopofcanterbury.org/lambeth-palace/visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "NHLE names Lambeth Palace, Lambeth Palace Road. The Location field is the selected point. The legacy NGR differs by about 46 m. The library address and point belong to PLACE-0052."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-06.md",
+          "line": 38
+        },
+        {
+          "file": "Q1-VISIT-LONDON-08.md",
+          "line": 66
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1029
+        }
+      ]
+    },
+    "PLACE-0041": {
+      "entry_id": "PLACE-0041",
+      "area": "Lambeth Road, Southwark",
+      "category": "museum",
+      "note": "Operator and mapped museum agree on Lambeth Road SE1 6HZ. The museum formerly housed Bethlem Royal Hospital. Churchill War Rooms is a separate IWM venue.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.4958202,
+        "lon": -0.108594,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/8614496/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "9855d9cc5dce4b9544e3998e4c96a6e665ef9132ea67de196cfbfca17476fad7",
+        "title": null,
+        "vertices": [
+          [
+            51.4961074,
+            -0.1089869
+          ],
+          [
+            51.4960924,
+            -0.1089873
+          ],
+          [
+            51.4960925,
+            -0.1089943
+          ],
+          [
+            51.4957772,
+            -0.1090026
+          ],
+          [
+            51.4956872,
+            -0.109005
+          ],
+          [
+            51.4956872,
+            -0.1090017
+          ],
+          [
+            51.495633,
+            -0.1090031
+          ],
+          [
+            51.495633,
+            -0.1090057
+          ],
+          [
+            51.4955651,
+            -0.1090075
+          ],
+          [
+            51.4953989,
+            -0.1090119
+          ],
+          [
+            51.4953788,
+            -0.1090124
+          ],
+          [
+            51.4953777,
+            -0.1089018
+          ],
+          [
+            51.4954155,
+            -0.1089009
+          ],
+          [
+            51.4954146,
+            -0.1088152
+          ],
+          [
+            51.4953811,
+            -0.1088161
+          ],
+          [
+            51.49538,
+            -0.1087018
+          ],
+          [
+            51.4953848,
+            -0.1087017
+          ],
+          [
+            51.4953831,
+            -0.1085338
+          ],
+          [
+            51.4953515,
+            -0.1085347
+          ],
+          [
+            51.4953505,
+            -0.1084284
+          ],
+          [
+            51.4953099,
+            -0.1084295
+          ],
+          [
+            51.4953097,
+            -0.1084102
+          ],
+          [
+            51.4952826,
+            -0.1084109
+          ],
+          [
+            51.4952807,
+            -0.1082243
+          ],
+          [
+            51.4956517,
+            -0.1082144
+          ],
+          [
+            51.4956518,
+            -0.1082212
+          ],
+          [
+            51.4956742,
+            -0.1082206
+          ],
+          [
+            51.4956741,
+            -0.1082064
+          ],
+          [
+            51.4960844,
+            -0.1081956
+          ],
+          [
+            51.4960844,
+            -0.1082014
+          ],
+          [
+            51.4961018,
+            -0.1082009
+          ],
+          [
+            51.496105,
+            -0.1081828
+          ],
+          [
+            51.4961109,
+            -0.1081716
+          ],
+          [
+            51.4961192,
+            -0.1081629
+          ],
+          [
+            51.4961286,
+            -0.1081601
+          ],
+          [
+            51.4962144,
+            -0.1081589
+          ],
+          [
+            51.4962145,
+            -0.1081703
+          ],
+          [
+            51.4962151,
+            -0.1082932
+          ],
+          [
+            51.4962715,
+            -0.1082924
+          ],
+          [
+            51.4962723,
+            -0.1084391
+          ],
+          [
+            51.496319,
+            -0.1084385
+          ],
+          [
+            51.4963198,
+            -0.1085897
+          ],
+          [
+            51.4963206,
+            -0.1087412
+          ],
+          [
+            51.4962739,
+            -0.1087418
+          ],
+          [
+            51.4962746,
+            -0.1088864
+          ],
+          [
+            51.4962215,
+            -0.1088872
+          ],
+          [
+            51.4962222,
+            -0.1090214
+          ],
+          [
+            51.4961338,
+            -0.1090226
+          ],
+          [
+            51.4961249,
+            -0.1090201
+          ],
+          [
+            51.4961172,
+            -0.1090125
+          ],
+          [
+            51.496111,
+            -0.1090004
+          ],
+          [
+            51.4961074,
+            -0.1089869
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/8614496",
+        "version": 34,
+        "tags": {
+          "addr:postcode": "SE1 6HZ",
+          "addr:street": "Lambeth Road",
+          "building": "hospital",
+          "name": "Imperial War Museum London",
+          "tourism": "museum",
+          "website": "https://www.iwm.org.uk/visits/iwm-london"
+        },
+        "verified_claim": "Named mapped object way/8614496 (Imperial War Museum London). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.iwm.org.uk/visits/iwm-london",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator and mapped museum agree on Lambeth Road SE1 6HZ. The museum formerly housed Bethlem Royal Hospital. Churchill War Rooms is a separate IWM venue."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-07.md",
+          "line": 46
+        },
+        {
+          "file": "Q1-VISIT-LONDON-08.md",
+          "line": 116
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1081
+        }
+      ]
+    },
+    "PLACE-0042": {
+      "entry_id": "PLACE-0042",
+      "area": "Hampstead, Maresfield Gardens",
+      "category": "house museum",
+      "note": "Museum operator gives 20 Maresfield Gardens NW3 5SX. NHLE confirms the house at that number. This covers the Freud Museum once in the frozen scope.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 26482 84855",
+        "easting": 526482,
+        "northing": 184855,
+        "lat": 51.54842,
+        "lon": -0.177272,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1113113",
+        "checked_at": "2026-12-24",
+        "sha256": "f3d36aee06c3b5a75a7f81ec52f53eb45f2e8512c2e61b63391a3e08bce3a0e4",
+        "title": "20, MARESFIELD GARDENS, Non Civil Parish - 1113113 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 26482 84855 (E 526482, N 184855)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.freud.org.uk/visit/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Museum operator gives 20 Maresfield Gardens NW3 5SX. NHLE confirms the house at that number. This covers the Freud Museum once in the frozen scope."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-08.md",
+          "line": 13
+        },
+        {
+          "file": "Q1-VISIT-LONDON-09.md",
+          "line": 13
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1107
+        }
+      ]
+    },
+    "PLACE-0043": {
+      "entry_id": "PLACE-0043",
+      "area": "Hampstead, Hampstead Lane",
+      "category": "historic house",
+      "note": "English Heritage gives Hampstead Lane NW3 7JR. NHLE names Kenwood House (Iveagh Bequest).",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 27085 87418",
+        "easting": 527085,
+        "northing": 187418,
+        "lat": 51.571317,
+        "lon": -0.167654,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1379242",
+        "checked_at": "2026-12-24",
+        "sha256": "15487f4e230eb973d39f425aebe52d69bc8e6c73ca80b34e381735aafd890012",
+        "title": "Kenwood House (Iveagh Bequest) , Non Civil Parish - 1379242 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 27085 87418 (E 527085, N 187418)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.english-heritage.org.uk/visit/places/kenwood/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "English Heritage gives Hampstead Lane NW3 7JR. NHLE names Kenwood House (Iveagh Bequest)."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-08.md",
+          "line": 23
+        },
+        {
+          "file": "Q1-VISIT-LONDON-09.md",
+          "line": 41
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1133
+        }
+      ]
+    },
+    "PLACE-0044": {
+      "entry_id": "PLACE-0044",
+      "area": "Highgate, Swain's Lane",
+      "category": "historic cemetery",
+      "note": "The single indexed cemetery has two separately listed grid points. The first is used as the representative site location and the second is preserved as an alternative for the eastern side. Neither is assigned to a gate.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 28414 87057",
+        "easting": 528414,
+        "northing": 187057,
+        "lat": 51.567772,
+        "lon": -0.148621,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000810",
+        "checked_at": "2026-12-24",
+        "sha256": "47de2f5b120d7ba86eefd2f4f1cd9e0800649247e8cf3fbd853cd30a5fb211c6",
+        "title": "Highgate Cemetery, Non Civil Parish - 1000810 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "alternate_site_point": {
+          "ngr": "TQ 28704 86796",
+          "easting": 528704,
+          "northing": 186796,
+          "lat": 51.565361,
+          "lon": -0.144534
+        },
+        "verified_claim": "Registered site point TQ 28414 87057 (E 528414, N 187057)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://highgatecemetery.org/visit",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "The single indexed cemetery has two separately listed grid points. The first is used as the representative site location and the second is preserved as an alternative for the eastern side. Neither is assigned to a gate."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-08.md",
+          "line": 33
+        },
+        {
+          "file": "Q1-VISIT-LONDON-09.md",
+          "line": 67
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1159
+        }
+      ]
+    },
+    "PLACE-0045": {
+      "entry_id": "PLACE-0045",
+      "area": "Walthamstow, Lloyd Park",
+      "category": "art and design gallery",
+      "note": "Council gives Lloyd Park, Forest Road E17 4PP. NHLE explicitly names the Water House (William Morris Gallery).",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 37229 89902",
+        "easting": 537229,
+        "northing": 189902,
+        "lat": 51.591263,
+        "lon": -0.020405,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065620",
+        "checked_at": "2026-12-24",
+        "sha256": "5e0607ad7a3a843b9f94e6fc8dc466b9878cd028ef15c0e90d13a85e877493c8",
+        "title": "The Water House, Lloyd Park (William Morris Gallery) , Non Civil Parish - 1065620 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 37229 89902 (E 537229, N 189902)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/arts-and-culture/william-morris-gallery",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Council gives Lloyd Park, Forest Road E17 4PP. NHLE explicitly names the Water House (William Morris Gallery)."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-08.md",
+          "line": 44
+        },
+        {
+          "file": "Q1-VISIT-LONDON-09.md",
+          "line": 93
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1185
+        }
+      ]
+    },
+    "PLACE-0047": {
+      "entry_id": "PLACE-0047",
+      "area": "West India Quay, Docklands",
+      "category": "museum in a warehouse",
+      "note": "Operator gives No. 1 Warehouse, West India Quay E14 4AL and current name London Museum Docklands. Exact OSM building matches its postcode and site. This is separate from Smithfield.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.5076054,
+        "lon": -0.0238585,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/140144139/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "0e9bab454e79d20770209aef2f2281f7c6586395bcc3df14ce6c680ed01c8026",
+        "title": null,
+        "vertices": [
+          [
+            51.5077492,
+            -0.0236663
+          ],
+          [
+            51.5077637,
+            -0.0236622
+          ],
+          [
+            51.5077443,
+            -0.0234834
+          ],
+          [
+            51.5077291,
+            -0.0233434
+          ],
+          [
+            51.5077146,
+            -0.0233474
+          ],
+          [
+            51.5073939,
+            -0.0234373
+          ],
+          [
+            51.5073818,
+            -0.0234407
+          ],
+          [
+            51.5074001,
+            -0.0236097
+          ],
+          [
+            51.5074164,
+            -0.0237595
+          ],
+          [
+            51.5074285,
+            -0.0237561
+          ],
+          [
+            51.5074634,
+            -0.024078
+          ],
+          [
+            51.5074768,
+            -0.0240746
+          ],
+          [
+            51.5075122,
+            -0.0244011
+          ],
+          [
+            51.5075537,
+            -0.0243896
+          ],
+          [
+            51.5077864,
+            -0.0243254
+          ],
+          [
+            51.5078067,
+            -0.0243198
+          ],
+          [
+            51.5077721,
+            -0.0240014
+          ],
+          [
+            51.5077852,
+            -0.023998
+          ],
+          [
+            51.5077684,
+            -0.0238436
+          ],
+          [
+            51.5077492,
+            -0.0236663
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/140144139",
+        "version": 18,
+        "tags": {
+          "addr:postcode": "E14 4AL",
+          "addr:street": "Hertsmere Road",
+          "building": "warehouse",
+          "name": "London Museum Docklands",
+          "tourism": "museum",
+          "website": "https://www.londonmuseum.org.uk/docklands/"
+        },
+        "verified_claim": "Named mapped object way/140144139 (London Museum Docklands). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.londonmuseum.org.uk/docklands/",
+          "checked_at": "2026-12-24",
+          "sha256": "a6fdf0057056a19f3cfd7a3d6f8cd82d1fdfe943cde649adc6329ff15c90dc6b",
+          "title": "London Museum Docklands | London Museum",
+          "method": "Direct identity or address check",
+          "verified_claim": "Operator gives No. 1 Warehouse, West India Quay E14 4AL and current name London Museum Docklands. Exact OSM building matches its postcode and site. This is separate from Smithfield."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-07.md",
+          "line": 34
+        },
+        {
+          "file": "Q1-VISIT-LONDON-10.md",
+          "line": 19
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1237
+        }
+      ]
+    },
+    "PLACE-0050": {
+      "entry_id": "PLACE-0050",
+      "area": "Kew, Richmond",
+      "category": "botanic gardens",
+      "note": "Operator gives Kew, Richmond TW9 3AE. NHLE identifies the registered gardens and supplies a site point. This does not identify a gate or the Kew Gardens station.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "ngr": "TQ 17937 76087",
+        "easting": 517937,
+        "northing": 176087,
+        "lat": 51.471466,
+        "lon": -0.303377,
+        "accuracy": "Representative property point. EPSG:1314 nominal transformation accuracy 2 m. Original survey or site extent accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000830",
+        "checked_at": "2026-12-24",
+        "sha256": "b501a03ccf257826493c35d326034b94e9031e0fc24cbd16f28b6940166fcc52",
+        "title": "Royal Botanic Gardens, Kew, Non Civil Parish - 1000830 | Historic England",
+        "method": "NHLE Location / National Grid Reference",
+        "verified_claim": "Registered site point TQ 17937 76087 (E 517937, N 176087)."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.kew.org/kew-gardens/visit-kew-gardens",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator gives Kew, Richmond TW9 3AE. NHLE identifies the registered gardens and supplies a site point. This does not identify a gate or the Kew Gardens station."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-07.md",
+          "line": 58
+        },
+        {
+          "file": "Q1-VISIT-LONDON-10.md",
+          "line": 125
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1348
+        }
+      ]
+    },
+    "PLACE-0052": {
+      "entry_id": "PLACE-0052",
+      "area": "Lambeth Palace Road",
+      "category": "library in its own building",
+      "note": "Operator gives 15 Lambeth Palace Road SE1 7JT. The named library footprint is separate from Lambeth Palace and the Garden Museum.",
+      "status": "pass",
+      "depends_on": [],
+      "location": {
+        "lat": 51.4977198,
+        "lon": -0.118175,
+        "accuracy": "Representative OSM geometry (outer-ring centroid). Survey accuracy unspecified.",
+        "point_type": "location"
+      },
+      "location_source": {
+        "url": "https://api.openstreetmap.org/api/0.6/way/998276956/full.json",
+        "checked_at": "2026-12-24",
+        "sha256": "73e2fe52a2f7c38641adaf3c013cce706b765b397405b3069805759817ab6d49",
+        "title": null,
+        "vertices": [
+          [
+            51.4976212,
+            -0.1187445
+          ],
+          [
+            51.4978725,
+            -0.1180666
+          ],
+          [
+            51.497904,
+            -0.1175986
+          ],
+          [
+            51.4978682,
+            -0.1175924
+          ],
+          [
+            51.4978615,
+            -0.1176913
+          ],
+          [
+            51.4977764,
+            -0.1176765
+          ],
+          [
+            51.497754,
+            -0.1180102
+          ],
+          [
+            51.4976666,
+            -0.1182443
+          ],
+          [
+            51.4974749,
+            -0.1180596
+          ],
+          [
+            51.4974629,
+            -0.1180916
+          ],
+          [
+            51.4974902,
+            -0.1181179
+          ],
+          [
+            51.4974728,
+            -0.1181647
+          ],
+          [
+            51.4975219,
+            -0.1182118
+          ],
+          [
+            51.4975075,
+            -0.1182505
+          ],
+          [
+            51.4976333,
+            -0.1183711
+          ],
+          [
+            51.4975471,
+            -0.1186032
+          ],
+          [
+            51.4976103,
+            -0.1186638
+          ],
+          [
+            51.4975911,
+            -0.1187157
+          ],
+          [
+            51.4976212,
+            -0.1187445
+          ]
+        ],
+        "method": "outer-ring centroid",
+        "object": "way/998276956",
+        "version": 5,
+        "tags": {
+          "addr:street": "Lambeth Palace Road",
+          "amenity": "library",
+          "building": "government",
+          "level": "0",
+          "name": "Lambeth Palace Library"
+        },
+        "verified_claim": "Named mapped object way/998276956 (Lambeth Palace Library). Point method: outer-ring centroid."
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.lambethpalacelibrary.info/using-the-library/",
+          "checked_at": "2026-12-24",
+          "method": "Existing report record",
+          "verified_claim": "Operator gives 15 Lambeth Palace Road SE1 7JT. The named library footprint is separate from Lambeth Palace and the Garden Museum."
+        }
+      ],
+      "report_sections": [
+        {
+          "file": "Q1-GEO-06.md",
+          "line": 46
+        },
+        {
+          "file": "Q1-VISIT-LONDON-08.md",
+          "line": 91
+        },
+        {
+          "file": "Q1-LONDON-EVIDENCE-REVIEW.md",
+          "line": 1055
+        }
+      ]
+    }
+  }
+}
