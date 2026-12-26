@@ -173,11 +173,14 @@ def verify_output(path, files):
 
 
 def generate(root, check=False):
+    # Canonicalize the root first (Windows temp paths can use 8.3 aliases).
+    root = root.resolve()
     source = (root / SOURCE).read_bytes()
     catalog = (root / CATALOG).read_bytes()
     files, manifest = derive(source, catalog)
     path = root / OUTPUT
-    require(path.resolve().is_relative_to((root / "content-planning/drafts").absolute()),
+    drafts = root / OUTPUT.parent
+    require(drafts.resolve() == drafts and path.resolve().parent == drafts,
             "Output must remain inside the local drafts directory")
     if check or path.exists() or path.is_symlink():
         verify_output(path, files)

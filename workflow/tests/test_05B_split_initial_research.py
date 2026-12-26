@@ -69,6 +69,9 @@ class SplitInitialResearchTests(unittest.TestCase):
             before = {p.name: (p.read_bytes(), p.stat().st_mtime_ns) for p in target.iterdir()}
             self.assertEqual(split.generate(root), first)
             self.assertEqual(split.generate(root, check=True), first)
+            # On Windows, a temporary root can also have a short-name alias.
+            alias = root / "content-planning" / ".."
+            self.assertEqual(split.generate(alias, check=True), first)
             self.assertEqual(before, {p.name: (p.read_bytes(), p.stat().st_mtime_ns) for p in target.iterdir()})
             self.assertEqual((root / split.SOURCE).read_bytes(), self.source)
             self.assertEqual((root / split.CATALOG).read_bytes(), self.catalog)
