@@ -1,0 +1,41 @@
+{
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url%7Csize&iiurlwidth=1000&prop=imageinfo&titles=File%3AAt+London+2026+0102.jpg",
+  "retrieved_utc": "2026-12-27T05:40:37Z",
+  "response": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 181925051,
+          "ns": 6,
+          "title": "File:At London 2026 0102.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 24253899,
+              "width": 4640,
+              "height": 6960,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/At_London_2026_0102.jpg/1280px-At_London_2026_0102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 1000,
+              "thumbheight": 1500,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/At_London_2026_0102.jpg/3840px-At_London_2026_0102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/At_London_2026_0102.jpg/1280px-At_London_2026_0102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 1000,
+                "height": 1500,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/At_London_2026_0102.jpg/3840px-At_London_2026_0102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/At_London_2026_0102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:At_London_2026_0102.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/181925051"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

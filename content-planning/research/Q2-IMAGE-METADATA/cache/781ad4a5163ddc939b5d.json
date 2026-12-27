@@ -1,0 +1,834 @@
+{
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url%7Csize%7Cextmetadata%7Csha1%7Cmime%7Ctimestamp&prop=imageinfo&redirects=1&titles=File%3A2024-09-04+London+Mithraeum+-+07.jpg%7CFile%3AAt+London+2026+0102.jpg%7CFile%3ABFI+Southbank0182.JPG%7CFile%3ABank+of+England+Threadneedle+St.+%2812565194585%29.jpg%7CFile%3ABloombergwritingboards.jpg%7CFile%3ABritish+Library+2025-03-02.jpg%7CFile%3ABritish+Museum+Great+Court%2C+London%2C+UK+-+Diliff+%28cropped%29.jpg%7CFile%3ABuckingham+Palace+001.jpg",
+  "retrieved_utc": "2026-12-27T05:38:12Z",
+  "response": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 21084860,
+          "ns": 6,
+          "title": "File:BFI Southbank0182.JPG",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2012-09-04T12:24:51Z",
+              "size": 3982829,
+              "width": 3872,
+              "height": 2592,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/BFI_Southbank0182.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:BFI_Southbank0182.JPG",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21084860",
+              "sha1": "a6f241c6c9a1e3379b442688f4879012c7a74883",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2012-09-04 12:24:51",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "BFI Southbank0182",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "GFDL|Taken with Nikon D60|BFI Southbank|License migration redundant|Self-published work|April 2012 in London|United Kingdom photographs taken on 2012-04-27|Images uploaded by MaryG90",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "BFI Southbank",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2012-04-27 17:10:01",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:MaryG90\" title=\"User:MaryG90\">MaryG90</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-3.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 51702185,
+          "ns": 6,
+          "title": "File:Buckingham Palace 001.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2016-09-24T17:22:13Z",
+              "size": 1260639,
+              "width": 2947,
+              "height": 3350,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Buckingham_Palace_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_001.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/51702185",
+              "sha1": "90e11ed3d4ac263fe8534fba87a047a9754b0a0e",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2016-09-24 17:22:13",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Buckingham Palace 001",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Self-published work|Listed buildings in England with known IDs|London photographs taken on 2016-09-17|Images from Wiki Loves Monuments 2016|Uploaded via Campaign:wlm-gb-eng|Images from Wiki Loves Monuments 2016 in the United Kingdom|Images from Wiki Loves Monuments 2016 in England|WLM-UK 2014 unfiltered 09-24|Buckingham Palace in 2016",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.501000",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.142000",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Buckingham Palace\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-message\" role=\"presentation\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Wikidata-logo.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Wikidata-logo.svg/40px-Wikidata-logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"30\" height=\"17\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Wikidata-logo.svg/60px-Wikidata-logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1050\" data-file-height=\"590\"></a></span></td><td class=\"mbox-text\"><a href=\"https://www.wikidata.org/wiki/Wikidata:Main_page\" class=\"extiw\" title=\"wikidata:Wikidata:Main page\">Wikidata</a> has <a href=\"https://www.wikidata.org/wiki/Q42182\" class=\"extiw\" title=\"d:Q42182\">entry Buckingham Palace <small>(Q42182)</small></a> with data related to this item.</td></tr></tbody></table>",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2016-09-17 14:20:53",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:MrsEllacott&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:MrsEllacott (page does not exist)\">MrsEllacott</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 64978297,
+          "ns": 6,
+          "title": "File:Bloombergwritingboards.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2017-12-22T18:02:11Z",
+              "size": 3931602,
+              "width": 2672,
+              "height": 4000,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Bloombergwritingboards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bloombergwritingboards.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/64978297",
+              "sha1": "f7c285d7befb4d682756d1a1eac557231675ba07",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2017-12-22 18:02:11",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Bloombergwritingboards",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Latin text|Self-published work|Bloomberg tablets|Ambiguous location in EXIF",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Roman writing boards, found under the Bloomberg building, London. 1st century AD. On display in museum of the London Mithraeum",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2017-12-19 11:53:03",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Udimu\" title=\"User:Udimu\">Udimu</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 72690914,
+          "ns": 6,
+          "title": "File:British Museum Great Court, London, UK - Diliff (cropped).jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2018-09-12T23:52:49Z",
+              "size": 4738843,
+              "width": 3806,
+              "height": 3207,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/British_Museum_Great_Court%2C_London%2C_UK_-_Diliff_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:British_Museum_Great_Court,_London,_UK_-_Diliff_(cropped).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/72690914",
+              "sha1": "64acb2b8902582683e4c84985a4f1e2218b6a4db",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2018-09-12 23:52:49",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "British Museum Great Court, London, UK - Diliff (cropped)",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "GFDL|License migration redundant|Queen Elizabeth II Great Court|Self-published work|Extracted images|Files with coordinates missing SDC location of creation (51° N, 1° W)",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.519145",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.126960",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "An ultra-wide rectilinear stitched panorama of the <a href=\"https://en.wikipedia.org/wiki/Queen_Elizabeth_II_Great_Court\" class=\"extiw\" title=\"en:Queen Elizabeth II Great Court\">Great Court</a> of the <a href=\"https://en.wikipedia.org/wiki/British_Museum\" class=\"extiw\" title=\"en:British Museum\">British Museum</a> in <a href=\"https://en.wikipedia.org/wiki/London\" class=\"extiw\" title=\"en:London\">London</a>, United Kingdom.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2013-11-27",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Diliff\" title=\"User:Diliff\">Diliff</a>",
+                  "source": "commons-desc-page"
+                },
+                "Permission": {
+                  "value": "<div dir=\"ltr\"><b><span style=\"font-size:x-large;\">Summary:</span><div style=\"clear:both;\"></div><div style=\"clear:both;\"></div>In using this image or any subsequent derivatives of it, you are required to release the image under the same license. As such, any reproduction of this image, in any medium, must appear with a copy of, or full URL of the license.<div style=\"clear:both;\"></div>Attribution of this image to the author (DAVID ILIFF) is also required, preferably in a prominent location near the image.<div style=\"clear:both;\"></div>No other conditions may be added to, or removed from this license without the permission of the author and copyright holder.<div style=\"clear:both;\"></div><div style=\"clear:both;\"></div>Suggested attribution: \"Photo by DAVID ILIFF. License: <a rel=\"nofollow\" class=\"external free\" href=\"https://creativecommons.org/licenses/by-sa/3.0/\">https://creativecommons.org/licenses/by-sa/3.0/</a>\"</b><div style=\"clear:both;\"></div><div style=\"clear:both;\"></div>Please review the full license requirements carefully before using this image. If you would like to clarify the terms of the license or negotiate less restrictive commercial licensing outside of the bounds of GFDL/CC-BY-SA, please <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/Diliff\" title=\"Special:EmailUser/Diliff\">contact me by email</a>, or if you don't have a Wikipedia account you can either <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org/w/index.php?title=User_talk:Diliff&amp;action=edit&amp;section=new\" href=\"https://en.wikipedia.org/w/index.php?title=User_talk:Diliff&amp;action=edit&amp;section=new\">leave a message on my talk page</a> with your contact details and your request, or you can <a rel=\"nofollow\" class=\"external text\" href=\"https://www.facebook.com/diliff\">contact me on Facebook</a>. Please also send a 'friend request' to ensure that I am aware of your message. <b>Failure to follow the terms of the license may result in legal action and a request for financial compensation.</b></div>",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-3.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 79891637,
+          "ns": 6,
+          "title": "File:Bank of England Threadneedle St. (12565194585).jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2019-06-23T13:56:00Z",
+              "size": 575706,
+              "width": 1600,
+              "height": 1060,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bank_of_England_Threadneedle_St._%2812565194585%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Threadneedle_St._(12565194585).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/79891637",
+              "sha1": "796352167ba24480522fdc6591d1a275da99e890",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2019-06-23 13:56:00",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Bank of England Threadneedle St. (12565194585)",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Bank of England building, London|Flickr images reviewed by FlickreviewR 2|Files with coordinates missing SDC location of creation (51° N, 1° W)",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.513583",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.088073",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "<p>Part of facade of the Bank of England on Threadneedle Street. <i>\"Largely rebuilt by Sir Herbert Baker in 1921 to 37. Listed for greatly altered screen-wall by Sir John Soane, late C18 to early C19 and for various elements of old building, by Soane and by Sir Robert Taylor (2nd half C18) which were reconstituted in something like their original form within the new structure.\" (British Listed Buildings).</i> Grade I listed. City of London.\n</p>\n(&lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"https://creativecommons.org/licenses/by-sa/2.0/deed.en\">https://creativecommons.org/licenses/by-sa/2.0/deed.en</a>\" rel=\"nofollow\"&gt;CC BY-SA&lt;/a&gt; which means anyone can freely use this image file anywhere, provided accompanied by the credit: <i>Photo by George Rex</i>.)",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2014-02-01 00:00",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/rogersg/12565194585/\">Bank of England / Threadneedle St.</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/36692623@N06\">Images George Rex</a> from London, England",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 152384446,
+          "ns": 6,
+          "title": "File:2024-09-04 London Mithraeum - 07.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2024-09-08T16:28:36Z",
+              "size": 3077651,
+              "width": 3009,
+              "height": 2112,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/2024-09-04_London_Mithraeum_-_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:2024-09-04_London_Mithraeum_-_07.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/152384446",
+              "sha1": "fffa739d2bf350be92a3de8dd397add9f8423bc6",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2024-09-08 16:28:36",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "2024-09-04 London Mithraeum - 07",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "London Mithraeum|Flickr images reviewed by FlickreviewR 2|London photographs taken on 2024-09-04|Buildings in the City of London photographed in 2024|Files with coordinates missing SDC location of creation (51° N, 1° W)|Museums in London photographed in 2024|Flickr images missing SDC published in",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.512575",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.090551",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "The Cult of Mithras, was a Roman mystery religion centered on the god Mithras. Although inspired by Iranian worship of the Zoroastrian divinity (yazata) Mithra, the Roman Mithras was linked to a new and distinctive imagery.\n<p>In every Mithraeum the centerpiece was a representation of Mithras killing a sacred bull, an act called the tauroctony.\n</p><p>The London Mithraeum, also known as the Temple of Mithras, Walbrook, is a Roman Mithraeum that was discovered in Walbrook, a street in the City of London, during a building's construction in 1954. \nThe Roman temple, when it was originally built, would have stood on the east bank of the now covered-over River Walbrook, a key freshwater source in Roman Londinium. Nearby, in its former streambed, a small square hammered lead sheet was found, on which an enemy of someone named Martia Martina had inscribed her name backwards and thrown the token into the stream, in a traditional Celtic way of reaching the gods that has preserved metal tokens in rivers throughout Celtic Europe, from the swords at La Tène to Roman times (compare wishing well.) The temple foundations are very close to other important sites in the city of London including the historic London Stone, the Bank of England and London Wall. The original Mithraeum was built partly underground, recalling the cave of Mithras where the Mithraic epiphany took place.\nThe temple site was uncovered in September 1954 during excavation work for the construction of Bucklersbury House, a 14-storey modernist office block to house Legal &amp; General. As a compromise between redesigning the new building and abandoning the archaeological site, the ruin was dismantled and moved 100 metres to Temple Court, Queen Victoria Street, where in 1962 the foundations were reassembled at street level for an open-air public display. \nIn 2007 plans were drawn up to return the Mithraeum to its original location, following the demolition of Bucklersbury House and four other buildings in the block for the planned creation of a new Walbrook Square development.\nThe Walbrook Square project was purchased by the Bloomberg company in 2010, which decided to restore the Mithraeum to its original site as part of their new European headquarters. The new site is 7 metres (23 ft) below the modern street level, as part of an exhibition space beneath the Bloomberg building. The temple was moved a little west of its original position to preserve parts of the walls that were not uncovered in 1952–54 and are too fragile to display today.\n</p>\nThe ruins are reconstructed as they appeared at the end of the excavation in October 1954, reflecting the first building phase of around AD 240 without any later Roman additions to the site. A large majority of the stones and bricks are original. The wood, render and lime mortar are new, but based on mortar samples from contemporary Roman London structures. The temple is displayed with a selection of artefacts found on the site.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2024-09-04 11:30:51",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/15181848@N02/53977497953/\">https://www.flickr.com/photos/15181848@N02/53977497953/</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "amandabhslater",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 163174401,
+          "ns": 6,
+          "title": "File:British Library 2025-03-02.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2025-04-04T15:09:58Z",
+              "size": 5235660,
+              "width": 4284,
+              "height": 5712,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/British_Library_2025-03-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:British_Library_2025-03-02.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/163174401",
+              "sha1": "1e1ac895590f1aa8602a5bcfb30f6664fc9f3a18",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2025-04-04 15:09:58",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "British Library 2025-03-02",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Flickr images reviewed by FlickreviewR 2|London photographs taken on 2025-03-02|Files with coordinates missing SDC location of creation (51° N, 1° W)|British Library - Building",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.528903",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.127419",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "British Library",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2025-03-02 15:51:49",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/cabb88/54379255211/\">https://www.flickr.com/photos/cabb88/54379255211/</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Carol Benovic-Bradley",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 181925051,
+          "ns": 6,
+          "title": "File:At London 2026 0102.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2026-01-16T19:23:31Z",
+              "size": 24253899,
+              "width": 4640,
+              "height": 6960,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/At_London_2026_0102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:At_London_2026_0102.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/181925051",
+              "sha1": "ede04752be140767c0932e2d1739456aa127d590",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2026-01-16 19:23:31",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "At London 2026 0102",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Media lacking a description|St Bride Library|Entrances in London|Files of London with bad file names|Uploaded with LrMediaWiki|Photos by Mike Peel using a Canon EOS 90D|London photographs taken on 2026-01-10",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "DateTimeOriginal": {
+                  "value": "2026-01-10",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Photograph by <a href=\"//commons.wikimedia.org/wiki/User:Mike_Peel\" title=\"User:Mike Peel\">Mike Peel</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.mikepeel.net/\">www.mikepeel.net</a>).",
+                  "source": "commons-desc-page"
+                },
+                "Permission": {
+                  "value": "CC-BY-SA-4.0. Please attribute as per the author line above.",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

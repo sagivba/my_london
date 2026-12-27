@@ -1,0 +1,49 @@
+{
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=File%3ANational+Maritime+Museum+Greenwich+2.jpg%7CFile%3AVictoria+and+Albert+Museum-2.jpg",
+  "retrieved_utc": "2026-12-27T05:38:51Z",
+  "response": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 6528803,
+          "ns": 6,
+          "title": "File:Victoria and Albert Museum-2.jpg",
+          "revisions": [
+            {
+              "revid": 1253706028,
+              "parentid": 1242149827,
+              "timestamp": "2026-07-29T13:18:33Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "content": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|Victoria and Albert Museum in London}}\n{{sv|Victoria and Albert Museum i London}}\n|Source={{own}}\n|Date=\n|Author={{by dcastor|buildings}}\n|Permission=\n|other_versions=\n|other_fields=\n}}\n\n== {{int:license-header}} ==\n{{PD-self}}\n\n[[Category:Exterior of the Victoria and Albert Museum]]\n[[Category:Taken with Canon EOS 40D]]"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "pageid": 9432788,
+          "ns": 6,
+          "title": "File:National Maritime Museum Greenwich 2.jpg",
+          "revisions": [
+            {
+              "revid": 1156417469,
+              "parentid": 1113281049,
+              "timestamp": "2026-01-30T14:08:07Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "content": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|Summary: [[:en:National Maritime Museum|National Maritime Museum]], [[:en:London|London]], [[:en:England|England]]\nAuthor: Wolfiewolf  / Herry Lawford\nSource: https://www.flickr.com/photos/herry/49304594/}}\n|Source=Transferred from [http://en.wikipedia.org en.wikipedia]\n|Date={{original upload date|2008-01-02}}\n|Author=Original uploader was [[:en:User:Sue Wallace|Sue Wallace]] at [http://en.wikipedia.org en.wikipedia]\n|Permission=CC-BY-3.0.\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{cc-by-2.0}}\n{{User:FlickreviewR/reviewed-pass-change|Wolfiewolf|https://www.flickr.com/photos/32662631@N00/49304594|01:56, 9 February 2010 (UTC)|cc-by-2.0|Cc-by-3.0}}\n<!-- Templates \"Template:File other\" were used in the original description page as well , but do not appear to exist on commons. -->\n\n== {{original upload log}} ==\n{{original description page|en.wikipedia|National_Maritime_Museum_Greenwich_2.jpg}}\n* 2008-01-02 02:09 [[:en:User:Sue Wallace|Sue Wallace]] 500×375× (161961 bytes) ''<nowiki>Summary: [[National Maritime Museum]], [[London]], [[England]] Author: Wolfiewolf  / Herry Lawford Source: http://www.flickr.com/photos/herry/49304594/ </nowiki>''\n\n[[Category:National Maritime Museum, London]]\n[[Category:Taken with Panasonic Lumix DMC-FX7]]"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

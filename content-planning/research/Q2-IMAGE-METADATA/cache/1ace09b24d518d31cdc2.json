@@ -1,0 +1,827 @@
+{
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url%7Csize%7Cextmetadata%7Csha1%7Cmime%7Ctimestamp&prop=imageinfo&redirects=1&titles=File%3AThe+National+Portrait+Gallery%2C+London+%28geograph+4398633%29.jpg%7CFile%3AThe+Queen%27s+House+-+Greenwich+%288148741822%29.jpg%7CFile%3AThe+Royal+Geographical+Society%2C+Kensington.jpg%7CFile%3AThe+facade+of+Petrie+Museum+of+Egyptian+Archaeology%2C+a+small+hidden+gem+within+the+heart+of+London.+The+door+lies+on+the+left+and+takes+you+upstairs.JPG%7CFile%3ATheRoyalInstitutionEntrance.jpg%7CFile%3AVegetable+lamb+specimen+at+the+Garden+Museum+in+the+London+Borough+of+Lambeth.jpg%7CFile%3AVictoria+and+Albert+Museum-2.jpg%7CFile%3AView+of+light+figures+in+the+Roman+Amphitheatre+in+the+basement+of+the+Guildhall+-+geograph.org.uk+-+5114424.jpg",
+  "retrieved_utc": "2026-12-27T05:38:32Z",
+  "response": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 5208563,
+          "ns": 6,
+          "title": "File:The Royal Geographical Society, Kensington.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2008-11-15T19:54:50Z",
+              "size": 924219,
+              "width": 2272,
+              "height": 1704,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/The_Royal_Geographical_Society%2C_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Royal_Geographical_Society,_Kensington.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/5208563",
+              "sha1": "df9d73a93a58c559ff8c37d8e37cd8c63b69f5e7",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2008-11-15 19:54:50",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "The Royal Geographical Society, Kensington",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Lowther Lodge, Kensington|Flickr images uploaded by Flickr upload bot",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "<a href=\"https://en.wikipedia.org/wiki/Lowther_Lodge\" class=\"extiw\" title=\"w:Lowther Lodge\">Lowther Lodge</a>, Kensington Gore, London, England. Headquarters of the <a href=\"https://en.wikipedia.org/wiki/Royal_Geographical_Society\" class=\"extiw\" title=\"w:Royal Geographical Society\">Royal Geographical Society</a>. Designed by <a href=\"https://en.wikipedia.org/wiki/Richard_Norman_Shaw\" class=\"extiw\" title=\"w:Richard Norman Shaw\">Richard Norman Shaw</a>, built 1873-5",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2005-11-17 16:17:54",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "originally posted to <b><a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a></b> as <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/98115025@N00/64892230\">The Royal Geographical Society, Kensington</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/98115025@N00\">Steve Cadman</a>",
+                  "source": "commons-desc-page"
+                },
+                "Permission": {
+                  "value": "<table id=\"FlickrReview\" style=\"width:100%; margin:0.3em auto; text-align:start; background-color:var(--background-color-success-subtle,#d5fdf4); padding: 3px; border:1px solid var(--border-color-base,#a2a9b1); color:inherit;\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><a href=\"https://en.wikipedia.org/wiki/Flickr\" class=\"extiw\" title=\"en:Flickr\">Flickr</a></b>, was uploaded to Commons using <b><a href=\"//commons.wikimedia.org/wiki/User:Flickr_upload_bot\" title=\"User:Flickr upload bot\">Flickr upload bot</a></b> on 15 November 2008, 19:31 by <span id=\"flickr_upload_bot_reviewer\"><b><a href=\"//commons.wikimedia.org/wiki/User:DavidCane\" title=\"User:DavidCane\">DavidCane</a></b></span>. On that date, it was confirmed to be licensed under the terms of the license indicated.\n</td>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/60px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/120px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></span></span>\n</td></tr></tbody></table>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/2.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/2.0/deed.en\">Attribution-Share Alike 2.0 Generic</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/2.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 2.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 2.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 6528803,
+          "ns": 6,
+          "title": "File:Victoria and Albert Museum-2.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2009-04-15T16:47:53Z",
+              "size": 9230811,
+              "width": 2592,
+              "height": 3888,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Victoria_and_Albert_Museum-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum-2.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/6528803",
+              "sha1": "39a236c0a447794db401af15ec3424df25f37d51",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2009-04-15 16:47:53",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Victoria and Albert Museum-2",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Taken with Canon EOS 40D|Exterior of the Victoria and Albert Museum|Self-published work|PD-self|Images by David Castor-buildings",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Victoria and Albert Museum in London",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<table border=\"3\"><tbody><tr><td>\n<table border=\"0\" cellpadding=\"2\" style=\"background:#dfd3c7;\"><tbody><tr><td>\n<p>This image was produced by me, David Castor (<a href=\"//commons.wikimedia.org/wiki/User:Dcastor\" title=\"User:Dcastor\">user:dcastor</a>). The pictures I submit to the Wikipedia Project are released to the public domain. This gives you the right to use them in any way you like, without any kind of notification. This said, I would still appreciate to be mentioned as the originator whenever you think it complies well with your use of the picture. A <a rel=\"nofollow\" class=\"external text\" href=\"mailto:epost@pastorcastor.se\">message</a> to me  about how it has been used would also be welcome. You are obviously not required to respond to these wishes of mine, just in a friendly manner encouraged to. (All my photos are placed in <a href=\"//commons.wikimedia.org/wiki/Category:Images_by_David_Castor\" title=\"Category:Images by David Castor\">Category:Images by David Castor</a> or a subcategory thereof.)\n</p>\n</td><td>\n<p><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:David_Castor_Wikimedia.jpg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/David_Castor_Wikimedia.jpg/250px-David_Castor_Wikimedia.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"170\" height=\"128\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/David_Castor_Wikimedia.jpg/500px-David_Castor_Wikimedia.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"3081\" data-file-height=\"2325\"></a></span>\n</p>\n</td></tr></tbody></table>\n</td></tr></tbody></table>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Copyrighted": {
+                  "value": "False",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "pd",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 38765764,
+          "ns": 6,
+          "title": "File:TheRoyalInstitutionEntrance.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2015-03-06T23:09:51Z",
+              "size": 2571710,
+              "width": 3096,
+              "height": 4128,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/TheRoyalInstitutionEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:TheRoyalInstitutionEntrance.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/38765764",
+              "sha1": "b9f009f865cc29a8fc7e9da8506759197525f0bc",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2015-03-06 23:09:51",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "TheRoyalInstitutionEntrance",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Royal Institution|Self-published work|Entrances in the City of Westminster|Files with coordinates missing SDC location of creation (51° N, 0° E)|Exterior of the Royal Institution",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.590800",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "0.142500",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "The Royal Institution, London",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2015-03-06 16:35:21",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Walej&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Walej (page does not exist)\">Walej</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 47763184,
+          "ns": 6,
+          "title": "File:The facade of Petrie Museum of Egyptian Archaeology, a small hidden gem within the heart of London. The door lies on the left and takes you upstairs.JPG",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2016-03-25T22:17:01Z",
+              "size": 7177434,
+              "width": 3936,
+              "height": 2624,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/The_facade_of_Petrie_Museum_of_Egyptian_Archaeology%2C_a_small_hidden_gem_within_the_heart_of_London._The_door_lies_on_the_left_and_takes_you_upstairs.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_facade_of_Petrie_Museum_of_Egyptian_Archaeology,_a_small_hidden_gem_within_the_heart_of_London._The_door_lies_on_the_left_and_takes_you_upstairs.JPG",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/47763184",
+              "sha1": "6eba6029e0aad07e609202f80811fa9e70cacfd1",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2016-03-25 22:17:01",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "The facade of Petrie Museum of Egyptian Archaeology, a small hidden gem within the heart of London. The door lies on the left and takes you upstairs",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Petrie Museum of Egyptian Archaeology|Self-published work|2016 in the London Borough of Camden|March 2016 in London|United Kingdom photographs taken on 2016-03-10",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "The facade of Petrie Museum of Egyptian Archaeology, a small hidden gem within the heart of London. The door lies on the left and takes you upstairs.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2016-03-10 16:26:09",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Neuroforever\" title=\"User:Neuroforever\">Osama Shukir Muhammed Amin FRCP(Glasg)</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 52979511,
+          "ns": 6,
+          "title": "File:Vegetable lamb specimen at the Garden Museum in the London Borough of Lambeth.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2016-11-09T09:04:54Z",
+              "size": 1790035,
+              "width": 2084,
+              "height": 2084,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Vegetable_lamb_specimen_at_the_Garden_Museum_in_the_London_Borough_of_Lambeth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vegetable_lamb_specimen_at_the_Garden_Museum_in_the_London_Borough_of_Lambeth.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/52979511",
+              "sha1": "c9795d590fcf6c72c205dee0cab13b887735780a",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2016-11-09 09:04:54",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Vegetable lamb specimen at the Garden Museum in the London Borough of Lambeth",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Garden Museum|Flickr images reviewed by FlickreviewR|Flickr images missing SDC source of file|2009 in the London Borough of Lambeth|London photographs taken on 2009-05-02|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "<p>One of two specimens of the vegetable lamb of Scythia, the rhizome of the fern <i>Cibotium barometz</i> thought to be a plant-animal, in the United Kingdom on display at the Garden Museum in Lambeth, London. The note inside the glass reads,\n</p>\n\"This vegetable is called the Tartarian Lamb, from its resemblance in shape to that animal. It has something like four feet, and its body is covered with a kind of down. Travellers report that it will suffer no vegetable to grow within a certain distance of its seat. Sir Hans Sloan read a Memoir upon the plant before the Royal Society; for which consult their Transactions, No. 245, p.461. Mr Bell, in his 'Account of a Journey from St. Petersburg to Ispahan,' informs us that he searched in vain for this plant in the neighbourhood of Astrakhan, when at the same time the more sensible and experienced amongst the Tartars treated the whole history as fabulous. This journey was undertaken in the year 1715.\"",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 2 May 2009",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external autonumber\" href=\"https://www.flickr.com/photos/tpholland/3496800096/\">[1]</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "tpholland",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 53972889,
+          "ns": 6,
+          "title": "File:The National Portrait Gallery, London (geograph 4398633).jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2016-12-11T10:17:08Z",
+              "size": 2666592,
+              "width": 5472,
+              "height": 3648,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/The_National_Portrait_Gallery%2C_London_%28geograph_4398633%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_National_Portrait_Gallery,_London_(geograph_4398633).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53972889",
+              "sha1": "1e350fc6eeb235fdc0466b415740b83f6aa8952d",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2016-12-11 10:17:08",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "The National Portrait Gallery, London (geograph 4398633)",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Images from Geograph Britain and Ireland|Information field template with formatting|March 2015 in London|2015 in the City of Westminster|Buildings in London photographed in 2015|Images by Matt Harrop|North facade of the National Portrait Gallery, London (pre 2023)",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.509643",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.127546",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "The National Portrait Gallery, London",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2015-03-22",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "From <a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/photo/4398633\">geograph.org.uk</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/18894\">Matt Harrop</a>",
+                  "source": "commons-desc-page"
+                },
+                "Permission": {
+                  "value": "Creative Commons Attribution Share-alike license 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Attribution": {
+                  "value": "Matt Harrop",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 105461264,
+          "ns": 6,
+          "title": "File:The Queen's House - Greenwich (8148741822).jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2021-05-18T11:49:46Z",
+              "size": 3755050,
+              "width": 4288,
+              "height": 3216,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/The_Queen%27s_House_-_Greenwich_%288148741822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Queen%27s_House_-_Greenwich_(8148741822).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/105461264",
+              "sha1": "fa165d380d46f9f6b692001b213d5cdc8893a6ad",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2021-05-18 11:49:46",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "The Queen's House - Greenwich (8148741822)",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Exterior of Queen's House|Flickr images reviewed by FlickreviewR 2|Files with coordinates missing SDC location of creation (51° N, 1° W)",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.481362",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.003926",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "<p>This is the Queen's House in Greenwich, part of the complex belonging to the National Maritime Museum (which is a member of Royal Museums Greenwich).\n</p><p>Colonnades connected on both sides of the Queen's House.\n</p><p>The Queen's House was commissioned by Inigo Jones between 1616 and 1635. It was the first fully classical building in Britain, and the only surviving one from the former Palace of Greenwich. It is now houses a collection of fine art.\n</p><p>Entrance is free.\n</p><p>Work began in 1616 for James I's queen, Anne of Denmark, but stopped in 1618 when it was only one storey high. She died in 1619.\n</p><p>Queen Henrietta Maria, wife of King Charles I, resumed construction after 1629 and was still furnishing it when the Civil War broke out in 1642. The Queen lived in exile until 1662.\n</p><p>The whole complex is Grade I listed.\n</p><p>&lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://www.britishlistedbuildings.co.uk/en-395996-national-maritime-museum-greater-london-\">http://www.britishlistedbuildings.co.uk/en-395996-national-maritime-museum-greater-london-</a>\" rel=\"noreferrer nofollow\"&gt;National Maritime Museum, Greenwich&lt;/a&gt;\n</p><p>1.\n4412 ROMNEY ROAD SE10\n(South Side)\n</p><p>National Maritime Museum\nTQ 3877 26/G53\n</p><p>I\n</p><p><br>\n2.\nCentral block of the Queen's House, connected by colonnades to side wings.\nThe Queen's House. Inigo Jones, begun 1616, completed 1637. 2 storeys, 7 windows\non north-west front. Fairly low pitched leaded roof has square chimney stacks\nwith rebated angles. Stucco lst floor with stone dressings. Rusticated stone\nground floor. Moulded architrave, frieze, dentil cornice and balustraded parapet\nwith pilasters between bays. Sash windows with glazing bars. Moulded architraves\nwmth cornices to 1st floor windows. On north front double curved stair to balustraded\nterrace. On basement level, between wings of stair, a round arched entrance\nwith moulded architrave and keystone. On south front a slightly projecting\ncentral section wmth open 5-bay gallery divided by Ionic columns on 1st floor.\nBalustrades to 1st floor windows matching that of gallery. Plain reveals with\ntiple keystones to ground floor windows. Segmental arched entrances under colonnades\nat East and West sides.\nInterior rather plain and solid. Original features remain, ie doors and doorcases,\nmarble fireplaces and the Tulip Staircase so called because of tulip flowers\nin the wrought ironwork of the balustrade. Some enriched ceilings notably in\nthe galleried hall (geometrical with very high raised borders) and the later\neast bridge room (geometrical with quatrefoil centre and very rich raised borders).\nEast and west wings. By David Alexander 1807-16. Road fronts of Palladian proportions\n2 storey, attic and basement. Moderately low pitched, slated roof. Stuccoed\nwalls, stone dressings. Doric front of 6 attached columns, the outer ones square,\nsupporting entablature and blocking course. Ovev 3 middle bays an attic storey\nwith 4 pilasters rising to small cornice and blocking course breaking forward\naround them. Balustraded parapet at either side and for 1st portion of returns.\nBanded, rusticated ground floor with cornice. Projecting rusticated stone basement\nwith plain plinth. Moulded reveals to low, replaced sashes with glazing bars\non attic and 1st floors. Ground floor windows in moulded architraves, basement\nwindows with large keystones, both sashes with glazing bars.\nOn inner returns 3 projecting features, each with 4 Doric pilasters, support\nentablature and blocking course. Balustraded parapet at ends. Similar fenestration\nto fronts, except that basement windows at Romney Road end are round arched.\nRusticated ground floor. Heavily rusticated basement, vermiculate basement to\nsouthern projections. Between projections 8 bays at back and 10 at front. West\nwing forms left wing of symmetrical arrangement of 3 Western blocks, the far\nwest wing being similar. The centre block of this arrangement contains museum\nentrance. 2 storeys, attic and basement, 4 windows. Doric attached columns,\nresting on projecting rusticated basement, support entablature and balustraded\nparapet. Columns paired at angles and at either side of centre bay, which is\nfurther emphasised by pairs of projecting detached columns. Tall central entrance\narch to above 1st floor level has mask on keystone and Royal arms in tympanum.\nRecessed panel above entablature has Naval arms under cornice and pediment.\n</p><p><br>\nListing NGR: TQ3871177697\n</p>\nWe returned to Queen's House to go inside the day after we visited the National Maritime Museum next door.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2012-10-15 10:21",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ell-r-brown/8148741822/\">The Queen's House - Greenwich</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/39415781@N06\">Elliott Brown</a> from Birmingham, United Kingdom",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 134383457,
+          "ns": 6,
+          "title": "File:View of light figures in the Roman Amphitheatre in the basement of the Guildhall - geograph.org.uk - 5114424.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2023-07-14T02:54:11Z",
+              "size": 1106777,
+              "width": 3214,
+              "height": 2152,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/View_of_light_figures_in_the_Roman_Amphitheatre_in_the_basement_of_the_Guildhall_-_geograph.org.uk_-_5114424.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:View_of_light_figures_in_the_Roman_Amphitheatre_in_the_basement_of_the_Guildhall_-_geograph.org.uk_-_5114424.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/134383457",
+              "sha1": "d3fe18e80e750345d65ec558cdb2bc407953fa56",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2023-07-14 02:54:11",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "View of light figures in the Roman Amphitheatre in the basement of the Guildhall - geograph.org.uk - 5114424",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Londinium amphitheatre|Images from Geograph Britain and Ireland",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.515995",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.091974",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "View of light figures in the Roman Amphitheatre in the basement of the Guildhall <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:View_of_light_figures_in_the_Roman_Amphitheatre_in_the_basement_of_the_Guildhall_-_geograph.org.uk_-_5114424.jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2016-09-11",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/photo/5114424\">Geograph Britain and Ireland</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:View_of_light_figures_in_the_Roman_Amphitheatre_in_the_basement_of_the_Guildhall_-_geograph.org.uk_-_5114424.jpg#P7482\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/26519\">Robert Lamb</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:View_of_light_figures_in_the_Roman_Amphitheatre_in_the_basement_of_the_Guildhall_-_geograph.org.uk_-_5114424.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Attribution": {
+                  "value": "<i>View of light figures in the Roman Amphitheatre in the basement of the Guildhall</i> by Robert Lamb",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

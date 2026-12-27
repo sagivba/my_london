@@ -1,0 +1,817 @@
+{
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url%7Csize%7Cextmetadata%7Csha1%7Cmime%7Ctimestamp&prop=imageinfo&redirects=1&titles=File%3AMuseum+of+London+Docklands.jpg%7CFile%3ANational+Gallery+in+September+2011.jpg%7CFile%3ANational+Maritime+Museum+Greenwich+2.jpg%7CFile%3ANatural+History+Museum+Main+Hall%2C+London%2C+UK+-+Diliff.jpg%7CFile%3APalace+of+Westminster+London+2023+01.jpg%7CFile%3APetrie+Museum+of+Egyptian+Archaeology.jpg%7CFile%3APetrie+Museum%2C+UCL+01.JPG%7CFile%3ARi+2014+-+condenser+-+Faraday+%289%29.jpg",
+  "retrieved_utc": "2026-12-27T05:38:26Z",
+  "response": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 2102641,
+          "ns": 6,
+          "title": "File:Petrie Museum of Egyptian Archaeology.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2007-05-13T11:58:36Z",
+              "size": 3128250,
+              "width": 3072,
+              "height": 2304,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Petrie_Museum_of_Egyptian_Archaeology.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petrie_Museum_of_Egyptian_Archaeology.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2102641",
+              "sha1": "4fa8b6da445f4976a20b090115c9f4930b3dac9d",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2007-05-13 11:58:36",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Petrie Museum of Egyptian Archaeology",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Petrie Museum of Egyptian Archaeology|Taken with Sony DSC-P200|License migration completed|GFDL-en",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Muzeum Petriego w Londynie",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2007-02",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a class=\"external free\" data-mw-original-href=\"http://en.wikipedia.org/wiki/Image:Petrie_Museum_of_Egyptian_Archaeology.jpg\" href=\"https://en.wikipedia.org/wiki/Image:Petrie_Museum_of_Egyptian_Archaeology.jpg\">http://en.wikipedia.org/wiki/Image:Petrie_Museum_of_Egyptian_Archaeology.jpg</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"https://en.wikipedia.org/wiki/User:LordHarris\" class=\"extiw\" title=\"w:User:LordHarris\">w:User:LordHarris</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-3.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 9432788,
+          "ns": 6,
+          "title": "File:National Maritime Museum Greenwich 2.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2010-02-09T01:56:02Z",
+              "size": 2259562,
+              "width": 2048,
+              "height": 1536,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/National_Maritime_Museum_Greenwich_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_Greenwich_2.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9432788",
+              "sha1": "ff1c67612580e16972c4f13cd8633b69bb1ccefa",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2010-02-09 01:56:02",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "National Maritime Museum Greenwich 2",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Taken with Panasonic Lumix DMC-FX7|National Maritime Museum, London|Flickr images reviewed by FlickreviewR|Flickr images missing SDC creator|Flickr images missing SDC source of file|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Summary: <a href=\"https://en.wikipedia.org/wiki/National_Maritime_Museum\" class=\"extiw\" title=\"en:National Maritime Museum\">National Maritime Museum</a>, <a href=\"https://en.wikipedia.org/wiki/London\" class=\"extiw\" title=\"en:London\">London</a>, <a href=\"https://en.wikipedia.org/wiki/England\" class=\"extiw\" title=\"en:England\">England</a>\n<p>Author: Wolfiewolf  / Herry Lawford\n</p>\nSource: <a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/herry/49304594/\">https://www.flickr.com/photos/herry/49304594/</a>",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2 January 2008 (original upload date)",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "Transferred from <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Original uploader was <a href=\"https://en.wikipedia.org/wiki/User:Sue_Wallace\" class=\"extiw\" title=\"en:User:Sue Wallace\">Sue Wallace</a> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+                  "source": "commons-desc-page"
+                },
+                "Permission": {
+                  "value": "CC-BY-3.0.",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 11743544,
+          "ns": 6,
+          "title": "File:Museum of London Docklands.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2010-10-10T00:21:01Z",
+              "size": 3142585,
+              "width": 2816,
+              "height": 2112,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Museum_of_London_Docklands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Museum_of_London_Docklands.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/11743544",
+              "sha1": "eafd2abdbe2952be920e0c90d69596c85a58b1ad",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2010-10-10 00:21:01",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Museum of London Docklands",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Taken with Panasonic Lumix DMC-FZ7|Flickr images reviewed by File Upload Bot (Magnus Manske)|January 2010 in London|London Museum Docklands",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "<p>The Museum of London Docklands building, where <i>Post Abolition: Commemorative stamps from around the world</i> was mounted.\n</p><p>The Museum is located in a former warehouse in West India Quay. Completed in 1802, West India Quay was the largest dock complex in the world, through which most of the nation’s sugar was imported. The sugar was produced on slave farms in the West Indies and the museum devotes an entire gallery – the London, Sugar and Slavery Gallery – to examining the transatlantic slave trade.\n</p><p><a rel=\"nofollow\" class=\"external text\" href=\"http://www.museumindocklands.org.uk/English/EventsExhibitions/Special/Displays.htm\">www.museumindocklands.org.uk/English/EventsExhibitions/Sp...</a>\n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"http://www.london2010.org.uk/\">www.london2010.org.uk/</a>",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2010-01-26 11:49",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/postalheritage/4361533269/\">Museum of London Docklands</a>\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Oxyman\" title=\"User:Oxyman\">oxyman</a></li></ul>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/35141800@N08\">British Postal Museum &amp; Archive</a> from London, UK",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 29558976,
+          "ns": 6,
+          "title": "File:National Gallery in September 2011.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2017-09-16T15:27:17Z",
+              "size": 1288424,
+              "width": 1200,
+              "height": 938,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/National_Gallery_in_September_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:National_Gallery_in_September_2011.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/29558976",
+              "sha1": "ae32a286d59c43ca0dba34e6b71e24e3baa2e63e",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2017-09-16 15:27:17",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "National Gallery in September 2011",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Exterior of the National Gallery, London|Images from Geograph Britain and Ireland|Information field template with formatting|London photographs taken on 2011-09-11|Trafalgar Square in 2011|People at Trafalgar Square",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.508440",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.128200",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "The National Gallery in Trafalgar Square.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2011-09-11",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.geograph.org.uk/photo/2988490\">https://www.geograph.org.uk/photo/2988490</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Wayland Smith",
+                  "source": "commons-desc-page"
+                },
+                "Attribution": {
+                  "value": "Wayland Smith",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 29905335,
+          "ns": 6,
+          "title": "File:Natural History Museum Main Hall, London, UK - Diliff.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2013-11-28T15:32:57Z",
+              "size": 16529650,
+              "width": 9642,
+              "height": 7306,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Natural_History_Museum_Main_Hall%2C_London%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_Main_Hall,_London,_UK_-_Diliff.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/29905335",
+              "sha1": "eb18dcab202e165d69a8d0ecaa0824d20d88d23a",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2013-11-28 15:32:57",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Natural History Museum Main Hall, London, UK - Diliff",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "GFDL|License migration redundant|Natural History Museum, London, Central Hall ceiling|Self-published work|Featured pictures by User:Diliff|Featured pictures of stairs|Files with coordinates missing SDC location of creation (51° N, 1° W)|Natural History Museum, London, Central Hall|Featured pictures of Natural History Museum, London",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "quality|featured",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.495983",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.175325",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "The Main Hall of <a href=\"https://en.wikipedia.org/wiki/Natural_History_Museum,_London\" class=\"extiw\" title=\"w:Natural History Museum, London\">the Natural History Museum in London</a>, United Kingdom.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2013-11-27",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Diliff\" title=\"User:Diliff\">Diliff</a>",
+                  "source": "commons-desc-page"
+                },
+                "Permission": {
+                  "value": "<div dir=\"ltr\"><b><span style=\"font-size:x-large;\">Summary:</span><div style=\"clear:both;\"></div><div style=\"clear:both;\"></div>In using this image or any subsequent derivatives of it, you are required to release the image under the same license. As such, any reproduction of this image, in any medium, must appear with a copy of, or full URL of the license.<div style=\"clear:both;\"></div>Attribution of this image to the author (DAVID ILIFF) is also required, preferably in a prominent location near the image.<div style=\"clear:both;\"></div>No other conditions may be added to, or removed from this license without the permission of the author and copyright holder.<div style=\"clear:both;\"></div><div style=\"clear:both;\"></div>Suggested attribution: \"Photo by DAVID ILIFF. License: <a rel=\"nofollow\" class=\"external free\" href=\"https://creativecommons.org/licenses/by-sa/3.0/\">https://creativecommons.org/licenses/by-sa/3.0/</a>\"</b><div style=\"clear:both;\"></div><div style=\"clear:both;\"></div>Please review the full license requirements carefully before using this image. If you would like to clarify the terms of the license or negotiate less restrictive commercial licensing outside of the bounds of GFDL/CC-BY-SA, please <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/Diliff\" title=\"Special:EmailUser/Diliff\">contact me by email</a>, or if you don't have a Wikipedia account you can either <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org/w/index.php?title=User_talk:Diliff&amp;action=edit&amp;section=new\" href=\"https://en.wikipedia.org/w/index.php?title=User_talk:Diliff&amp;action=edit&amp;section=new\">leave a message on my talk page</a> with your contact details and your request, or you can <a rel=\"nofollow\" class=\"external text\" href=\"https://www.facebook.com/diliff\">contact me on Facebook</a>. Please also send a 'friend request' to ensure that I am aware of your message. <b>Failure to follow the terms of the license may result in legal action and a request for financial compensation.</b></div>",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-3.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 41691366,
+          "ns": 6,
+          "title": "File:Ri 2014 - condenser - Faraday (9).jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2015-07-19T14:40:30Z",
+              "size": 6010947,
+              "width": 5184,
+              "height": 3456,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ri_2014_-_condenser_-_Faraday_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ri_2014_-_condenser_-_Faraday_(9).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/41691366",
+              "sha1": "324c85badaf7ac071b0fe20bb31076a5ee37a2e5",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2015-07-19 14:40:30",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Ri 2014 - condenser - Faraday (9)",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Self-published work|Farad|Michael Faraday devices|Photographs by User:1Veertje|Faraday Museum",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Pictures taken at the museum part of the Royal Institution building at 21 Albemarle St",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2014-08-11 12:59:05",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:1Veertje\" title=\"User:1Veertje\">Vera de Kok</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 47713633,
+          "ns": 6,
+          "title": "File:Petrie Museum, UCL 01.JPG",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2016-03-23T23:16:44Z",
+              "size": 4417499,
+              "width": 4000,
+              "height": 3000,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Petrie_Museum%2C_UCL_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petrie_Museum,_UCL_01.JPG",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/47713633",
+              "sha1": "3d93d328e527bf10e4b548d57ba23747affc8738",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2016-03-23 23:16:44",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Petrie Museum, UCL 01",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Petrie Museum of Egyptian Archaeology|Self-published work|Photographs by Philafrenzy",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Petrie Museum, UCL",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2016-03-05 17:57:25",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Philafrenzy\" title=\"User:Philafrenzy\">Philafrenzy</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 153338481,
+          "ns": 6,
+          "title": "File:Palace of Westminster London 2023 01.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2024-09-29T19:57:13Z",
+              "size": 13214997,
+              "width": 5333,
+              "height": 3560,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Palace_of_Westminster_London_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_London_2023_01.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153338481",
+              "sha1": "cd3ced5b7f271ea624d82119155c126b12790a67",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2024-09-29 19:57:13",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Palace of Westminster London 2023 01",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Taken with Nikon D750|ISO speed rating 100|Taken with AF-S Nikkor 24-120mm f/4G ED VR|Self-published work|Exposure time 1/60 sec|Listed buildings in England with known IDs|Photos by User:Julian Herzog|Westminster Bridge with Palace of Westminster|F-number f/10|Images from Wiki Loves Monuments 2024|Lens focal length 48 mm|Uploaded via Campaign:wlm-gb-eng|Images from Wiki Loves Monuments missing SDC creator|Images from Wiki Loves Monuments 2024 in the United Kingdom|Images from Wiki Loves Monuments 2024 in England|Images from Wiki Loves Monuments 2024 in the United Kingdom for prejury|WLM-UK 2024 unfiltered 09-29|Photos from Wiki Loves Monuments 2024-gb by Julian Herzog|Photos of London by Julian Herzog",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "quality",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.499407",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.120165",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Palace of Westminster and Westminster bridge seen from the eastern shore of the Thames, with autumnal leaves in the foreground.\n<table class=\"layouttemplate\" style=\"width:400px; text-align:left; color:var(--color-base, #202122); background:var(--background-color-base, #fff); border:1px solid var(--border-color-base, #a2a9b1); margin:1px;\" dir=\"ltr\">\n<tbody><tr><td style=\"font-size:1.0em; line-height:1.5em; padding:0 5px;\" lang=\"en\">\n<p>This is a photo of <a href=\"https://en.wikipedia.org/wiki/Listed_building#England_and_Wales\" class=\"extiw\" title=\"en:Listed building\">listed building</a> number <span class=\"plainlinks\"><a rel=\"nofollow\" class=\"external text\" href=\"https://historicengland.org.uk/listing/the-list/list-entry/1226284?section=official-list-entry\">1226284</a></span>.<br>\n</p>\n</td></tr>\n</tbody></table>",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2023-11-17 12:53:15",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Julian_Herzog\" title=\"User:Julian Herzog\">Julian Herzog</a> (<a rel=\"nofollow\" class=\"external text\" href=\"http://julianherzog.com\">Website</a>)<br>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

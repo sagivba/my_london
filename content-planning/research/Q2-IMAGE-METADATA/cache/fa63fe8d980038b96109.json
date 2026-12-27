@@ -1,0 +1,812 @@
+{
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url%7Csize%7Cextmetadata%7Csha1%7Cmime%7Ctimestamp&prop=imageinfo&redirects=1&titles=File%3ADesign+Museum%2C+Kensington+-+London+-+DSC01553.jpg%7CFile%3ADesign+Museum%2C+Kensington+exterior+2017-09-16.jpg%7CFile%3AEntrance+to+William+Morris+Gallery%2C+Walthamstow+-+2022-10-01.jpg%7CFile%3AEntrance+to+future+Museum+of+London+Smithfield+Market.jpg%7CFile%3AEntrance+to+the+Courtauld+Gallery.jpg%7CFile%3AFlamsteed+House+-+Royal+Observatory+Greenwich+%288131054114%29.jpg%7CFile%3AFloor+Vent+Courtauld+Institute+bw+%285131037181%29.jpg%7CFile%3AFreud+Museum+London+1.jpg",
+  "retrieved_utc": "2026-12-27T05:38:17Z",
+  "response": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 10085897,
+          "ns": 6,
+          "title": "File:Freud Museum London 1.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2010-04-21T14:44:12Z",
+              "size": 4751008,
+              "width": 4416,
+              "height": 3312,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Freud_Museum_London_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Freud_Museum_London_1.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10085897",
+              "sha1": "f335a8b67dcc5705a450de8e80b6ac783820fa65",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2010-04-21 14:44:12",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Freud Museum London 1",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "GFDL|Taken with Canon Digital IXUS 980 IS|License migration redundant|Freud Museum, London|Self-published work|Windows in the London Borough of Camden",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Sigmund Freud Museum London (view from the garden)",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2010-04-18",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rup11\" title=\"User:Rup11\">Rup11</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-3.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 10686564,
+          "ns": 6,
+          "title": "File:Entrance to the Courtauld Gallery.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2010-06-20T17:11:12Z",
+              "size": 2557942,
+              "width": 2592,
+              "height": 3888,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Entrance_to_the_Courtauld_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Courtauld_Gallery.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10686564",
+              "sha1": "1a3f29e90461cbc23bc99f715bbef0bc8e46266f",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2010-06-20 17:11:12",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Entrance to the Courtauld Gallery",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Courtauld Gallery (building)|Self-published work|Doors in the City of Westminster|Photos by Mike Peel using a Canon EOS 400D|Open doors in London|Interior doors in London",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Entrance to the Courtauld Gallery.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2009-09-13",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Photograph by <a href=\"//commons.wikimedia.org/wiki/User:Mike_Peel\" title=\"User:Mike Peel\">Mike Peel</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.mikepeel.net/\">www.mikepeel.net</a>).",
+                  "source": "commons-desc-page"
+                },
+                "Permission": {
+                  "value": "CC-BY-SA-4.0. Please attribute as per the author line above.",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Attribution": {
+                  "value": "Photograph by <a href=\"//commons.wikimedia.org/wiki/User:Mike_Peel\" title=\"User:Mike Peel\">Mike Peel</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.mikepeel.net/\">www.mikepeel.net</a>).",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 27908362,
+          "ns": 6,
+          "title": "File:Floor Vent Courtauld Institute bw (5131037181).jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2013-08-27T18:41:32Z",
+              "size": 2227228,
+              "width": 2104,
+              "height": 2104,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Floor_Vent_Courtauld_Institute_bw_%285131037181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Floor_Vent_Courtauld_Institute_bw_(5131037181).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27908362",
+              "sha1": "6c31aab86aa04eded952eca0f97ac3c43c79786c",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2013-08-27 18:41:32",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Floor Vent Courtauld Institute bw (5131037181)",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Taken with Canon EOS 50D|Courtauld Gallery (building)|Flickr images reviewed by File Upload Bot (Magnus Manske)|United Kingdom photographs taken on 2010-10-26|Photographs by Tony Hisgett|Files with coordinates missing SDC location of creation (51° N, 1° W)",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.511573",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.117824",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Floor Vent Courtauld Institute bw",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2010-10-26 14:02",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/hisgett/5131037181/\">Floor Vent Courtauld Institute bw</a>\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Tm\" title=\"User:Tm\">tm</a></li></ul>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37804979@N00\">Tony Hisgett</a> from Birmingham, UK",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 105205591,
+          "ns": 6,
+          "title": "File:Flamsteed House - Royal Observatory Greenwich (8131054114).jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2021-05-12T11:18:37Z",
+              "size": 3911111,
+              "width": 4288,
+              "height": 3216,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Flamsteed_House_-_Royal_Observatory_Greenwich_%288131054114%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Flamsteed_House_-_Royal_Observatory_Greenwich_(8131054114).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/105205591",
+              "sha1": "e7f0c2c02412d3ab2ccfca84b91a59482d436163",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2021-05-12 11:18:37",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Flamsteed House - Royal Observatory Greenwich (8131054114)",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Flamsteed House|Flickr images reviewed by FlickreviewR 2|Files with coordinates missing SDC location of creation (51° N, 1° W)",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.477975",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.002059",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "<p>This is Flamsteed House at the Royal Observatory Greenwich. One gallery inside houses Harrison's sea clocks.\n</p><p>It is the oldest of the observatory buildings here. Dating back to the time of Charles II (although he never came here).\n</p><p>In 1676 the first Astronomer Royal John Flamsteed moved in to this building. He worked at the Observatory for 43 years!\n</p><p>The building had become widely known as ‘Flamsteed House’ even before his death there in 1719. \n</p><p>Grade I listed building.\n</p><p>&lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://www.britishlistedbuildings.co.uk/en-200387-royal-observatory-flamsteed-house-greate\">http://www.britishlistedbuildings.co.uk/en-200387-royal-observatory-flamsteed-house-greate</a>\" rel=\"noreferrer nofollow\"&gt;Royal Observatory Flamsteed House, Greenwich&lt;/a&gt;\n</p><p>1.\n4412 GREENWICH PARK SE10\n</p><p>Royal Observatory\nFlamsteed House\nTQ 3877 26/G54\n</p><p>I\n</p><p><br>\n2.\n1675-6 with later additions, attributed to Sir Christopher Wren. Main North\nfront of 2 storeys. 3 window centre with square 3-storey angle towers. Projecting\neaves cornices and domed caps with high vanes to towers. Red brick with white\nstone quoins, both to towers and to main building. Very tall 1st floor with\nprojecting cornice and balustrade over between towers. Very long plain central\nwindow in chamfered stone architrave. Wrought iron balcony. Side windows in\nmoulded, shouldered architraves. Stone string at 1st floor level. 7-window\nground floor. Parapet with stone coping has scrolled ramped inner part sweeping\nup almost to cornice of main block. Moulded architraves to ground floor windows.\nDoor at left opening to walled terrace blocked at either end by 2-storey, 1-window\nC18 pavilions in similar style with domes. Rear elevation a large canted bay\nwith coved and moulded cornice and balustraded parapet. 1st floor only visible\nas 1-storey C19 brick extension masks ground floor. Entrance on East, in angle\nat right, has porch protection with roof sloping up to front parapet. Side and\nrear windows very long casements in shouldered, moulded stone architraves. Beneath\nEast window a plaque in richly carved baroque stone frame with serpentine open\npediment, bears Latin inscription stating that Charles II founded the observatory\nin 1676. Inside a staircase with barley-sugar twist columns leads to the octagon\nroom containing historic portraits, telescopes and clocks. Coved, octagonal\nceiling centre wth decorative border. Moulded and coved cornice with garlands\nin high relief and royal ciphers. A later staircase leads down to the rear extension\nnow laid out as a museum of historic astronomical instruments.\n</p><p><br>\nListing NGR: TQ3888877321\n</p><p>The small building on the right is the Camera Obscura. I went into the dark room, but wasn't sure how it worked (you enter through a black curtain). Anyway near here you can see good views of London's skyline.\n</p>\nThe one o'clock time signal is above the Octagon Room.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2012-10-14 12:12",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ell-r-brown/8131054114/\">Flamsteed House - Royal Observatory Greenwich</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/39415781@N06\">Elliott Brown</a> from Birmingham, United Kingdom",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 123911904,
+          "ns": 6,
+          "title": "File:Entrance to William Morris Gallery, Walthamstow - 2022-10-01.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2022-10-08T10:53:12Z",
+              "size": 12010458,
+              "width": 3456,
+              "height": 5184,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Entrance_to_William_Morris_Gallery%2C_Walthamstow_-_2022-10-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Entrance_to_William_Morris_Gallery,_Walthamstow_-_2022-10-01.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123911904",
+              "sha1": "25d7ace0e6901112991ab64c288d0aceee43b934",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2022-10-08 10:53:12",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Entrance to William Morris Gallery, Walthamstow - 2022-10-01",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "William Morris Gallery|Self-published work|Photographs by the wub|Listed buildings in England with known IDs|Doors in the London Borough of Waltham Forest|2022 in the London Borough of Waltham Forest|October 2022 in London",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "51.591173",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-0.020275",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Entrance to William Morris Gallery, Walthamstow\n<table class=\"layouttemplate\" style=\"width:400px; text-align:left; color:var(--color-base, #202122); background:var(--background-color-base, #fff); border:1px solid var(--border-color-base, #a2a9b1); margin:1px;\" dir=\"ltr\">\n<tbody><tr><td style=\"font-size:1.0em; line-height:1.5em; padding:0 5px;\" lang=\"en\">\n<p>This is a photo of <a href=\"https://en.wikipedia.org/wiki/Listed_building#England_and_Wales\" class=\"extiw\" title=\"en:Listed building\">listed building</a> number <span class=\"plainlinks\"><a rel=\"nofollow\" class=\"external text\" href=\"https://historicengland.org.uk/listing/the-list/list-entry/1065620?section=official-list-entry\">1065620</a></span>.<br>\n</p>\n</td></tr>\n</tbody></table>",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2022-10-01 16:48:20",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:The_wub\" title=\"User:The wub\">The wub</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 134538798,
+          "ns": 6,
+          "title": "File:Entrance to future Museum of London Smithfield Market.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2023-07-17T17:09:32Z",
+              "size": 6131821,
+              "width": 6016,
+              "height": 4000,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Entrance_to_future_Museum_of_London_Smithfield_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Entrance_to_future_Museum_of_London_Smithfield_Market.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/134538798",
+              "sha1": "ad7a013a89336bcffe139c97515aab2228a87a17",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2023-07-17 17:09:32",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Entrance to future Museum of London Smithfield Market",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Smithfield Market|Flickr images reviewed by FlickreviewR 2",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Smithfield Market being converted to Future Museum of London",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2022-03-31 08:54:12",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/londonmatt/51986416820/\">https://www.flickr.com/photos/londonmatt/51986416820/</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Matt Brown",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 150788782,
+          "ns": 6,
+          "title": "File:Design Museum, Kensington - London - DSC01553.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2024-07-25T14:22:36Z",
+              "size": 4020914,
+              "width": 5472,
+              "height": 3648,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Design_Museum%2C_Kensington_-_London_-_DSC01553.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Design_Museum,_Kensington_-_London_-_DSC01553.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/150788782",
+              "sha1": "a541012ecc04dfc29f76a678758fa92cab5a3ca9",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2024-07-25 14:22:36",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Design Museum, Kensington - London - DSC01553",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "CC-Zero|Self-published work|Interior of the Design Museum, Kensington",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Design Museum, Kensington - London, England.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2024-05-22 06:17:15",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Zero, Public Domain Dedication",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        },
+        {
+          "pageid": 171926282,
+          "ns": 6,
+          "title": "File:Design Museum, Kensington exterior 2017-09-16.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2025-08-07T23:34:38Z",
+              "size": 12463682,
+              "width": 4928,
+              "height": 3264,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Design_Museum%2C_Kensington_exterior_2017-09-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Design_Museum,_Kensington_exterior_2017-09-16.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/171926282",
+              "sha1": "4e7fc143fe21fa0c68735d83084c6ee5d568968c",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2025-08-07 23:34:38",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Design Museum, Kensington exterior 2017-09-16",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Flickr images reviewed by FlickreviewR 2|London photographs taken on 2017-09-16|Exterior of the Design Museum, Kensington|Flickr images missing SDC published in",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Design Museum, Kensington",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2017-09-16 11:17:37",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/60179301@N00/37110601936/\">https://www.flickr.com/photos/60179301@N00/37110601936/</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Ben Sutherland",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-2.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

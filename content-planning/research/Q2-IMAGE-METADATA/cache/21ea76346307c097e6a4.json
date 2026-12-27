@@ -1,0 +1,32 @@
+{
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=6&srsearch=%22Jewish+Museum+London%22+%22JW3%22",
+  "retrieved_utc": "2026-12-27T05:39:08Z",
+  "response": {
+    "batchcomplete": true,
+    "query": {
+      "searchinfo": {
+        "totalhits": 2
+      },
+      "search": [
+        {
+          "ns": 6,
+          "title": "File:Lovelock Hostage Bridge Tribute.jpg",
+          "pageid": 195920577,
+          "size": 569,
+          "wordcount": 154,
+          "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+          "timestamp": "2026-09-11T13:17:07Z"
+        },
+        {
+          "ns": 6,
+          "title": "File:Lovelock Hostage Bridge installation.jpg",
+          "pageid": 195920578,
+          "size": 570,
+          "wordcount": 154,
+          "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+          "timestamp": "2026-09-11T13:17:03Z"
+        }
+      ]
+    }
+  }
+}

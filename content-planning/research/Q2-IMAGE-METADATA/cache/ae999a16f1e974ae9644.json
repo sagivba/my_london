@@ -1,0 +1,86 @@
+{
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=6&srsearch=%22Courtauld+Gallery%22+%222022%22+filetype%3Abitmap",
+  "retrieved_utc": "2026-12-27T05:38:58Z",
+  "response": {
+    "batchcomplete": true,
+    "query": {
+      "searchinfo": {
+        "totalhits": 8
+      },
+      "search": [
+        {
+          "ns": 6,
+          "title": "File:Just Stop Oil Courtauld Gallery 30062022.png",
+          "pageid": 126592891,
+          "size": 431,
+          "wordcount": 7,
+          "snippet": "English determination method or standard: SHA-1",
+          "timestamp": "2026-05-20T07:00:27Z"
+        },
+        {
+          "ns": 6,
+          "title": "File:Inside the Courtauld Institute art gallery - geograph.org.uk - 7326821.jpg",
+          "pageid": 158961124,
+          "size": 134,
+          "wordcount": 195,
+          "snippet": "This file is licensed under the Creative Commons Attribution-Share Alike 2.0 Generic license. Attribution: Inside the Courtauld Institute art gallery by Roy",
+          "timestamp": "2025-03-04T17:12:41Z"
+        },
+        {
+          "ns": 6,
+          "title": "File:Rubens - RKDimages, 24646.jpg",
+          "pageid": 88472937,
+          "size": 780,
+          "wordcount": 45,
+          "snippet": "English stated in: RKDimages RKDimages ID: 24646 retrieved: 15 March 2022 stated in: RKDimages RKDimages ID: 24646 retrieved: 15 March 2022 operator: RKDimages",
+          "timestamp": "2022-07-23T12:12:43Z"
+        },
+        {
+          "ns": 6,
+          "title": "File:Rubens - RKDimages, 67124.jpg",
+          "pageid": 88705740,
+          "size": 679,
+          "wordcount": 51,
+          "snippet": "English stated in: RKDimages RKDimages ID: 67124 retrieved: 15 March 2022 stated in: RKDimages RKDimages ID: 67124 retrieved: 15 March 2022 operator: RKDimages",
+          "timestamp": "2026-12-25T06:22:50Z"
+        },
+        {
+          "ns": 6,
+          "title": "File:Rubens - RKDimages, 257637.jpg",
+          "pageid": 89022889,
+          "size": 684,
+          "wordcount": 51,
+          "snippet": "English stated in: RKDimages RKDimages ID: 257637 retrieved: 15 March 2022 stated in: RKDimages RKDimages ID: 257637 retrieved: 15 March 2022 operator:",
+          "timestamp": "2026-12-19T06:18:40Z"
+        },
+        {
+          "ns": 6,
+          "title": "File:Rubens - RKDimages, 24597.jpg",
+          "pageid": 88472874,
+          "size": 789,
+          "wordcount": 51,
+          "snippet": "English stated in: RKDimages RKDimages ID: 24597 retrieved: 15 March 2022 stated in: RKDimages RKDimages ID: 24597 retrieved: 15 March 2022 operator: RKDimages",
+          "timestamp": "2026-12-11T02:48:15Z"
+        },
+        {
+          "ns": 6,
+          "title": "File:Rubens - RKDimages, 266109.jpg",
+          "pageid": 88705208,
+          "size": 734,
+          "wordcount": 51,
+          "snippet": "English stated in: RKDimages RKDimages ID: 266109 retrieved: 15 March 2022 stated in: RKDimages RKDimages ID: 266109 retrieved: 15 March 2022 operator:",
+          "timestamp": "2026-03-15T04:15:17Z"
+        },
+        {
+          "ns": 6,
+          "title": "File:Rubens - RKDimages, 27749.jpg",
+          "pageid": 88602629,
+          "size": 888,
+          "wordcount": 51,
+          "snippet": "English stated in: RKDimages RKDimages ID: 27749 retrieved: 15 March 2022 stated in: RKDimages RKDimages ID: 27749 retrieved: 15 March 2022 operator: RKDimages",
+          "timestamp": "2026-12-25T06:17:00Z"
+        }
+      ]
+    }
+  }
+}
