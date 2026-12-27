@@ -1,0 +1,836 @@
+{
+  "baseline": "de93c80646df2af36b08dd42e30df1468782a257",
+  "batches": {
+    "01-10": {
+      "PLACE-0001": {
+        "file": "05B_PLACE-0001.md",
+        "update": "בחלקים רבים של המצודה יש מדרגות וריצוף אבנים לא אחיד. במגדל הלבן מעלית למפלס המרתף, בהפעלת הצוות, והקומות העליונות דורשות מדרגות. אין שמירת מזוודות, ומזוודות ותיקים גדולים או עם גלגלים אסורים בכניסה.",
+        "remaining": "תצוגת הפריטים הספציפיים עשויה להשתנות. זהות עצמות הנסיכים וראשית אגדת העורבים נותרו פתוחות.",
+        "sources": [
+          {
+            "label": "מדריך הנגישות של המצודה",
+            "url": "https://www.hrp.org.uk/tower-of-london/visit/accessibility/"
+          },
+          {
+            "label": "כללי הביקור",
+            "url": "https://www.hrp.org.uk/tower-of-london/visit/"
+          }
+        ],
+        "edited": true,
+        "sha256": "1d72db01cde0b9b4b9ded2e5b5527d7b0dabd9d8771258784125d8a63e907436"
+      },
+      "PLACE-0002": {
+        "file": "05B_PLACE-0002.md",
+        "update": "הגלריות בכיפה נגישות במדרגות בלבד. הקתדרלה מפרסמת מפה נפרדת לקומת הכנסייה, לקריפטה ולכיפה, ומציעה מידע על רמפות ומעליות לחלקים הנגישים.",
+        "remaining": "דף הפסל מאשר את שיוכו לאוסף. מקום הצגתו במועד עתידי והסתירה במניין השנים במקור על דגדייל נותרו פתוחים.",
+        "sources": [
+          {
+            "label": "תכנון הביקור",
+            "url": "https://www.stpauls.co.uk/planning-your-visit"
+          },
+          {
+            "label": "רשומת הפסל",
+            "url": "https://www.stpauls.co.uk/crucified-christ"
+          }
+        ],
+        "edited": true,
+        "sha256": "2a3c0201c773fedbb81fe34f9acde922cf83dc57308e8a31901ac40d278d66aa"
+      },
+      "PLACE-0003": {
+        "file": "05B_PLACE-0003.md",
+        "update": "דף המוזיאון של הבנק מאשר שהכניסה חופשית ושהכתובת היא Bartholomew Lane.",
+        "remaining": "מיקום הפסיפס וזמינות פריטים מסוימים לא אושרו. נשמר ההבדל בין טווחי הבנייה בשני המקורות.",
+        "sources": [
+          {
+            "label": "מוזיאון בנק אנגליה",
+            "url": "https://www.bankofengland.co.uk/museum"
+          },
+          {
+            "label": "כניסה למוזיאון",
+            "url": "https://www.bankofengland.co.uk/museum/plan-your-visit"
+          }
+        ],
+        "edited": true,
+        "sha256": "53baa3010a4d7290af0ae788f582e0561cdab8fc66a510245896e5bf901ff6d5"
+      },
+      "PLACE-0004": {
+        "file": "05B_PLACE-0004.md",
+        "update": "שירות בתי המשפט מציין גישה ללא מדרגות מהרחוב לאולמות הדיונים. הכניסה עוברת בידוק ביטחוני. אם הגעתם לצפות בדיון, בדקו מראש שהוא פתוח לציבור.",
+        "remaining": "לוח הדיונים והגבלות תיק מסוים משתנים. גורל דיירי שטח הבנייה עדיין דורש מקור ארכיוני.",
+        "sources": [
+          {
+            "label": "שירות בתי המשפט",
+            "url": "https://www.find-court-tribunal.service.gov.uk/courts/royal-courts-of-justice"
+          },
+          {
+            "label": "הנחיות הבידוק",
+            "url": "https://www.gov.uk/guidance/what-to-expect-coming-to-a-court-or-tribunal"
+          }
+        ],
+        "edited": true,
+        "sha256": "604157b62e5dae2bb2a25221e2319e00e9c6de5642a880126ea69ef73ce92272"
+      },
+      "PLACE-0005": {
+        "file": "05B_PLACE-0005.md",
+        "update": "העירייה מאשרת שהגלריה והאמפיתיאטרון כלולים בכרטיס כניסה כללי וחינמי. אפשר להזמין מראש או לגשת ביום הביקור בכפוף לפתיחה.",
+        "remaining": "לקריפטות ולאולם הגדול יש הסדרים נפרדים. גישה לקריפטות ופרטי ההיסטוריה המבנית נשארו פתוחים.",
+        "sources": [
+          {
+            "label": "דף הביקור של עיריית הסיטי",
+            "url": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery"
+          }
+        ],
+        "edited": true,
+        "sha256": "157f10a6b1e8789d64115848e9fdb1cf4a4fd527e73a75cee0e77b7617b8f26d"
+      },
+      "PLACE-0006": {
+        "file": "05B_PLACE-0006.md",
+        "update": "העירייה ממליצה להזמין מראש כרטיס כניסה חינמי לגלריה ולאמפיתיאטרון. אפשר להגיע גם ללא הזמנה, בכפוף לפתיחה.",
+        "remaining": "הערכת קיבולת הזירה והיקף השרידים נשענים על חומרי התצוגה. תוכנית חפירה מלאה תידרש אם מרחיבים את התיאור.",
+        "sources": [
+          {
+            "label": "הגלריה והאמפיתיאטרון באתר העירייה",
+            "url": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery"
+          }
+        ],
+        "edited": true,
+        "sha256": "1ca0b90f53779f0d9915d52bb4e2cfc1e006f9fce67fdc016f78d3d2f1e9d9db"
+      },
+      "PLACE-0007": {
+        "file": "05B_PLACE-0007.md",
+        "update": "המוזיאון מקבל מבקרים בשוק הכללי בסמית׳פילד. הכניסות הציבוריות הן מרחוב West Smithfield ומרחוב Charterhouse, ושתיהן ללא מדרגות. הכניסה הכללית חופשית, והזמנה מראש מומלצת.",
+        "remaining": "יש לברר מראש אילו תערוכות דורשות כרטיס נפרד. מועד פתיחת שלב שוק העופות ופרטי המקור הקדום נותרו פתוחים.",
+        "sources": [
+          {
+            "label": "המוזיאון בסמית׳פילד",
+            "url": "https://www.londonmuseum.org.uk/smithfield/"
+          },
+          {
+            "label": "כניסות ותכנון ביקור",
+            "url": "https://www.londonmuseum.org.uk/smithfield/visit/"
+          }
+        ],
+        "edited": true,
+        "sha256": "b9449be081b8cb7d0a34ca0f8901e037181990e15a490570c47532cc7f9a41a5"
+      },
+      "PLACE-0008": {
+        "file": "05B_PLACE-0008.md",
+        "update": "",
+        "remaining": "עמוד המפעיל החזיר חסימת גישה. המקור העירוני הזמין לא הכריע לגבי חוויה חלופית למיצג או אילו לוחות מוצגים, והמדידות של שחזור 1962 עדיין חלוקות.",
+        "sources": [],
+        "edited": false,
+        "sha256": "3b442838e5dc12af1b067b6522ee5ea6e9a14a8ed9b172cf6194be1a3e8855e5"
+      },
+      "PLACE-0009": {
+        "file": "05B_PLACE-0009.md",
+        "update": "",
+        "remaining": "דף הגשר בכתובת שנבדקה החזיר 404. עבודות זמניות ומצב ציורי המסטיק נשארו תלויי מועד.",
+        "sources": [],
+        "edited": false,
+        "sha256": "f3fb8415fc1ac38d8e43ad927ca164c8ad6bf44caf0af3acd833eabda929aca8"
+      },
+      "PLACE-0010": {
+        "file": "05B_PLACE-0010.md",
+        "update": "הגלוב והמופעים באולם המקורה כוללים מקומות לכיסאות גלגלים. בגלוב עצמו יש מקומות על משטח בחצר וביציע האמצעי, שהגישה אליו במעלית. מספר המקומות מוגבל ומומלץ לתאם מראש.",
+        "remaining": "מקום פנוי ותנאי הישיבה נקבעים לפי מופע. סדר ההצגות הראשונות נשאר שאלה היסטורית.",
+        "sources": [
+          {
+            "label": "נגישות בגלוב",
+            "url": "https://www.shakespearesglobe.com/visit/access/"
+          }
+        ],
+        "edited": true,
+        "sha256": "9962507eb45b544b1e9308f4bc11ae23082842a702c8e828ee2f801eca36131c"
+      }
+    },
+    "11-20": {
+      "PLACE-0011": {
+        "file": "05B_PLACE-0011.md",
+        "update": "לפי הפרלמנט, סיור ביג בן מיועד מגיל 11 ומחייב עלייה ב-334 מדרגות לולייניות צרות. הפעמונים ומנגנון השעון רועשים, ובסיור מספקים מגיני אוזניים. הזמנת סיור למגדל נפרדת מן הביקור בארמון.",
+        "remaining": "לוח הסיורים והדיונים תלוי מועד. הסתירה בתיארוך תחרות התכנון נשארה פתוחה.",
+        "sources": [
+          {
+            "label": "סיור ביג בן בפרלמנט",
+            "url": "https://www.parliament.uk/visiting/visiting-and-tours/big-ben-tour/"
+          }
+        ],
+        "edited": true,
+        "sha256": "b86e4e8c4bcaa2624ef3b0eb23895d94b508c94e15e26327ecd8ee489d8a0a8b"
+      },
+      "PLACE-0012": {
+        "file": "05B_PLACE-0012.md",
+        "update": "מנזר וסטמינסטר מפרסם כניסה ללא מדרגות דרך הדלת הצפונית, הדלת המערבית הגדולה והכניסה לקלויסטר מ-Dean’s Yard. בדרך לקפלת הגבירה ולקברים הסמוכים מפורטות 12 מדרגות, ועוד שלוש בכניסה לכל אחד מהחללים. ימי ראשון מיועדים לתפילה.",
+        "remaining": "מועדי פולחן, טקסים ושינויי גישה תלויי ביקור. ממדי הקפלה לא נדרשו להכרעה.",
+        "sources": [
+          {
+            "label": "דף הביקור והנגישות של המנזר",
+            "url": "https://www.westminster-abbey.org/visit-us"
+          }
+        ],
+        "edited": true,
+        "sha256": "0d417bce589b3bf56dffd22696de42ff91c8b0ca003ad738b9adff9249141541"
+      },
+      "PLACE-0013": {
+        "file": "05B_PLACE-0013.md",
+        "update": "הכניסה ללא מדרגות היא מ-Horse Guards Road. מעלית יורדת מן הרחוב למרתף, אבל ברצף הביקור יש מעבר ברוחב 68 סנטימטרים ופנייה הדוקה. למי שנעזר בכיסא רחב או בקלנועית כדאי לברר עם המוזיאון אפשרות מעבר או השאלת כיסא מראש.",
+        "remaining": "רשימה מלאה של מקור ושחזור בחדר המפות לא נמצאה. התאמה אישית של עזר ניידות וזמינות מעלית דורשות בדיקה סמוך לביקור.",
+        "sources": [
+          {
+            "label": "מדריך הנגישות של חדרי המלחמה",
+            "url": "https://www.iwm.org.uk/visits/churchill-war-rooms/accessibility"
+          }
+        ],
+        "edited": true,
+        "sha256": "124aab4538e4db9fd9efedc7b0542392e65d4d590a3c209fe372fecd0bd24766"
+      },
+      "PLACE-0014": {
+        "file": "05B_PLACE-0014.md",
+        "update": "בעת הבדיקה רשומת דיוקן צ׳אנדוס של הגלריה ציינה שהוא מוצג בחדר 3 בקומה השלישית. אותה רשומה מייחסת אותו בזהירות לג׳ון טיילור. כדאי לבדוק שוב לפני נסיעה מיוחדת.",
+        "remaining": "הייחוס האמנותי נותר מסויג. פרטי הנגזרת D40739 לא אומתו.",
+        "sources": [
+          {
+            "label": "רשומת דיוקן שייקספיר",
+            "url": "https://www.npg.org.uk/collections/search/portrait/mw11574/William-Shakespeare"
+          },
+          {
+            "label": "דף הביקור",
+            "url": "https://www.npg.org.uk/visit/"
+          }
+        ],
+        "edited": true,
+        "sha256": "66016be09c8634382078fbeddc0087b6b6626d5d325c64ceb7876deb6ed70b00"
+      },
+      "PLACE-0015": {
+        "file": "05B_PLACE-0015.md",
+        "update": "רשומת דיוקן ארנולפיני ציינה בעת הבדיקה את גלריה C. כניסת אגף סיינסברי היא הכניסה הראשית, ולפי הגלריה היא ללא מדרגות.",
+        "remaining": "מיקום היצירה יכול להשתנות. העמודים השלמים מבית קרלטון ומניין כולל של האוסף נותרו מסויגים.",
+        "sources": [
+          {
+            "label": "רשומת דיוקן ארנולפיני",
+            "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+          },
+          {
+            "label": "גישה לגלריה הלאומית",
+            "url": "https://www.nationalgallery.org.uk/visiting/access"
+          }
+        ],
+        "edited": true,
+        "sha256": "cd712dde647d38aed825c4278a1788e822ab86128bf8dcd218ea9e9dee15299c"
+      },
+      "PLACE-0016": {
+        "file": "05B_PLACE-0016.md",
+        "update": "העמוד הרשמי של ״בר בפולי ברז׳ר״ מפנה בגוף תיאור היצירה לאולם הגדול של LVMH בקומה השלישית. באותו עמוד מופיעה גם תווית לחדר 5, ולכן עדיף לאמת את האולם עם צוות הגלריה.",
+        "remaining": "המיקום המדויק לא הוכרע בשל הסתירה בעמוד עצמו. זמינות היצירה והארגזים משתנה.",
+        "sources": [
+          {
+            "label": "רשומת ציור מאנה",
+            "url": "https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/"
+          }
+        ],
+        "edited": true,
+        "sha256": "a033e1ce25cc25a7b48b4a45c56bfb3886e978c11241879193dfde05596693fc"
+      },
+      "PLACE-0017": {
+        "file": "05B_PLACE-0017.md",
+        "update": "בדף מתחם סומרסט האוס מופיעה כניסה מן הסטרנד. לפני ביקור בתערוכה, בדקו בדף האירוע את אולם הכניסה ואת תנאי הכרטיס.",
+        "remaining": "גישה ללא מדרגות לחצר ולאולם מסוים לא הוכרעה מעמוד הכניסה הכללי.",
+        "sources": [
+          {
+            "label": "ביקור בסומרסט האוס",
+            "url": "https://www.somersethouse.org.uk/visit-us"
+          }
+        ],
+        "edited": true,
+        "sha256": "287740162ad28c98bda66dfc3316bb31406a6baa0ad0bd7987099a7a9da57200"
+      },
+      "PLACE-0018": {
+        "file": "05B_PLACE-0018.md",
+        "update": "הפתיחה הכללית של חדרי השרד מתוכננת לפי Royal Collection Trust ל-8 ביולי עד 26 בספטמבר 2027. בחודשים שלפניה מוצעים סיורים נפרדים במועדים נבחרים, ובהם סיור מודרך באגף המזרחי. יש להזמין מראש כניסה ללא מדרגות.",
+        "remaining": "מלאי כרטיסים ומראה המרפסת בסיור מסוים משתנים. הפתיחה הכללית אינה באפריל.",
+        "sources": [
+          {
+            "label": "ביקור בארמון בקינגהאם",
+            "url": "https://www.rct.uk/visit/buckingham-palace"
+          }
+        ],
+        "edited": true,
+        "sha256": "aef717c93afaef351dc7082b514fc07ae614f75d2bd4cd174984fd07b6b5865f"
+      },
+      "PLACE-0019": {
+        "file": "05B_PLACE-0019_PLACE-0020.md",
+        "update": "הכניסה הראשית למכון מרחוב Albemarle היא ללא מדרגות, ומעלית באטריום משרתת את השטחים הציבוריים. לאולם ההרצאות ארבעה מקומות לכיסאות גלגלים, וזמינותם תלויה באירוע.",
+        "remaining": "מועדי הרצאות וסיורי היכרות תלויים בלוח האירועים.",
+        "sources": [
+          {
+            "label": "גישה למכון המלכותי",
+            "url": "https://www.rigb.org/visit"
+          }
+        ],
+        "edited": true,
+        "sha256": "6d7227eac69a36d85ee42c065a4c6d517bbe3bbeae7e4ecfc5b14ccfe380f1c7"
+      },
+      "PLACE-0020": {
+        "file": "05B_PLACE-0019_PLACE-0020.md",
+        "update": "",
+        "remaining": "הכניסה למוזיאון פאראדיי חופשית והמעלית מחברת את המפלסים הציבוריים לפי דף המכון. הפרטים שולבו בטיוטה המשותפת. זמינות מכשירים מסוימים וההבחנה בין מקור לשחזור נותרו לבדיקה.",
+        "sources": [
+          {
+            "label": "המכון המלכותי ומוזיאון פאראדיי",
+            "url": "https://www.rigb.org/visit"
+          }
+        ],
+        "edited": false,
+        "sha256": "6d7227eac69a36d85ee42c065a4c6d517bbe3bbeae7e4ecfc5b14ccfe380f1c7"
+      }
+    },
+    "21-30": {
+      "PLACE-0021": {
+        "file": "05B_PLACE-0021.md",
+        "update": "רשומת מגן באטרסי מציינת תצוגה באולם 50, ויטרינה 17. רשומת קסדת ווטרלו מציינת את אותו אולם, ויטרינה 9. בתיאור הקסדה השלייה מתוארכת לתחילת שנות השישים של המאה ה-19, ואילו 1868 מופיעה בהערת הרכישה כשנת ההשאלה למוזיאון.",
+        "remaining": "תאריך שלייה מדויק ונסיבות הפקדת החפצים בנהר נשארו פתוחים. מיקומי הוויטרינות עשויים להשתנות.",
+        "sources": [
+          {
+            "label": "רשומת המגן",
+            "url": "https://www.britishmuseum.org/collection/object/H_1857-0715-1"
+          },
+          {
+            "label": "רשומת הקסדה",
+            "url": "https://www.britishmuseum.org/collection/object/H_1988-1004-1"
+          }
+        ],
+        "edited": true,
+        "sha256": "17c378477a93717c0aef0af2b35049f810a220f2733639596f8c4908af185a8c"
+      },
+      "PLACE-0022": {
+        "file": "05B_PLACE-0022.md",
+        "update": "לפי דף המוזיאון, פתיחת הלוחות הצפוניים חושפת את ״דרכו של הולל״ ב-14:00. גומחת חדר התמונות בדרום נפתחת ב-11:00, ב-15:00 וב-16:00 לפי הלוח שנבדק.",
+        "remaining": "ההדגמות והגישה בין הקומות עשויות להשתנות. פרטי הביוגרפיה המוקדמת אינם נדרשים לתכנון ביקור.",
+        "sources": [
+          {
+            "label": "מועדי פתיחת הלוחות",
+            "url": "https://www.soane.org/your-visit"
+          }
+        ],
+        "edited": true,
+        "sha256": "c8898356f9211514d1ee8d661e29835a2f856796d57b902bad877662bd0b953d"
+      },
+      "PLACE-0023": {
+        "file": "05B_PLACE-0023.md",
+        "update": "לעיון בחדרי הקריאה נדרש Reader Pass חינמי. נרשמים בסנט פנקראס עם הזיהוי שהספרייה מפרטת, והכרטיס תקף לשלוש שנים. אפשר לבדוק בנפרד אם הפריט המבוקש זמין להזמנה בחדר הקריאה.",
+        "remaining": "זמינות כתב יד מסוים, גישה מותאמת וסדר העברת הכרכים נשארו מחוץ להכרעה.",
+        "sources": [
+          {
+            "label": "הנחיות Reader Pass",
+            "url": "https://www.bl.uk/visit/reader-pass"
+          }
+        ],
+        "edited": true,
+        "sha256": "8de1772db48f72d1da1d437b9766bae81067cd69516186159bd251867c04e918"
+      },
+      "PLACE-0024": {
+        "file": "05B_PLACE-0024.md",
+        "update": "בבדיקת פחמן-14 שפורסמה ב-Antiquity תוארכה דגימה משמלת טרחאן לשנים 3482 עד 3102 לפנה״ס בהסתברות של 95%. התיארוך מתייחס לפשתן שבשמלה. לפי UCL, הכניסה הרגילה למוזיאון חופשית וללא הזמנה.",
+        "remaining": "תצוגה של פריט מסוים וגישה מותאמת דורשות בדיקה לפני ההגעה. הקשר החפירה של הענח׳ ממרואה עדיין פתוח.",
+        "sources": [
+          {
+            "label": "מחקר תיארוך השמלה",
+            "url": "https://www.cambridge.org/core/journals/antiquity-project-gallery/article/confirmation-of-the-worlds-oldest-woven-garment-the-tarkhan-dress/636299B93635A4EC09BCB17553DBA73A"
+          },
+          {
+            "label": "המוזיאון באתר UCL",
+            "url": "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology"
+          }
+        ],
+        "edited": true,
+        "sha256": "84fa791dc4bba4f1a9504d22f20b7877e27d19b1fe1bf97d5c43e100106295ca"
+      },
+      "PLACE-0025": {
+        "file": "05B_PLACE-0025.md",
+        "update": "לפי Wellcome Collection, הבניין נגיש ללא מדרגות. מכשיר ניידות ברוחב 75 סנטימטרים ומעלה עשוי להגביל מעבר בחלק מהאזורים, והמוסד מציע לפנות מראש במקרה כזה.",
+        "remaining": "פריטים שמופיעים בחומרי התערוכה וגלריות מתחלפות טעונים בדיקה לתאריך הביקור.",
+        "sources": [
+          {
+            "label": "נגישות ב-Wellcome Collection",
+            "url": "https://wellcomecollection.org/visit-us/accessibility"
+          }
+        ],
+        "edited": true,
+        "sha256": "7f086c6bc7c115d2a5a54919164eaa5739fa41c50fed345f26c697aa56fd1e42"
+      },
+      "PLACE-0026": {
+        "file": "05B_PLACE-0026.md",
+        "update": "לעיון בחומר מקוטלג מבקשת הקרן לשלוח מראש את שמות הפריטים ואת מועד הביקור, בהתראה של 48 שעות. היא ממליצה להזמין עד עשרה פריטים בפעם אחת, ומפרטת תשלום לשליפה או לצילום לפי סוג החומר.",
+        "remaining": "זמינות אוספי סאות׳וורד וג׳פרי לי, וגישה לשרידי הבריכה, נשארו לבירור ממוקד.",
+        "sources": [
+          {
+            "label": "חדר הקריאה של קרן סנט ברייד",
+            "url": "https://sbf.org.uk/collections/reading-room/"
+          }
+        ],
+        "edited": true,
+        "sha256": "4ea0d21c9ad255333df4490764b543bddc22daaea1a338c37186d654dccecde9"
+      },
+      "PLACE-0028": {
+        "file": "05B_PLACE-0028.md",
+        "update": "המוזיאון מפרסם כניסה חופשית בהזמנה ל-Two Rooms במרכז JW3. בחדר הראשון מוצגת ״עץ החיים״, ובחדר השני מוצגת לפי דף המוזיאון תערוכה על אברם גיימס ופסטיבל בריטניה. בעת הבדיקה פורסמו שעות פתיחה בימים ראשון עד חמישי, 12:00 עד 19:00.",
+        "remaining": "יש לבדוק אם התערוכה והשעות חלות בתאריך המבוקש. חומר על קמדן ותמונה מורשית של החלל עדיין פתוחים.",
+        "sources": [
+          {
+            "label": "Two Rooms באתר המוזיאון היהודי",
+            "url": "https://jewishmuseum.org.uk/whats-on/two-rooms/"
+          }
+        ],
+        "edited": true,
+        "sha256": "0d5bb426c27a510b04b6073155bff50c5dbe01ced02e21cffb0ec43a36019850"
+      },
+      "PLACE-0029": {
+        "file": "05B_PLACE-0029.md",
+        "update": "הכניסות מ-Cromwell Road ומ-Exhibition Road נגישות ללא מדרגות. לפי המוזיאון, שני חלקי העתק עמוד טריאנוס נמצאים בחצר המערבית, אולם 46a.",
+        "remaining": "גישה לחצרות ופריטי תצוגה אחרים עדיין כפופים לסגירות נקודתיות.",
+        "sources": [
+          {
+            "label": "ביקור במוזיאון ויקטוריה ואלברט",
+            "url": "https://www.vam.ac.uk/south-kensington/visit"
+          },
+          {
+            "label": "חצרות היציקות",
+            "url": "https://www.vam.ac.uk/articles/history-of-the-cast-courts"
+          }
+        ],
+        "edited": true,
+        "sha256": "dd2147ed3638fda6201a273a1393d3875641be4ecc9b1a144b54c7b0166802df"
+      },
+      "PLACE-0030": {
+        "file": "05B_PLACE-0030.md",
+        "update": "מדריך Energy Hall מונה את הסדנה של ג׳יימס ואט ודגם מוקדם של המעבה הנפרד מסביבות 1765. דף Making the Modern World של המוזיאון מונה גם קערת חרסינה שחולצה מהירושימה. בדקו בדף הגלריה אם היא נגישה ביום הביקור.",
+        "remaining": "מיקום הדגם השני והקטר Rocket לא אומת במקור מתאים. מיקום הקערה ביום מסוים דורש בדיקה.",
+        "sources": [
+          {
+            "label": "מדריך Energy Hall",
+            "url": "https://www.sciencemuseum.org.uk/see-and-do/energy-hall"
+          },
+          {
+            "label": "מדריך Making the Modern World",
+            "url": "https://www.sciencemuseum.org.uk/see-and-do/making-modern-world"
+          }
+        ],
+        "edited": true,
+        "sha256": "38aa0fa720b3e00da6c6fb7545a1ecacd887b5db4143fb6f4c50edc041c9d834"
+      }
+    },
+    "31-40": {
+      "PLACE-0031": {
+        "file": "05B_PLACE-0031.md",
+        "update": "דף תולדות השלד מציין תצוגה ב-1934, ודף תולדות אולם הינצה מציין תצוגה ב-Mammal Hall ב-1938. מחקר שמובא באתר המוזיאון מתאר איזוטופים והורמונים במזיפות המתאימים לאפשרות שהופ הייתה בהיריון בשנת חייה האחרונה.",
+        "remaining": "שני הדפים משתמשים בנוסח של תצוגה ראשונה. אין תיעוד פתוח המסביר את היחס בין השנים. ההיריון נשאר השערה מבוססת ממצאים.",
+        "sources": [
+          {
+            "label": "תולדות השלד",
+            "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html"
+          },
+          {
+            "label": "תולדות אולם הינצה",
+            "url": "https://www.nhm.ac.uk/discover/museum-history-hintze-hall.html"
+          }
+        ],
+        "edited": true,
+        "sha256": "c8f77a79e777763e303d915539c33888bc637371d387e8088b80dfbad676d74d"
+      },
+      "PLACE-0032": {
+        "file": "05B_PLACE-0032.md",
+        "update": "חדר הקריאה Foyle נגיש לכיסאות גלגלים. האגודה מבקשת לקבוע תור בדוא״ל לפחות עשרה ימים מראש, וכדאי לכלול את מספר הקטלוג של הפריט.",
+        "remaining": "רשומת האטלס וזמינותו לעיון פיזי נותרו לבדיקה. תערוכות הביתן דורשות בדיקה נפרדת.",
+        "sources": [
+          {
+            "label": "תיאום בחדר הקריאה",
+            "url": "https://www.rgs.org/our-collections/about-our-collections/visit-the-foyle-reading-room"
+          }
+        ],
+        "edited": true,
+        "sha256": "dadc156596b5ccf2c7b39cf95a60972775939ff407309da79ef3e2c2ee00df56"
+      },
+      "PLACE-0033": {
+        "file": "05B_PLACE-0033.md",
+        "update": "",
+        "remaining": "דפי הסיורים שנבדקו לא נטענו במלואם. כניסה לאולם בזמן חזרה וזמינות פריט ארכיוני מסוים עדיין מצריכות תיאום עם האולם.",
+        "sources": [],
+        "edited": false,
+        "sha256": "1a124f2430abe1901c981166643c98ee24b227b6c95451f480c91d4bfdb77a10"
+      },
+      "PLACE-0034": {
+        "file": "05B_PLACE-0034.md",
+        "update": "תצוגת האוסף Designer Maker User נמצאת בקומה השנייה, והכניסה אליה חופשית ללא כרטיס לביקור רגיל. בדקו בנפרד תנאי כניסה לתערוכה מתחלפת.",
+        "remaining": "מלאי התצוגה עשוי להשתנות. ייחוס תפקיד היזם ותאריכי ההיתר דורשים חומר תכנוני נוסף.",
+        "sources": [
+          {
+            "label": "דף הביקור של מוזיאון העיצוב",
+            "url": "https://designmuseum.org/plan-your-visit"
+          }
+        ],
+        "edited": true,
+        "sha256": "bdaaee578a85a40596d57f316982331962fead34b758c228c07f91880a360a56"
+      },
+      "PLACE-0035": {
+        "file": "05B_PLACE-0035.md",
+        "update": "בעת הבדיקה דירות השרד של המלכה היו סגורות לקראת פתיחה באביב 2027, וגלריית המלך הייתה סגורה לעבודות גג. יש לבדוק את שני האגפים לפני הזמנה.",
+        "remaining": "מועדי פתיחה בפועל ותצוגת חדרי הילדות טעונים בדיקה. הסתירה ההיסטורית בין 1898 ל-1899 נשארה מסויגת.",
+        "sources": [
+          {
+            "label": "דף הביקור של ארמון קנזינגטון",
+            "url": "https://www.hrp.org.uk/kensington-palace/visit/"
+          }
+        ],
+        "edited": true,
+        "sha256": "907b8b5c21f730d3026a7e4fff60caf372d2cbf97c18084d02f3a3fda621450d"
+      },
+      "PLACE-0036": {
+        "file": "05B_PLACE-0036.md",
+        "update": "לפי הרשות המקומית, בבית לייטון יש מעליות ומעלוני משטח המספקים גישה ללא מדרגות לכל קומות המוזיאון. באותו דף מופיעות גם הוראות לבית סמבורן, שהגישה בו שונה.",
+        "remaining": "זמינות מעלית ותערוכה מסוימת עשויה להשתנות. זיהוי מקור של פריטים מסוימים עדיין תלוי בתיעוד השימור.",
+        "sources": [
+          {
+            "label": "תכנון ביקור בבתי המוזיאון",
+            "url": "https://www.rbkc.gov.uk/museums/plan-your-visit"
+          }
+        ],
+        "edited": true,
+        "sha256": "e0c3638ddf9aecfecd8d09ebfb30cb282538e04284c1f46c320d5c2373c9369c"
+      },
+      "PLACE-0037": {
+        "file": "05B_PLACE-0037.md",
+        "update": "אפשר להיכנס לטייט מודרן דרך אולם הטורבינות או דרך בניין בלווטניק מרחוב Park Street. ממפלס הכניסה הדרומית אפשר להגיע לדלפקים באולם הטורבינות במעלית המופעלת במפתח נגישות שניתן לבקש מן הצוות.",
+        "remaining": "מפת המעברים אינה מבטיחה שכל חללי המכלים פתוחים. פרטי בטיחות היסטוריים של מיצב הזרעים נשארו מחוץ להכרעה.",
+        "sources": [
+          {
+            "label": "בדף הביקור של Tate",
+            "url": "https://www.tate.org.uk/visit/tate-modern"
+          }
+        ],
+        "edited": true,
+        "sha256": "25cbbed599be363773de4a2036c0608a11ce0cac3bc26817c10396ccf48c2401"
+      },
+      "PLACE-0038": {
+        "file": "05B_PLACE-0038.md",
+        "update": "הכניסה למדיאטק חופשית, אבל המקום עשוי להיסגר להזמנה פרטית או לאירוע. אם הגעתם לצפות בכותר מסוים, בדקו את זמינותו במאגר ואת פתיחת החלל מול ספריית ראובן. בתאי הצפייה אין שקעי חשמל.",
+        "remaining": "זמינות כותרים ותאריכי סגירה תלויים במועד.",
+        "sources": [
+          {
+            "label": "מדריך המדיאטק של BFI",
+            "url": "https://www.bfi.org.uk/bfi-national-archive/watch-archive-collections/visit-us-view-archive-material/bfi-mediatheque"
+          }
+        ],
+        "edited": true,
+        "sha256": "8b3c3ab66d660847da136718dc221c70149d02f6ce58323bdba9f1794caf141d"
+      },
+      "PLACE-0039": {
+        "file": "05B_PLACE-0039.md",
+        "update": "",
+        "remaining": "דף המוזיאון נפתח ואישר לוח פתיחה נפרד לרבות סגירות מקומיות. לא נמצא בו אישור גישה לתצפית הזכוכית או לטיפוס למגדל בתאריך נתון. פרטי הדפסי הגן וייחוס הגן לקורטיס עדיין פתוחים.",
+        "sources": [
+          {
+            "label": "דף הביקור של מוזיאון הגנים",
+            "url": "https://www.gardenmuseum.org.uk/visit/"
+          }
+        ],
+        "edited": false,
+        "sha256": "9ae89572c523da81adaba1e7e125bf5b115f0b86d1c48e7ebfa80e880c55ffab"
+      },
+      "PLACE-0040": {
+        "file": "05B_PLACE-0040.md",
+        "update": "ארמון למבת׳ אינו מפעיל כרגע תוכנית סיורים מודרכים קבועה. באתר מפורטים ימי HOPE בקיץ, שבהם נפתחים חללים מסוימים בכרטיס. נכון לדף שנבדק, מועדי 2027 יפורסמו בינואר והגנים סגורים בימי הפתיחה המתוארים בשל עבודות.",
+        "remaining": "גישה לתאים ולמגדלים אינה מפורטת בתוכנית. מועדי ימים פתוחים ושינויי הגישה טעונים בדיקה.",
+        "sources": [
+          {
+            "label": "סיורים וימים פתוחים בארמון למבת׳",
+            "url": "https://www.archbishopofcanterbury.org/lambeth-palace/visit/tours-and-open-days"
+          }
+        ],
+        "edited": true,
+        "sha256": "8d6309157f2c4501a9223cebf98016a8d4532cafeb80bec9a85ce9f2d0b73c94"
+      }
+    },
+    "41-46": {
+      "PLACE-0041": {
+        "file": "05B_PLACE-0041.md",
+        "update": "כניסה ללא מדרגות זמינה ממערב. בפנים המוזיאון מציין שבילי גישה, רמפות ומעליות לכל הקומות. למבקרים עם ילדים, המוזיאון ממליץ מגיל 14 לגלריות השואה ומתריע מפני תוכן חזותי קשה.",
+        "remaining": "גיל 14 הוא המלצה של המוזיאון. תאריך האישור המדויק של הקבינט וסגירות נקודתיות נשארו פתוחים.",
+        "sources": [
+          {
+            "label": "נגישות במוזיאון המלחמה",
+            "url": "https://www.iwm.org.uk/visits/iwm-london/accessibility"
+          },
+          {
+            "label": "גלריות השואה",
+            "url": "https://www.iwm.org.uk/visits/iwm-london/the-holocaust-galleries"
+          }
+        ],
+        "edited": true,
+        "sha256": "c25f4542dea3c8dad88e786ba3d069626fc600591eb49d7715d0a45e710e8e66"
+      },
+      "PLACE-0042": {
+        "file": "05B_PLACE-0042.md",
+        "update": "בכניסה הרגילה מאחורי הבית יש שתי מדרגות. כניסה מפולסת זמינה דרך דלת החזית המקורית. חדר העבודה של פרויד בקומת הקרקע נגיש, והחדרים העליונים נפתחים למבקרים דרך המדרגות בלבד. אפשר לראותם גם בסיור וירטואלי של המוזיאון.",
+        "remaining": "מצב מוצגים ותצלומים מסוימים וכן עדות פנקייב נותרו פתוחים.",
+        "sources": [
+          {
+            "label": "נגישות בבית פרויד",
+            "url": "https://www.freud.org.uk/visit/access/"
+          }
+        ],
+        "edited": true,
+        "sha256": "d4ba9b975445f9ca7c3cac2c0633ec25ed0a008ff68e94aea47d4c249fd9cdd4"
+      },
+      "PLACE-0043": {
+        "file": "05B_PLACE-0043.md",
+        "update": "לפי English Heritage, הכניסה לבית ללא מדרגות. הדף מציין שמעלון המשטח לקומות העליונות ולאולם ההרצאות יצא משימוש בעת הבדיקה. כדאי לבדוק אם התקלה תוקנה לפני ביקור בקומות העליונות.",
+        "remaining": "מצב המעלון, חדרים שנפתחים באותו יום ותאריך הורשת אוסף הציורים עדיין טעונים בדיקה. פער התשלומים לדידו נותר פתוח.",
+        "sources": [
+          {
+            "label": "נגישות בקנווד האוס",
+            "url": "https://www.english-heritage.org.uk/visit/places/kenwood/plan-your-visit/access/"
+          }
+        ],
+        "edited": true,
+        "sha256": "68d89a6f92fd9cf4f1e072379fc8418a58cd99b98a45987b0783f456617e12da"
+      },
+      "PLACE-0044": {
+        "file": "05B_PLACE-0044.md",
+        "update": "כרטיס הכניסה מכסה את שני אגפי בית הקברות. אפשר לסייר בהם עצמאית, והמוסד ממליץ על סיור מודרך למי שמגיע בפעם הראשונה. צילום אישי ביד מותר, ללא חצובה או וידאו.",
+        "remaining": "מחירים, סגירות וגישה לפי מצב השבילים טעונים בדיקה בתאריך היעד. אומדן הקהל בהלוויית סיירס ותיעוד החלפת הארז נותרו פתוחים.",
+        "sources": [
+          {
+            "label": "תקנון הביקור בהייגייט",
+            "url": "https://highgatecemetery.org/visit"
+          },
+          {
+            "label": "רישום הקבר של מרקס",
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1378872"
+          }
+        ],
+        "edited": true,
+        "sha256": "955363ffb1932f5a3e515cf7d7ec5bb04b089876cef29bfbbdc3e1b0fb258fe5"
+      },
+      "PLACE-0045": {
+        "file": "05B_PLACE-0045.md",
+        "update": "דף הגלריה מאשר כניסה חופשית בימים שלישי עד ראשון. הודעת השירות שנבדקה מציינת שהמעלית מושבתת זמנית וצפויה לחזור לפעול באמצע ינואר 2027. בדקו עדכון לפני נסיעה שמסתמכת עליה.",
+        "remaining": "תיקון המעלית טרם אומת. פרטי תצוגת טפטים, גלגולי בתי המשפחה והמענקים נשארו פתוחים.",
+        "sources": [
+          {
+            "label": "דף הביקור של גלריית ויליאם מוריס",
+            "url": "https://www.wmgallery.org.uk/visit/"
+          }
+        ],
+        "edited": true,
+        "sha256": "c6140cf66a76527e58eaabe4209a2e2406fda7c7dcc5db2a9a57cedd79952ddd"
+      },
+      "PLACE-0046": {
+        "file": "05B_PLACE-0046.md",
+        "update": "הגנים פתוחים ללא תשלום בכל יום. עמוד האחוזה מציין שהבית ההיסטורי צפוי להיפתח שוב בתחילת קיץ 2027. ברישום האוסף המלכותי, הגיליון Plan du jardin & vue des maisons de Chiswick מיוחס לז׳אן רוק ומתוארך ל-1736.",
+        "remaining": "פתיחת גן המטבח והחממה, והיחס בין גיליון רוק לתחריטי ריגו אחרים, טרם הוכרעו.",
+        "sources": [
+          {
+            "label": "לוח הפתיחה של האחוזה",
+            "url": "https://chiswickhouseandgardens.org.uk/plan-your-visit/opening-times-and-prices/"
+          },
+          {
+            "label": "רשומת ההדפס באוסף המלכותי",
+            "url": "https://www.rct.uk/collection/701782/plan-du-jardin-and-vue-des-maisons-de-chiswick"
+          }
+        ],
+        "edited": true,
+        "sha256": "3f610d515d407d63d2a083067ad3274b4d81b11a4afe861b3b7f75c0f981d34e"
+      }
+    },
+    "47-52": {
+      "PLACE-0047": {
+        "file": "05B_PLACE-0047.md",
+        "update": "לפי London Museum, החוק שאישר את מיזם הרציפים העניק לסוחרים בלעדיות ל-21 שנה. תצלום שקי הסוכר של א׳ ג׳ ליניי מופיע בדף המוזיאון כפריט מן האוסף.",
+        "remaining": "הנוסח המקורי של החוק ומקור רשמי ממוקד לשביתת 1889 נשארו פתוחים. אין סימוכין להצגת תצלום ליניי בגלריה ביום מסוים.",
+        "sources": [
+          {
+            "label": "תולדות רציפי הודו המערבית",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/west-india-docks/"
+          }
+        ],
+        "edited": true,
+        "sha256": "bd729c25f0b145d7b705c00ed090aaae1e605771aa8e36c9ac1e9263965642f9"
+      },
+      "PLACE-0048": {
+        "file": "05B_PLACE-0048.md",
+        "update": "דף הסגירות של RMG מאשר שהמצפה כולו סגור מ-2 בנובמבר 2026. חצר המרידיאן מתוכננת להיפתח בקיץ 2027, והשלמת First Light צפויה באביב 2028. רשומת השעון H4 מסמנת אותו כפריט שאינו מוצג.",
+        "remaining": "מועדי פתיחה וכרטיסים לאחר השיפוץ הם יעדים. תצוגת H1–H3 ו-K1 ופרטי מעבר המערכות נותרו לבדיקה.",
+        "sources": [
+          {
+            "label": "סגירת המצפה",
+            "url": "https://www.rmg.co.uk/royal-observatory/plan-your-visit/closures"
+          },
+          {
+            "label": "תוכנית First Light",
+            "url": "https://www.rmg.co.uk/royal-observatory/transformation"
+          },
+          {
+            "label": "רשומת H4",
+            "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79142"
+          }
+        ],
+        "edited": true,
+        "sha256": "301705b3b04b40b4dfdfdd2b876a209723dfa483d0a61e646398274707e640ec"
+      },
+      "PLACE-0049": {
+        "file": "05B_PLACE-0049.md",
+        "update": "המוזיאון מציין שמפת האוקיינוסים מוצגת ב-Ocean Court. אזיק היד ZBA2456 וטבעת הצוואר ZBA2473 רשומים כמוצגים בגלריה האטלנטית. ציור ״קרב טרפלגר״ של טרנר מוצג לפי RMG בבית המלכה, אתר ביקור נפרד באותו מתחם.",
+        "remaining": "מידות הקירוי ומחברי תוכנית Ocean Court, תיעוד הייסוד ותרומת קיירד דורשים עדיין אסמכתה. זמינות גלריות ופעילות הפלנטריום משתנות.",
+        "sources": [
+          {
+            "label": "Ocean Court ומפת האוקיינוסים",
+            "url": "https://www.rmg.co.uk/national-maritime-museum/attractions/ocean-court"
+          },
+          {
+            "label": "רשומת אזיק היד",
+            "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-254390"
+          },
+          {
+            "label": "רשומת טבעת הצוואר",
+            "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-254407"
+          },
+          {
+            "label": "ציור טרנר בבית המלכה",
+            "url": "https://www.rmg.co.uk/queens-house/attractions/turners-battle-trafalgar"
+          }
+        ],
+        "edited": true,
+        "sha256": "bb0aa946194a343ff6dec11f85c98c3b5bc708d42564d695d754fd961c827126"
+      },
+      "PLACE-0050": {
+        "file": "05B_PLACE-0050.md",
+        "update": "לפי קיו, בית הדקלים נסגר בפברואר 2027 לקראת השלמת העברת הצמחים, צפוי להיפתח זמנית בקיץ ללא הצמחייה, ולהיסגר שוב לעבודות בסתיו. קיו מציין שהפגודה נפתחת מחדש באביב 2027, ללא תאריך מדויק. בנק הזרעים הוקם בשנת 2000 ב-Wakehurst, אתר נפרד מגני קיו.",
+        "remaining": "מועדי פתיחת הפגודה וגישה לחממות אחרות תלויים בתאריך. פרטי העברת הכינין ותנאי האחסון המדויקים בבנק הזרעים נשארו פתוחים.",
+        "sources": [
+          {
+            "label": "תוכנית בית הדקלים",
+            "url": "https://www.kew.org/kew-gardens/palm-house-renovation"
+          },
+          {
+            "label": "הפגודה הגדולה",
+            "url": "https://www.kew.org/kew-gardens/whats-in-the-gardens/the-great-pagoda"
+          },
+          {
+            "label": "בנק הזרעים ב-Wakehurst",
+            "url": "https://www.kew.org/wakehurst/whats-at-wakehurst/millennium-seed-bank"
+          }
+        ],
+        "edited": true,
+        "sha256": "3a0126a67225e4310cc5f15158a8dc82bbbc79e1dbe0a4294cdbaa4538b33265"
+      },
+      "PLACE-0051": {
+        "file": "05B_PLACE-0051.md",
+        "update": "לפי RMG, דיוקן הארמדה מוצג בקביעות בחדר הנוכחות של המלכה. הבית עשוי לסגור חדרים לצורך אירועים או הכנת תצוגות. תצלום מדרגות הצבעונים מ-1966 מתועד אצל המוזיאון כחלק מסיפור רוחות המקום.",
+        "remaining": "סגירת החדרים ביום הנבחר דורשת בדיקה. לא נמצא מפרט הנדסי המאמת את פרטי עיגון המדרגות או ראיה שמכריעה את סיפור הרוחות.",
+        "sources": [
+          {
+            "label": "רשומת דיוקן הארמדה",
+            "url": "https://www.rmg.co.uk/queens-house/attractions/armada-portrait-elizabeth-i"
+          },
+          {
+            "label": "מדרגות הצבעונים באתר RMG",
+            "url": "https://www.rmg.co.uk/queens-house/attractions/tulip-stairs"
+          }
+        ],
+        "edited": true,
+        "sha256": "0f46aa8baaaf3d90973f248612ae706df3705cd7245730185651f13c1664a29d"
+      },
+      "PLACE-0052": {
+        "file": "05B_PLACE-0052.md",
+        "update": "לעיון באוספים מומלץ להזמין לפחות שני ימי עבודה מראש. חומר מוגבל עשוי לדרוש אישור נוסף, והרישום הראשוני מחייב תעודה עם תמונה והוכחת כתובת. הספרייה מתארת את מרפסת הגג כחלק מחלל האירועים של חדר בנקרופט.",
+        "remaining": "אין אישור שהמרפסת פתוחה בביקור רגיל. גישה לכתב יד מסוים ולוח תצוגות דורשים בירור נפרד.",
+        "sources": [
+          {
+            "label": "רישום והזמנה בספריית למבת׳",
+            "url": "https://www.lambethpalacelibrary.info/using-the-library/registering-and-booking/"
+          },
+          {
+            "label": "מבנה הספרייה",
+            "url": "https://www.lambethpalacelibrary.info/about-lambeth-palace-library/our-building/"
+          }
+        ],
+        "edited": true,
+        "sha256": "1bc621c1674537c46225ed538a409a18a8038290bfbfad530071334c6310c548"
+      }
+    }
+  },
+  "assessed": [
+    "PLACE-0001",
+    "PLACE-0002",
+    "PLACE-0003",
+    "PLACE-0004",
+    "PLACE-0005",
+    "PLACE-0006",
+    "PLACE-0007",
+    "PLACE-0008",
+    "PLACE-0009",
+    "PLACE-0010",
+    "PLACE-0011",
+    "PLACE-0012",
+    "PLACE-0013",
+    "PLACE-0014",
+    "PLACE-0015",
+    "PLACE-0016",
+    "PLACE-0017",
+    "PLACE-0018",
+    "PLACE-0019",
+    "PLACE-0020",
+    "PLACE-0021",
+    "PLACE-0022",
+    "PLACE-0023",
+    "PLACE-0024",
+    "PLACE-0025",
+    "PLACE-0026",
+    "PLACE-0028",
+    "PLACE-0029",
+    "PLACE-0030",
+    "PLACE-0031",
+    "PLACE-0032",
+    "PLACE-0033",
+    "PLACE-0034",
+    "PLACE-0035",
+    "PLACE-0036",
+    "PLACE-0037",
+    "PLACE-0038",
+    "PLACE-0039",
+    "PLACE-0040",
+    "PLACE-0041",
+    "PLACE-0042",
+    "PLACE-0043",
+    "PLACE-0044",
+    "PLACE-0045",
+    "PLACE-0046",
+    "PLACE-0047",
+    "PLACE-0048",
+    "PLACE-0049",
+    "PLACE-0050",
+    "PLACE-0051",
+    "PLACE-0052"
+  ],
+  "remaining_ids": [],
+  "latest_batch": "47-52",
+  "checks": {
+    "catalog_ids": 51,
+    "drafts": 50,
+    "followup_draft_changes": 46,
+    "links": {
+      "reference_definitions": 275,
+      "reference_usages": 884,
+      "inline_http_links": 250,
+      "wikilinks": 1
+    },
+    "corpus_sha256": "35eff572647d8cd5aab189a611e2c54596c615f7c0cb94f2a04b148e0d76711e",
+    "python_tests": 128,
+    "node_tests": 5,
+    "vault_valid": true,
+    "quartz_build_passed": true,
+    "regenerated_matches_working_drafts": true
+  },
+  "q2_gate": "pending",
+  "source_frozen_commit": "4a9a78ef96c8070a1ba8884db1daa0b617b7ca98",
+  "status": "content_followup_complete"
+}
