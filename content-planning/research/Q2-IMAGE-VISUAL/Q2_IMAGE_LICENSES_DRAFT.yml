@@ -1,0 +1,1165 @@
+# טיוטת רישום עבור assets/licenses/images.yml. הרשומות ממתינות לאישור ולהטמעת דפי המקום.
+images:
+- entry_id: PLACE-0001
+  page: 01-Destination/PLACE-0001.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/London%2C_Tower_of_London%2C_White_Tower_--_2016_--_4679.jpg/960px-London%2C_Tower_of_London%2C_White_Tower_--_2016_--_4679.jpg
+  alt: צריח אבן במגדל הלבן של מצודת לונדון
+  title: London, Tower of London, White Tower -- 2016 -- 4679.jpg
+  creator: Dietmar Rabich
+  source_url: https://commons.wikimedia.org/wiki/File:London,_Tower_of_London,_White_Tower_--_2016_--_4679.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/c/c9/London%2C_Tower_of_London%2C_White_Tower_--_2016_--_4679.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: Taken on 9 October 2016, 11:41
+  display_width: 960
+  display_height: 1440
+  display_bytes: 371205
+  display_sha256: 87eb584c165018f9c1d5ac2565c248bfba510fb9bab6492e6e47163ccfe732df
+  visual_evidence: צריח המגדל הלבן במצודת לונדון, במבט מקרוב.
+  rights_evidence:
+    manifest_cache_refs:
+    - 882d6d37f72a179077f7.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0002
+  page: 01-Destination/PLACE-0002.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/St_Paul%27s_Cathedral_Dome_from_One_New_Change.jpg/1280px-St_Paul%27s_Cathedral_Dome_from_One_New_Change.jpg
+  alt: כיפת קתדרלת סנט פול מעל הגגות במבט מ־One New Change
+  title: St Paul's Cathedral Dome from One New Change.jpg
+  creator: Colin
+  source_url: https://commons.wikimedia.org/wiki/File:St_Paul%27s_Cathedral_Dome_from_One_New_Change.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/2/26/St_Paul%27s_Cathedral_Dome_from_One_New_Change.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2015-01-24 11:34:40'
+  display_width: 1280
+  display_height: 610
+  display_bytes: 130896
+  display_sha256: 3340cd504e66f6c3790157666218bb622662b96cb74099be770105398d067f3c
+  visual_evidence: כיפת קתדרלת סנט פול מעל הגגות במבט מ־One New Change.
+  rights_evidence:
+    manifest_cache_refs:
+    - d6ce16b42c7110ea3602.json
+  attribution: © User:Colin / Wikimedia Commons
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0003
+  page: 01-Destination/PLACE-0003.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Running_Cash_Note_-_Bank_of_England_Museum_-_Joy_of_Museums.jpg/1280px-Running_Cash_Note_-_Bank_of_England_Museum_-_Joy_of_Museums.jpg
+  alt: שטר היסטורי בכתב יד ממוזיאון בנק אנגליה
+  title: Running Cash Note - Bank of England Museum - Joy of Museums.jpg
+  creator: Joyofmuseums
+  source_url: https://commons.wikimedia.org/wiki/File:Running_Cash_Note_-_Bank_of_England_Museum_-_Joy_of_Museums.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/f/fe/Running_Cash_Note_-_Bank_of_England_Museum_-_Joy_of_Museums.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2018-08-30'
+  display_width: 1280
+  display_height: 800
+  display_bytes: 274305
+  display_sha256: 94755a26935857dd38243fbdbbea8ac68578f0a56db6bef309ae7c68f1751996
+  visual_evidence: שטר היסטורי בכתב יד מאוסף מוזיאון בנק אנגליה.
+  rights_evidence:
+    manifest_cache_refs:
+    - 3d37fff63ffc9276ef04.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0004
+  page: 01-Destination/PLACE-0004.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Royal_Courts_of_Justice_-_Wide_Angle_Front.jpg/1280px-Royal_Courts_of_Justice_-_Wide_Angle_Front.jpg
+  alt: החזית הראשית של בתי המשפט המלכותיים
+  title: Royal Courts of Justice - Wide Angle Front.jpg
+  creator: Rafa Esteve
+  source_url: https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_-_Wide_Angle_Front.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/b/b1/Royal_Courts_of_Justice_-_Wide_Angle_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2016-08-18 17:37:30'
+  display_width: 1280
+  display_height: 720
+  display_bytes: 272320
+  display_sha256: 61e01584038a924a00ef43006f21783d9ed7d173d786ead19713b3064ce06b99
+  visual_evidence: החזית הראשית של בתי המשפט המלכותיים.
+  rights_evidence:
+    manifest_cache_refs:
+    - 3d37fff63ffc9276ef04.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0005
+  page: 01-Destination/PLACE-0005.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Guildhall%2C_City_of_London_-_Diliff.jpg/1280px-Guildhall%2C_City_of_London_-_Diliff.jpg
+  alt: האולם הגדול בגילדהול, במבט לאורך האולם
+  title: Guildhall, City of London - Diliff.jpg
+  creator: Diliff
+  source_url: https://commons.wikimedia.org/wiki/File:Guildhall,_City_of_London_-_Diliff.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/e/e2/Guildhall%2C_City_of_London_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2014-01-02'
+  display_width: 1280
+  display_height: 1280
+  display_bytes: 563793
+  display_sha256: aedd321d1bf9d26b7fdf64b742c530827342911c441a5433a2a07ab347142d3d
+  visual_evidence: האולם הגדול בגילדהול, במבט לאורך האולם.
+  rights_evidence:
+    manifest_cache_refs:
+    - 36bc90783f9b673f8a59.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0006
+  page: 01-Destination/PLACE-0006.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ampitheater_Ruins_Guildhall_London_England.jpg/1280px-Ampitheater_Ruins_Guildhall_London_England.jpg
+  alt: שרידי קירות האבן של האמפיתיאטרון הרומי מתחת לגלריה של גילדהול
+  title: Ampitheater Ruins Guildhall London England.jpg
+  creator: amanderson2
+  source_url: https://commons.wikimedia.org/wiki/File:Ampitheater_Ruins_Guildhall_London_England.jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/a/a5/Ampitheater_Ruins_Guildhall_London_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2023-01-19 12:04:01'
+  display_width: 1280
+  display_height: 1280
+  display_bytes: 403845
+  display_sha256: 5f867934ad611ee7ab7b2411be03c3f4a804db437de4dab292050354387ad0eb
+  visual_evidence: שרידי קירות האבן של האמפיתיאטרון הרומי מתחת לגלריה של גילדהול.
+  rights_evidence:
+    commons_page_revision: 888947262
+    commons_revision_url: https://commons.wikimedia.org/w/index.php?oldid=888947262
+    original_sha1: 3e7e0986c0af4451728407a84ad40b902dbe553b
+    original_credit: https://www.flickr.com/photos/49399018@N00/52640678919/
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0007
+  page: 01-Destination/PLACE-0007.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Entrance_to_future_Museum_of_London_Smithfield_Market.jpg/1280px-Entrance_to_future_Museum_of_London_Smithfield_Market.jpg
+  alt: פתח שוק סמיתפילד ופיגומים בזמן הסבת המבנה למוזיאון לונדון, 2022
+  title: Entrance to future Museum of London Smithfield Market.jpg
+  creator: Matt Brown
+  source_url: https://commons.wikimedia.org/wiki/File:Entrance_to_future_Museum_of_London_Smithfield_Market.jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/7/78/Entrance_to_future_Museum_of_London_Smithfield_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2022-03-31 08:54:12'
+  display_width: 1280
+  display_height: 851
+  display_bytes: 236195
+  display_sha256: d9ecd328207043b178620a824fbc82c5e6c80c7860ff1e8dcc4d7ce7d0b99c91
+  visual_evidence: פתח שוק סמיתפילד ופיגומים בזמן הסבת המבנה למוזיאון לונדון, 2022.
+  rights_evidence:
+    manifest_cache_refs:
+    - fa63fe8d980038b96109.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0008
+  page: 01-Destination/PLACE-0008.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/2024-09-04_London_Mithraeum_-_07.jpg/1280px-2024-09-04_London_Mithraeum_-_07.jpg
+  alt: שרידי מקדש מיתראס בחלל התצוגה החשוך של המיתראום בלונדון
+  title: 2024-09-04 London Mithraeum - 07.jpg
+  creator: amandabhslater
+  source_url: https://commons.wikimedia.org/wiki/File:2024-09-04_London_Mithraeum_-_07.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/b/b2/2024-09-04_London_Mithraeum_-_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2024-09-04 11:30:51'
+  display_width: 1280
+  display_height: 898
+  display_bytes: 172903
+  display_sha256: ac4e12034e344c3e00358e16389a2c3e2562e03d24b8c3f9861fbf6d7aa910e0
+  visual_evidence: שרידי מקדש מיתראס בחלל התצוגה החשוך של המיתראום בלונדון.
+  rights_evidence:
+    manifest_cache_refs:
+    - 781ad4a5163ddc939b5d.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0009
+  page: 01-Destination/PLACE-0009.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/London_Millennium_Bridge_and_St_Paul%27s.jpg/1280px-London_Millennium_Bridge_and_St_Paul%27s.jpg
+  alt: גשר המילניום מעל התמזה וכיפת סנט פול ברקע
+  title: London Millennium Bridge and St Paul's.jpg
+  creator: Tristan Surtel
+  source_url: https://commons.wikimedia.org/wiki/File:London_Millennium_Bridge_and_St_Paul%27s.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/6/62/London_Millennium_Bridge_and_St_Paul%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2018-04-25 16:06:02'
+  display_width: 1280
+  display_height: 851
+  display_bytes: 303039
+  display_sha256: b7f3de24fbb75b19c41a2aa914863031e2c3d86f5c532937f63af73f08351562
+  visual_evidence: גשר המילניום מעל התמזה וכיפת סנט פול ברקע.
+  rights_evidence:
+    manifest_cache_refs:
+    - 882d6d37f72a179077f7.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0010
+  page: 01-Destination/PLACE-0010.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Shakespeare%27s_Globe-London.jpg/1280px-Shakespeare%27s_Globe-London.jpg
+  alt: קהל ביציעי העץ של תיאטרון הגלוב בלונדון
+  title: Shakespeare's Globe-London.jpg
+  creator: Yair Haklai
+  source_url: https://commons.wikimedia.org/wiki/File:Shakespeare%27s_Globe-London.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Shakespeare%27s_Globe-London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2009-08-20'
+  display_width: 1280
+  display_height: 960
+  display_bytes: 464002
+  display_sha256: 558e93bd3eb25a68a00ae5b31f8c859544ad8e8c1b6968786075362fd7d5ca27
+  visual_evidence: קהל ביציעי העץ של תיאטרון הגלוב בלונדון.
+  rights_evidence:
+    manifest_cache_refs:
+    - 3d37fff63ffc9276ef04.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0011
+  page: 01-Destination/PLACE-0011.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Palace_of_Westminster_London_2023_01.jpg/1280px-Palace_of_Westminster_London_2023_01.jpg
+  alt: ארמון וסטמינסטר, מגדל אליזבת וגשר וסטמינסטר במבט מעבר לתמזה
+  title: Palace of Westminster London 2023 01.jpg
+  creator: Julian Herzog (Website)
+  source_url: https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_London_2023_01.jpg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Palace_of_Westminster_London_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2023-11-17 12:53:15'
+  display_width: 1280
+  display_height: 854
+  display_bytes: 336371
+  display_sha256: 48abab7784aa2e7f664434f76b551649230788a4dbd43b86069fe721ade6aef7
+  visual_evidence: ארמון וסטמינסטר, מגדל אליזבת וגשר וסטמינסטר במבט מעבר לתמזה.
+  rights_evidence:
+    manifest_cache_refs:
+    - 11a89980afa48f8f1dee.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0012
+  page: 01-Destination/PLACE-0012.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Westminster_Abbey_West_Door.jpg/500px-Westminster_Abbey_West_Door.jpg
+  alt: שני המגדלים בחזית המערבית של מנזר וסטמינסטר
+  title: Westminster Abbey West Door.jpg
+  creator: Jdforrester
+  source_url: https://commons.wikimedia.org/wiki/File:Westminster_Abbey_West_Door.jpg
+  license: CC BY 1.0
+  license_url: https://creativecommons.org/licenses/by/1.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/3/37/Westminster_Abbey_West_Door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: 2004-04-07 18:30
+  display_width: 500
+  display_height: 593
+  display_bytes: 123616
+  display_sha256: dbd49b2dd54bd8c84c377db7ae6dfdeb23c0d938012662a031549109ece823f8
+  visual_evidence: שני המגדלים בחזית המערבית של מנזר וסטמינסטר.
+  rights_evidence:
+    manifest_cache_refs:
+    - 97cce7e83e2f335f06b9.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0013
+  page: 01-Destination/PLACE-0013.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Churchill_Cabinet_War_Rooms_06.jpg/1280px-Churchill_Cabinet_War_Rooms_06.jpg
+  alt: חדר מגורים בחדרי המלחמה של צ׳רצ׳יל, עם מיטה, שולחן וטלפון
+  title: Churchill Cabinet War Rooms 06.jpg
+  creator: Jordiferrer
+  source_url: https://commons.wikimedia.org/wiki/File:Churchill_Cabinet_War_Rooms_06.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/6/6c/Churchill_Cabinet_War_Rooms_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2017-07-30 13:55:48'
+  display_width: 1280
+  display_height: 960
+  display_bytes: 184824
+  display_sha256: f8affd9f3894629afb3d8f17a4fad7a3428467f2476fb0aa4af9aa1297f60d03
+  visual_evidence: חדר מגורים בחדרי המלחמה של צ׳רצ׳יל, עם מיטה, שולחן וטלפון.
+  rights_evidence:
+    manifest_cache_refs:
+    - c0fa7e6bc45ecb53f5e6.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0014
+  page: 01-Destination/PLACE-0014.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_National_Portrait_Gallery%2C_London_%28geograph_4398633%29.jpg/1280px-The_National_Portrait_Gallery%2C_London_%28geograph_4398633%29.jpg
+  alt: חזית הגלריה הלאומית לפורטרטים ב־2015, לפני השיפוץ
+  title: The National Portrait Gallery, London (geograph 4398633).jpg
+  creator: Matt Harrop
+  source_url: https://commons.wikimedia.org/wiki/File:The_National_Portrait_Gallery,_London_(geograph_4398633).jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/f/ff/The_National_Portrait_Gallery%2C_London_%28geograph_4398633%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2015-03-22'
+  display_width: 1280
+  display_height: 853
+  display_bytes: 484973
+  display_sha256: 1e0387855a6403eaaa85efd76f04fbb12c1dbe59cf62b942942ca979c4aaf6fb
+  visual_evidence: חזית הגלריה הלאומית לפורטרטים ב־2015, לפני השיפוץ.
+  rights_evidence:
+    manifest_cache_refs:
+    - 1ace09b24d518d31cdc2.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0015
+  page: 01-Destination/PLACE-0015.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/National_Gallery_in_September_2011.jpg/960px-National_Gallery_in_September_2011.jpg
+  alt: חזית הגלריה הלאומית וקהל בכיכר טרפלגר, 2011
+  title: National Gallery in September 2011.jpg
+  creator: Wayland Smith
+  source_url: https://commons.wikimedia.org/wiki/File:National_Gallery_in_September_2011.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/3/3b/National_Gallery_in_September_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2011-09-11'
+  display_width: 960
+  display_height: 750
+  display_bytes: 258766
+  display_sha256: fedaf0ca30f42a88c4ba1f45000a150852a01d5e65bab26f0c935f3978111f75
+  visual_evidence: חזית הגלריה הלאומית וקהל בכיכר טרפלגר, 2011.
+  rights_evidence:
+    manifest_cache_refs:
+    - 11a89980afa48f8f1dee.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0016
+  page: 01-Destination/PLACE-0016.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Inside_the_Courtauld_Institute_art_gallery_-_geograph.org.uk_-_7326821.jpg
+  alt: מבקרים בחדר תצוגה בגלריית קורטולד ב־2022, לאחר השיפוץ
+  title: Inside the Courtauld Institute art gallery - geograph.org.uk - 7326821.jpg
+  creator: Roy Hughes
+  source_url: https://commons.wikimedia.org/wiki/File:Inside_the_Courtauld_Institute_art_gallery_-_geograph.org.uk_-_7326821.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Inside_the_Courtauld_Institute_art_gallery_-_geograph.org.uk_-_7326821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2022-10-29'
+  display_width: 640
+  display_height: 491
+  display_bytes: 58949
+  display_sha256: f8c846377dc593ca9c6fbd9ec74b2ed2df638b92af45d49cf90dd84e466c9ccd
+  visual_evidence: מבקרים בחדר תצוגה בגלריית קורטולד ב־2022, לאחר השיפוץ.
+  rights_evidence:
+    manifest_cache_refs:
+    - 9d1bf364fdcf0ea1d677.json
+- entry_id: PLACE-0017
+  page: 01-Destination/PLACE-0017.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Somerset_House_Strand_Block.JPG/1280px-Somerset_House_Strand_Block.JPG
+  alt: חצר סומרסט האוס והחזית הפונה לחצר
+  title: Somerset House Strand Block.JPG
+  creator: Ham
+  source_url: https://commons.wikimedia.org/wiki/File:Somerset_House_Strand_Block.JPG
+  license: CC BY-SA 3.0
+  license_url: http://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Somerset_House_Strand_Block.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: null
+  display_width: 1280
+  display_height: 960
+  display_bytes: 387863
+  display_sha256: 986fba9c507bd9e952763959f0772cd90d3892c3cdd978f089819b64ed846e36
+  visual_evidence: חצר סומרסט האוס והחזית הפונה לחצר.
+  rights_evidence:
+    manifest_cache_refs:
+    - d6ce16b42c7110ea3602.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0018
+  page: 01-Destination/PLACE-0018.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Buckingham_Palace_001.jpg/960px-Buckingham_Palace_001.jpg
+  alt: שער מעוטר בקשת אבן בארמון בקינגהאם
+  title: Buckingham Palace 001.jpg
+  creator: MrsEllacott
+  source_url: https://commons.wikimedia.org/wiki/File:Buckingham_Palace_001.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/7/78/Buckingham_Palace_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2016-09-17 14:20:53'
+  display_width: 960
+  display_height: 1091
+  display_bytes: 393627
+  display_sha256: d949eef12caf071d729a4500ceb497f5eff54d268f587c9bee97b1f0b7d3f9f8
+  visual_evidence: שער מעוטר בקשת אבן בארמון בקינגהאם.
+  rights_evidence:
+    manifest_cache_refs:
+    - 781ad4a5163ddc939b5d.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0019
+  page: 01-Destination/PLACE-0019.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/TheRoyalInstitutionEntrance.jpg/960px-TheRoyalInstitutionEntrance.jpg
+  alt: שלט המכון המלכותי מעל המדרכה לצד הכניסה
+  title: TheRoyalInstitutionEntrance.jpg
+  creator: Walej
+  source_url: https://commons.wikimedia.org/wiki/File:TheRoyalInstitutionEntrance.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/9/95/TheRoyalInstitutionEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2015-03-06 16:35:21'
+  display_width: 960
+  display_height: 1280
+  display_bytes: 206485
+  display_sha256: 14a6129e70ba7a1d64a8ad741274c072147ee5d1d2452bb36b3a5b22da785bc8
+  visual_evidence: שלט המכון המלכותי מעל המדרכה לצד הכניסה.
+  rights_evidence:
+    manifest_cache_refs:
+    - 1ace09b24d518d31cdc2.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0020
+  page: 01-Destination/PLACE-0020.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ri_2014_-_condenser_-_Faraday_%289%29.jpg/1280px-Ri_2014_-_condenser_-_Faraday_%289%29.jpg
+  alt: מוצג שכותרתו Condenser בחלל מוזיאון פאראדיי
+  title: Ri 2014 - condenser - Faraday (9).jpg
+  creator: Vera de Kok
+  source_url: https://commons.wikimedia.org/wiki/File:Ri_2014_-_condenser_-_Faraday_(9).jpg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Ri_2014_-_condenser_-_Faraday_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2014-08-11 12:59:05'
+  display_width: 1280
+  display_height: 853
+  display_bytes: 171596
+  display_sha256: 98ddfe973a3a43686d7654ef4c0474598f910114ef1c4c520ad781883237f1c1
+  visual_evidence: מוצג שכותרתו Condenser בחלל מוזיאון פאראדיי.
+  rights_evidence:
+    manifest_cache_refs:
+    - 11a89980afa48f8f1dee.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0021
+  page: 01-Destination/PLACE-0021.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/British_Museum_Great_Court%2C_London%2C_UK_-_Diliff_%28cropped%29.jpg/1280px-British_Museum_Great_Court%2C_London%2C_UK_-_Diliff_%28cropped%29.jpg
+  alt: גג הזכוכית והמבנה העגול בחצר הגדולה של המוזיאון הבריטי
+  title: British Museum Great Court, London, UK - Diliff (cropped).jpg
+  creator: Diliff
+  source_url: https://commons.wikimedia.org/wiki/File:British_Museum_Great_Court,_London,_UK_-_Diliff_(cropped).jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/b/b1/British_Museum_Great_Court%2C_London%2C_UK_-_Diliff_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2013-11-27'
+  display_width: 1280
+  display_height: 1079
+  display_bytes: 506480
+  display_sha256: b753b5261c1ee0cc6928ff1a51713f163c2c7e3e55839dbc920648557166647d
+  visual_evidence: גג הזכוכית והמבנה העגול בחצר הגדולה של המוזיאון הבריטי.
+  rights_evidence:
+    manifest_cache_refs:
+    - 781ad4a5163ddc939b5d.json
+  modifications: חיתוך בגרסת המקור המקושרת והקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0022
+  page: 01-Destination/PLACE-0022.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sir_John_Soane%27s_Museum%2C_Lincoln%27s_Inn_Fields%2C_London_22.jpg/1280px-Sir_John_Soane%27s_Museum%2C_Lincoln%27s_Inn_Fields%2C_London_22.jpg
+  alt: מבט כלפי מעלה אל הכיפה המזוגגת במוזיאון סר ג׳ון סואן
+  title: Sir John Soane's Museum, Lincoln's Inn Fields, London 22.jpg
+  creator: Simon Burchell
+  source_url: https://commons.wikimedia.org/wiki/File:Sir_John_Soane%27s_Museum,_Lincoln%27s_Inn_Fields,_London_22.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Sir_John_Soane%27s_Museum%2C_Lincoln%27s_Inn_Fields%2C_London_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2022-04-16 16:27:56'
+  display_width: 1280
+  display_height: 960
+  display_bytes: 357986
+  display_sha256: 4e7acfc0ac5e5635d8339ea72f89535b92e34f64b81d3a3ecd04357908f2848e
+  visual_evidence: מבט כלפי מעלה אל הכיפה המזוגגת במוזיאון סר ג׳ון סואן.
+  rights_evidence:
+    manifest_cache_refs:
+    - 3d37fff63ffc9276ef04.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0023
+  page: 01-Destination/PLACE-0023.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/British_Library_2025-03-02.jpg/960px-British_Library_2025-03-02.jpg
+  alt: הרחבה ומבני הלבנים של הספרייה הבריטית
+  title: British Library 2025-03-02.jpg
+  creator: Carol Benovic-Bradley
+  source_url: https://commons.wikimedia.org/wiki/File:British_Library_2025-03-02.jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/f/fa/British_Library_2025-03-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2025-03-02 15:51:49'
+  display_width: 960
+  display_height: 1280
+  display_bytes: 291066
+  display_sha256: e08d03ccb92ec804ac900364f844fe9ff00dabcb03138b745d321530b35c06aa
+  visual_evidence: הרחבה ומבני הלבנים של הספרייה הבריטית.
+  rights_evidence:
+    manifest_cache_refs:
+    - 781ad4a5163ddc939b5d.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0024
+  page: 01-Destination/PLACE-0024.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Petrie_Museum%2C_UCL_01.JPG/1280px-Petrie_Museum%2C_UCL_01.JPG
+  alt: חזית הלבנים והדלתות של מוזיאון פטרי במתחם UCL
+  title: Petrie Museum, UCL 01.JPG
+  creator: Philafrenzy
+  source_url: https://commons.wikimedia.org/wiki/File:Petrie_Museum,_UCL_01.JPG
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/0/06/Petrie_Museum%2C_UCL_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2016-03-05 17:57:25'
+  display_width: 1280
+  display_height: 960
+  display_bytes: 364005
+  display_sha256: 04cdcb62626a57983db1cad211e6e3b8317629e453ed615d656519f59ec81241
+  visual_evidence: חזית הלבנים והדלתות של מוזיאון פטרי במתחם UCL.
+  rights_evidence:
+    manifest_cache_refs:
+    - 11a89980afa48f8f1dee.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0025
+  page: 01-Destination/PLACE-0025.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Wellcome_Building.JPG/960px-Wellcome_Building.JPG
+  alt: חזית הבניין של ולקם קולקשן במבט מן הרחוב
+  title: Wellcome Building.JPG
+  creator: Antiquary
+  source_url: https://commons.wikimedia.org/wiki/File:Wellcome_Building.JPG
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/6/63/Wellcome_Building.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2014-09-14 17:06:29'
+  display_width: 960
+  display_height: 720
+  display_bytes: 222031
+  display_sha256: 04ff0fa46f82772a500e6669289a4e3f23c5d05b3a1beb2a259e35a80d43ed34
+  visual_evidence: חזית הבניין של ולקם קולקשן במבט מן הרחוב.
+  rights_evidence:
+    manifest_cache_refs:
+    - 97cce7e83e2f335f06b9.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0026
+  page: 01-Destination/PLACE-0026.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/At_London_2026_0102.jpg/960px-At_London_2026_0102.jpg
+  alt: הדלת הכחולה והשלטים של St Bride Institute ושל St Bride Foundation
+  title: At London 2026 0102.jpg
+  creator: Photograph by Mike Peel (www.mikepeel.net).
+  source_url: https://commons.wikimedia.org/wiki/File:At_London_2026_0102.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/7/78/At_London_2026_0102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2026-01-10'
+  display_width: 960
+  display_height: 1440
+  display_bytes: 369705
+  display_sha256: 338834affc42a6b04db5652026dab068ab4f42b9188e5536bf8f866932dc59ce
+  visual_evidence: הדלת הכחולה והשלטים של St Bride Institute ושל St Bride Foundation.
+  rights_evidence:
+    manifest_cache_refs:
+    - 781ad4a5163ddc939b5d.json
+    - e91d1378e4a0a017cd0b.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0029
+  page: 01-Destination/PLACE-0029.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Victoria_and_Albert_Museum-2.jpg/960px-Victoria_and_Albert_Museum-2.jpg
+  alt: מגדל הכניסה והחזית של מוזיאון ויקטוריה ואלברט בין עצים
+  title: Victoria and Albert Museum-2.jpg
+  creator: David Castor (dcastor)
+  source_url: https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum-2.jpg
+  license: Public Domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Victoria_and_Albert_Museum-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: null
+  display_width: 960
+  display_height: 1440
+  display_bytes: 518113
+  display_sha256: 81b9e7f4fdceaee09d0408cf44da2686b0d373e3089064904bcb965a4b142da4
+  visual_evidence: מגדל הכניסה והחזית של מוזיאון ויקטוריה ואלברט בין עצים.
+  rights_evidence:
+    manifest_cache_refs:
+    - 1ace09b24d518d31cdc2.json
+    - edde1867259592b7d44a.json
+    rights_basis: PD-self; Commons file page contains the creator’s public-domain dedication. PDM describes the status.
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0030
+  page: 01-Destination/PLACE-0030.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Science_Museum%2C_Exhibition_Road_%28cropped%29.jpg/960px-Science_Museum%2C_Exhibition_Road_%28cropped%29.jpg
+  alt: חזית מוזיאון המדע ברחוב Exhibition Road
+  title: Science Museum, Exhibition Road (cropped).jpg
+  creator: Shadowssettle
+  source_url: https://commons.wikimedia.org/wiki/File:Science_Museum,_Exhibition_Road_(cropped).jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Science_Museum%2C_Exhibition_Road_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2020-08-01 09:50:48'
+  display_width: 960
+  display_height: 720
+  display_bytes: 232424
+  display_sha256: 15783270055efcc20ec69fdcddc7461ac0570f89b53878f159b4478a72faa9f7
+  visual_evidence: חזית מוזיאון המדע ברחוב Exhibition Road.
+  rights_evidence:
+    manifest_cache_refs:
+    - 3d37fff63ffc9276ef04.json
+  modifications: חיתוך בגרסת המקור המקושרת והקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0031
+  page: 01-Destination/PLACE-0031.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Natural_History_Museum_Main_Hall%2C_London%2C_UK_-_Diliff.jpg/1280px-Natural_History_Museum_Main_Hall%2C_London%2C_UK_-_Diliff.jpg
+  alt: גרם המדרגות וקמרונות האולם המרכזי במוזיאון הטבע
+  title: Natural History Museum Main Hall, London, UK - Diliff.jpg
+  creator: Diliff
+  source_url: https://commons.wikimedia.org/wiki/File:Natural_History_Museum_Main_Hall,_London,_UK_-_Diliff.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/a/ad/Natural_History_Museum_Main_Hall%2C_London%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2013-11-27'
+  display_width: 1280
+  display_height: 970
+  display_bytes: 470404
+  display_sha256: 2e0f55a387c343a137bc84872d13eddaa265c8cdb07b8c17aef06d866ecb4692
+  visual_evidence: גרם המדרגות וקמרונות האולם המרכזי במוזיאון הטבע.
+  rights_evidence:
+    manifest_cache_refs:
+    - 11a89980afa48f8f1dee.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0032
+  page: 01-Destination/PLACE-0032.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/The_Royal_Geographical_Society%2C_Kensington.jpg/1280px-The_Royal_Geographical_Society%2C_Kensington.jpg
+  alt: חזית Lowther Lodge, מטה החברה הגאוגרפית המלכותית
+  title: The Royal Geographical Society, Kensington.jpg
+  creator: Steve Cadman
+  source_url: https://commons.wikimedia.org/wiki/File:The_Royal_Geographical_Society,_Kensington.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/1/10/The_Royal_Geographical_Society%2C_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2005-11-17 16:17:54'
+  display_width: 1280
+  display_height: 960
+  display_bytes: 316865
+  display_sha256: dea19d45476265a3ad84ebc955fbc70eb08924947f53fa93c65fe0cc649086c5
+  visual_evidence: חזית Lowther Lodge, מטה החברה הגאוגרפית המלכותית.
+  rights_evidence:
+    manifest_cache_refs:
+    - 1ace09b24d518d31cdc2.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0033
+  page: 01-Destination/PLACE-0033.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Royal_Albert_Hall.001_-_London.JPG/960px-Royal_Albert_Hall.001_-_London.JPG
+  alt: החזית המעוגלת של רויאל אלברט הול בשעת ערב
+  title: Royal Albert Hall.001 - London.JPG
+  creator: Fernando Losada Rodríguez
+  source_url: https://commons.wikimedia.org/wiki/File:Royal_Albert_Hall.001_-_London.JPG
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Royal_Albert_Hall.001_-_London.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: 2008-09-13 20:28
+  display_width: 960
+  display_height: 720
+  display_bytes: 189894
+  display_sha256: ae9ffe20967e0c90267017ac149420de7dab00d6c52e5f66812d632caef8b024
+  visual_evidence: החזית המעוגלת של רויאל אלברט הול בשעת ערב.
+  rights_evidence:
+    manifest_cache_refs:
+    - 3d37fff63ffc9276ef04.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0034
+  page: 01-Destination/PLACE-0034.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/The_Design_Museum_2026-06-19.jpg/1280px-The_Design_Museum_2026-06-19.jpg
+  alt: חזית הזכוכית, דגלי המוזיאון והכניסה למוזיאון העיצוב בקנסינגטון
+  title: The Design Museum 2026-06-19.jpg
+  creator: Matt Brown
+  source_url: https://commons.wikimedia.org/wiki/File:The_Design_Museum_2026-06-19.jpg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/6/6e/The_Design_Museum_2026-06-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2026-06-19 11:13:41'
+  display_width: 1280
+  display_height: 960
+  display_bytes: 426938
+  display_sha256: 927e336b1ccbc1d5896e3ad0a17bf5390f5a4bac8f56344b77ffd676f9cdf178
+  visual_evidence: חזית הזכוכית, דגלי המוזיאון והכניסה למוזיאון העיצוב בקנסינגטון.
+  rights_evidence:
+    commons_page_revision: 1291737571
+    commons_revision_url: https://commons.wikimedia.org/w/index.php?oldid=1291737571
+    original_sha1: 21a151f4929512e756fb6e1d709411fb6eeeff1f
+    original_credit: https://www.flickr.com/photos/londonmatt/55365910089/
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0035
+  page: 01-Destination/PLACE-0035.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Kensington_Palace.jpg/1280px-Kensington_Palace.jpg
+  alt: חזית ארמון קנסינגטון, שביל הגישה והפסל שבמרכזו
+  title: Kensington Palace.jpg
+  creator: Steve Cadman from London, U.K.
+  source_url: https://commons.wikimedia.org/wiki/File:Kensington_Palace.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Kensington_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: 2007-01-21 13:09
+  display_width: 1280
+  display_height: 960
+  display_bytes: 436500
+  display_sha256: 165719e768ebff707fde736dc3f0bf746336f49bfa28247c8a5a1036535f213e
+  visual_evidence: חזית ארמון קנסינגטון, שביל הגישה והפסל שבמרכזו.
+  rights_evidence:
+    manifest_cache_refs:
+    - 36bc90783f9b673f8a59.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0036
+  page: 01-Destination/PLACE-0036.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Leighton_House_Museum%2C_Needless_Alarms_by_Frederic_Leighton.jpg/960px-Leighton_House_Museum%2C_Needless_Alarms_by_Frederic_Leighton.jpg
+  alt: הפסל Needless Alarms מאת פרדריק לייטון, בתוך בית לייטון
+  title: Leighton House Museum, Needless Alarms by Frederic Leighton.jpg
+  creator: AndyScott
+  source_url: https://commons.wikimedia.org/wiki/File:Leighton_House_Museum,_Needless_Alarms_by_Frederic_Leighton.jpg
+  license: CC0 1.0
+  license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/b/b7/Leighton_House_Museum%2C_Needless_Alarms_by_Frederic_Leighton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2025-04-10 12:23:56'
+  display_width: 960
+  display_height: 1436
+  display_bytes: 494850
+  display_sha256: 39400602700c99bd3e1d0ff5698b9c9df86fb51a37a5dfc24636e1820c97b77f
+  visual_evidence: הפסל Needless Alarms מאת פרדריק לייטון, בתוך בית לייטון.
+  rights_evidence:
+    manifest_cache_refs:
+    - 882d6d37f72a179077f7.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0037
+  page: 01-Destination/PLACE-0037.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/London_-_Bankside_-_Jubilee_Walkway_-_View_SE_on_Tate_Modern_1947-63_%28Bankside_Power_Station%29_by_Sir_Giles_Gilbert_Scott.jpg/1280px-London_-_Bankside_-_Jubilee_Walkway_-_View_SE_on_Tate_Modern_1947-63_%28Bankside_Power_Station%29_by_Sir_Giles_Gilbert_Scott.jpg
+  alt: ארובת תחנת הכוח לשעבר וחלק מחזית טייט מודרן בטיילת בנקסייד, 2011
+  title: London - Bankside - Jubilee Walkway - View SE on Tate Modern 1947-63 (Bankside Power Station) by Sir Giles Gilbert Scott.jpg
+  creator: Txllxt TxllxT
+  source_url: https://commons.wikimedia.org/wiki/File:London_-_Bankside_-_Jubilee_Walkway_-_View_SE_on_Tate_Modern_1947-63_(Bankside_Power_Station)_by_Sir_Giles_Gilbert_Scott.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/4/4d/London_-_Bankside_-_Jubilee_Walkway_-_View_SE_on_Tate_Modern_1947-63_%28Bankside_Power_Station%29_by_Sir_Giles_Gilbert_Scott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2011-06-20 13:19:17'
+  display_width: 1280
+  display_height: 853
+  display_bytes: 313014
+  display_sha256: 5d5a2dd77f496d5fe26eb102b5960fde5c205fe5f7d47d08fb5317134a67e1c2
+  visual_evidence: ארובת תחנת הכוח לשעבר וחלק מחזית טייט מודרן בטיילת בנקסייד, 2011.
+  rights_evidence:
+    commons_page_revision: 1321483492
+    commons_revision_url: https://commons.wikimedia.org/w/index.php?oldid=1321483492
+    original_sha1: 7834425ddd7fda27de55e1ceb76a64b466d5d738
+    original_credit: Own work
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0038
+  page: 01-Destination/PLACE-0038.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/BFI_Southbank0182.JPG/1280px-BFI_Southbank0182.JPG
+  alt: חזית הזכוכית של BFI Southbank עם האותיות BFI
+  title: BFI Southbank0182.JPG
+  creator: MaryG90
+  source_url: https://commons.wikimedia.org/wiki/File:BFI_Southbank0182.JPG
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/d/df/BFI_Southbank0182.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2012-04-27 17:10:01'
+  display_width: 1280
+  display_height: 857
+  display_bytes: 210717
+  display_sha256: e9e82177873c6593b2e7f33bb206450165d444007bf49cba532ea74c925f09a3
+  visual_evidence: חזית הזכוכית של BFI Southbank עם האותיות BFI.
+  rights_evidence:
+    manifest_cache_refs:
+    - 781ad4a5163ddc939b5d.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0039
+  page: 01-Destination/PLACE-0039.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vegetable_lamb_specimen_at_the_Garden_Museum_in_the_London_Borough_of_Lambeth.jpg/960px-Vegetable_lamb_specimen_at_the_Garden_Museum_in_the_London_Borough_of_Lambeth.jpg
+  alt: מוצג ״הכבש הצמחי״ תחת כיפת זכוכית במוזיאון הגנים
+  title: Vegetable lamb specimen at the Garden Museum in the London Borough of Lambeth.jpg
+  creator: tpholland
+  source_url: https://commons.wikimedia.org/wiki/File:Vegetable_lamb_specimen_at_the_Garden_Museum_in_the_London_Borough_of_Lambeth.jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Vegetable_lamb_specimen_at_the_Garden_Museum_in_the_London_Borough_of_Lambeth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: Taken on 2 May 2009
+  display_width: 960
+  display_height: 960
+  display_bytes: 212722
+  display_sha256: e5429e15ab9a01b66d9c72f280352c189b6fcca75e76a5874de1aa3b64e10454
+  visual_evidence: מוצג ״הכבש הצמחי״ תחת כיפת זכוכית במוזיאון הגנים.
+  rights_evidence:
+    manifest_cache_refs:
+    - 1ace09b24d518d31cdc2.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0040
+  page: 01-Destination/PLACE-0040.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Lambeth_Palace_gatehouse_2025-06-27.jpg/1280px-Lambeth_Palace_gatehouse_2025-06-27.jpg
+  alt: מגדלי הלבנים של בית השער בארמון למבת׳
+  title: Lambeth Palace gatehouse 2025-06-27.jpg
+  creator: Matt Brown
+  source_url: https://commons.wikimedia.org/wiki/File:Lambeth_Palace_gatehouse_2025-06-27.jpg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/f/fc/Lambeth_Palace_gatehouse_2025-06-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2025-06-27 12:17:44'
+  display_width: 1280
+  display_height: 960
+  display_bytes: 516129
+  display_sha256: 69b2aeaf0c49aa68828ad7762c53fb5e5294147e3f3effafe2a5110136dac7fc
+  visual_evidence: מגדלי הלבנים של בית השער בארמון למבת׳.
+  rights_evidence:
+    manifest_cache_refs:
+    - 882d6d37f72a179077f7.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0041
+  page: 01-Destination/PLACE-0041.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/London_Imperial_War_Museum.jpg/1280px-London_Imperial_War_Museum.jpg
+  alt: החזית בעלת העמודים והכיפה של מוזיאון המלחמה האימפריאלי
+  title: London Imperial War Museum.jpg
+  creator: K.ristof
+  source_url: https://commons.wikimedia.org/wiki/File:London_Imperial_War_Museum.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/c/c0/London_Imperial_War_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: Taken on 18 July 2012
+  display_width: 1280
+  display_height: 960
+  display_bytes: 266246
+  display_sha256: c4be30d7a28b64bae18a9cee2229ecb6ecc1f14228c843f12a59898c92b06f8f
+  visual_evidence: החזית בעלת העמודים והכיפה של מוזיאון המלחמה האימפריאלי.
+  rights_evidence:
+    manifest_cache_refs:
+    - 882d6d37f72a179077f7.json
+    parent_source_url: https://commons.wikimedia.org/wiki/File:London,_UK_-_panoramio_(150).jpg
+  modifications: מקור מקושר בגרסה נגזרת והקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0042
+  page: 01-Destination/PLACE-0042.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Freud_Museum_London_1.jpg/1280px-Freud_Museum_London_1.jpg
+  alt: חזית הלבנים של מוזיאון פרויד במבט מן הגן
+  title: Freud Museum London 1.jpg
+  creator: Rup11
+  source_url: https://commons.wikimedia.org/wiki/File:Freud_Museum_London_1.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/1/12/Freud_Museum_London_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2010-04-18'
+  display_width: 1280
+  display_height: 960
+  display_bytes: 435700
+  display_sha256: 68c18639a254c9bdbc69974dd122ecc6e3b4d6109ab319015d1c1dd113eaee11
+  visual_evidence: חזית הלבנים של מוזיאון פרויד במבט מן הגן.
+  rights_evidence:
+    manifest_cache_refs:
+    - fa63fe8d980038b96109.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0043
+  page: 01-Destination/PLACE-0043.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Kenwood_House.jpg/1280px-Kenwood_House.jpg
+  alt: חזית בית קנווד במבט מעבר למדשאה
+  title: Kenwood House.jpg
+  creator: user:Mikegr
+  source_url: https://commons.wikimedia.org/wiki/File:Kenwood_House.jpg
+  license: CC BY-SA 3.0
+  license_url: http://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/7/77/Kenwood_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: 31 October 2004, 17:02:06
+  display_width: 1280
+  display_height: 960
+  display_bytes: 329980
+  display_sha256: 354777f5d8ade933a287fbc944b78c78b72ded5eac12af685647e33db28bea3b
+  visual_evidence: חזית בית קנווד במבט מעבר למדשאה.
+  rights_evidence:
+    manifest_cache_refs:
+    - 36bc90783f9b673f8a59.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0044
+  page: 01-Destination/PLACE-0044.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Highgate_Cemetery_East.JPG/1280px-Highgate_Cemetery_East.JPG
+  alt: שביל בין מצבות בחלק המזרחי של בית העלמין הייגייט
+  title: Highgate Cemetery East.JPG
+  creator: PanydThe muffin is not subtle
+  source_url: https://commons.wikimedia.org/wiki/File:Highgate_Cemetery_East.JPG
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Highgate_Cemetery_East.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: 2010-09-01 00:00
+  display_width: 1280
+  display_height: 853
+  display_bytes: 551917
+  display_sha256: 2bbc16e175f19a588db1ff4d4e3b8254d483575e47fe72130c4384e579685943
+  visual_evidence: שביל בין מצבות בחלק המזרחי של בית העלמין הייגייט.
+  rights_evidence:
+    manifest_cache_refs:
+    - 36bc90783f9b673f8a59.json
+  attribution: Panyd at English Wikipedia
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0045
+  page: 01-Destination/PLACE-0045.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Entrance_to_William_Morris_Gallery%2C_Walthamstow_-_2022-10-01.jpg/960px-Entrance_to_William_Morris_Gallery%2C_Walthamstow_-_2022-10-01.jpg
+  alt: עמודי האבן ושלט הכניסה לגלריית ויליאם מוריס בוולת׳מסטו
+  title: Entrance to William Morris Gallery, Walthamstow - 2022-10-01.jpg
+  creator: The wub
+  source_url: https://commons.wikimedia.org/wiki/File:Entrance_to_William_Morris_Gallery,_Walthamstow_-_2022-10-01.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Entrance_to_William_Morris_Gallery%2C_Walthamstow_-_2022-10-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2022-10-01 16:48:20'
+  display_width: 960
+  display_height: 1440
+  display_bytes: 412430
+  display_sha256: 677a68e4682b8b7af1ca783eb7892cc925c9d882473148e8c95550e9fd009589
+  visual_evidence: עמודי האבן ושלט הכניסה לגלריית ויליאם מוריס בוולת׳מסטו.
+  rights_evidence:
+    manifest_cache_refs:
+    - fa63fe8d980038b96109.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0046
+  page: 01-Destination/PLACE-0046.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Chiswick_House_North_Elevation.jpg/1280px-Chiswick_House_North_Elevation.jpg
+  alt: החזית הצפונית והכיפה של בית צ׳יזוויק, בין העצים
+  title: Chiswick House North Elevation.jpg
+  creator: Laurence Mackman
+  source_url: https://commons.wikimedia.org/wiki/File:Chiswick_House_North_Elevation.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Chiswick_House_North_Elevation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2015-10-25 13:54:24'
+  display_width: 1280
+  display_height: 857
+  display_bytes: 404761
+  display_sha256: e1e77eb9377d8a308caa69d7272e09e52a1fbca7d3744bf4e8fc9ee234cd2d06
+  visual_evidence: החזית הצפונית והכיפה של בית צ׳יזוויק, בין העצים.
+  rights_evidence:
+    manifest_cache_refs:
+    - c0fa7e6bc45ecb53f5e6.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0047
+  page: 01-Destination/PLACE-0047.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Museum_of_London_Docklands.jpg/960px-Museum_of_London_Docklands.jpg
+  alt: מבנה הלבנים של מוזיאון הרציפים במבט מן הרחבה
+  title: Museum of London Docklands.jpg
+  creator: British Postal Museum & Archive from London, UK
+  source_url: https://commons.wikimedia.org/wiki/File:Museum_of_London_Docklands.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/3/32/Museum_of_London_Docklands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: 2010-01-26 11:49
+  display_width: 960
+  display_height: 720
+  display_bytes: 266012
+  display_sha256: ccfb338d4413ceb2b516bf0af198f61f14aa436ebeab0667b0ac6753719c0119
+  visual_evidence: מבנה הלבנים של מוזיאון הרציפים במבט מן הרחבה.
+  rights_evidence:
+    manifest_cache_refs:
+    - 11a89980afa48f8f1dee.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0048
+  page: 01-Destination/PLACE-0048.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flamsteed_House_-_Royal_Observatory_Greenwich_%288131054114%29.jpg/1280px-Flamsteed_House_-_Royal_Observatory_Greenwich_%288131054114%29.jpg
+  alt: בית פלמסטיד וכדור הזמן האדום במצפה המלכותי בגריניץ׳
+  title: Flamsteed House - Royal Observatory Greenwich (8131054114).jpg
+  creator: Elliott Brown from Birmingham, United Kingdom
+  source_url: https://commons.wikimedia.org/wiki/File:Flamsteed_House_-_Royal_Observatory_Greenwich_(8131054114).jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Flamsteed_House_-_Royal_Observatory_Greenwich_%288131054114%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: 2012-10-14 12:12
+  display_width: 1280
+  display_height: 960
+  display_bytes: 234562
+  display_sha256: 29fa80f321304fdc62d18a1646c0d01428f8e7203ce8b21775ac1a53c911f636
+  visual_evidence: בית פלמסטיד וכדור הזמן האדום במצפה המלכותי בגריניץ׳.
+  rights_evidence:
+    manifest_cache_refs:
+    - fa63fe8d980038b96109.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0049
+  page: 01-Destination/PLACE-0049.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/National_Maritime_Museum_Greenwich_2.jpg/1280px-National_Maritime_Museum_Greenwich_2.jpg
+  alt: חזית המוזיאון הימי הלאומי בגריניץ׳ מוארת באדום
+  title: National Maritime Museum Greenwich 2.jpg
+  creator: Herry Lawford (Wolfiewolf)
+  source_url: https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_Greenwich_2.jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/b/be/National_Maritime_Museum_Greenwich_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: 2 January 2008 (original upload date)
+  display_width: 1280
+  display_height: 960
+  display_bytes: 295351
+  display_sha256: d998d044292cdf98c183ffd3154c66dbb9db1bfa5b807829f96c6f83a142b41d
+  visual_evidence: חזית המוזיאון הימי הלאומי בגריניץ׳ מוארת באדום.
+  rights_evidence:
+    manifest_cache_refs:
+    - 11a89980afa48f8f1dee.json
+    - edde1867259592b7d44a.json
+    rights_basis: CC BY 2.0 supported by Commons license template and recorded Flickr license review; see Q2_IMAGE_GAPS.md.
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0050
+  page: 01-Destination/PLACE-0050.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kew_Gardens_Palm_House%2C_London_-_July_2009.jpg/1280px-Kew_Gardens_Palm_House%2C_London_-_July_2009.jpg
+  alt: חממת בית הדקלים והגנים לפניה בגני קיו
+  title: Kew Gardens Palm House, London - July 2009.jpg
+  creator: Diliff
+  source_url: https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House,_London_-_July_2009.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/d/d1/Kew_Gardens_Palm_House%2C_London_-_July_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2009-07-25'
+  display_width: 1280
+  display_height: 724
+  display_bytes: 335016
+  display_sha256: 815040f33de5313014772c719c8c6985f2093b5a3c7345b14078466b6ea9ea5b
+  visual_evidence: חממת בית הדקלים והגנים לפניה בגני קיו.
+  rights_evidence:
+    manifest_cache_refs:
+    - 36bc90783f9b673f8a59.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0051
+  page: 01-Destination/PLACE-0051.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Queen%27s_House_-_Greenwich_%288148741822%29.jpg/1280px-The_Queen%27s_House_-_Greenwich_%288148741822%29.jpg
+  alt: בית המלכה בגריניץ׳ במבט מן המדשאה
+  title: The Queen's House - Greenwich (8148741822).jpg
+  creator: Elliott Brown from Birmingham, United Kingdom
+  source_url: https://commons.wikimedia.org/wiki/File:The_Queen%27s_House_-_Greenwich_(8148741822).jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/c/c9/The_Queen%27s_House_-_Greenwich_%288148741822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: 2012-10-15 10:21
+  display_width: 1280
+  display_height: 960
+  display_bytes: 204317
+  display_sha256: 14c251b60844a3f9d969ce514465621b87a86062ec14cdab3499203d96143d55
+  visual_evidence: בית המלכה בגריניץ׳ במבט מן המדשאה.
+  rights_evidence:
+    manifest_cache_refs:
+    - 1ace09b24d518d31cdc2.json
+  modifications: הקטנה בתצוגת Wikimedia
+- entry_id: PLACE-0052
+  page: 01-Destination/PLACE-0052.md
+  media_type: photo
+  q2_status: pending
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lambeth_Palace_Library_2021.jpg/1280px-Lambeth_Palace_Library_2021.jpg
+  alt: מגדל הלבנים של ספריית ארמון למבת׳ במבט מדרום, 2021
+  title: Lambeth Palace Library 2021.jpg
+  creator: GrindtXX
+  source_url: https://commons.wikimedia.org/wiki/File:Lambeth_Palace_Library_2021.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  verification_date: '2026-12-27'
+  original_file_url: https://upload.wikimedia.org/wikipedia/commons/8/80/Lambeth_Palace_Library_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  capture_date: '2021-05-02 17:38:57'
+  display_width: 1280
+  display_height: 970
+  display_bytes: 480722
+  display_sha256: 077467cd1ebf9d40e5d982c27d171ad54883a14f747b6a757b99c8e6d4fd91b5
+  visual_evidence: מגדל הלבנים של ספריית ארמון למבת׳ במבט מדרום, 2021.
+  rights_evidence:
+    manifest_cache_refs:
+    - 882d6d37f72a179077f7.json
+  modifications: הקטנה בתצוגת Wikimedia
