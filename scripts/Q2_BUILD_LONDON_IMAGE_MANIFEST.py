@@ -7,6 +7,7 @@ import html
 import importlib.util
 import json
 import re
+import subprocess
 from pathlib import Path
 
 SPEC = importlib.util.spec_from_file_location("commons_audit", Path(__file__).with_name("Q2_VERIFY_LONDON_IMAGES.py"))
@@ -14,6 +15,7 @@ audit = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(audit)
 ROOT, RESEARCH, CACHE = audit.ROOT, audit.RESEARCH, audit.CACHE
 OUT = CACHE.parent
+BASE_COMMIT = "6b5e06f1a12c52f9adbc84aa12971c092d1dd44f"
 # Explicit review decisions: selected title, fit scope, Hebrew alt and caveats.
 # Default selection is the first source report's actual candidate (ordered inventory).
 CHOICES = {
@@ -153,7 +155,9 @@ def candidate(title, refs, record, number, selected, fit, alt, note):
     }
 
 def build():
-    places, _ = audit.inventory()
+    # Reproduce the historical audit, not the current publication catalog.
+    catalog_bytes = subprocess.check_output(["git", "-C", str(ROOT), "show", f"{BASE_COMMIT}:content-planning/04_CATALOG.json"])
+    places, _ = audit.inventory(json.loads(catalog_bytes))
     inventory = json.loads((OUT/"inventory.json").read_text(encoding="utf-8"))
     raw = json.loads((OUT/"metadata.json").read_text(encoding="utf-8"))
     assert set(inventory) == set(places)
@@ -182,10 +186,10 @@ def build():
     assert len(rows)==51 and len(set(r["place_id"] for r in rows))==51
     assert not duplicate, duplicate
     assert all(sum(i["selected"] for i in r["images"]) == 1 for r in rows)
-    return {"schema_version":1,"base_commit":"6b5e06f1a12c52f9adbc84aa12971c092d1dd44f",
+    return {"schema_version":1,"base_commit":BASE_COMMIT,
             "scope":"LONDON","q2_approval":False,"publication":False,
             "method":"Commons action=query imageinfo/extmetadata; metadata identity check plus one temporary visual preview for PLACE-0026; no image assets retained or published",
-            "catalog_sha256":hashlib.sha256((ROOT/"content-planning/04_CATALOG.json").read_bytes()).hexdigest(),
+            "catalog_sha256":hashlib.sha256(catalog_bytes).hexdigest(),
             "source_report_sha256":reports,"targeted_gap_evidence":{"PLACE-0026":{"thumbnail_cache":"e91d1378e4a0a017cd0b.json","thumbnail_sha256":"9939d9ba861b6cf82213ed38e48903c3b9de799a88bdc8bed03646d39dd0fda8","observed_signs":["St Bride Institute","St Bride Foundation"]},"PLACE-0028":{"official_sources":["https://jewishmuseum.org.uk/whats-on/two-rooms/","https://www.jw3.org.uk/visit-two-rooms-by-jewish-museum-london-at-jw3-dt79","https://jewishmuseum.org.uk/collections/image-licensing/"],"result":"No verified reuse license for a photograph of the exhibition space; institutional collection-image policy requires licensing. Context photo only."}},"summary":{"places":len(rows),"candidates":len(images),"status":dict(counts),
             "gap_12_status":dict(gaps), "duplicate_sha1":duplicate},"places":rows}
 

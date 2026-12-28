@@ -42,8 +42,9 @@ def api(params):
     write_json(path, {"url": url, "retrieved_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "response": data})
     return data, path.name
 
-def inventory():
-    catalog = json.loads((ROOT / "content-planning/04_CATALOG.json").read_text(encoding="utf-8"))
+def inventory(catalog=None):
+    if catalog is None:
+        catalog = json.loads((ROOT / "content-planning/04_CATALOG.json").read_text(encoding="utf-8"))
     places = {p["id"]: p for p in catalog["entries"] if p["kind"] == "place"}
     candidates = {i: {} for i in places}
     for report in sorted(RESEARCH.glob("Q2-IMAGES-LONDON*.md")):
