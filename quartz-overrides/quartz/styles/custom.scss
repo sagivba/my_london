@@ -372,3 +372,9 @@
     }
   }
 }
+
+// The nature landing page already lists all species by group in its index note.
+// Do not display Quartz's second, ungrouped folder listing on that page only.
+body[data-slug="60-nature/index"] .page-listing {
+  display: none;
+}
