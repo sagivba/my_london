@@ -1,0 +1,331 @@
+{
+  "route_id": "ROUTE-0001",
+  "review_unit": "01",
+  "variant": "01",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "checked_at": "2026-12-30",
+  "verification_method": "online",
+  "season": "spring",
+  "publication_status": "draft",
+  "maturity": "R1",
+  "full_walking_m": 4484.7,
+  "full_walking_s": 3591.6,
+  "visit_minutes": 300,
+  "transport_segments_included": true,
+  "route_access_and_recheck": [
+    "בצד הדרומי, אחרי הירידה מהגשר, פונים מזרחה ב־Bankside אל הגלוב. בצד הצפוני מגיעים מ־Peter’s Hill במפלס הגשר. אם מגיעים ממפלס הנהר ב־Paul’s Walk, יש לבדוק בשטח את גישת המדרגות ואת זמינות המעלית. מסמכי העירייה מתארים עבודות באזור.",
+    "בצד הצפוני של Millennium Bridge יש שינוי מפלס. נדרש לבדוק חלופה ללא מדרגות וגישה מהגשר אל Bankside לפני אישור רצף הניווט.",
+    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
+    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
+    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
+    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+  ],
+  "points": {
+    "TH": {
+      "lat": 51.51008,
+      "lon": -0.076329,
+      "label": "Tower Hill"
+    },
+    "1": {
+      "lat": 51.508155,
+      "lon": -0.078683,
+      "label": "מגדל לונדון"
+    },
+    "8": {
+      "lat": 51.512359,
+      "lon": -0.090406,
+      "label": "מוזיאון המיתרידאום של לונדון"
+    },
+    "3": {
+      "lat": 51.514234,
+      "lon": -0.087507,
+      "label": "בנק אנגליה והמוזיאון שלו"
+    },
+    "5": {
+      "lat": 51.515738,
+      "lon": -0.092016,
+      "label": "גילדהול והגלריה לאמנות"
+    },
+    "6": {
+      "lat": 51.515565,
+      "lon": -0.09175,
+      "label": "האמפיתיאטרון הרומי בגילדהול"
+    },
+    "2": {
+      "lat": 51.51376,
+      "lon": -0.099556,
+      "label": "קתדרלת סנט פול"
+    },
+    "9": {
+      "lat": 51.50976,
+      "lon": -0.098515,
+      "label": "גשר המילניום"
+    },
+    "10": {
+      "lat": 51.508253,
+      "lon": -0.096934,
+      "label": "תיאטרון הגלוב של שייקספיר"
+    },
+    "BF": {
+      "lat": 51.508215,
+      "lon": -0.104078,
+      "label": "Blackfriars, כניסת Bankside"
+    }
+  },
+  "segments": [
+    {
+      "start": "TH",
+      "end": "1",
+      "distance_m": 328.7,
+      "duration_s": 262.8,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/01-TH-1.json",
+      "access": "uncertain",
+      "baseline_walk_m": 327,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "1",
+      "end": "8",
+      "distance_m": 1120.1,
+      "duration_s": 898.2,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/02-1-8.json",
+      "access": "uncertain",
+      "baseline_walk_m": 1118,
+      "transit_review": "alternative_found"
+    },
+    {
+      "start": "8",
+      "end": "3",
+      "distance_m": 348.8,
+      "duration_s": 279.2,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/03-8-3.json",
+      "access": "verified",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "3",
+      "end": "5",
+      "distance_m": 438.6,
+      "duration_s": 350.8,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/04-3-5.json",
+      "access": "verified",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "5",
+      "end": "6",
+      "distance_m": 37.4,
+      "duration_s": 29.8,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/05-5-6.json",
+      "access": "verified",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "6",
+      "end": "2",
+      "distance_m": 769.5,
+      "duration_s": 615.4,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/06-6-2.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "pending"
+    },
+    {
+      "start": "2",
+      "end": "9",
+      "distance_m": 539.3,
+      "duration_s": 433.4,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/07-2-9.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "pending"
+    },
+    {
+      "start": "9",
+      "end": "10",
+      "distance_m": 342.7,
+      "duration_s": 274.1,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/08-9-10.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "10",
+      "end": "BF",
+      "distance_m": 559.6,
+      "duration_s": 447.9,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/09-10-BF.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "pending"
+    }
+  ],
+  "alternatives": {
+    "01-short": {
+      "distance_m": 793.3,
+      "duration_s": 635,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0001/01-short.json"
+    }
+  },
+  "google_directions_candidates": [
+    "https://www.google.com/maps/dir/?api=1&origin=51.51008%2C-0.076329&destination=51.508155%2C-0.078683&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.508155%2C-0.078683&destination=51.512359%2C-0.090406&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.512359%2C-0.090406&destination=51.514234%2C-0.087507&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.514234%2C-0.087507&destination=51.515738%2C-0.092016&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.515738%2C-0.092016&destination=51.515565%2C-0.09175&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.515565%2C-0.09175&destination=51.51376%2C-0.099556&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.51376%2C-0.099556&destination=51.50976%2C-0.098515&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.50976%2C-0.098515&destination=51.508253%2C-0.096934&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.508253%2C-0.096934&destination=51.508215%2C-0.104078&travelmode=walking"
+  ],
+  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "osm_anchors": {
+    "1": {
+      "original_position": [
+        51.508155,
+        -0.0786829
+      ],
+      "map_label": "Tower west entrance approach, Tower Wharf",
+      "osm_node": "4340946956"
+    },
+    "2": {
+      "original_position": [
+        51.5137596,
+        -0.0995564
+      ],
+      "map_label": "St Paul's west steps from St Paul's Churchyard",
+      "osm_node": "6221408613"
+    },
+    "3": {
+      "original_position": [
+        51.5142101,
+        -0.0875928
+      ],
+      "map_label": "Bartholomew Lane museum entrance",
+      "osm_node": "2642857218"
+    },
+    "5": {
+      "original_position": [
+        51.515662,
+        -0.092018
+      ],
+      "map_label": "Guildhall Yard public viewpoint",
+      "osm_node": null
+    },
+    "6": {
+      "original_position": [
+        51.515565,
+        -0.0917495
+      ],
+      "map_label": "Guildhall Art Gallery door, access to amphitheatre",
+      "osm_node": "5218910023"
+    },
+    "8": {
+      "original_position": [
+        51.5123694,
+        -0.0904489
+      ],
+      "map_label": "12 Walbrook entrance",
+      "osm_node": "1401926400"
+    },
+    "9": {
+      "original_position": [
+        51.50976,
+        -0.0985
+      ],
+      "map_label": "Millennium Bridge central deck",
+      "osm_node": null
+    },
+    "10": {
+      "original_position": [
+        51.5082427,
+        -0.0970668
+      ],
+      "map_label": "Bankside frontage outside Globe",
+      "osm_node": "12877115217"
+    },
+    "TH": {
+      "original_position": [
+        51.51008,
+        -0.07635
+      ],
+      "map_label": "Tower Hill station",
+      "osm_node": null
+    },
+    "BF": {
+      "original_position": [
+        51.508214,
+        -0.104016
+      ],
+      "map_label": "Blackfriars rail station south entrance approach",
+      "osm_node": null
+    }
+  },
+  "transit_review": "לאורך ציר Great Tower Street–Cannon Street ראוי לבדוק אוטובוס עם TfL אם רוצים לדלג על הליכה. חציית הנהר ב־Millennium Bridge היא חלק מהביקור. Blackfriars הוא סיום לתחנת הרכבת בצד Bankside.",
+  "required_place_entries": [
+    "PLACE-0001",
+    "PLACE-0008",
+    "PLACE-0003",
+    "PLACE-0005",
+    "PLACE-0006",
+    "PLACE-0002",
+    "PLACE-0009",
+    "PLACE-0010"
+  ],
+  "remaining_blockers": [
+    "לאמת את הגישה העדכנית ב־Peter’s Hill, לרבות מפלסי הרמפה והמעלית, ואת רצף הירידה ל־Bankside.",
+    "לקבע קווי ייחוס על אותן נקודות קצה ולהשלים חלופות תחבורה למקטעים מעל 500 מ׳.",
+    "לתקן חפיפת סמנים בגילדהול ובתחנות סמוכות בתצוגה הראשונית."
+  ],
+  "followup_sources": [
+    {
+      "id": "ROUTE-0001-GLA-BRIDGE",
+      "url": "https://www.london.gov.uk/sites/default/files/london_curriculum_cross_curricular_adult_guide.pdf#page=18",
+      "checked_at": "2026-12-30",
+      "verified_claim": "המדריך העירוני מתאר פנייה שמאלה לאחר הירידה מהגשר והליכה מזרחה אל הגלוב."
+    },
+    {
+      "id": "ROUTE-0001-CITY-RAMP",
+      "url": "https://democracy.cityoflondon.gov.uk/documents/s202147/RWE_Millennium_Bridge_Hse_GW3-4_v4.pdf",
+      "checked_at": "2026-12-30",
+      "verified_claim": "תכנית Peter’s Hill מבדילה בין מפלס הגשר ל־Paul’s Walk וכוללת תכנון רמפה ומעלית. המסמך אינו אישור הפעלה."
+    }
+  ],
+  "followup_transit_evidence": [
+    {
+      "from_point": "1",
+      "to_point": "8",
+      "walk_m": 520.0,
+      "walk_s": 420.1,
+      "wait_s": 780,
+      "ride_s": 360,
+      "source_ref": "ROUTE-0001-TFL15-WEST",
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0001/10-bus-walk-to-tower-hill.json",
+        "content-planning/research/05C-LONDON/ROUTE-0001/11-bus-walk-from-cannon-street.json"
+      ]
+    }
+  ],
+  "followup_quality": {
+    "checked_at": "2026-12-31",
+    "route_sha256": "aea84acacb811c862fcaef164f133a127acc07c9ff2d48fbca2ccef4a76d03b6",
+    "page_sha256": "b6e7b7d12980de51d673ea88ab09f10e6c9ba3490d8a8ecc80d4e12565811715",
+    "walking_limit_m": 5000,
+    "route_schema_and_staged_pages": "pass",
+    "q3_release": "pass_draft_exclusion",
+    "q3_render": "blocked",
+    "q4": "open",
+    "q5": "partial",
+    "r2": "blocked",
+    "r3": "blocked",
+    "q4_open_findings": [
+      "Q4-0001-BRIDGE",
+      "Q4-0001-MOBILE"
+    ],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/Q3_RENDER_CHECK.json"
+  }
+}

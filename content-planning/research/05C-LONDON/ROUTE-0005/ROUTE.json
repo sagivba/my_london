@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0005",
+  "route_revision": "london-05c-v2",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "stops": [
+    {
+      "entry_id": "PLACE-0021",
+      "point": {
+        "lat": 51.5188456,
+        "lon": -0.1262743,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0005-S21",
+        "accuracy": "Operator visitor approach with OSRM foot snap at 0.0 m or 5.8 m; stated coordinates retain the raw walking request."
+      },
+      "visit_minutes": 100
+    },
+    {
+      "entry_id": "PLACE-0022",
+      "point": {
+        "lat": 51.51692,
+        "lon": -0.11742,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0005-S22",
+        "accuracy": "Operator visitor approach with OSRM foot snap at 0.0 m or 5.8 m; stated coordinates retain the raw walking request."
+      },
+      "visit_minutes": 50
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0021",
+      "to_id": "PLACE-0022",
+      "mode": "walking",
+      "distance_m": 867,
+      "duration_s": 696,
+      "source_ref": "ROUTE-0005-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0005/02-21-22.json",
+      "access": "verified",
+      "transit_alternative": {
+        "source_ref": "ROUTE-0005-TFL8",
+        "walk_m": 611,
+        "wait_s": 600,
+        "ride_s": 120
+      },
+      "transit_check": "alternative_found",
+      "baseline_walk_m": 838,
+      "detour_reason": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "ROUTE-0005-S21",
+      "url": "https://www.britishmuseum.org/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה הראשית מ־Great Russell Street, עם בידוק. גלריות הקבע חינם, בדרך כלל 10:00–17:00 והארכה בימי ו׳. מומלץ להזמין כניסה חינם מראש."
+    },
+    {
+      "id": "ROUTE-0005-S22",
+      "url": "https://www.soane.org/your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה ב־13 Lincoln’s Inn Fields. חינם, ד׳–א׳ 10:00–17:00, כניסה אחרונה בדרך כלל 16:30 ובכפוף לתפוסה."
+    },
+    {
+      "id": "ROUTE-0005-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0005-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0005-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0005-TFL8",
+      "url": "https://tfl.gov.uk/bus/timetable/8?direction=inbound&fromId=490010131WB",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Bus 8 Museum Street E to Procter Street H; published daytime interval about 6–10 min. Stop-to-stop comparison by listed schedules is about 2 min."
+    },
+    {
+      "id": "ROUTE-0005-SOANE-DOOR",
+      "url": "https://www.soane.org/your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Use number 13 Lincoln’s Inn Fields street frontage. Public path ends on the pavement outside the building."
+    }
+  ],
+  "walking_total_m": 867,
+  "walking_total_s": 696,
+  "visit_total_minutes": 150,
+  "transit_total_s": 0,
+  "route_summary": "נתחיל במוזיאון הבריטי, עם חדר או שניים שנבחר מראש, ונגיע אל ביתו של ג׳ון סואן. בתוך דקות הליכה עוברים ממוזיאון רחב ידיים לבית צפוף שבו האדריכל סידר לעצמו אוסף.",
+  "complexity": "ordinary",
+  "extended_checks": [],
+  "material_blockers": [],
+  "recheck_before_visit": [
+    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
+    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+  ],
+  "maturity": "R3",
+  "independent_qa": "passed",
+  "human_approval": "שגיב אישר לפרסם את בלומסברי והולבורן בשיחה ב־31 בדצמבר 2026.",
+  "verification_method": "online",
+  "publication_status": "published"
+}

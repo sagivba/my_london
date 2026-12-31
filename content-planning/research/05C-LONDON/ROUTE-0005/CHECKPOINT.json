@@ -1,0 +1,163 @@
+{
+  "route_id": "ROUTE-0005",
+  "review_unit": "03",
+  "variant": "03B",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "checked_at": "2026-12-30",
+  "verification_method": "online",
+  "season": "spring",
+  "publication_status": "published",
+  "maturity": "R3",
+  "full_walking_m": 1637.8,
+  "full_walking_s": 1312.1,
+  "visit_minutes": 150,
+  "transport_segments_included": true,
+  "route_access_and_recheck": [
+    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
+    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+  ],
+  "points": {
+    "TC": {
+      "lat": 51.5166,
+      "lon": -0.130191,
+      "label": "Tottenham Court Road"
+    },
+    "21": {
+      "lat": 51.518846,
+      "lon": -0.126274,
+      "label": "המוזיאון הבריטי"
+    },
+    "22": {
+      "lat": 51.516871,
+      "lon": -0.117392,
+      "label": "אוסף סר ג'ון סואן"
+    },
+    "HO": {
+      "lat": 51.51743,
+      "lon": -0.120151,
+      "label": "Holborn"
+    }
+  },
+  "segments": [
+    {
+      "start": "TC",
+      "end": "21",
+      "distance_m": 509.8,
+      "duration_s": 408.2,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0005/01-TC-21.json",
+      "access": "verified",
+      "baseline_walk_m": 500,
+      "transit_review": "alternative_found"
+    },
+    {
+      "start": "21",
+      "end": "22",
+      "distance_m": 867.3,
+      "duration_s": 695.5,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0005/02-21-22.json",
+      "access": "verified",
+      "baseline_walk_m": 838,
+      "transit_review": "alternative_found"
+    },
+    {
+      "start": "22",
+      "end": "HO",
+      "distance_m": 260.7,
+      "duration_s": 208.4,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0005/03-22-HO.json",
+      "access": "verified",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    }
+  ],
+  "alternatives": {
+    "03B-bus-walk-a": {
+      "distance_m": 132.8,
+      "duration_s": 106.3,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0005/03B-bus-walk-a.json"
+    },
+    "03B-bus-walk-b": {
+      "distance_m": 283.7,
+      "duration_s": 231,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0005/03B-bus-walk-b.json"
+    },
+    "03B-bus-walk-c": {
+      "distance_m": 326.8,
+      "duration_s": 261.3,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0005/03B-bus-walk-c.json"
+    }
+  },
+  "google_directions_candidates": [
+    "https://www.google.com/maps/dir/?api=1&origin=51.5166%2C-0.130191&destination=51.518846%2C-0.126274&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.518846%2C-0.126274&destination=51.516871%2C-0.117392&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.516871%2C-0.117392&destination=51.51743%2C-0.120151&travelmode=walking"
+  ],
+  "google_directions_status": "Google Maps web checked in walking mode: 13 min, Great Russell Street route available. Reverse geocode labels are neighboring addresses; page gives exact entrance addresses.",
+  "osm_anchors": {
+    "21": {
+      "original_position": [
+        51.5188456,
+        -0.1262743
+      ],
+      "map_label": "Great Russell Street entrance gates",
+      "osm_node": "634568087"
+    },
+    "22": {
+      "original_position": [
+        51.51692,
+        -0.11742
+      ],
+      "map_label": "13 Lincoln's Inn Fields south entrance pavement",
+      "osm_node": null
+    },
+    "TC": {
+      "original_position": [
+        51.51661,
+        -0.13019
+      ],
+      "map_label": "Tottenham Court Road station east exit",
+      "osm_node": null
+    },
+    "HO": {
+      "original_position": [
+        51.51743,
+        -0.12015
+      ],
+      "map_label": "Holborn station Kingsway",
+      "osm_node": null
+    }
+  },
+  "transit_review": {
+    "between_museums": {
+      "source_ref": "ROUTE-0005-TFL8",
+      "walk_m": 611,
+      "wait_s": 600,
+      "ride_s": 120
+    },
+    "station_approach_walk_m": 416.5,
+    "station_approach_ride_minutes": 1,
+    "station_approach_comment": "גישה לתחנת ההתחלה היא מקטע עזר מחוץ למקטע הליבה שאומת ב־R3. ההליכות נמדדו. מרווח היום של קו 8 מצוין במקטע המוזיאונים."
+  },
+  "required_place_entries": [
+    "PLACE-0021",
+    "PLACE-0022"
+  ],
+  "eligibility": "eligible",
+  "reviewed_google_directions": "https://www.google.com/maps/dir/?api=1&origin=51.518846%2C-0.126274&destination=51.516871%2C-0.117392&travelmode=walking",
+  "followup_quality": {
+    "checked_at": "2026-12-31",
+    "route_sha256": "cfb0fbda80d3a92d652d1951a46f680e67ad06c2973aba062ffd0073b2923611",
+    "page_sha256": "3940b33400ffd14bdda4d026a0f3bdc420c1e82b29dd31e5f1042180207dd9f0",
+    "walking_limit_m": 5000,
+    "route_schema_and_staged_pages": "pass",
+    "q3_release": "pass",
+    "q3_render": "pass",
+    "q4": "pass",
+    "q5": "verified",
+    "r2": "pass",
+    "r3": "pass",
+    "q4_open_findings": [],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0005/Q3_RENDER_CHECK.json"
+  },
+  "publication_approval": "שגיב אישר לפרסם את בלומסברי והולבורן בשיחה ב־31 בדצמבר 2026."
+}

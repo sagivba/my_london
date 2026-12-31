@@ -1,0 +1,246 @@
+{
+  "route_id": "ROUTE-0006",
+  "review_unit": "04",
+  "variant": "04A",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "checked_at": "2026-12-30",
+  "verification_method": "online",
+  "season": "spring",
+  "publication_status": "draft",
+  "maturity": "R1",
+  "full_walking_m": 4354.4,
+  "full_walking_s": 3485.3,
+  "visit_minutes": 140,
+  "transport_segments_included": true,
+  "route_access_and_recheck": [
+    "המפה הרשמית של הגנים מסמנת את Studio Gate ואת Palace Gate. מפעיל הארמון מציע להגיע מ־Kensington High Street דרך Dial Walk או Broad Walk. חלופות הרחוב והשער עדיין דורשות מדידה מלאה בין נקודות הקצה של המסלול.",
+    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
+    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
+    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
+    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+  ],
+  "points": {
+    "HH": {
+      "lat": 51.500334,
+      "lon": -0.192361,
+      "label": "High Street Kensington"
+    },
+    "36": {
+      "lat": 51.498399,
+      "lon": -0.203172,
+      "label": "בית לייטון"
+    },
+    "34": {
+      "lat": 51.499806,
+      "lon": -0.199745,
+      "label": "מוזיאון העיצוב"
+    },
+    "35": {
+      "lat": 51.505159,
+      "lon": -0.187319,
+      "label": "ארמון קנזינגטון"
+    }
+  },
+  "segments": [
+    {
+      "start": "HH",
+      "end": "36",
+      "distance_m": 1233.9,
+      "duration_s": 987.1,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/01-HH-36.json",
+      "access": "verified",
+      "baseline_walk_m": null,
+      "transit_review": "alternative_found"
+    },
+    {
+      "start": "36",
+      "end": "34",
+      "distance_m": 494.7,
+      "duration_s": 397.9,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/02-36-34.json",
+      "access": "verified",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "34",
+      "end": "35",
+      "distance_m": 1363,
+      "duration_s": 1090.3,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/03-34-35.json",
+      "access": "uncertain",
+      "baseline_walk_m": 1344,
+      "transit_review": "alternative_found"
+    },
+    {
+      "start": "35",
+      "end": "HH",
+      "distance_m": 1262.8,
+      "duration_s": 1010,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/04-35-HH.json",
+      "access": "uncertain",
+      "baseline_walk_m": 1252,
+      "transit_review": "pending"
+    }
+  ],
+  "alternatives": {
+    "04A-short": {
+      "distance_m": 980.8,
+      "duration_s": 784.5,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0006/04A-short.json"
+    }
+  },
+  "google_directions_candidates": [
+    "https://www.google.com/maps/dir/?api=1&origin=51.500334%2C-0.192361&destination=51.498399%2C-0.203172&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.498399%2C-0.203172&destination=51.499806%2C-0.199745&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.499806%2C-0.199745&destination=51.505159%2C-0.187319&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.505159%2C-0.187319&destination=51.500334%2C-0.192361&travelmode=walking"
+  ],
+  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "osm_anchors": {
+    "34": {
+      "original_position": [
+        51.4998059,
+        -0.1998052
+      ],
+      "map_label": "Design Museum public approach",
+      "osm_node": "7109009690"
+    },
+    "35": {
+      "original_position": [
+        51.5051589,
+        -0.1873194
+      ],
+      "map_label": "Kensington Palace visitor approach",
+      "osm_node": "1699764574"
+    },
+    "36": {
+      "original_position": [
+        51.498399,
+        -0.203172
+      ],
+      "map_label": "Public pavement at 12 Holland Park Road",
+      "osm_node": null
+    },
+    "HH": {
+      "original_position": [
+        51.50029,
+        -0.19248
+      ],
+      "map_label": "High Street Kensington station",
+      "osm_node": null
+    }
+  },
+  "transit_review": "קו 9 עוצר ב־High Street Kensington וב־Kensington Palace. הוא עשוי לקצר את החזרה, בכפוף לשער היציאה מהגנים ולזמני ההמתנה.",
+  "required_place_entries": [
+    "PLACE-0036",
+    "PLACE-0034",
+    "PLACE-0035"
+  ],
+  "remaining_blockers": [
+    "למדוד הלוך וחזור דרך Dial Walk או Broad Walk ולבדוק את מדיניות השער לשעות המסלול.",
+    "להשלים התאמת נקודות הקצה לקו הייחוס ואת חלופות התחבורה לשני הכיוונים.",
+    "לבדוק מחדש חפיפה בין סמני בית לייטון ומוזיאון העיצוב בנייד."
+  ],
+  "followup_sources": [
+    {
+      "id": "ROUTE-0006-ROYAL-PARKS-STUDIO",
+      "url": "https://www.royalparks.org.uk/visit/parks/kensington-gardens/map",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Studio Gate ו־Palace Gate מזוהים בשמות במפה הרשמית של הפארק."
+    },
+    {
+      "id": "ROUTE-0006-HRP-ARRIVAL",
+      "url": "https://www.hrp.org.uk/kensington-palace/visit/getting-here/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "המפעיל ממליץ על Dial Walk או Broad Walk להגעה רגלית מ־High Street Kensington."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-KENSINGTON",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490005528Y&intervalId=0&selectedDate=daily",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 9 מתחנת The Design Museum Y ל־Kensington Palace, כארבע דקות מחוץ לשעות השיא."
+    }
+  ],
+  "followup_transit_evidence": [
+    {
+      "from_point": "HH",
+      "to_point": "36",
+      "boarding": "High Street Kensington F",
+      "alighting": "Warwick Gardens W",
+      "line": "9",
+      "ride_minutes": 3,
+      "headway_range_minutes": [
+        10,
+        13
+      ],
+      "source_ref": "ROUTE-0006-TFL9-WARWICK",
+      "frequency_ref": "ROUTE-0006-TFL9-WARWICK",
+      "walk_m": 784.9,
+      "walk_s": 627.6,
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0006/05-bus-walk-station-stop.json",
+        "content-planning/research/05C-LONDON/ROUTE-0006/06-bus-walk-warwick-leighton.json"
+      ]
+    },
+    {
+      "from_point": "34",
+      "to_point": "35",
+      "boarding": "The Design Museum Y",
+      "alighting": "Kensington Palace M",
+      "line": "9",
+      "ride_minutes": 4,
+      "headway_range_minutes": [
+        9,
+        13
+      ],
+      "source_ref": "ROUTE-0006-TFL9-KENSINGTON",
+      "frequency_ref": "ROUTE-0006-TFL9-DESIGN-FREQUENCY",
+      "walk_m": 691.3,
+      "walk_s": 555.4,
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0006/07-bus-walk-design-stop.json",
+        "content-planning/research/05C-LONDON/ROUTE-0006/08-bus-walk-palace-stop.json"
+      ]
+    },
+    {
+      "from_point": "35",
+      "to_point": "HH",
+      "boarding": "Kensington Palace N",
+      "alighting": "High Street Kensington F",
+      "line": "9",
+      "ride_minutes": null,
+      "headway_range_minutes": [
+        10,
+        13
+      ],
+      "source_ref": "ROUTE-0006-TFL9-KENSINGTON-RETURN",
+      "frequency_ref": "ROUTE-0006-TFL9-KENSINGTON-RETURN",
+      "walk_m": 984.4,
+      "walk_s": 787.4,
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0006/09-bus-walk-palace-westbound.json",
+        "content-planning/research/05C-LONDON/ROUTE-0006/05-bus-walk-station-stop.json"
+      ],
+      "caveat": "המקטע בתחנה נמדד בכיוון ההפוך. נדרש לאמת את דרך הגישה בכיוון החזרה ואת משך הנסיעה."
+    }
+  ],
+  "followup_quality": {
+    "checked_at": "2026-12-31",
+    "route_sha256": "53b7c0527e2e3a6c1f1f615aaa9544a4870b0b3ffa4db021032135227b5443fb",
+    "page_sha256": "a723dfc5a2a89decbaa5446f10f13a45486641757043fdcfcf1c910745f08d56",
+    "walking_limit_m": 5000,
+    "route_schema_and_staged_pages": "pass",
+    "q3_release": "pass_draft_exclusion",
+    "q3_render": "blocked",
+    "q4": "open",
+    "q5": "partial",
+    "r2": "blocked",
+    "r3": "blocked",
+    "q4_open_findings": [
+      "Q4-0006-STUDIO",
+      "Q4-0006-MOBILE"
+    ],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0006/Q3_RENDER_CHECK.json"
+  }
+}

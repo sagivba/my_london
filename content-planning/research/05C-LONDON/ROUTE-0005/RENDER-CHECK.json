@@ -1,0 +1,36 @@
+{
+  "390x844": {
+    "numbers": [
+      "1",
+      "2"
+    ],
+    "fitted": true,
+    "attribution": " Leaflet | © OpenStreetMap",
+    "renderedPaths": 3,
+    "loadedTiles": 3,
+    "buttons": [
+      "https://www.google.com/maps/dir/?api=1&origin=51.518846%2C-0.126274&destination=51.516871%2C-0.117392&travelmode=walking"
+    ],
+    "stationLinks": 2,
+    "horizontalOverflow": false
+  },
+  "1366x768": {
+    "numbers": [
+      "1",
+      "2"
+    ],
+    "fitted": true,
+    "attribution": " Leaflet | © OpenStreetMap",
+    "renderedPaths": 3,
+    "loadedTiles": 7,
+    "buttons": [
+      "https://www.google.com/maps/dir/?api=1&origin=51.518846%2C-0.126274&destination=51.516871%2C-0.117392&travelmode=walking"
+    ],
+    "stationLinks": 2,
+    "horizontalOverflow": false
+  },
+  "no_javascript": {
+    "stop_locations": 2,
+    "walking_link_in_body": 1
+  }
+}

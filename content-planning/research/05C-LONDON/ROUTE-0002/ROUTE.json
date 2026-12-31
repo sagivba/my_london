@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0002",
+  "route_revision": "london-05c-v2",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "stops": [
+    {
+      "entry_id": "PLACE-0018",
+      "point": {
+        "lat": 51.501605,
+        "lon": -0.141367,
+        "point_type": "viewpoint",
+        "source_ref": "ROUTE-0002-S18",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 15
+    },
+    {
+      "entry_id": "PLACE-0013",
+      "point": {
+        "lat": 51.502212,
+        "lon": -0.129301,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0002-S13",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 90
+    },
+    {
+      "entry_id": "PLACE-0011",
+      "point": {
+        "lat": 51.501086,
+        "lon": -0.124986,
+        "point_type": "viewpoint",
+        "source_ref": "ROUTE-0002-S11",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-0012",
+      "point": {
+        "lat": 51.499716,
+        "lon": -0.127275,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0002-S12",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 90
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0018",
+      "to_id": "PLACE-0013",
+      "mode": "walking",
+      "distance_m": 996,
+      "duration_s": 797,
+      "source_ref": "ROUTE-0002-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/02-18-13.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "pending",
+      "baseline_walk_m": null,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0013",
+      "to_id": "PLACE-0011",
+      "mode": "walking",
+      "distance_m": 519,
+      "duration_s": 417,
+      "source_ref": "ROUTE-0002-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/03-13-11.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "pending",
+      "baseline_walk_m": 451,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0011",
+      "to_id": "PLACE-0012",
+      "mode": "walking",
+      "distance_m": 383,
+      "duration_s": 306,
+      "source_ref": "ROUTE-0002-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/04-11-12.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 309,
+      "detour_reason": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "ROUTE-0002-S18",
+      "url": "https://www.rct.uk/visit/buckingham-palace",
+      "checked_at": "2026-12-30",
+      "verified_claim": "צפו מן המדרכה ליד Victoria Memorial. פתיחת הקיץ הרגילה של חדרי השרד ב־2027 מתחילה ב־8 ביולי. טקס החלפת המשמרות תלוי בלוח הצבאי וביום הביקור."
+    },
+    {
+      "id": "ROUTE-0002-S13",
+      "url": "https://tickets.iwm.org.uk/category/58814?branches.branchID=2995",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Clive Steps מול King Charles Street. כרטיס עם שעת כניסה. בדקו שעות לתאריך הרצוי ואת מסלול הגישה אם אתם צריכים מעלית."
+    },
+    {
+      "id": "ROUTE-0002-S11",
+      "url": "https://www.parliament.uk/visiting/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "תצפית על ביג בן מכיוון Parliament Square. הכניסה לפרלמנט כפופה לסיור נפרד."
+    },
+    {
+      "id": "ROUTE-0002-S12",
+      "url": "https://www.westminster-abbey.org/visit-us",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה למבקרים מצד המנזר הצפוני לפי שילוט המקום. הביקור בתשלום. ביום א׳ המנזר פתוח לתפילות. בימי ביקור אחרים יש לבדוק את לוח הכניסה בפועל."
+    },
+    {
+      "id": "ROUTE-0002-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0002-S107",
+      "url": "https://www.royalparks.org.uk/visit/parks/st-jamess-park",
+      "checked_at": "2026-12-30",
+      "verified_claim": "St James’s Park — גישה"
+    },
+    {
+      "id": "ROUTE-0002-S110",
+      "url": "https://www.londonmarathonevents.co.uk/london-marathon/road-closures",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מרתון לונדון — סגירות כבישים באפריל 2027"
+    },
+    {
+      "id": "ROUTE-0002-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0002-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0002-GREEN-PARK-GATES",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000806",
+      "checked_at": "2026-12-30",
+      "verified_claim": "המעבר הציבורי ליד Canada Gate נמצא בקצה המערבי של מסך השערים, סמוך ל־Constitution Hill."
+    },
+    {
+      "id": "ROUTE-0002-ROYAL-PARKS-GATES",
+      "url": "https://www.royalparks.org.uk/visit/parks/green-park/faqs",
+      "checked_at": "2026-12-30",
+      "verified_claim": "חלק מהשערים פתוחים 05:00–חצות. הודעות על סגירה זמנית מופיעות בדף הפארק."
+    },
+    {
+      "id": "ROUTE-0002-IWM-STEPS",
+      "url": "https://memorials.iwm.org.uk/memorial/54977",
+      "checked_at": "2026-12-30",
+      "verified_claim": "IWM ממקם את תחתית Clive Steps בצד Horse Guards Road."
+    }
+  ],
+  "walking_total_m": 1898,
+  "walking_total_s": 1520,
+  "visit_total_minutes": 205,
+  "transit_total_s": 0,
+  "route_summary": "נתחיל מול שערי בקינגהאם, נמשיך אל חדרי המלחמה של צ׳רצ׳יל ונגיע אל הפרלמנט ומנזר ווסטמינסטר. ארבע התחנות מקרבות זו לזו את המלוכה, הממשלה, הפרלמנט והכנסייה.",
+  "complexity": "complex",
+  "extended_checks": [
+    {
+      "check": "גישה, שינויי מפלס או מעבר מבוקר",
+      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0002/CHECKPOINT.json",
+      "status": "pending"
+    }
+  ],
+  "material_blockers": [
+    "לעגן ולמדוד מחדש את התצפית על בקינגהאם בצד הציבורי של Victoria Memorial. סטיית ההצמדה המקורית כ־33 מ׳.",
+    "נמדד תוואי רחוב מועמד של 592 מ׳ סביב Clive Steps. נותר לאמת את החציות והמפלסים ולהשוות חלופות תחבורה.",
+    "לטפל בחפיפת סמנים בנייד."
+  ],
+  "recheck_before_visit": [
+    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
+    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+  ],
+  "maturity": "R1",
+  "independent_qa": "pending",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "draft"
+}

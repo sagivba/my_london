@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0009",
+  "route_revision": "london-05c-v2",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "stops": [
+    {
+      "entry_id": "PLACE-0049",
+      "point": {
+        "lat": 51.48123,
+        "lon": -0.00553,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0009-S49",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 80
+    },
+    {
+      "entry_id": "PLACE-0051",
+      "point": {
+        "lat": 51.481384,
+        "lon": -0.003912,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0009-S51",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 45
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0049",
+      "to_id": "PLACE-0051",
+      "mode": "walking",
+      "distance_m": 167,
+      "duration_s": 137,
+      "source_ref": "ROUTE-0009-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/02-49-51.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": null,
+      "detour_reason": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "ROUTE-0009-S49",
+      "url": "https://www.rmg.co.uk/national-maritime-museum/plan-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "ביקור חינם, 10:00–17:00 בדרך כלל. בדקו את שער הכניסה והזמנת הכרטיס החינמי באתר המוזיאון."
+    },
+    {
+      "id": "ROUTE-0009-S51",
+      "url": "https://www.rmg.co.uk/queens-house/plan-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "ביקור חינם, 10:00–17:00 בדרך כלל. בדקו סגירת חדרים ואירועים. מדרגות הצבעונים הן חלק מהביקור בפנים."
+    },
+    {
+      "id": "ROUTE-0009-S101",
+      "url": "https://www.royalparks.org.uk/visit/parks/greenwich-park",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Greenwich Park — שערים ושעות"
+    },
+    {
+      "id": "ROUTE-0009-S102",
+      "url": "https://www.rmg.co.uk/plan-your-visit/opening-times",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Royal Museums Greenwich — שעות"
+    },
+    {
+      "id": "ROUTE-0009-S103",
+      "url": "https://www.rmg.co.uk/royal-observatory/plan-your-visit/closures",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Royal Observatory — סגירת האתר"
+    },
+    {
+      "id": "ROUTE-0009-S110",
+      "url": "https://www.londonmarathonevents.co.uk/london-marathon/road-closures",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מרתון לונדון — סגירות כבישים באפריל 2027"
+    },
+    {
+      "id": "ROUTE-0009-S111",
+      "url": "https://www.royalparks.org.uk/sites/default/files/2026-12/Opening%20Times%202027_Greenwich_A4.pdf",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Greenwich Park — שעות שערים 2027"
+    },
+    {
+      "id": "ROUTE-0009-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0009-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0009-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0009-RMG-SITE-MAP",
+      "url": "https://www.rmg.co.uk/plan-your-visit/maps-floor-plans",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מפת המבקרים ממקמת את כניסות המוזיאונים על ציר Romney Road."
+    },
+    {
+      "id": "ROUTE-0009-ST-MARYS-GATE",
+      "url": "https://www.royalparks.org.uk/visit/parks/greenwich-park/map",
+      "checked_at": "2026-12-30",
+      "verified_claim": "St Mary’s Gate מופיע במפת הפארק הרשמית."
+    },
+    {
+      "id": "ROUTE-0009-QH-CLOSURES",
+      "url": "https://www.rmg.co.uk/queens-house/plan-your-visit/house-closures",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הבית סגור כולו מ־18 בינואר עד 12 בפברואר 2027. יש ימי סגירה נוספים לאירועים."
+    },
+    {
+      "id": "ROUTE-0009-GREENWICH-MARKET",
+      "url": "https://greenwichmarket.london/visit-us/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מפעיל השוק מפרסם שעות מסחר. שעות אלו אינן ראיה לזכות מעבר מחוץ לשעות הפעילות."
+    },
+    {
+      "id": "ROUTE-0009-TFL129-GREENWICH",
+      "url": "https://tfl.gov.uk/bus/timetable/129?direction=inbound&fromId=490007515C",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 129 עוצר ב־Greenwich Town Centre וב־National Maritime Museum, במרווח יום של 7–11 דקות."
+    }
+  ],
+  "walking_total_m": 167,
+  "walking_total_s": 137,
+  "visit_total_minutes": 125,
+  "transit_total_s": 0,
+  "route_summary": "נתחיל במוזיאון הימי ונמשיך לבית המלכה. אחרי הביקור בשני המבנים אפשר להוסיף הליכה קצרה בחלק התחתון של גריניץ׳ פארק, בכניסה משער סנט מרי ולחזור דרכו.",
+  "complexity": "complex",
+  "extended_checks": [
+    {
+      "check": "גישה, שינויי מפלס או מעבר מבוקר",
+      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0009/CHECKPOINT.json",
+      "status": "pending"
+    }
+  ],
+  "material_blockers": [
+    "למדוד חלופת מדרכה ציבורית דרך Nelson Road ו־Romney Road העוקפת את השוק ואת מעברי מתחם המוזיאונים.",
+    "לוודא גישה בשער הפנימי בשלוחה הקצרה בפארק או לקבע נקודת חזרה לפניו.",
+    "לתאם קו ייחוס למקטע המוזיאונים על אותן נקודות קצה ולבדוק את תצוגת הנייד.",
+    "גלילה אופקית של כותרת הדף בתצוגת 390×844."
+  ],
+  "recheck_before_visit": [
+    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
+    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+  ],
+  "maturity": "R1",
+  "independent_qa": "pending",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "draft"
+}

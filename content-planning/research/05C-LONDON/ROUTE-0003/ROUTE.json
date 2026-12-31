@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0003",
+  "route_revision": "london-05c-v2",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "stops": [
+    {
+      "entry_id": "PLACE-0015",
+      "point": {
+        "lat": 51.508709,
+        "lon": -0.129534,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0003-S15",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 75
+    },
+    {
+      "entry_id": "PLACE-0014",
+      "point": {
+        "lat": 51.509587,
+        "lon": -0.128108,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0003-S14",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 45
+    },
+    {
+      "entry_id": "PLACE-0017",
+      "point": {
+        "lat": 51.511523,
+        "lon": -0.117378,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0003-S17",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 15
+    },
+    {
+      "entry_id": "PLACE-0016",
+      "point": {
+        "lat": 51.511737,
+        "lon": -0.117677,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0003-S16",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 60
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0015",
+      "to_id": "PLACE-0014",
+      "mode": "walking",
+      "distance_m": 338,
+      "duration_s": 271,
+      "source_ref": "ROUTE-0003-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/02-15-14.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 225,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0014",
+      "to_id": "PLACE-0017",
+      "mode": "walking",
+      "distance_m": 887,
+      "duration_s": 712,
+      "source_ref": "ROUTE-0003-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/03-14-17.json",
+      "access": "uncertain",
+      "transit_alternative": {
+        "source_ref": "ROUTE-0003-TFL9-STRAND",
+        "walk_m": 521,
+        "wait_s": 840,
+        "ride_s": 300
+      },
+      "transit_check": "alternative_found",
+      "baseline_walk_m": 863,
+      "detour_reason": "הצמדת התוואי לטיילת הציבורית ולמעברים שהוגדרו מראש. אין להסתמך על קיצורי דרך של מנוע הניווט."
+    },
+    {
+      "from_id": "PLACE-0017",
+      "to_id": "PLACE-0016",
+      "mode": "walking",
+      "distance_m": 40,
+      "duration_s": 32,
+      "source_ref": "ROUTE-0003-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/04-17-16.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": null,
+      "detour_reason": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "ROUTE-0003-S15",
+      "url": "https://www.nationalgallery.org.uk/visiting/plan-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "כניסת Sainsbury Wing מהקצה המערבי של טרפלגר. תצוגת הקבע חינם. 10:00–19:00 בשגרה, ו׳ עד 21:00. בדקו זמינות הזמנה."
+    },
+    {
+      "id": "ROUTE-0003-S14",
+      "url": "https://www.npg.org.uk/about/faq/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה הראשית ב־Ross Place. תצוגת הקבע חינם. 10:30–18:00 בשגרה, ו׳–ש׳ עד 21:00."
+    },
+    {
+      "id": "ROUTE-0003-S17",
+      "url": "https://www.somersethouse.org.uk/visit-us",
+      "checked_at": "2026-12-30",
+      "verified_claim": "היכנסו לחצר משער Strand. המתחם פתוח בשגרה כל השבוע 08:00–23:00. אירועים עשויים לשנות את מעבר החצר."
+    },
+    {
+      "id": "ROUTE-0003-S16",
+      "url": "https://courtauld.ac.uk/gallery/plan-your-visit/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "גישה ממתחם סומרסט האוס דרך Strand. בשגרה 10:00–18:00, כניסה אחרונה 17:15. בדקו כרטיסים וערבי פתיחה."
+    },
+    {
+      "id": "ROUTE-0003-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0003-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0003-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0003-SOMERSET-ACCESS",
+      "url": "https://www.somersethouse.org.uk/visit-us/accessibility",
+      "checked_at": "2026-12-30",
+      "verified_claim": "משער Strand לקורטולד יש דרך של 60 מ׳ ללא מדרגות או 20 מ׳ עם ארבע מדרגות. החצר מרוצפת באבנים."
+    },
+    {
+      "id": "ROUTE-0003-SOMERSET-CLOSURES",
+      "url": "https://www.somersethouse.org.uk/visit-us/opening-times-and-prices",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Safra Court עשויה להיסגר עקב הופעות ואירועים."
+    },
+    {
+      "id": "ROUTE-0003-TFL9-STRAND",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490013766E",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 9 מתחנת Charing Cross E ל־Aldwych E, כ־5 דקות מחוץ לשיא ומרווח של 10–14 דקות בשעות היום."
+    }
+  ],
+  "walking_total_m": 1265,
+  "walking_total_s": 1015,
+  "visit_total_minutes": 195,
+  "transit_total_s": 0,
+  "route_summary": "נתחיל בציורים של הגלריה הלאומית, נמשיך לדיוקנאות שמאחורי הכיכר ונסיים בחצר סומרסט האוס ובקורטולד. בכל חלל בחרו מראש מה באתם לראות, כדי להותיר זמן למעבר בין האוספים.",
+  "complexity": "complex",
+  "extended_checks": [
+    {
+      "check": "גישה, שינויי מפלס או מעבר מבוקר",
+      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0003/CHECKPOINT.json",
+      "status": "pending"
+    }
+  ],
+  "material_blockers": [
+    "החלופה בעת סגירת החצר מתועדת. להשלמת R2 יש לתאם בין עוגני שער Strand, החצר ודלת הגלריה ובין קו הייחוס למקטע הקצר.",
+    "סמני הגלריות וסמני סומרסט האוס וקורטולד חופפים במפה בנייד."
+  ],
+  "recheck_before_visit": [
+    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
+    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+  ],
+  "maturity": "R1",
+  "independent_qa": "pending",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "draft"
+}

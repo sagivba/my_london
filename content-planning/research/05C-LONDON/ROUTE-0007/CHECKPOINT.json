@@ -1,0 +1,241 @@
+{
+  "route_id": "ROUTE-0007",
+  "review_unit": "04",
+  "variant": "04B",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "checked_at": "2026-12-30",
+  "verification_method": "online",
+  "season": "spring",
+  "publication_status": "draft",
+  "maturity": "R1",
+  "full_walking_m": 1642.4,
+  "full_walking_s": 1315.9,
+  "visit_minutes": 150,
+  "transport_segments_included": true,
+  "route_access_and_recheck": [
+    "שער V&A ב־Exhibition Road נמצא במפלס הרחוב. אחרי מוזיאון המדע ממשיכים לאורך Exhibition Road, חוצים את Cromwell Road ומגיעים ל־Thurloe Street. המדידה לתחנה כוללת כ־44 מ׳ בתוך ארקדת הרחוב. בדקו ב־TfL את גישת התחנה ביום הביקור.",
+    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
+    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
+    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
+    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+  ],
+  "points": {
+    "RA": {
+      "lat": 51.501584,
+      "lon": -0.177649,
+      "label": "Kensington Gore, ליד Royal Albert Hall"
+    },
+    "33": {
+      "lat": 51.50114,
+      "lon": -0.178161,
+      "label": "הול אלברט המלכותי"
+    },
+    "32": {
+      "lat": 51.501244,
+      "lon": -0.174542,
+      "label": "האגודה הגיאוגרפית המלכותית"
+    },
+    "29": {
+      "lat": 51.496954,
+      "lon": -0.173059,
+      "label": "מוזיאון ויקטוריה ואלברט"
+    },
+    "30": {
+      "lat": 51.497764,
+      "lon": -0.174233,
+      "label": "מוזיאון המדע"
+    },
+    "SK": {
+      "lat": 51.493997,
+      "lon": -0.1742,
+      "label": "South Kensington"
+    }
+  },
+  "segments": [
+    {
+      "start": "RA",
+      "end": "33",
+      "distance_m": 84.2,
+      "duration_s": 67.4,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0007/01-RA-33.json",
+      "access": "verified",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "33",
+      "end": "32",
+      "distance_m": 333.5,
+      "duration_s": 268.8,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0007/02-33-32.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "32",
+      "end": "29",
+      "distance_m": 564.5,
+      "duration_s": 451.6,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0007/03-32-29.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "alternative_found"
+    },
+    {
+      "start": "29",
+      "end": "30",
+      "distance_m": 180.8,
+      "duration_s": 144.7,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0007/04-29-30.json",
+      "access": "uncertain",
+      "baseline_walk_m": 172,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "30",
+      "end": "SK",
+      "distance_m": 479.4,
+      "duration_s": 383.4,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0007/05-30-SK.json",
+      "access": "uncertain",
+      "baseline_walk_m": 479,
+      "transit_review": "not_required"
+    }
+  ],
+  "alternatives": {
+    "04B-nhm": {
+      "distance_m": 725.9,
+      "duration_s": 584.0,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0007/04B-nhm.json"
+    }
+  },
+  "google_directions_candidates": [
+    "https://www.google.com/maps/dir/?api=1&origin=51.501584%2C-0.177649&destination=51.50114%2C-0.178161&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.50114%2C-0.178161&destination=51.501244%2C-0.174542&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.501244%2C-0.174542&destination=51.496954%2C-0.173059&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.496954%2C-0.173059&destination=51.497764%2C-0.174233&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.497764%2C-0.174233&destination=51.493997%2C-0.1742&travelmode=walking"
+  ],
+  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "osm_anchors": {
+    "29": {
+      "original_position": [
+        51.4969536,
+        -0.1730594
+      ],
+      "map_label": "Exhibition Road courtyard entrance",
+      "osm_node": "5000470952"
+    },
+    "30": {
+      "original_position": [
+        51.4977643,
+        -0.1742334
+      ],
+      "map_label": "Exhibition Road Science Museum frontage",
+      "osm_node": "8014249400"
+    },
+    "32": {
+      "original_position": [
+        51.50123,
+        -0.17499
+      ],
+      "map_label": "Public viewpoint on east side of Exhibition Road, opposite RGS",
+      "osm_node": null
+    },
+    "33": {
+      "original_position": [
+        51.50114,
+        -0.17793
+      ],
+      "map_label": "Public viewpoint by Royal Albert Hall, Kensington Gore",
+      "osm_node": null
+    },
+    "SK": {
+      "original_position": [
+        51.4939971,
+        -0.1742004
+      ],
+      "map_label": "South Kensington station",
+      "osm_node": "1169725686"
+    },
+    "RA": {
+      "original_position": [
+        51.501547,
+        -0.17765
+      ],
+      "map_label": "Kensington Gore opposite Royal Albert Hall",
+      "osm_node": null
+    }
+  },
+  "transit_review": "קו 9 עוצר באזור Royal Albert Hall. המוזיאונים מחוברים בהליכה לאורך Exhibition Road, ודרומה נמצאת תחנת South Kensington.",
+  "required_place_entries": [
+    "PLACE-0033",
+    "PLACE-0032",
+    "PLACE-0029",
+    "PLACE-0030"
+  ],
+  "remaining_blockers": [
+    "לתקן הצמדה של כ־31 מ׳ בנקודת התצפית ליד RGS ולמדוד רק את שני המקטעים שמתחברים לנקודה המתוקנת.",
+    "לוודא את גישת הארקדה ביום הביקור או למדוד סיום בפתח הרחוב שלה.",
+    "לטפל בחפיפת סמני V&A ומוזיאון המדע בנייד."
+  ],
+  "followup_sources": [
+    {
+      "id": "ROUTE-0007-VA-STREET-ACCESS",
+      "url": "https://www.vam.ac.uk/info/va-south-kensington-visual-story",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה ב־Exhibition Road במפלס הרחוב ונפרדת מכניסת המנהרה."
+    },
+    {
+      "id": "ROUTE-0007-TFL-STATION-ARCADE",
+      "url": "https://content.tfl.gov.uk/sks-development-brief-december-2016.pdf#page=9",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה הראשית לתחנת South Kensington צמודה לצומת Thurloe Place ו־Pelham Street. הארקדה מקשרת בין רחובות משני צדדי התחנה."
+    },
+    {
+      "id": "ROUTE-0007-TFL360-MUSEUMS",
+      "url": "https://tfl.gov.uk/bus/timetable/360?direction=inbound&fromId=490016263E&intervalId=0&selectedDate=mondaytofriday",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 360 מ־Prince Consort Road RZ ל־South Kensington Museums L. לפי TfL כ־3 דקות מחוץ לשעות השיא ביום חול."
+    }
+  ],
+  "followup_transit_evidence": [
+    {
+      "from_point": "32",
+      "to_point": "29",
+      "stop_order": "Prince Consort Road RZ → South Kensington Museums L",
+      "walk_to_from_m": 497.9,
+      "walk_to_from_s": 398.6,
+      "door_to_door_walk_s": 398.6,
+      "headway_upper_bound_s": 840,
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0007/06-bus-walk-to-stop.json",
+        "content-planning/research/05C-LONDON/ROUTE-0007/07-bus-walk-from-stop.json"
+      ],
+      "detail": "בימי חול השירות שנבדק מגיע כל 11–14 דקות בשעות היום.",
+      "source_ref": "ROUTE-0007-TFL360-MUSEUMS",
+      "walk_m": 498,
+      "wait_s": 840,
+      "ride_s": 180
+    }
+  ],
+  "followup_quality": {
+    "checked_at": "2026-12-31",
+    "route_sha256": "5bdc85143486a0e0330fb7c0f697a465216b08bb7b54f4ce070cd6c58fef86a7",
+    "page_sha256": "ad126437c8f33714ce8ca10095f4c1d6397c6cfd9fef0c5a7cdc3ee02bfd053f",
+    "walking_limit_m": 5000,
+    "route_schema_and_staged_pages": "pass",
+    "q3_release": "pass_draft_exclusion",
+    "q3_render": "blocked",
+    "q4": "open",
+    "q5": "partial",
+    "r2": "blocked",
+    "r3": "blocked",
+    "q4_open_findings": [
+      "Q4-0007-GATE",
+      "Q4-0007-MOBILE"
+    ],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0007/Q3_RENDER_CHECK.json"
+  }
+}

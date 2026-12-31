@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-31",
+  "environment": "Isolated local Quartz preview of drafts",
+  "leaflet": "1.9.4, integrity-verified pinned bytes",
+  "viewports": {
+    "390x844": {
+      "http": 200,
+      "locations": 5,
+      "walkingLinksInBody": 0,
+      "buttons": 0,
+      "attribution": "Leaflet | © OpenStreetMap",
+      "segments": 9,
+      "tiles": 2,
+      "numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "fit": true,
+      "horizontalOverflow": true,
+      "overlap": [
+        [
+          "4",
+          "5"
+        ]
+      ]
+    },
+    "1366x768": {
+      "http": 200,
+      "locations": 5,
+      "walkingLinksInBody": 0,
+      "buttons": 0,
+      "attribution": "Leaflet | © OpenStreetMap",
+      "segments": 9,
+      "tiles": 12,
+      "numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "fit": true,
+      "horizontalOverflow": false,
+      "overlap": [
+        [
+          "4",
+          "5"
+        ]
+      ]
+    },
+    "no_javascript": {
+      "http": 200,
+      "locations": 5,
+      "walkingLinksInBody": 0,
+      "buttons": 0,
+      "attribution": null,
+      "segments": 0,
+      "tiles": 0,
+      "numbers": [],
+      "fit": false,
+      "horizontalOverflow": false,
+      "overlap": []
+    }
+  }
+}

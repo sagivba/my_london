@@ -58,6 +58,22 @@
         "PLACE-0051",
         "PLACE-0052"
       ]
+    },
+    {
+      "id": "LONDON-ROUTES",
+      "description": "תשעה דפי מסלול משבעה מקבצי מחקר, סבב 05C",
+      "denominator_known": true,
+      "entry_ids": [
+        "ROUTE-0001",
+        "ROUTE-0002",
+        "ROUTE-0003",
+        "ROUTE-0004",
+        "ROUTE-0005",
+        "ROUTE-0006",
+        "ROUTE-0007",
+        "ROUTE-0008",
+        "ROUTE-0009"
+      ]
     }
   ],
   "sources": [
@@ -1086,6 +1102,636 @@
       "url": "https://www.lambethpalacelibrary.info/about-lambeth-palace-library/our-building/",
       "checked_at": "2026-12-27",
       "verified_claim": "לעיון באוספים מומלץ להזמין לפחות שני ימי עבודה מראש. חומר מוגבל עשוי לדרוש אישור נוסף, והרישום הראשוני מחייב תעודה עם תמונה והוכחת כתובת. הספרייה מתארת את מרפסת הגג כחלק מחלל האירועים של חדר בנקרופט. (עדות מנקודת הביקורת הקיימת, לא אימות חדש)"
+    },
+    {
+      "id": "ROUTE-0001-S1",
+      "url": "https://www.hrp.org.uk/tower-of-london/visit/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הגישה לביקור ממערב, מאזור Tower Wharf. כרטיס ליום הביקור. יש מדרגות וריצוף אבן לא אחיד."
+    },
+    {
+      "id": "ROUTE-0001-S8",
+      "url": "https://www.fis.cityoflondon.gov.uk/whats-on/london-mithraeum-bloomberg-space",
+      "checked_at": "2026-12-30",
+      "verified_claim": "12 Walbrook. חינם, מומלץ להזמין. בשגרה ג׳–ש׳ 10:00–18:00, א׳ 12:00–17:00. בימי ד׳ בתקופת לימודים פותחים ב־12:30."
+    },
+    {
+      "id": "ROUTE-0001-S3",
+      "url": "https://www.bankofengland.co.uk/museum/plan-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה מרחוב Bartholomew Lane. חינם, ב׳–ו׳ 10:00–17:00 בשגרה. סגור בסופי שבוע ובחגים."
+    },
+    {
+      "id": "ROUTE-0001-S5",
+      "url": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery",
+      "checked_at": "2026-12-30",
+      "verified_claim": "תצפית בחצר Guildhall Yard. האולם ההיסטורי משמש לאירועים ועלול להיות סגור."
+    },
+    {
+      "id": "ROUTE-0001-S6",
+      "url": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery",
+      "checked_at": "2026-12-30",
+      "verified_claim": "דרך Guildhall Art Gallery, חינם, בדרך כלל 10:00–17:00. יש לבדוק סגירת מתחם או גלריה."
+    },
+    {
+      "id": "ROUTE-0001-S2",
+      "url": "https://www.stpauls.co.uk/planning-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "לתצפית עמדו ב־St Paul’s Churchyard. ביקורי פנים בתשלום, בדרך כלל ב׳–ש׳. שעות התיירות משתנות לפי פעילות הקתדרלה. העלייה לכיפה דורשת מדרגות."
+    },
+    {
+      "id": "ROUTE-0001-S9",
+      "url": "https://www.citybridgefoundation.org.uk/what-we-do/bridges",
+      "checked_at": "2026-12-30",
+      "verified_claim": "חצייה להולכי רגל. הגישה מצפון דרך אזור Peter’s Hill, והיציאה בדרום אל Bankside. בדקו סגירות גשר סמוך להליכה."
+    },
+    {
+      "id": "ROUTE-0001-S10",
+      "url": "https://www.shakespearesglobe.com/visit/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "תצפית על החזית ב־Bankside. לסיור מודרך או להצגה קונים כרטיס לפי לוח המופעים."
+    },
+    {
+      "id": "ROUTE-0001-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0001-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0001-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0002-S18",
+      "url": "https://www.rct.uk/visit/buckingham-palace",
+      "checked_at": "2026-12-30",
+      "verified_claim": "צפו מן המדרכה ליד Victoria Memorial. פתיחת הקיץ הרגילה של חדרי השרד ב־2027 מתחילה ב־8 ביולי. טקס החלפת המשמרות תלוי בלוח הצבאי וביום הביקור."
+    },
+    {
+      "id": "ROUTE-0002-S13",
+      "url": "https://tickets.iwm.org.uk/category/58814?branches.branchID=2995",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Clive Steps מול King Charles Street. כרטיס עם שעת כניסה. בדקו שעות לתאריך הרצוי ואת מסלול הגישה אם אתם צריכים מעלית."
+    },
+    {
+      "id": "ROUTE-0002-S11",
+      "url": "https://www.parliament.uk/visiting/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "תצפית על ביג בן מכיוון Parliament Square. הכניסה לפרלמנט כפופה לסיור נפרד."
+    },
+    {
+      "id": "ROUTE-0002-S12",
+      "url": "https://www.westminster-abbey.org/visit-us",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה למבקרים מצד המנזר הצפוני לפי שילוט המקום. הביקור בתשלום. ביום א׳ המנזר פתוח לתפילות. בימי ביקור אחרים יש לבדוק את לוח הכניסה בפועל."
+    },
+    {
+      "id": "ROUTE-0002-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0002-S107",
+      "url": "https://www.royalparks.org.uk/visit/parks/st-jamess-park",
+      "checked_at": "2026-12-30",
+      "verified_claim": "St James’s Park — גישה"
+    },
+    {
+      "id": "ROUTE-0002-S110",
+      "url": "https://www.londonmarathonevents.co.uk/london-marathon/road-closures",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מרתון לונדון — סגירות כבישים באפריל 2027"
+    },
+    {
+      "id": "ROUTE-0002-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0002-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0003-S15",
+      "url": "https://www.nationalgallery.org.uk/visiting/plan-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "כניסת Sainsbury Wing מהקצה המערבי של טרפלגר. תצוגת הקבע חינם. 10:00–19:00 בשגרה, ו׳ עד 21:00. בדקו זמינות הזמנה."
+    },
+    {
+      "id": "ROUTE-0003-S14",
+      "url": "https://www.npg.org.uk/about/faq/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה הראשית ב־Ross Place. תצוגת הקבע חינם. 10:30–18:00 בשגרה, ו׳–ש׳ עד 21:00."
+    },
+    {
+      "id": "ROUTE-0003-S17",
+      "url": "https://www.somersethouse.org.uk/visit-us",
+      "checked_at": "2026-12-30",
+      "verified_claim": "היכנסו לחצר משער Strand. המתחם פתוח בשגרה כל השבוע 08:00–23:00. אירועים עשויים לשנות את מעבר החצר."
+    },
+    {
+      "id": "ROUTE-0003-S16",
+      "url": "https://courtauld.ac.uk/gallery/plan-your-visit/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "גישה ממתחם סומרסט האוס דרך Strand. בשגרה 10:00–18:00, כניסה אחרונה 17:15. בדקו כרטיסים וערבי פתיחה."
+    },
+    {
+      "id": "ROUTE-0003-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0003-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0003-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0004-S23",
+      "url": "https://www.bl.uk/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מהכיכר ב־96 Euston Road. Treasures Gallery חינם. ב׳–ה׳ 09:30–20:00, ו׳ עד 18:00, ש׳ עד 17:00, א׳ 11:00–17:00. לעיון בחדרי הקריאה חלים כללים אחרים."
+    },
+    {
+      "id": "ROUTE-0004-S25",
+      "url": "https://wellcomecollection.org/visit-us",
+      "checked_at": "2026-12-30",
+      "verified_claim": "183 Euston Road. הגלריות חינם. המוסד מפרסם שעות לפי היום וסגור בדרך כלל בימי ב׳."
+    },
+    {
+      "id": "ROUTE-0004-S24",
+      "url": "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology/visit-petrie-museum",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Malet Place בקמפוס UCL. חינם, ג׳–ש׳ 13:00–17:00 בשגרה. בדקו סגירות וקבוצות."
+    },
+    {
+      "id": "ROUTE-0004-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0004-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0004-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0005-S21",
+      "url": "https://www.britishmuseum.org/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה הראשית מ־Great Russell Street, עם בידוק. גלריות הקבע חינם, בדרך כלל 10:00–17:00 והארכה בימי ו׳. מומלץ להזמין כניסה חינם מראש."
+    },
+    {
+      "id": "ROUTE-0005-S22",
+      "url": "https://www.soane.org/your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה ב־13 Lincoln’s Inn Fields. חינם, ד׳–א׳ 10:00–17:00, כניסה אחרונה בדרך כלל 16:30 ובכפוף לתפוסה."
+    },
+    {
+      "id": "ROUTE-0005-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0005-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0005-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0006-S36",
+      "url": "https://www.rbkc.gov.uk/museums/free-visit-areas-leighton-house",
+      "checked_at": "2026-12-30",
+      "verified_claim": "12 Holland Park Road. הבית ההיסטורי בתשלום. ד׳–ב׳ 10:00–17:30, כניסה אחרונה 16:30."
+    },
+    {
+      "id": "ROUTE-0006-S34",
+      "url": "https://designmuseum.org/plan-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "גישה מ־Kensington High Street דרך רחבת המוזיאון. תצוגת הקבע חינם. ב׳–ה׳ 10:00–17:00, ו׳–א׳ עד 18:00."
+    },
+    {
+      "id": "ROUTE-0006-S35",
+      "url": "https://www.hrp.org.uk/kensington-palace/visit/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הגישה מ־Kensington Gardens, בכפוף לשעות השערים. כרטיס לביקור בפנים. בדקו בדף הארמון את שעות היום וחדרים שנסגרו לעבודות."
+    },
+    {
+      "id": "ROUTE-0006-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0006-S106",
+      "url": "https://www.royalparks.org.uk/visit/parks/kensington-gardens",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Kensington Gardens — שערים ושעות"
+    },
+    {
+      "id": "ROUTE-0006-S112",
+      "url": "https://www.royalparks.org.uk/sites/default/files/2026-12/Opening%20Times%202027_Kensington_A4.pdf",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Kensington Gardens — שעות שערים 2027"
+    },
+    {
+      "id": "ROUTE-0006-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0006-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0007-S33",
+      "url": "https://catalogue.royalalberthall.com/Record.aspx?id=DS%2FUK%2F2929&src=CalmView.Persons",
+      "checked_at": "2026-12-30",
+      "verified_claim": "עצירת חוץ מהצד של Prince Consort Road. לסיור או מופע בדקו כרטיס ומיקום שער לפי האירוע."
+    },
+    {
+      "id": "ROUTE-0007-S32",
+      "url": "https://www.rgs.org/about-us/visit-us",
+      "checked_at": "2026-12-30",
+      "verified_claim": "עצירת חוץ. הכניסה הראשית מ־Exhibition Road. לוח ביקורים, תערוכות ואירועים משתנה לפי החלל."
+    },
+    {
+      "id": "ROUTE-0007-S29",
+      "url": "https://www.vam.ac.uk/south-kensington/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הגישה במסלול היא מ־Exhibition Road. חינם לאוספים הקבועים, בדרך כלל 10:00–17:45 וביום ו׳ שעות ארוכות יותר."
+    },
+    {
+      "id": "ROUTE-0007-S30",
+      "url": "https://www.sciencemuseum.org.uk/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה הראשית מ־Exhibition Road. חינם, 10:00–18:00, כניסה אחרונה 17:15. בדקו דרישת הזמנת כרטיס חינם."
+    },
+    {
+      "id": "ROUTE-0007-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0007-S31",
+      "url": "https://www.nhm.ac.uk/visit.html",
+      "checked_at": "2026-12-30",
+      "verified_claim": "אפשרות במקום מוזיאון המדע. הכניסה הראשית מ־Cromwell Road. חינם, 10:00–17:50 בשגרה, בדקו כרטיס חינם מראש."
+    },
+    {
+      "id": "ROUTE-0007-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0007-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0008-S37",
+      "url": "https://www.tate.org.uk/visit/tate-modern",
+      "checked_at": "2026-12-30",
+      "verified_claim": "היכנסו מ־Holland Street דרך אולם הטורבינות. הכניסה לתצוגות הקבע חופשית. בדקו שעות באתר והמועד של תערוכה בתשלום."
+    },
+    {
+      "id": "ROUTE-0008-S38",
+      "url": "https://www.bfi.org.uk/bfi-southbank",
+      "checked_at": "2026-12-30",
+      "verified_claim": "העצירה היא בחזית הנהר. המדיאטק פתוח בשגרה ג׳–א׳ 11:00–21:00. להקרנה בדקו כרטיס ושעה."
+    },
+    {
+      "id": "ROUTE-0008-S52",
+      "url": "https://www.lambethpalacelibrary.info/using-the-library/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "עצירה חיצונית לפי המסלול. עיון בחדר הקריאה מצריך רישום. הספרייה ממליצה להזמין לפחות שני ימי עבודה מראש."
+    },
+    {
+      "id": "ROUTE-0008-S40",
+      "url": "https://www.archbishopofcanterbury.org/lambeth-palace/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מבט על בית השער מהמדרכה הציבורית. בדקו לוח ימי פתיחה רשמי אם רוצים להיכנס."
+    },
+    {
+      "id": "ROUTE-0008-S39",
+      "url": "https://www.gardenmuseum.org.uk/visit/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה מכיוון Lambeth Palace Road. ג׳–ו׳ 10:00–16:00, שבת וראשון 10:00–17:00, סגור בימי ב׳. חפשו סגירות מוקדמות."
+    },
+    {
+      "id": "ROUTE-0008-S104",
+      "url": "https://www.nationaltrail.co.uk/en_GB/trails/thames-path/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Thames Path — תוואי"
+    },
+    {
+      "id": "ROUTE-0008-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0008-S108",
+      "url": "https://www.bfi.org.uk/bfi-national-archive/watch-archive-collections/visit-us-view-archive-material/bfi-mediatheque",
+      "checked_at": "2026-12-30",
+      "verified_claim": "BFI — מדיאטק"
+    },
+    {
+      "id": "ROUTE-0008-S109",
+      "url": "https://www.lambethpalacelibrary.info/using-the-library/registering-and-booking/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "ספריית ארמון למבת׳ — רישום והזמנות"
+    },
+    {
+      "id": "ROUTE-0008-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0008-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0009-S49",
+      "url": "https://www.rmg.co.uk/national-maritime-museum/plan-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "ביקור חינם, 10:00–17:00 בדרך כלל. בדקו את שער הכניסה והזמנת הכרטיס החינמי באתר המוזיאון."
+    },
+    {
+      "id": "ROUTE-0009-S51",
+      "url": "https://www.rmg.co.uk/queens-house/plan-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "ביקור חינם, 10:00–17:00 בדרך כלל. בדקו סגירת חדרים ואירועים. מדרגות הצבעונים הן חלק מהביקור בפנים."
+    },
+    {
+      "id": "ROUTE-0009-S101",
+      "url": "https://www.royalparks.org.uk/visit/parks/greenwich-park",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Greenwich Park — שערים ושעות"
+    },
+    {
+      "id": "ROUTE-0009-S102",
+      "url": "https://www.rmg.co.uk/plan-your-visit/opening-times",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Royal Museums Greenwich — שעות"
+    },
+    {
+      "id": "ROUTE-0009-S103",
+      "url": "https://www.rmg.co.uk/royal-observatory/plan-your-visit/closures",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Royal Observatory — סגירת האתר"
+    },
+    {
+      "id": "ROUTE-0009-S110",
+      "url": "https://www.londonmarathonevents.co.uk/london-marathon/road-closures",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מרתון לונדון — סגירות כבישים באפריל 2027"
+    },
+    {
+      "id": "ROUTE-0009-S111",
+      "url": "https://www.royalparks.org.uk/sites/default/files/2026-12/Opening%20Times%202027_Greenwich_A4.pdf",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Greenwich Park — שעות שערים 2027"
+    },
+    {
+      "id": "ROUTE-0009-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0009-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0009-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0005-TFL8",
+      "url": "https://tfl.gov.uk/bus/timetable/8?direction=inbound&fromId=490010131WB",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Bus 8 Museum Street E to Procter Street H; published daytime interval about 6–10 min. Stop-to-stop comparison by listed schedules is about 2 min."
+    },
+    {
+      "id": "ROUTE-0005-SOANE-DOOR",
+      "url": "https://www.soane.org/your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Use number 13 Lincoln’s Inn Fields street frontage. Public path ends on the pavement outside the building."
+    },
+    {
+      "id": "ROUTE-0001-GLA-BRIDGE",
+      "url": "https://www.london.gov.uk/sites/default/files/london_curriculum_cross_curricular_adult_guide.pdf#page=18",
+      "checked_at": "2026-12-30",
+      "verified_claim": "המדריך העירוני מתאר פנייה שמאלה לאחר הירידה מהגשר והליכה מזרחה אל הגלוב."
+    },
+    {
+      "id": "ROUTE-0001-CITY-RAMP",
+      "url": "https://democracy.cityoflondon.gov.uk/documents/s202147/RWE_Millennium_Bridge_Hse_GW3-4_v4.pdf",
+      "checked_at": "2026-12-30",
+      "verified_claim": "תכנית Peter’s Hill מבדילה בין מפלס הגשר ל־Paul’s Walk וכוללת תכנון רמפה ומעלית. המסמך אינו אישור הפעלה."
+    },
+    {
+      "id": "ROUTE-0002-GREEN-PARK-GATES",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000806",
+      "checked_at": "2026-12-30",
+      "verified_claim": "המעבר הציבורי ליד Canada Gate נמצא בקצה המערבי של מסך השערים, סמוך ל־Constitution Hill."
+    },
+    {
+      "id": "ROUTE-0002-ROYAL-PARKS-GATES",
+      "url": "https://www.royalparks.org.uk/visit/parks/green-park/faqs",
+      "checked_at": "2026-12-30",
+      "verified_claim": "חלק מהשערים פתוחים 05:00–חצות. הודעות על סגירה זמנית מופיעות בדף הפארק."
+    },
+    {
+      "id": "ROUTE-0002-IWM-STEPS",
+      "url": "https://memorials.iwm.org.uk/memorial/54977",
+      "checked_at": "2026-12-30",
+      "verified_claim": "IWM ממקם את תחתית Clive Steps בצד Horse Guards Road."
+    },
+    {
+      "id": "ROUTE-0003-SOMERSET-ACCESS",
+      "url": "https://www.somersethouse.org.uk/visit-us/accessibility",
+      "checked_at": "2026-12-30",
+      "verified_claim": "משער Strand לקורטולד יש דרך של 60 מ׳ ללא מדרגות או 20 מ׳ עם ארבע מדרגות. החצר מרוצפת באבנים."
+    },
+    {
+      "id": "ROUTE-0003-SOMERSET-CLOSURES",
+      "url": "https://www.somersethouse.org.uk/visit-us/opening-times-and-prices",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Safra Court עשויה להיסגר עקב הופעות ואירועים."
+    },
+    {
+      "id": "ROUTE-0003-TFL9-STRAND",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490013766E",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 9 מתחנת Charing Cross E ל־Aldwych E, כ־5 דקות מחוץ לשיא ומרווח של 10–14 דקות בשעות היום."
+    },
+    {
+      "id": "ROUTE-0004-UCL-PETRIE-ACCESS",
+      "url": "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology/visit-petrie-museum/accessibility-petrie-museum",
+      "checked_at": "2026-12-30",
+      "verified_claim": "לפי UCL הפעמון Museum נמצא מימין לכניסה הראשית, ומעלית בספריית המדעים מאפשרת גישה למוזיאון."
+    },
+    {
+      "id": "ROUTE-0004-MALET-PLACE",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/route-2-quad-to-malet-place",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מדריך הגישה מתאר מסלול ל־Malet Place דרך Gower Street ו־Torrington Place."
+    },
+    {
+      "id": "ROUTE-0004-TFL205-EUSTON",
+      "url": "https://tfl.gov.uk/bus/timetable/205/?direction=inbound&fromId=490009498W",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 205 מערבה מתחנת British Library B לאורך Euston Road. בשעות היום מרווח של 9–13 דקות."
+    },
+    {
+      "id": "ROUTE-0006-ROYAL-PARKS-STUDIO",
+      "url": "https://www.royalparks.org.uk/visit/parks/kensington-gardens/map",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Studio Gate ו־Palace Gate מזוהים בשמות במפה הרשמית של הפארק."
+    },
+    {
+      "id": "ROUTE-0006-HRP-ARRIVAL",
+      "url": "https://www.hrp.org.uk/kensington-palace/visit/getting-here/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "המפעיל ממליץ על Dial Walk או Broad Walk להגעה רגלית מ־High Street Kensington."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-KENSINGTON",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490005528Y&intervalId=0&selectedDate=daily",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 9 מתחנת The Design Museum Y ל־Kensington Palace, כארבע דקות מחוץ לשעות השיא."
+    },
+    {
+      "id": "ROUTE-0007-VA-STREET-ACCESS",
+      "url": "https://www.vam.ac.uk/info/va-south-kensington-visual-story",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה ב־Exhibition Road במפלס הרחוב ונפרדת מכניסת המנהרה."
+    },
+    {
+      "id": "ROUTE-0007-TFL-STATION-ARCADE",
+      "url": "https://content.tfl.gov.uk/sks-development-brief-december-2016.pdf#page=9",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה הראשית לתחנת South Kensington צמודה לצומת Thurloe Place ו־Pelham Street. הארקדה מקשרת בין רחובות משני צדדי התחנה."
+    },
+    {
+      "id": "ROUTE-0007-TFL360-MUSEUMS",
+      "url": "https://tfl.gov.uk/bus/timetable/360?direction=inbound&fromId=490016263E&intervalId=0&selectedDate=mondaytofriday",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 360 מ־Prince Consort Road RZ ל־South Kensington Museums L. לפי TfL כ־3 דקות מחוץ לשעות השיא ביום חול."
+    },
+    {
+      "id": "ROUTE-0008-ACCESS-WESTMINSTER",
+      "url": "https://www.accessable.co.uk/london-south-bank/london-south-bank-streets-public-spaces-and-parks/access-guides/albert-embankment-between-lambeth-bridge-and-westminster-bridge",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קיים מעבר מתחת ל־Westminster Bridge מהטיילת שבצפון אל Albert Embankment. הגישה ממפלס הגשר במדרגות והמעבר מתחתיו צר וחשוך."
+    },
+    {
+      "id": "ROUTE-0008-ACCESS-ST-THOMAS",
+      "url": "https://www.accessable.co.uk/guy-s-and-st-thomas-nhs-foundation-trust/st-thomas-hospital/access-guides/route-from-westminster-underground-station-to-st-thomas-hospital-main-entrance",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מתועד שביל במפלס הרחוב מ־Westminster Bridge Road אל St Thomas’ Hospital."
+    },
+    {
+      "id": "ROUTE-0009-RMG-SITE-MAP",
+      "url": "https://www.rmg.co.uk/plan-your-visit/maps-floor-plans",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מפת המבקרים ממקמת את כניסות המוזיאונים על ציר Romney Road."
+    },
+    {
+      "id": "ROUTE-0009-ST-MARYS-GATE",
+      "url": "https://www.royalparks.org.uk/visit/parks/greenwich-park/map",
+      "checked_at": "2026-12-30",
+      "verified_claim": "St Mary’s Gate מופיע במפת הפארק הרשמית."
+    },
+    {
+      "id": "ROUTE-0009-QH-CLOSURES",
+      "url": "https://www.rmg.co.uk/queens-house/plan-your-visit/house-closures",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הבית סגור כולו מ־18 בינואר עד 12 בפברואר 2027. יש ימי סגירה נוספים לאירועים."
+    },
+    {
+      "id": "ROUTE-0009-GREENWICH-MARKET",
+      "url": "https://greenwichmarket.london/visit-us/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מפעיל השוק מפרסם שעות מסחר. שעות אלו אינן ראיה לזכות מעבר מחוץ לשעות הפעילות."
+    },
+    {
+      "id": "ROUTE-0009-TFL129-GREENWICH",
+      "url": "https://tfl.gov.uk/bus/timetable/129?direction=inbound&fromId=490007515C",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 129 עוצר ב־Greenwich Town Centre וב־National Maritime Museum, במרווח יום של 7–11 דקות."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-WARWICK",
+      "url": "https://tfl.gov.uk/bus/timetable/9?direction=outbound&fromId=490000110F",
+      "checked_at": "2026-12-31",
+      "verified_claim": "קו 9 מתחנת High Street Kensington F. מרווח שירות ביום 10–13 דקות."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-DESIGN-FREQUENCY",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490005528Y",
+      "checked_at": "2026-12-31",
+      "verified_claim": "בשעות היום מרווח שירות של 9–13 דקות מתחנת מוזיאון העיצוב לכיוון Aldwych."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-KENSINGTON-RETURN",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490011761N",
+      "checked_at": "2026-12-31",
+      "verified_claim": "קו 9 מתחנת Kensington Palace N. מרווח שירות ביום 10–13 דקות."
+    },
+    {
+      "id": "ROUTE-0001-TFL15-WEST",
+      "url": "https://tfl.gov.uk/bus/timetable/15?direction=outbound&fromId=490013573X",
+      "checked_at": "2026-12-31",
+      "verified_claim": "קו 15 מ־Tower Hill TA ל־Cannon St Stn / Bank Station MA. יום כל 10–13 דקות. בלוח הנסיעה מחוץ לשעות השיא כשש דקות."
     }
   ],
   "entries": [
@@ -2971,6 +3617,368 @@
         "אין אישור שהמרפסת פתוחה בביקור רגיל. גישה לכתב יד מסוים ולוח תצוגות דורשים בירור נפרד."
       ],
       "last_verified": "2026-12-24",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0001",
+      "kind": "route",
+      "name_he": "הסיטי | ממגדל לונדון אל הגלוב",
+      "name": "London walk 01",
+      "name_local": "London walk 01",
+      "aliases": [],
+      "area": "London",
+      "path": "80-Routes/ROUTE-0001.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "ROUTE-0001-S1",
+        "ROUTE-0001-S8",
+        "ROUTE-0001-S3",
+        "ROUTE-0001-S5",
+        "ROUTE-0001-S6",
+        "ROUTE-0001-S2",
+        "ROUTE-0001-S9",
+        "ROUTE-0001-S10",
+        "ROUTE-0001-S105",
+        "ROUTE-0001-OSRM",
+        "ROUTE-0001-OSM",
+        "ROUTE-0001-GLA-BRIDGE",
+        "ROUTE-0001-CITY-RAMP",
+        "ROUTE-0001-TFL15-WEST"
+      ],
+      "scope_id": "LONDON-ROUTES",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_applicable",
+      "publication_status": "draft",
+      "gaps": [
+        "לאמת את הגישה העדכנית ב־Peter’s Hill, לרבות מפלסי הרמפה והמעלית, ואת רצף הירידה ל־Bankside.",
+        "לקבע קווי ייחוס על אותן נקודות קצה ולהשלים חלופות תחבורה למקטעים מעל 500 מ׳.",
+        "לתקן חפיפת סמנים בגילדהול ובתחנות סמוכות בתצוגה הראשונית."
+      ],
+      "last_verified": "2026-12-30",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0002",
+      "kind": "route",
+      "name_he": "ווסטמינסטר | מבקינגהאם לפרלמנט",
+      "name": "London walk 02A",
+      "name_local": "London walk 02A",
+      "aliases": [],
+      "area": "London",
+      "path": "80-Routes/ROUTE-0002.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "ROUTE-0002-S18",
+        "ROUTE-0002-S13",
+        "ROUTE-0002-S11",
+        "ROUTE-0002-S12",
+        "ROUTE-0002-S105",
+        "ROUTE-0002-S107",
+        "ROUTE-0002-S110",
+        "ROUTE-0002-OSRM",
+        "ROUTE-0002-OSM",
+        "ROUTE-0002-GREEN-PARK-GATES",
+        "ROUTE-0002-ROYAL-PARKS-GATES",
+        "ROUTE-0002-IWM-STEPS"
+      ],
+      "scope_id": "LONDON-ROUTES",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_applicable",
+      "publication_status": "draft",
+      "gaps": [
+        "לעגן ולמדוד מחדש את התצפית על בקינגהאם בצד הציבורי של Victoria Memorial. סטיית ההצמדה המקורית כ־33 מ׳.",
+        "נמדד תוואי רחוב מועמד של 592 מ׳ סביב Clive Steps. נותר לאמת את החציות והמפלסים ולהשוות חלופות תחבורה.",
+        "לטפל בחפיפת סמנים בנייד."
+      ],
+      "last_verified": "2026-12-30",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0003",
+      "kind": "route",
+      "name_he": "ווסטמינסטר | מטרפלגר לסומרסט האוס",
+      "name": "London walk 02B",
+      "name_local": "London walk 02B",
+      "aliases": [],
+      "area": "London",
+      "path": "80-Routes/ROUTE-0003.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "ROUTE-0003-S15",
+        "ROUTE-0003-S14",
+        "ROUTE-0003-S17",
+        "ROUTE-0003-S16",
+        "ROUTE-0003-S105",
+        "ROUTE-0003-OSRM",
+        "ROUTE-0003-OSM",
+        "ROUTE-0003-SOMERSET-ACCESS",
+        "ROUTE-0003-SOMERSET-CLOSURES",
+        "ROUTE-0003-TFL9-STRAND"
+      ],
+      "scope_id": "LONDON-ROUTES",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_applicable",
+      "publication_status": "draft",
+      "gaps": [
+        "החלופה בעת סגירת החצר מתועדת. להשלמת R2 יש לתאם בין עוגני שער Strand, החצר ודלת הגלריה ובין קו הייחוס למקטע הקצר.",
+        "סמני הגלריות וסמני סומרסט האוס וקורטולד חופפים במפה בנייד."
+      ],
+      "last_verified": "2026-12-30",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0004",
+      "kind": "route",
+      "name_he": "בלומסברי צפון | מספרים לרפואה ולמצרים העתיקה",
+      "name": "London walk 03A",
+      "name_local": "London walk 03A",
+      "aliases": [],
+      "area": "London",
+      "path": "80-Routes/ROUTE-0004.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "ROUTE-0004-S23",
+        "ROUTE-0004-S25",
+        "ROUTE-0004-S24",
+        "ROUTE-0004-S105",
+        "ROUTE-0004-OSRM",
+        "ROUTE-0004-OSM",
+        "ROUTE-0004-UCL-PETRIE-ACCESS",
+        "ROUTE-0004-MALET-PLACE",
+        "ROUTE-0004-TFL205-EUSTON"
+      ],
+      "scope_id": "LONDON-ROUTES",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_applicable",
+      "publication_status": "draft",
+      "gaps": [
+        "לזהות את נקודת הדלת במפה ולמדוד בין שער Malet Place לדלת, לרבות החזרה לשער.",
+        "להשלים התאמת קווי הייחוס וחלופות התחבורה, כולל אלה שמתחילות בשער פיטרי."
+      ],
+      "last_verified": "2026-12-30",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0005",
+      "kind": "route",
+      "name_he": "בלומסברי והולבורן | שני מוזיאונים, שני קני מידה",
+      "name": "London walk 03B",
+      "name_local": "London walk 03B",
+      "aliases": [],
+      "area": "London",
+      "path": "80-Routes/ROUTE-0005.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "ROUTE-0005-S21",
+        "ROUTE-0005-S22",
+        "ROUTE-0005-S105",
+        "ROUTE-0005-OSRM",
+        "ROUTE-0005-OSM",
+        "ROUTE-0005-TFL8",
+        "ROUTE-0005-SOANE-DOOR"
+      ],
+      "scope_id": "LONDON-ROUTES",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": "R3",
+      "image_status": "not_applicable",
+      "publication_status": "published",
+      "gaps": [],
+      "last_verified": "2026-12-30",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0006",
+      "kind": "route",
+      "name_he": "קנזינגטון מערב | בית לייטון, עיצוב וארמון",
+      "name": "London walk 04A",
+      "name_local": "London walk 04A",
+      "aliases": [],
+      "area": "London",
+      "path": "80-Routes/ROUTE-0006.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "ROUTE-0006-S36",
+        "ROUTE-0006-S34",
+        "ROUTE-0006-S35",
+        "ROUTE-0006-S105",
+        "ROUTE-0006-S106",
+        "ROUTE-0006-S112",
+        "ROUTE-0006-OSRM",
+        "ROUTE-0006-OSM",
+        "ROUTE-0006-ROYAL-PARKS-STUDIO",
+        "ROUTE-0006-HRP-ARRIVAL",
+        "ROUTE-0006-TFL9-KENSINGTON",
+        "ROUTE-0006-TFL9-WARWICK",
+        "ROUTE-0006-TFL9-DESIGN-FREQUENCY",
+        "ROUTE-0006-TFL9-KENSINGTON-RETURN"
+      ],
+      "scope_id": "LONDON-ROUTES",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_applicable",
+      "publication_status": "draft",
+      "gaps": [
+        "למדוד הלוך וחזור דרך Dial Walk או Broad Walk ולבדוק את מדיניות השער לשעות המסלול.",
+        "להשלים התאמת נקודות הקצה לקו הייחוס ואת חלופות התחבורה לשני הכיוונים.",
+        "לבדוק מחדש חפיפה בין סמני בית לייטון ומוזיאון העיצוב בנייד."
+      ],
+      "last_verified": "2026-12-30",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0007",
+      "kind": "route",
+      "name_he": "סאות׳ קנזינגטון | מאולם הקונצרטים למוזיאונים",
+      "name": "London walk 04B",
+      "name_local": "London walk 04B",
+      "aliases": [],
+      "area": "London",
+      "path": "80-Routes/ROUTE-0007.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "ROUTE-0007-S33",
+        "ROUTE-0007-S32",
+        "ROUTE-0007-S29",
+        "ROUTE-0007-S30",
+        "ROUTE-0007-S105",
+        "ROUTE-0007-S31",
+        "ROUTE-0007-OSRM",
+        "ROUTE-0007-OSM",
+        "ROUTE-0007-VA-STREET-ACCESS",
+        "ROUTE-0007-TFL-STATION-ARCADE",
+        "ROUTE-0007-TFL360-MUSEUMS"
+      ],
+      "scope_id": "LONDON-ROUTES",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_applicable",
+      "publication_status": "draft",
+      "gaps": [
+        "לתקן הצמדה של כ־31 מ׳ בנקודת התצפית ליד RGS ולמדוד רק את שני המקטעים שמתחברים לנקודה המתוקנת.",
+        "לוודא את גישת הארקדה ביום הביקור או למדוד סיום בפתח הרחוב שלה.",
+        "לטפל בחפיפת סמני V&A ומוזיאון המדע בנייד."
+      ],
+      "last_verified": "2026-12-30",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0008",
+      "kind": "route",
+      "name_he": "הגדה הדרומית | מטייט מודרן ללמבת׳",
+      "name": "London walk 05",
+      "name_local": "London walk 05",
+      "aliases": [],
+      "area": "London",
+      "path": "80-Routes/ROUTE-0008.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "ROUTE-0008-S37",
+        "ROUTE-0008-S38",
+        "ROUTE-0008-S52",
+        "ROUTE-0008-S40",
+        "ROUTE-0008-S39",
+        "ROUTE-0008-S104",
+        "ROUTE-0008-S105",
+        "ROUTE-0008-S108",
+        "ROUTE-0008-S109",
+        "ROUTE-0008-OSRM",
+        "ROUTE-0008-OSM",
+        "ROUTE-0008-ACCESS-WESTMINSTER",
+        "ROUTE-0008-ACCESS-ST-THOMAS"
+      ],
+      "scope_id": "LONDON-ROUTES",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_applicable",
+      "publication_status": "draft",
+      "gaps": [
+        "לאמת את חלופת הרחוב המלאה מ־BFI לספרייה ואת קו הייחוס של BFI–ספרייה, שבו הסטייה המדודה עולה על 200 מ׳.",
+        "להשלים חלופות תחבורה לכל מקטע ארוך ולבדוק חפיפה של שני סמני למבת׳.",
+        "לאמת מחדש את הכותרת לאחר פתרון הגלילה האופקית.",
+        "גלילה אופקית של כותרת הדף בתצוגת 390×844."
+      ],
+      "last_verified": "2026-12-30",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0009",
+      "kind": "route",
+      "name_he": "גריניץ׳ | המוזיאון הימי, בית המלכה ושולי הפארק",
+      "name": "London walk 06",
+      "name_local": "London walk 06",
+      "aliases": [],
+      "area": "London",
+      "path": "80-Routes/ROUTE-0009.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "ROUTE-0009-S49",
+        "ROUTE-0009-S51",
+        "ROUTE-0009-S101",
+        "ROUTE-0009-S102",
+        "ROUTE-0009-S103",
+        "ROUTE-0009-S110",
+        "ROUTE-0009-S111",
+        "ROUTE-0009-S105",
+        "ROUTE-0009-OSRM",
+        "ROUTE-0009-OSM",
+        "ROUTE-0009-RMG-SITE-MAP",
+        "ROUTE-0009-ST-MARYS-GATE",
+        "ROUTE-0009-QH-CLOSURES",
+        "ROUTE-0009-GREENWICH-MARKET",
+        "ROUTE-0009-TFL129-GREENWICH"
+      ],
+      "scope_id": "LONDON-ROUTES",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_applicable",
+      "publication_status": "draft",
+      "gaps": [
+        "למדוד חלופת מדרכה ציבורית דרך Nelson Road ו־Romney Road העוקפת את השוק ואת מעברי מתחם המוזיאונים.",
+        "לוודא גישה בשער הפנימי בשלוחה הקצרה בפארק או לקבע נקודת חזרה לפניו.",
+        "לתאם קו ייחוס למקטע המוזיאונים על אותן נקודות קצה ולבדוק את תצוגת הנייד.",
+        "גלילה אופקית של כותרת הדף בתצוגת 390×844."
+      ],
+      "last_verified": "2026-12-30",
       "species_group": null,
       "exceptional_species": false,
       "exception_reason": null

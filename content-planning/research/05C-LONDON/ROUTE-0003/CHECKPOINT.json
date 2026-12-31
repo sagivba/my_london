@@ -1,0 +1,254 @@
+{
+  "route_id": "ROUTE-0003",
+  "review_unit": "02",
+  "variant": "02B",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "checked_at": "2026-12-30",
+  "verification_method": "online",
+  "season": "spring",
+  "publication_status": "draft",
+  "maturity": "R1",
+  "full_walking_m": 2012.6,
+  "full_walking_s": 1612.4,
+  "visit_minutes": 195,
+  "transport_segments_included": true,
+  "route_access_and_recheck": [
+    "מסומרסט האוס חוזרים לשער Strand וממשיכים ברחובות Strand ו־Surrey Street לתחנת Temple. אם החצר סגורה, דלגו עליה והמשיכו מאותו שער לתחנה, כ־405 מ׳ בהליכה. בדקו מול קורטולד אם הכניסה לגלריה דרך Strand פתוחה באותו יום. לפי מדריך הנגישות של המתחם, משער Strand לקורטולד יש 60 מ׳ בדרך ללא מדרגות או 20 מ׳ בדרך עם ארבע מדרגות.",
+    "נדרש למדוד חלופת רחוב לכניסה לגלריה אם החצר או המעבר המוצע סגורים.",
+    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
+    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
+    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
+    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+  ],
+  "points": {
+    "CC": {
+      "lat": 51.508407,
+      "lon": -0.125835,
+      "label": "Charing Cross"
+    },
+    "15": {
+      "lat": 51.508709,
+      "lon": -0.129534,
+      "label": "הגלריה הלאומית"
+    },
+    "14": {
+      "lat": 51.509587,
+      "lon": -0.128108,
+      "label": "הגלריה הלאומית לפורטרטים"
+    },
+    "STR": {
+      "lat": 51.511737,
+      "lon": -0.117677,
+      "label": "STR"
+    },
+    "17": {
+      "lat": 51.511523,
+      "lon": -0.117378,
+      "label": "סומרסט האוס"
+    },
+    "16": {
+      "lat": 51.511737,
+      "lon": -0.117677,
+      "label": "קורטולד גלרי"
+    },
+    "TE": {
+      "lat": 51.511199,
+      "lon": -0.113757,
+      "label": "Temple"
+    }
+  },
+  "segments": [
+    {
+      "start": "CC",
+      "end": "15",
+      "distance_m": 342.1,
+      "duration_s": 273.7,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/01-CC-15.json",
+      "access": "verified",
+      "baseline_walk_m": 316,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "15",
+      "end": "14",
+      "distance_m": 338.4,
+      "duration_s": 270.7,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/02-15-14.json",
+      "access": "uncertain",
+      "baseline_walk_m": 225,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "14",
+      "end": "17",
+      "distance_m": 886.8,
+      "duration_s": 711.5,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/03-14-17.json",
+      "access": "uncertain",
+      "baseline_walk_m": 863,
+      "transit_review": "alternative_found"
+    },
+    {
+      "start": "17",
+      "end": "16",
+      "distance_m": 40.2,
+      "duration_s": 32.3,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/04-17-16.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "16",
+      "end": "TE",
+      "distance_m": 405.1,
+      "duration_s": 324.2,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/05-16-TE.json",
+      "access": "uncertain",
+      "baseline_walk_m": 404,
+      "transit_review": "not_required"
+    }
+  ],
+  "alternatives": {
+    "strand-gate-to-temple": {
+      "distance_m": 405.1,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0003/05-16-TE.json",
+      "note": "מסלול הרחובות משער Strand אל Temple קיים בחבילה. כשחצר סגורה, מדלגים עליה. הגעת הגלריה תלויה בפתיחתה."
+    }
+  },
+  "google_directions_candidates": [
+    "https://www.google.com/maps/dir/?api=1&origin=51.508407%2C-0.125835&destination=51.508709%2C-0.129534&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.508709%2C-0.129534&destination=51.509587%2C-0.128108&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.509587%2C-0.128108&destination=51.511523%2C-0.117378&travelmode=walking&waypoints=51.511737%2C-0.117677",
+    "https://www.google.com/maps/dir/?api=1&origin=51.511523%2C-0.117378&destination=51.511737%2C-0.117677&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.511737%2C-0.117677&destination=51.511199%2C-0.113757&travelmode=walking&waypoints=51.511737%2C-0.117677"
+  ],
+  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "osm_anchors": {
+    "14": {
+      "original_position": [
+        51.5095872,
+        -0.1281082
+      ],
+      "map_label": "Ross Place approach to National Portrait Gallery",
+      "osm_node": "11005677644"
+    },
+    "15": {
+      "original_position": [
+        51.50871,
+        -0.12953
+      ],
+      "map_label": "Sainsbury Wing approach, west side of Trafalgar Square",
+      "osm_node": null
+    },
+    "16": {
+      "original_position": [
+        51.5117365,
+        -0.1176766
+      ],
+      "map_label": "Courtauld approach by Strand arcade",
+      "osm_node": "3764054185"
+    },
+    "17": {
+      "original_position": [
+        51.51152,
+        -0.117388
+      ],
+      "map_label": "Somerset House courtyard, from Strand",
+      "osm_node": null
+    },
+    "CC": {
+      "original_position": [
+        51.50841,
+        -0.12583
+      ],
+      "map_label": "Charing Cross station",
+      "osm_node": null
+    },
+    "TE": {
+      "original_position": [
+        51.5111989,
+        -0.1137569
+      ],
+      "map_label": "Temple station",
+      "osm_node": "2533371671"
+    },
+    "STR": {
+      "original_position": [
+        51.5117365,
+        -0.1176766
+      ],
+      "map_label": "Strand arcade northern gate",
+      "osm_node": "3764054185"
+    }
+  },
+  "transit_review": "לא נמצא יתרון ברור למעבר בתחבורה בין הגלריות. בקטע על Strand בדקו אוטובוס ל־Aldwych אם מרחק הליכה הוא שיקול.",
+  "required_place_entries": [
+    "PLACE-0015",
+    "PLACE-0014",
+    "PLACE-0017",
+    "PLACE-0016"
+  ],
+  "remaining_blockers": [
+    "החלופה בעת סגירת החצר מתועדת. להשלמת R2 יש לתאם בין עוגני שער Strand, החצר ודלת הגלריה ובין קו הייחוס למקטע הקצר.",
+    "סמני הגלריות וסמני סומרסט האוס וקורטולד חופפים במפה בנייד."
+  ],
+  "followup_sources": [
+    {
+      "id": "ROUTE-0003-SOMERSET-ACCESS",
+      "url": "https://www.somersethouse.org.uk/visit-us/accessibility",
+      "checked_at": "2026-12-30",
+      "verified_claim": "משער Strand לקורטולד יש דרך של 60 מ׳ ללא מדרגות או 20 מ׳ עם ארבע מדרגות. החצר מרוצפת באבנים."
+    },
+    {
+      "id": "ROUTE-0003-SOMERSET-CLOSURES",
+      "url": "https://www.somersethouse.org.uk/visit-us/opening-times-and-prices",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Safra Court עשויה להיסגר עקב הופעות ואירועים."
+    },
+    {
+      "id": "ROUTE-0003-TFL9-STRAND",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490013766E",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 9 מתחנת Charing Cross E ל־Aldwych E, כ־5 דקות מחוץ לשיא ומרווח של 10–14 דקות בשעות היום."
+    }
+  ],
+  "followup_transit_evidence": [
+    {
+      "from_point": "14",
+      "to_point": "17",
+      "stop_order": "Charing Cross E → Aldwych E",
+      "walk_to_from_m": 480.8,
+      "walk_to_from_s": 386.4,
+      "door_to_door_walk_s": 418.7,
+      "headway_upper_bound_s": 840,
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0003/07-bus-walk-to-stop.json",
+        "content-planning/research/05C-LONDON/ROUTE-0003/08-bus-walk-from-stop.json"
+      ],
+      "detail": "המרחק עד שער Strand. אם החצר פתוחה, הוסיפו כ־40 מ׳ אל העצירה בחצר.",
+      "source_ref": "ROUTE-0003-TFL9-STRAND",
+      "walk_m": 521,
+      "wait_s": 840,
+      "ride_s": 300
+    }
+  ],
+  "followup_quality": {
+    "checked_at": "2026-12-31",
+    "route_sha256": "576ccff8cd7d9a96a13247b48eedf4cb4588611de7089d0134f0974ee1d69a17",
+    "page_sha256": "ca8be08c711dce672b7ce900f45450ed3e2b008e3548b26852c7b20ee6f3b2c5",
+    "walking_limit_m": 5000,
+    "route_schema_and_staged_pages": "pass",
+    "q3_release": "pass_draft_exclusion",
+    "q3_render": "blocked",
+    "q4": "open",
+    "q5": "partial",
+    "r2": "blocked",
+    "r3": "blocked",
+    "q4_open_findings": [
+      "Q4-0003-GATES",
+      "Q4-0003-MOBILE"
+    ],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0003/Q3_RENDER_CHECK.json"
+  }
+}

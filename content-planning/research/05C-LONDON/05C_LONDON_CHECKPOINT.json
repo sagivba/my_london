@@ -1,0 +1,110 @@
+{
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "review_units": {
+    "01": [
+      {
+        "route_id": "ROUTE-0001",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0001/CHECKPOINT.json",
+        "full_walking_m": 4484.7,
+        "maturity": "R1",
+        "eligible": false
+      }
+    ],
+    "02": [
+      {
+        "route_id": "ROUTE-0002",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0002/CHECKPOINT.json",
+        "full_walking_m": 2904.7,
+        "maturity": "R1",
+        "eligible": false
+      },
+      {
+        "route_id": "ROUTE-0003",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0003/CHECKPOINT.json",
+        "full_walking_m": 2012.6,
+        "maturity": "R1",
+        "eligible": false
+      }
+    ],
+    "03": [
+      {
+        "route_id": "ROUTE-0004",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0004/CHECKPOINT.json",
+        "full_walking_m": 2084.9,
+        "maturity": "R1",
+        "eligible": false
+      },
+      {
+        "route_id": "ROUTE-0005",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0005/CHECKPOINT.json",
+        "full_walking_m": 1637.8,
+        "maturity": "R3",
+        "eligible": true
+      }
+    ],
+    "04": [
+      {
+        "route_id": "ROUTE-0006",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0006/CHECKPOINT.json",
+        "full_walking_m": 4354.4,
+        "maturity": "R1",
+        "eligible": false
+      },
+      {
+        "route_id": "ROUTE-0007",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0007/CHECKPOINT.json",
+        "full_walking_m": 1642.4,
+        "maturity": "R1",
+        "eligible": false
+      }
+    ],
+    "05": [
+      {
+        "route_id": "ROUTE-0008",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0008/CHECKPOINT.json",
+        "full_walking_m": 4697.1,
+        "maturity": "R1",
+        "eligible": false
+      }
+    ],
+    "06": [
+      {
+        "route_id": "ROUTE-0009",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0009/CHECKPOINT.json",
+        "full_walking_m": 1794.0,
+        "maturity": "R1",
+        "eligible": false
+      }
+    ]
+  },
+  "route_count": 9,
+  "measured_primary_segments": 47,
+  "eligible": [
+    "ROUTE-0005"
+  ],
+  "publication": "approved_for_main",
+  "branch": "main",
+  "changes": "main_release",
+  "followup": {
+    "checked_at": "2026-12-31",
+    "reviewed_routes": 9,
+    "eligible": [
+      "ROUTE-0005"
+    ],
+    "pending": [
+      "ROUTE-0001",
+      "ROUTE-0002",
+      "ROUTE-0003",
+      "ROUTE-0004",
+      "ROUTE-0006",
+      "ROUTE-0007",
+      "ROUTE-0008",
+      "ROUTE-0009"
+    ],
+    "max_walking_m": 4697.1,
+    "publication": "approved_for_main",
+    "git_state": "main_release",
+    "evidence": "Q3_RENDER_CHECK.json in each route folder",
+    "approval": "שגיב אישר לפרסם את בלומסברי והולבורן בשיחה ב־31 בדצמבר 2026."
+  }
+}

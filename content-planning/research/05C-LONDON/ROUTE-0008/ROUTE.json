@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0008",
+  "route_revision": "london-05c-v2",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "stops": [
+    {
+      "entry_id": "PLACE-0037",
+      "point": {
+        "lat": 51.507633,
+        "lon": -0.100552,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0008-S37",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 70
+    },
+    {
+      "entry_id": "PLACE-0038",
+      "point": {
+        "lat": 51.50736,
+        "lon": -0.114731,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0008-S38",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 20
+    },
+    {
+      "entry_id": "PLACE-0052",
+      "point": {
+        "lat": 51.497881,
+        "lon": -0.118142,
+        "point_type": "viewpoint",
+        "source_ref": "ROUTE-0008-S52",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 0
+    },
+    {
+      "entry_id": "PLACE-0040",
+      "point": {
+        "lat": 51.495096,
+        "lon": -0.120548,
+        "point_type": "viewpoint",
+        "source_ref": "ROUTE-0008-S40",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 5
+    },
+    {
+      "entry_id": "PLACE-0039",
+      "point": {
+        "lat": 51.495017,
+        "lon": -0.120521,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0008-S39",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 55
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0037",
+      "to_id": "PLACE-0038",
+      "mode": "walking",
+      "distance_m": 1201,
+      "duration_s": 961,
+      "source_ref": "ROUTE-0008-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/02-37-38.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "pending",
+      "baseline_walk_m": null,
+      "detour_reason": "הצמדת התוואי לטיילת הציבורית ולמעברים שהוגדרו מראש. אין להסתמך על קיצורי דרך של מנוע הניווט."
+    },
+    {
+      "from_id": "PLACE-0038",
+      "to_id": "PLACE-0052",
+      "mode": "walking",
+      "distance_m": 1764,
+      "duration_s": 1411,
+      "source_ref": "ROUTE-0008-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/03-38-52.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "pending",
+      "baseline_walk_m": null,
+      "detour_reason": "הצמדת התוואי לטיילת הציבורית ולמעברים שהוגדרו מראש. אין להסתמך על קיצורי דרך של מנוע הניווט."
+    },
+    {
+      "from_id": "PLACE-0052",
+      "to_id": "PLACE-0040",
+      "mode": "walking",
+      "distance_m": 437,
+      "duration_s": 349,
+      "source_ref": "ROUTE-0008-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/04-52-40.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": null,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0040",
+      "to_id": "PLACE-0039",
+      "mode": "walking",
+      "distance_m": 10,
+      "duration_s": 10,
+      "source_ref": "ROUTE-0008-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/05-40-39.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": null,
+      "detour_reason": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "ROUTE-0008-S37",
+      "url": "https://www.tate.org.uk/visit/tate-modern",
+      "checked_at": "2026-12-30",
+      "verified_claim": "היכנסו מ־Holland Street דרך אולם הטורבינות. הכניסה לתצוגות הקבע חופשית. בדקו שעות באתר והמועד של תערוכה בתשלום."
+    },
+    {
+      "id": "ROUTE-0008-S38",
+      "url": "https://www.bfi.org.uk/bfi-southbank",
+      "checked_at": "2026-12-30",
+      "verified_claim": "העצירה היא בחזית הנהר. המדיאטק פתוח בשגרה ג׳–א׳ 11:00–21:00. להקרנה בדקו כרטיס ושעה."
+    },
+    {
+      "id": "ROUTE-0008-S52",
+      "url": "https://www.lambethpalacelibrary.info/using-the-library/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "עצירה חיצונית לפי המסלול. עיון בחדר הקריאה מצריך רישום. הספרייה ממליצה להזמין לפחות שני ימי עבודה מראש."
+    },
+    {
+      "id": "ROUTE-0008-S40",
+      "url": "https://www.archbishopofcanterbury.org/lambeth-palace/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מבט על בית השער מהמדרכה הציבורית. בדקו לוח ימי פתיחה רשמי אם רוצים להיכנס."
+    },
+    {
+      "id": "ROUTE-0008-S39",
+      "url": "https://www.gardenmuseum.org.uk/visit/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה מכיוון Lambeth Palace Road. ג׳–ו׳ 10:00–16:00, שבת וראשון 10:00–17:00, סגור בימי ב׳. חפשו סגירות מוקדמות."
+    },
+    {
+      "id": "ROUTE-0008-S104",
+      "url": "https://www.nationaltrail.co.uk/en_GB/trails/thames-path/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Thames Path — תוואי"
+    },
+    {
+      "id": "ROUTE-0008-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0008-S108",
+      "url": "https://www.bfi.org.uk/bfi-national-archive/watch-archive-collections/visit-us-view-archive-material/bfi-mediatheque",
+      "checked_at": "2026-12-30",
+      "verified_claim": "BFI — מדיאטק"
+    },
+    {
+      "id": "ROUTE-0008-S109",
+      "url": "https://www.lambethpalacelibrary.info/using-the-library/registering-and-booking/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "ספריית ארמון למבת׳ — רישום והזמנות"
+    },
+    {
+      "id": "ROUTE-0008-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0008-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0008-ACCESS-WESTMINSTER",
+      "url": "https://www.accessable.co.uk/london-south-bank/london-south-bank-streets-public-spaces-and-parks/access-guides/albert-embankment-between-lambeth-bridge-and-westminster-bridge",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קיים מעבר מתחת ל־Westminster Bridge מהטיילת שבצפון אל Albert Embankment. הגישה ממפלס הגשר במדרגות והמעבר מתחתיו צר וחשוך."
+    },
+    {
+      "id": "ROUTE-0008-ACCESS-ST-THOMAS",
+      "url": "https://www.accessable.co.uk/guy-s-and-st-thomas-nhs-foundation-trust/st-thomas-hospital/access-guides/route-from-westminster-underground-station-to-st-thomas-hospital-main-entrance",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מתועד שביל במפלס הרחוב מ־Westminster Bridge Road אל St Thomas’ Hospital."
+    }
+  ],
+  "walking_total_m": 3412,
+  "walking_total_s": 2731,
+  "visit_total_minutes": 150,
+  "transit_total_s": 0,
+  "route_summary": "נתחיל באולם הטורבינות של טייט מודרן, נמשיך אל BFI לאורך הגדה ונגיע למוזיאון הגנים ליד שער ארמון למבת׳. תחנת הכוח, הקולנוע והכנסייה שהפכה למוזיאון נותנים שלושה שימושים שונים לבניינים על אותו נהר.",
+  "complexity": "complex",
+  "extended_checks": [
+    {
+      "check": "גישה, שינויי מפלס או מעבר מבוקר",
+      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0008/CHECKPOINT.json",
+      "status": "pending"
+    }
+  ],
+  "material_blockers": [
+    "לאמת את חלופת הרחוב המלאה מ־BFI לספרייה ואת קו הייחוס של BFI–ספרייה, שבו הסטייה המדודה עולה על 200 מ׳.",
+    "להשלים חלופות תחבורה לכל מקטע ארוך ולבדוק חפיפה של שני סמני למבת׳.",
+    "לאמת מחדש את הכותרת לאחר פתרון הגלילה האופקית.",
+    "גלילה אופקית של כותרת הדף בתצוגת 390×844."
+  ],
+  "recheck_before_visit": [
+    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
+    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+  ],
+  "maturity": "R1",
+  "independent_qa": "pending",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "draft"
+}

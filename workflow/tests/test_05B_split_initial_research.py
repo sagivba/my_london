@@ -44,7 +44,7 @@ class SplitInitialResearchTests(unittest.TestCase):
 
     def test_missing_catalog_id_rejected(self):
         data = json.loads(self.catalog)
-        data["entries"].pop()
+        data["entries"] = [entry for entry in data["entries"] if entry["id"] != "PLACE-0052"]
         with self.assertRaisesRegex(ValueError, "Unexpected catalog IDs"):
             split.derive(self.source, json.dumps(data).encode())
 

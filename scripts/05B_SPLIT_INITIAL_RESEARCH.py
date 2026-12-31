@@ -50,7 +50,7 @@ def unique(values, label):
 
 def catalog_entries(raw):
     data = json.loads(raw)
-    entries = data["entries"]
+    entries = [entry for entry in data["entries"] if entry["scope_id"] == "LONDON"]
     ids = unique((entry["id"] for entry in entries), "catalog ID")
     require(ids == EXPECTED_IDS, f"Unexpected catalog IDs: missing={sorted(EXPECTED_IDS-ids)}, extra={sorted(ids-EXPECTED_IDS)}")
     scopes = [scope for scope in data["scopes"] if scope["id"] == "LONDON"]

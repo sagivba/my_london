@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0007",
+  "route_revision": "london-05c-v2",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "stops": [
+    {
+      "entry_id": "PLACE-0033",
+      "point": {
+        "lat": 51.50114,
+        "lon": -0.178161,
+        "point_type": "viewpoint",
+        "source_ref": "ROUTE-0007-S33",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-0032",
+      "point": {
+        "lat": 51.501244,
+        "lon": -0.174542,
+        "point_type": "viewpoint",
+        "source_ref": "ROUTE-0007-S32",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 5
+    },
+    {
+      "entry_id": "PLACE-0029",
+      "point": {
+        "lat": 51.496954,
+        "lon": -0.173059,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0007-S29",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 60
+    },
+    {
+      "entry_id": "PLACE-0030",
+      "point": {
+        "lat": 51.497764,
+        "lon": -0.174233,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0007-S30",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 75
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0033",
+      "to_id": "PLACE-0032",
+      "mode": "walking",
+      "distance_m": 334,
+      "duration_s": 269,
+      "source_ref": "ROUTE-0007-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0007/02-33-32.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": null,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0032",
+      "to_id": "PLACE-0029",
+      "mode": "walking",
+      "distance_m": 565,
+      "duration_s": 452,
+      "source_ref": "ROUTE-0007-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0007/03-32-29.json",
+      "access": "uncertain",
+      "transit_alternative": {
+        "source_ref": "ROUTE-0007-TFL360-MUSEUMS",
+        "walk_m": 498,
+        "wait_s": 840,
+        "ride_s": 180
+      },
+      "transit_check": "alternative_found",
+      "baseline_walk_m": null,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0029",
+      "to_id": "PLACE-0030",
+      "mode": "walking",
+      "distance_m": 181,
+      "duration_s": 145,
+      "source_ref": "ROUTE-0007-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0007/04-29-30.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 172,
+      "detour_reason": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "ROUTE-0007-S33",
+      "url": "https://catalogue.royalalberthall.com/Record.aspx?id=DS%2FUK%2F2929&src=CalmView.Persons",
+      "checked_at": "2026-12-30",
+      "verified_claim": "עצירת חוץ מהצד של Prince Consort Road. לסיור או מופע בדקו כרטיס ומיקום שער לפי האירוע."
+    },
+    {
+      "id": "ROUTE-0007-S32",
+      "url": "https://www.rgs.org/about-us/visit-us",
+      "checked_at": "2026-12-30",
+      "verified_claim": "עצירת חוץ. הכניסה הראשית מ־Exhibition Road. לוח ביקורים, תערוכות ואירועים משתנה לפי החלל."
+    },
+    {
+      "id": "ROUTE-0007-S29",
+      "url": "https://www.vam.ac.uk/south-kensington/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הגישה במסלול היא מ־Exhibition Road. חינם לאוספים הקבועים, בדרך כלל 10:00–17:45 וביום ו׳ שעות ארוכות יותר."
+    },
+    {
+      "id": "ROUTE-0007-S30",
+      "url": "https://www.sciencemuseum.org.uk/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה הראשית מ־Exhibition Road. חינם, 10:00–18:00, כניסה אחרונה 17:15. בדקו דרישת הזמנת כרטיס חינם."
+    },
+    {
+      "id": "ROUTE-0007-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0007-S31",
+      "url": "https://www.nhm.ac.uk/visit.html",
+      "checked_at": "2026-12-30",
+      "verified_claim": "אפשרות במקום מוזיאון המדע. הכניסה הראשית מ־Cromwell Road. חינם, 10:00–17:50 בשגרה, בדקו כרטיס חינם מראש."
+    },
+    {
+      "id": "ROUTE-0007-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0007-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0007-VA-STREET-ACCESS",
+      "url": "https://www.vam.ac.uk/info/va-south-kensington-visual-story",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה ב־Exhibition Road במפלס הרחוב ונפרדת מכניסת המנהרה."
+    },
+    {
+      "id": "ROUTE-0007-TFL-STATION-ARCADE",
+      "url": "https://content.tfl.gov.uk/sks-development-brief-december-2016.pdf#page=9",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הכניסה הראשית לתחנת South Kensington צמודה לצומת Thurloe Place ו־Pelham Street. הארקדה מקשרת בין רחובות משני צדדי התחנה."
+    },
+    {
+      "id": "ROUTE-0007-TFL360-MUSEUMS",
+      "url": "https://tfl.gov.uk/bus/timetable/360?direction=inbound&fromId=490016263E&intervalId=0&selectedDate=mondaytofriday",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 360 מ־Prince Consort Road RZ ל־South Kensington Museums L. לפי TfL כ־3 דקות מחוץ לשעות השיא ביום חול."
+    }
+  ],
+  "walking_total_m": 1080,
+  "walking_total_s": 866,
+  "visit_total_minutes": 150,
+  "transit_total_s": 0,
+  "route_summary": "נתחיל ב־Kensington Gore ליד רויאל אלברט הול ונמשיך אל החברה הגאוגרפית ו־Exhibition Road. משם בוחרים אוסף אחד לביקור עיקרי, מכונות במוזיאון המדע, טבע במוזיאון הטבע או אמנות ועיצוב ב־V&A.",
+  "complexity": "ordinary",
+  "extended_checks": [],
+  "material_blockers": [
+    "לתקן הצמדה של כ־31 מ׳ בנקודת התצפית ליד RGS ולמדוד רק את שני המקטעים שמתחברים לנקודה המתוקנת.",
+    "לוודא את גישת הארקדה ביום הביקור או למדוד סיום בפתח הרחוב שלה.",
+    "לטפל בחפיפת סמני V&A ומוזיאון המדע בנייד."
+  ],
+  "recheck_before_visit": [
+    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
+    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+  ],
+  "maturity": "R1",
+  "independent_qa": "pending",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "draft"
+}

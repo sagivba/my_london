@@ -1,0 +1,315 @@
+{
+  "route_id": "ROUTE-0008",
+  "review_unit": "05",
+  "variant": "05",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "checked_at": "2026-12-30",
+  "verification_method": "online",
+  "season": "spring",
+  "publication_status": "draft",
+  "maturity": "R1",
+  "full_walking_m": 4697.1,
+  "full_walking_s": 3764.7,
+  "visit_minutes": 150,
+  "transport_segments_included": true,
+  "route_access_and_recheck": [
+    "מתחת ל־Westminster Bridge יש מעבר מן הטיילת הצפונית אל Albert Embankment. המעבר צר וחשוך. העלייה ממפלס הטיילת אל מפלס הגשר כוללת מדרגות. אם המעבר שמתחת לגשר סגור, אפשר לסיים ב־Waterloo.",
+    "הספרייה, בית השער ומוזיאון הגנים הם שלוש נקודות נפרדות. ההליכה אינה נכנסת למתחם הארמון.",
+    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
+    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
+    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
+    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+  ],
+  "points": {
+    "BF": {
+      "lat": 51.508215,
+      "lon": -0.104078,
+      "label": "Blackfriars, כניסת Bankside"
+    },
+    "37": {
+      "lat": 51.507633,
+      "lon": -0.100552,
+      "label": "טייט מודרן"
+    },
+    "RB": {
+      "lat": 51.508621,
+      "lon": -0.105887,
+      "label": "RB"
+    },
+    "OX": {
+      "lat": 51.508457,
+      "lon": -0.108658,
+      "label": "OX"
+    },
+    "38": {
+      "lat": 51.50736,
+      "lon": -0.114731,
+      "label": "המכון הבריטי לקולנוע"
+    },
+    "HJ": {
+      "lat": 51.505957,
+      "lon": -0.117975,
+      "label": "HJ"
+    },
+    "LE": {
+      "lat": 51.503136,
+      "lon": -0.119422,
+      "label": "LE"
+    },
+    "AE": {
+      "lat": 51.497598,
+      "lon": -0.120555,
+      "label": "AE"
+    },
+    "52": {
+      "lat": 51.497881,
+      "lon": -0.118142,
+      "label": "ספריית ארמון למבת'"
+    },
+    "40": {
+      "lat": 51.495096,
+      "lon": -0.120548,
+      "label": "ארמון למבת'"
+    },
+    "39": {
+      "lat": 51.495017,
+      "lon": -0.120521,
+      "label": "מוזיאון הגנים"
+    },
+    "LN": {
+      "lat": 51.49889,
+      "lon": -0.112135,
+      "label": "Lambeth North"
+    }
+  },
+  "segments": [
+    {
+      "start": "BF",
+      "end": "37",
+      "distance_m": 383.2,
+      "duration_s": 306.8,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/01-BF-37.json",
+      "access": "verified",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "37",
+      "end": "38",
+      "distance_m": 1200.5,
+      "duration_s": 960.9,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/02-37-38.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "pending"
+    },
+    {
+      "start": "38",
+      "end": "52",
+      "distance_m": 1763.5,
+      "duration_s": 1411.1,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/03-38-52.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "pending"
+    },
+    {
+      "start": "52",
+      "end": "40",
+      "distance_m": 436.8,
+      "duration_s": 349.4,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/04-52-40.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "40",
+      "end": "39",
+      "distance_m": 10,
+      "duration_s": 10,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/05-40-39.json",
+      "access": "verified",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "39",
+      "end": "LN",
+      "distance_m": 903.1,
+      "duration_s": 726.5,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/06-39-LN.json",
+      "access": "verified",
+      "baseline_walk_m": 786,
+      "transit_review": "pending"
+    }
+  ],
+  "alternatives": {
+    "05-short": {
+      "distance_m": 1742.6,
+      "duration_s": 1394.3,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05-short.json"
+    },
+    "westminster-street-candidate": {
+      "distance_m": 1317.1,
+      "duration_s": 1053.7,
+      "full_route_candidate_m": 4250.7,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0008/07-street-bypass-candidate.json",
+      "status": "pending_access_review"
+    }
+  },
+  "google_directions_candidates": [
+    "https://www.google.com/maps/dir/?api=1&origin=51.508215%2C-0.104078&destination=51.507633%2C-0.100552&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.507633%2C-0.100552&destination=51.50736%2C-0.114731&travelmode=walking&waypoints=51.508621%2C-0.105887%7C51.508457%2C-0.108658",
+    "https://www.google.com/maps/dir/?api=1&origin=51.50736%2C-0.114731&destination=51.497881%2C-0.118142&travelmode=walking&waypoints=51.505957%2C-0.117975%7C51.503136%2C-0.119422%7C51.497598%2C-0.120555",
+    "https://www.google.com/maps/dir/?api=1&origin=51.497881%2C-0.118142&destination=51.495096%2C-0.120548&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.495096%2C-0.120548&destination=51.495017%2C-0.120521&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.495017%2C-0.120521&destination=51.49889%2C-0.112135&travelmode=walking"
+  ],
+  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "osm_anchors": {
+    "37": {
+      "original_position": [
+        51.5076327,
+        -0.1005523
+      ],
+      "map_label": "Tate Modern Turbine Hall entrance from Holland Street",
+      "osm_node": "281135653"
+    },
+    "38": {
+      "original_position": [
+        51.5073596,
+        -0.1147305
+      ],
+      "map_label": "BFI Southbank riverside frontage near the Book Market",
+      "osm_node": "10111464425"
+    },
+    "39": {
+      "original_position": [
+        51.4950166,
+        -0.1205211
+      ],
+      "map_label": "Garden Museum public approach next to Lambeth Palace forecourt",
+      "osm_node": "12572850416"
+    },
+    "40": {
+      "original_position": [
+        51.495117,
+        -0.12056
+      ],
+      "map_label": "Public pavement facing Lambeth Palace gatehouse",
+      "osm_node": null
+    },
+    "52": {
+      "original_position": [
+        51.4979,
+        -0.11816
+      ],
+      "map_label": "Public pavement north of Lambeth Palace Library frontage",
+      "osm_node": null
+    },
+    "LN": {
+      "original_position": [
+        51.4988904,
+        -0.112135
+      ],
+      "map_label": "Lambeth North station",
+      "osm_node": "2574345453"
+    },
+    "BF": {
+      "original_position": [
+        51.508214,
+        -0.104016
+      ],
+      "map_label": "Blackfriars rail station south entrance approach",
+      "osm_node": null
+    },
+    "RB": {
+      "original_position": [
+        51.508621,
+        -0.105887
+      ],
+      "map_label": "Queen’s Walk west of Blackfriars Bridge",
+      "osm_node": null
+    },
+    "OX": {
+      "original_position": [
+        51.508457,
+        -0.108658
+      ],
+      "map_label": "Queen’s Walk, Oxo Tower Wharf",
+      "osm_node": null
+    },
+    "HJ": {
+      "original_position": [
+        51.505957,
+        -0.117975
+      ],
+      "map_label": "Queen’s Walk near Golden Jubilee Bridge",
+      "osm_node": null
+    },
+    "LE": {
+      "original_position": [
+        51.503136,
+        -0.119422
+      ],
+      "map_label": "Queen’s Walk at the London Eye",
+      "osm_node": null
+    },
+    "AE": {
+      "original_position": [
+        51.497598,
+        -0.120555
+      ],
+      "map_label": "Thames Path on Albert Embankment",
+      "osm_node": null
+    }
+  },
+  "transit_review": "אין תחבורה שנשארת על הטיילת. בדקו תחנת אוטובוס ב־Waterloo אם מדלגים על הליכת הנהר, או סיימו שם. הגישה לתחנת Lambeth North נמדדה בנפרד מהביקור בגדה.",
+  "required_place_entries": [
+    "PLACE-0037",
+    "PLACE-0038",
+    "PLACE-0052",
+    "PLACE-0040",
+    "PLACE-0039"
+  ],
+  "remaining_blockers": [
+    "לאמת את חלופת הרחוב המלאה מ־BFI לספרייה ואת קו הייחוס של BFI–ספרייה, שבו הסטייה המדודה עולה על 200 מ׳.",
+    "להשלים חלופות תחבורה לכל מקטע ארוך ולבדוק חפיפה של שני סמני למבת׳.",
+    "לאמת מחדש את הכותרת לאחר פתרון הגלילה האופקית.",
+    "גלילה אופקית של כותרת הדף בתצוגת 390×844."
+  ],
+  "followup_sources": [
+    {
+      "id": "ROUTE-0008-ACCESS-WESTMINSTER",
+      "url": "https://www.accessable.co.uk/london-south-bank/london-south-bank-streets-public-spaces-and-parks/access-guides/albert-embankment-between-lambeth-bridge-and-westminster-bridge",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קיים מעבר מתחת ל־Westminster Bridge מהטיילת שבצפון אל Albert Embankment. הגישה ממפלס הגשר במדרגות והמעבר מתחתיו צר וחשוך."
+    },
+    {
+      "id": "ROUTE-0008-ACCESS-ST-THOMAS",
+      "url": "https://www.accessable.co.uk/guy-s-and-st-thomas-nhs-foundation-trust/st-thomas-hospital/access-guides/route-from-westminster-underground-station-to-st-thomas-hospital-main-entrance",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מתועד שביל במפלס הרחוב מ־Westminster Bridge Road אל St Thomas’ Hospital."
+    }
+  ],
+  "followup_transit_evidence": [],
+  "followup_quality": {
+    "checked_at": "2026-12-31",
+    "route_sha256": "ddeb1b7218ebab4ef691c03df482550ce9355aee2080785b68ffba60dbdcd80e",
+    "page_sha256": "1e738dc33dcd7e419a2f190ef634ef35c55e0ea2e2d153bd5964236caec6ad61",
+    "walking_limit_m": 5000,
+    "route_schema_and_staged_pages": "pass",
+    "q3_release": "pass_draft_exclusion",
+    "q3_render": "blocked",
+    "q4": "open",
+    "q5": "partial",
+    "r2": "blocked",
+    "r3": "blocked",
+    "q4_open_findings": [
+      "Q4-0008-LEVEL",
+      "Q4-0008-MOBILE"
+    ],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0008/Q3_RENDER_CHECK.json"
+  }
+}

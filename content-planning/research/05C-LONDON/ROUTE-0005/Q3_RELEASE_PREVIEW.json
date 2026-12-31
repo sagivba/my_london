@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-12-31",
+  "mode": "local Quartz 5.4.2 release preview",
+  "source_draft_retained": true,
+  "routes_in_html_and_search": [
+    "ROUTE-0005"
+  ],
+  "routes_index_link_checked": true,
+  "browser": {
+    "390x844": {
+      "http": 200,
+      "locations": 2,
+      "walkingLinksInBody": 1,
+      "buttons": 1,
+      "attribution": "Leaflet | © OpenStreetMap",
+      "segments": 6,
+      "tiles": 4,
+      "numbers": [
+        "1",
+        "2"
+      ],
+      "fit": true,
+      "horizontalOverflow": false,
+      "overlap": []
+    },
+    "1366x768": {
+      "http": 200,
+      "locations": 2,
+      "walkingLinksInBody": 1,
+      "buttons": 1,
+      "attribution": "Leaflet | © OpenStreetMap",
+      "segments": 6,
+      "tiles": 9,
+      "numbers": [
+        "1",
+        "2"
+      ],
+      "fit": true,
+      "horizontalOverflow": false,
+      "overlap": []
+    },
+    "no_javascript": {
+      "http": 200,
+      "locations": 2,
+      "walkingLinksInBody": 1,
+      "buttons": 1,
+      "attribution": null,
+      "segments": 0,
+      "tiles": 0,
+      "numbers": [],
+      "fit": false,
+      "horizontalOverflow": false,
+      "overlap": []
+    }
+  }
+}

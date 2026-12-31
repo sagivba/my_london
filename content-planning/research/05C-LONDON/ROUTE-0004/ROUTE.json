@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0004",
+  "route_revision": "london-05c-v2",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "stops": [
+    {
+      "entry_id": "PLACE-0023",
+      "point": {
+        "lat": 51.529059,
+        "lon": -0.127264,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0004-S23",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 50
+    },
+    {
+      "entry_id": "PLACE-0025",
+      "point": {
+        "lat": 51.526001,
+        "lon": -0.134239,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0004-S25",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 60
+    },
+    {
+      "entry_id": "PLACE-0024",
+      "point": {
+        "lat": 51.522797,
+        "lon": -0.131799,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0004-S24",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 45
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0023",
+      "to_id": "PLACE-0025",
+      "mode": "walking",
+      "distance_m": 676,
+      "duration_s": 541,
+      "source_ref": "ROUTE-0004-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/02-23-25.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "pending",
+      "baseline_walk_m": null,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0025",
+      "to_id": "PLACE-0024",
+      "mode": "walking",
+      "distance_m": 681,
+      "duration_s": 549,
+      "source_ref": "ROUTE-0004-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/03-25-24.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "pending",
+      "baseline_walk_m": null,
+      "detour_reason": "הצמדת התוואי לטיילת הציבורית ולמעברים שהוגדרו מראש. אין להסתמך על קיצורי דרך של מנוע הניווט."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ROUTE-0004-S23",
+      "url": "https://www.bl.uk/visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מהכיכר ב־96 Euston Road. Treasures Gallery חינם. ב׳–ה׳ 09:30–20:00, ו׳ עד 18:00, ש׳ עד 17:00, א׳ 11:00–17:00. לעיון בחדרי הקריאה חלים כללים אחרים."
+    },
+    {
+      "id": "ROUTE-0004-S25",
+      "url": "https://wellcomecollection.org/visit-us",
+      "checked_at": "2026-12-30",
+      "verified_claim": "183 Euston Road. הגלריות חינם. המוסד מפרסם שעות לפי היום וסגור בדרך כלל בימי ב׳."
+    },
+    {
+      "id": "ROUTE-0004-S24",
+      "url": "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology/visit-petrie-museum",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Malet Place בקמפוס UCL. חינם, ג׳–ש׳ 13:00–17:00 בשגרה. בדקו סגירות וקבוצות."
+    },
+    {
+      "id": "ROUTE-0004-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0004-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0004-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0004-UCL-PETRIE-ACCESS",
+      "url": "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology/visit-petrie-museum/accessibility-petrie-museum",
+      "checked_at": "2026-12-30",
+      "verified_claim": "לפי UCL הפעמון Museum נמצא מימין לכניסה הראשית, ומעלית בספריית המדעים מאפשרת גישה למוזיאון."
+    },
+    {
+      "id": "ROUTE-0004-MALET-PLACE",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/route-2-quad-to-malet-place",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מדריך הגישה מתאר מסלול ל־Malet Place דרך Gower Street ו־Torrington Place."
+    },
+    {
+      "id": "ROUTE-0004-TFL205-EUSTON",
+      "url": "https://tfl.gov.uk/bus/timetable/205/?direction=inbound&fromId=490009498W",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 205 מערבה מתחנת British Library B לאורך Euston Road. בשעות היום מרווח של 9–13 דקות."
+    }
+  ],
+  "walking_total_m": 1357,
+  "walking_total_s": 1090,
+  "visit_total_minutes": 155,
+  "transit_total_s": 0,
+  "route_summary": "נתחיל בתצוגת האוצרות של הספרייה הבריטית, נעצור באוסף וולקם ונגיע למוזיאון פיטרי בקמפוס UCL. שלושתם מציגים דרכים שונות לשמור ידע ולהעמיד אותו לעיון הציבור.",
+  "complexity": "ordinary",
+  "extended_checks": [],
+  "material_blockers": [
+    "לזהות את נקודת הדלת במפה ולמדוד בין שער Malet Place לדלת, לרבות החזרה לשער.",
+    "להשלים התאמת קווי הייחוס וחלופות התחבורה, כולל אלה שמתחילות בשער פיטרי."
+  ],
+  "recheck_before_visit": [
+    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
+    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+  ],
+  "maturity": "R1",
+  "independent_qa": "pending",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "draft"
+}

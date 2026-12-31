@@ -1,0 +1,226 @@
+{
+  "route_id": "ROUTE-0002",
+  "review_unit": "02",
+  "variant": "02A",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "checked_at": "2026-12-30",
+  "verification_method": "online",
+  "season": "spring",
+  "publication_status": "draft",
+  "maturity": "R1",
+  "full_walking_m": 2904.7,
+  "full_walking_s": 2326.1,
+  "visit_minutes": 205,
+  "transport_segments_included": true,
+  "route_access_and_recheck": [
+    "ביציאה הדרומית מ־Green Park, המעבר הציבורי נמצא לצד השער בקצה המערבי של מסך Canada Gate, ליד Constitution Hill. חלק משערי הפארק פתוחים בשגרה מ־05:00 עד חצות. בדקו את הודעות הפארק ואת סגירות הרחובות ביום טקס או מרוץ.",
+    "Clive Steps כוללות מדרגות. מעבר בגובה הרחוב דורש מדידה ואימות בפני עצמו.",
+    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
+    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
+    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
+    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+  ],
+  "points": {
+    "GP": {
+      "lat": 51.506784,
+      "lon": -0.142775,
+      "label": "Green Park"
+    },
+    "18": {
+      "lat": 51.501605,
+      "lon": -0.141367,
+      "label": "ארמון בקינגהאם"
+    },
+    "13": {
+      "lat": 51.502212,
+      "lon": -0.129301,
+      "label": "חדרי המלחמה של צ'רצ'יל"
+    },
+    "11": {
+      "lat": 51.501086,
+      "lon": -0.124986,
+      "label": "ארמון ווסטמינסטר – הביג בן והפרלמנט"
+    },
+    "12": {
+      "lat": 51.499716,
+      "lon": -0.127275,
+      "label": "מנזר ווסטמינסטר"
+    },
+    "WE": {
+      "lat": 51.501168,
+      "lon": -0.124531,
+      "label": "Westminster"
+    }
+  },
+  "segments": [
+    {
+      "start": "GP",
+      "end": "18",
+      "distance_m": 663.5,
+      "duration_s": 530.9,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/01-GP-18.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "pending"
+    },
+    {
+      "start": "18",
+      "end": "13",
+      "distance_m": 995.6,
+      "duration_s": 796.8,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/02-18-13.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "pending"
+    },
+    {
+      "start": "13",
+      "end": "11",
+      "distance_m": 519.2,
+      "duration_s": 417.3,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/03-13-11.json",
+      "access": "uncertain",
+      "baseline_walk_m": 451,
+      "transit_review": "pending"
+    },
+    {
+      "start": "11",
+      "end": "12",
+      "distance_m": 383,
+      "duration_s": 306.4,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/04-11-12.json",
+      "access": "uncertain",
+      "baseline_walk_m": 309,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "12",
+      "end": "WE",
+      "distance_m": 343.4,
+      "duration_s": 274.7,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/05-12-WE.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    }
+  ],
+  "alternatives": {
+    "clive-steps-bypass-candidate": {
+      "distance_m": 592,
+      "duration_s": 475.9,
+      "full_route_candidate_m": 2977.5,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0002/06-clive-steps-street-candidate.json",
+      "status": "pending_crossing_and_gradient_review",
+      "note": "דרך Horse Guards Road ו־Great George Street. נתיב מועמד עוקף את המדרגות. רמת הנגישות והחציות טעונות אימות."
+    }
+  },
+  "google_directions_candidates": [
+    "https://www.google.com/maps/dir/?api=1&origin=51.506784%2C-0.142775&destination=51.501605%2C-0.141367&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.501605%2C-0.141367&destination=51.502212%2C-0.129301&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.502212%2C-0.129301&destination=51.501086%2C-0.124986&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.501086%2C-0.124986&destination=51.499716%2C-0.127275&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.499716%2C-0.127275&destination=51.501168%2C-0.124531&travelmode=walking"
+  ],
+  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "osm_anchors": {
+    "11": {
+      "original_position": [
+        51.501086,
+        -0.124986
+      ],
+      "map_label": "Public pavement at Bridge Street and Parliament Street",
+      "osm_node": null
+    },
+    "12": {
+      "original_position": [
+        51.4997159,
+        -0.1272746
+      ],
+      "map_label": "North side of Westminster Abbey",
+      "osm_node": "5899251575"
+    },
+    "13": {
+      "original_position": [
+        51.5022121,
+        -0.1293014
+      ],
+      "map_label": "Clive Steps entrance approach",
+      "osm_node": "13002630762"
+    },
+    "18": {
+      "original_position": [
+        51.50144,
+        -0.14176
+      ],
+      "map_label": "Victoria Memorial public pavement facing palace",
+      "osm_node": null
+    },
+    "GP": {
+      "original_position": [
+        51.50678,
+        -0.14277
+      ],
+      "map_label": "Green Park station Piccadilly",
+      "osm_node": null
+    },
+    "WE": {
+      "original_position": [
+        51.501168,
+        -0.124531
+      ],
+      "map_label": "Westminster station public Bridge Street approach",
+      "osm_node": null
+    }
+  },
+  "transit_review": "קו 9 מקשר בין Green Park לתחנת Green Park / Constitution Hill. אל חדרי המלחמה ומתחם הפרלמנט ממשיכים ברגל. בדקו זמן המתנה ותחנת ירידה ב־TfL לפי יום הביקור.",
+  "required_place_entries": [
+    "PLACE-0018",
+    "PLACE-0013",
+    "PLACE-0011",
+    "PLACE-0012"
+  ],
+  "remaining_blockers": [
+    "לעגן ולמדוד מחדש את התצפית על בקינגהאם בצד הציבורי של Victoria Memorial. סטיית ההצמדה המקורית כ־33 מ׳.",
+    "נמדד תוואי רחוב מועמד של 592 מ׳ סביב Clive Steps. נותר לאמת את החציות והמפלסים ולהשוות חלופות תחבורה.",
+    "לטפל בחפיפת סמנים בנייד."
+  ],
+  "followup_sources": [
+    {
+      "id": "ROUTE-0002-GREEN-PARK-GATES",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000806",
+      "checked_at": "2026-12-30",
+      "verified_claim": "המעבר הציבורי ליד Canada Gate נמצא בקצה המערבי של מסך השערים, סמוך ל־Constitution Hill."
+    },
+    {
+      "id": "ROUTE-0002-ROYAL-PARKS-GATES",
+      "url": "https://www.royalparks.org.uk/visit/parks/green-park/faqs",
+      "checked_at": "2026-12-30",
+      "verified_claim": "חלק מהשערים פתוחים 05:00–חצות. הודעות על סגירה זמנית מופיעות בדף הפארק."
+    },
+    {
+      "id": "ROUTE-0002-IWM-STEPS",
+      "url": "https://memorials.iwm.org.uk/memorial/54977",
+      "checked_at": "2026-12-30",
+      "verified_claim": "IWM ממקם את תחתית Clive Steps בצד Horse Guards Road."
+    }
+  ],
+  "followup_transit_evidence": [],
+  "followup_quality": {
+    "checked_at": "2026-12-31",
+    "route_sha256": "61e0317a809bf2b2f3ba3c13efe39f1c0df4d7d80f3d29f4589526483432f80c",
+    "page_sha256": "d3b7582d327ba3b7cabb7e798397f764f7b9cd9b9eac5feae66debe903c14af5",
+    "walking_limit_m": 5000,
+    "route_schema_and_staged_pages": "pass",
+    "q3_release": "pass_draft_exclusion",
+    "q3_render": "blocked",
+    "q4": "open",
+    "q5": "partial",
+    "r2": "blocked",
+    "r3": "blocked",
+    "q4_open_findings": [
+      "Q4-0002-ACCESS",
+      "Q4-0002-MOBILE"
+    ],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0002/Q3_RENDER_CHECK.json"
+  }
+}

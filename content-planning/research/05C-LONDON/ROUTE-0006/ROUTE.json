@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0006",
+  "route_revision": "london-05c-v2",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "stops": [
+    {
+      "entry_id": "PLACE-0036",
+      "point": {
+        "lat": 51.498399,
+        "lon": -0.203172,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0006-S36",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 60
+    },
+    {
+      "entry_id": "PLACE-0034",
+      "point": {
+        "lat": 51.499806,
+        "lon": -0.199745,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0006-S34",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 65
+    },
+    {
+      "entry_id": "PLACE-0035",
+      "point": {
+        "lat": 51.505159,
+        "lon": -0.187319,
+        "point_type": "entrance",
+        "source_ref": "ROUTE-0006-S35",
+        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+      },
+      "visit_minutes": 15
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0036",
+      "to_id": "PLACE-0034",
+      "mode": "walking",
+      "distance_m": 495,
+      "duration_s": 398,
+      "source_ref": "ROUTE-0006-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/02-36-34.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": null,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0034",
+      "to_id": "PLACE-0035",
+      "mode": "walking",
+      "distance_m": 1363,
+      "duration_s": 1090,
+      "source_ref": "ROUTE-0006-OSRM",
+      "checked_at": "2026-12-30",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/03-34-35.json",
+      "access": "uncertain",
+      "transit_alternative": {
+        "source_ref": "ROUTE-0006-TFL9-KENSINGTON",
+        "walk_m": 691,
+        "wait_s": 780,
+        "ride_s": 240
+      },
+      "transit_check": "alternative_found",
+      "baseline_walk_m": 1344,
+      "detour_reason": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "ROUTE-0006-S36",
+      "url": "https://www.rbkc.gov.uk/museums/free-visit-areas-leighton-house",
+      "checked_at": "2026-12-30",
+      "verified_claim": "12 Holland Park Road. הבית ההיסטורי בתשלום. ד׳–ב׳ 10:00–17:30, כניסה אחרונה 16:30."
+    },
+    {
+      "id": "ROUTE-0006-S34",
+      "url": "https://designmuseum.org/plan-your-visit",
+      "checked_at": "2026-12-30",
+      "verified_claim": "גישה מ־Kensington High Street דרך רחבת המוזיאון. תצוגת הקבע חינם. ב׳–ה׳ 10:00–17:00, ו׳–א׳ עד 18:00."
+    },
+    {
+      "id": "ROUTE-0006-S35",
+      "url": "https://www.hrp.org.uk/kensington-palace/visit/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הגישה מ־Kensington Gardens, בכפוף לשעות השערים. כרטיס לביקור בפנים. בדקו בדף הארמון את שעות היום וחדרים שנסגרו לעבודות."
+    },
+    {
+      "id": "ROUTE-0006-S105",
+      "url": "https://tfl.gov.uk/maps/track/tube",
+      "checked_at": "2026-12-30",
+      "verified_claim": "TfL — תחנות"
+    },
+    {
+      "id": "ROUTE-0006-S106",
+      "url": "https://www.royalparks.org.uk/visit/parks/kensington-gardens",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Kensington Gardens — שערים ושעות"
+    },
+    {
+      "id": "ROUTE-0006-S112",
+      "url": "https://www.royalparks.org.uk/sites/default/files/2026-12/Opening%20Times%202027_Kensington_A4.pdf",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Kensington Gardens — שעות שערים 2027"
+    },
+    {
+      "id": "ROUTE-0006-OSRM",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Foot endpoint. Raw responses include measured distance, estimated duration, snapping and geometry."
+    },
+    {
+      "id": "ROUTE-0006-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-30",
+      "verified_claim": "OpenStreetMap public map data and comparison graph. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0006-ROYAL-PARKS-STUDIO",
+      "url": "https://www.royalparks.org.uk/visit/parks/kensington-gardens/map",
+      "checked_at": "2026-12-30",
+      "verified_claim": "Studio Gate ו־Palace Gate מזוהים בשמות במפה הרשמית של הפארק."
+    },
+    {
+      "id": "ROUTE-0006-HRP-ARRIVAL",
+      "url": "https://www.hrp.org.uk/kensington-palace/visit/getting-here/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "המפעיל ממליץ על Dial Walk או Broad Walk להגעה רגלית מ־High Street Kensington."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-KENSINGTON",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490005528Y&intervalId=0&selectedDate=daily",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 9 מתחנת The Design Museum Y ל־Kensington Palace, כארבע דקות מחוץ לשעות השיא."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-WARWICK",
+      "url": "https://tfl.gov.uk/bus/timetable/9?direction=outbound&fromId=490000110F",
+      "checked_at": "2026-12-31",
+      "verified_claim": "קו 9 מתחנת High Street Kensington F. מרווח שירות ביום 10–13 דקות."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-DESIGN-FREQUENCY",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490005528Y",
+      "checked_at": "2026-12-31",
+      "verified_claim": "בשעות היום מרווח שירות של 9–13 דקות מתחנת מוזיאון העיצוב לכיוון Aldwych."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-KENSINGTON-RETURN",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490011761N",
+      "checked_at": "2026-12-31",
+      "verified_claim": "קו 9 מתחנת Kensington Palace N. מרווח שירות ביום 10–13 דקות."
+    }
+  ],
+  "walking_total_m": 1858,
+  "walking_total_s": 1488,
+  "visit_total_minutes": 140,
+  "transit_total_s": 0,
+  "route_summary": "נתחיל בבית של הצייר פרדריק לייטון, נמשיך למוזיאון העיצוב ונסיים ליד ארמון קנזינגטון. כך עוברים מבית אמן שנבנה סביב אוספיו למוזיאון שבו חפצי היומיום עומדים במרכז.",
+  "complexity": "complex",
+  "extended_checks": [
+    {
+      "check": "גישה, שינויי מפלס או מעבר מבוקר",
+      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0006/CHECKPOINT.json",
+      "status": "pending"
+    }
+  ],
+  "material_blockers": [
+    "למדוד הלוך וחזור דרך Dial Walk או Broad Walk ולבדוק את מדיניות השער לשעות המסלול.",
+    "להשלים התאמת נקודות הקצה לקו הייחוס ואת חלופות התחבורה לשני הכיוונים.",
+    "לבדוק מחדש חפיפה בין סמני בית לייטון ומוזיאון העיצוב בנייד."
+  ],
+  "recheck_before_visit": [
+    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
+    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+  ],
+  "maturity": "R1",
+  "independent_qa": "pending",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "draft"
+}

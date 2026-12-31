@@ -1,0 +1,263 @@
+{
+  "route_id": "ROUTE-0009",
+  "review_unit": "06",
+  "variant": "06",
+  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "checked_at": "2026-12-30",
+  "verification_method": "online",
+  "season": "spring",
+  "publication_status": "draft",
+  "maturity": "R1",
+  "full_walking_m": 1794.0,
+  "full_walking_s": 1439.6,
+  "visit_minutes": 125,
+  "transport_segments_included": true,
+  "route_access_and_recheck": [
+    "בדקו באתר המפעיל את סגירות בית המלכה. הבית סגור בין 18 בינואר ל־12 בפברואר 2027. המפה הרשמית של Royal Parks מציגה את שער St Mary’s. אם המעבר בין המוזיאונים סגור, חזרו לכיוון Romney Road לפי השילוט המקומי.",
+    "יש לבדוק מול Royal Parks ו־RMG איזה מעבר פתוח בין כניסות המוזיאונים ל־Romney Road בזמן העבודות.",
+    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
+    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
+    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
+    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+  ],
+  "points": {
+    "CS": {
+      "lat": 51.481541,
+      "lon": -0.010891,
+      "label": "Cutty Sark DLR"
+    },
+    "49": {
+      "lat": 51.48123,
+      "lon": -0.00553,
+      "label": "המוזיאון הימי הלאומי"
+    },
+    "51": {
+      "lat": 51.481384,
+      "lon": -0.003912,
+      "label": "בית המלכה בגריניץ'"
+    },
+    "ST": {
+      "lat": 51.480726,
+      "lon": -0.007639,
+      "label": "St Mary’s Gate, שער הפארק"
+    },
+    "LP": {
+      "lat": 51.479644,
+      "lon": -0.006112,
+      "label": "שביל הפארק התחתון"
+    }
+  },
+  "segments": [
+    {
+      "start": "CS",
+      "end": "49",
+      "distance_m": 503.8,
+      "duration_s": 403.2,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/01-CS-49.json",
+      "access": "uncertain",
+      "baseline_walk_m": 494,
+      "transit_review": "alternative_found"
+    },
+    {
+      "start": "49",
+      "end": "51",
+      "distance_m": 166.7,
+      "duration_s": 136.6,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/02-49-51.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "51",
+      "end": "ST",
+      "distance_m": 418.6,
+      "duration_s": 336.3,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/03-51-ST.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "ST",
+      "end": "LP",
+      "distance_m": 185.9,
+      "duration_s": 148.6,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/04-ST-LP.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "LP",
+      "end": "ST",
+      "distance_m": 185.9,
+      "duration_s": 148.6,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/05-LP-ST.json",
+      "access": "uncertain",
+      "baseline_walk_m": null,
+      "transit_review": "not_required"
+    },
+    {
+      "start": "ST",
+      "end": "CS",
+      "distance_m": 333.1,
+      "duration_s": 266.3,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/06-ST-CS.json",
+      "access": "uncertain",
+      "baseline_walk_m": 317,
+      "transit_review": "not_required"
+    }
+  ],
+  "alternatives": {
+    "06-flat": {
+      "distance_m": 648.2,
+      "duration_s": 519.8,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0009/06-flat.json"
+    }
+  },
+  "google_directions_candidates": [
+    "https://www.google.com/maps/dir/?api=1&origin=51.481541%2C-0.010891&destination=51.48123%2C-0.00553&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.48123%2C-0.00553&destination=51.481384%2C-0.003912&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.481384%2C-0.003912&destination=51.480726%2C-0.007639&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.480726%2C-0.007639&destination=51.479644%2C-0.006112&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.479644%2C-0.006112&destination=51.480726%2C-0.007639&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.480726%2C-0.007639&destination=51.481541%2C-0.010891&travelmode=walking"
+  ],
+  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "osm_anchors": {
+    "49": {
+      "original_position": [
+        51.4812298,
+        -0.0055298
+      ],
+      "map_label": "National Maritime Museum visitor approach from Romney Road",
+      "osm_node": "2541359479"
+    },
+    "51": {
+      "original_position": [
+        51.4813841,
+        -0.0039124
+      ],
+      "map_label": "Queen's House visitor approach toward Romney Road",
+      "osm_node": "10307215439"
+    },
+    "CS": {
+      "original_position": [
+        51.4815498,
+        -0.0109385
+      ],
+      "map_label": "Cutty Sark DLR, outside station entrance",
+      "osm_node": "10101356950"
+    },
+    "ST": {
+      "original_position": [
+        51.4807258,
+        -0.0076388
+      ],
+      "map_label": "St Mary's Gate park entrance",
+      "osm_node": "10099200591"
+    },
+    "LP": {
+      "original_position": [
+        51.47959,
+        -0.0061
+      ],
+      "map_label": "Lower park level path west of Queen's House axis",
+      "osm_node": null
+    }
+  },
+  "transit_review": "Cutty Sark הוא בסיס הלולאה. חלופה להגעה היא Greenwich Pier או תחנת Greenwich. קיצור רגלי מדוד חוזר ישירות מבית המלכה אל Cutty Sark.",
+  "required_place_entries": [
+    "PLACE-0049",
+    "PLACE-0051"
+  ],
+  "remaining_blockers": [
+    "למדוד חלופת מדרכה ציבורית דרך Nelson Road ו־Romney Road העוקפת את השוק ואת מעברי מתחם המוזיאונים.",
+    "לוודא גישה בשער הפנימי בשלוחה הקצרה בפארק או לקבע נקודת חזרה לפניו.",
+    "לתאם קו ייחוס למקטע המוזיאונים על אותן נקודות קצה ולבדוק את תצוגת הנייד.",
+    "גלילה אופקית של כותרת הדף בתצוגת 390×844."
+  ],
+  "followup_sources": [
+    {
+      "id": "ROUTE-0009-RMG-SITE-MAP",
+      "url": "https://www.rmg.co.uk/plan-your-visit/maps-floor-plans",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מפת המבקרים ממקמת את כניסות המוזיאונים על ציר Romney Road."
+    },
+    {
+      "id": "ROUTE-0009-ST-MARYS-GATE",
+      "url": "https://www.royalparks.org.uk/visit/parks/greenwich-park/map",
+      "checked_at": "2026-12-30",
+      "verified_claim": "St Mary’s Gate מופיע במפת הפארק הרשמית."
+    },
+    {
+      "id": "ROUTE-0009-QH-CLOSURES",
+      "url": "https://www.rmg.co.uk/queens-house/plan-your-visit/house-closures",
+      "checked_at": "2026-12-30",
+      "verified_claim": "הבית סגור כולו מ־18 בינואר עד 12 בפברואר 2027. יש ימי סגירה נוספים לאירועים."
+    },
+    {
+      "id": "ROUTE-0009-GREENWICH-MARKET",
+      "url": "https://greenwichmarket.london/visit-us/",
+      "checked_at": "2026-12-30",
+      "verified_claim": "מפעיל השוק מפרסם שעות מסחר. שעות אלו אינן ראיה לזכות מעבר מחוץ לשעות הפעילות."
+    },
+    {
+      "id": "ROUTE-0009-TFL129-GREENWICH",
+      "url": "https://tfl.gov.uk/bus/timetable/129?direction=inbound&fromId=490007515C",
+      "checked_at": "2026-12-30",
+      "verified_claim": "קו 129 עוצר ב־Greenwich Town Centre וב־National Maritime Museum, במרווח יום של 7–11 דקות."
+    }
+  ],
+  "followup_transit_evidence": [
+    {
+      "from_point": "CS",
+      "to_point": "49",
+      "stop_order": "Greenwich Town Centre C → National Maritime Museum F",
+      "walk_to_from_m": 396.8,
+      "walk_to_from_s": 319.70000000000005,
+      "door_to_door_walk_s": 319.70000000000005,
+      "headway_upper_bound_s": 660,
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0009/07-bus-walk-to-stop.json",
+        "content-planning/research/05C-LONDON/ROUTE-0009/08-bus-walk-from-stop.json"
+      ],
+      "detail": "הנסיעה נמשכת כדקה מחוץ לשעות השיא.",
+      "source_ref": "ROUTE-0009-TFL129-GREENWICH",
+      "walk_m": 397,
+      "wait_s": 660,
+      "ride_s": 60
+    }
+  ],
+  "rejected_measurements": [
+    {
+      "checked_at": "2026-12-31",
+      "description": "ניסיון עקיפת השוק באילוץ נקודות ביניים. מנוע ההליכה חזר דרך Durnford Street ו־Turnpin Lane.",
+      "distance_m": 542.4
+    },
+    {
+      "checked_at": "2026-12-31",
+      "description": "ניסיון מעבר ציבורי מבית המלכה לשער St Mary’s. הנתיב חזר לשבילי מתחם המוזיאונים.",
+      "distance_m": 424.8
+    }
+  ],
+  "followup_quality": {
+    "checked_at": "2026-12-31",
+    "route_sha256": "64b4fe7874df6e1f81f1f7dec5a3322ae18bf739eccc2dfcd1ee806ea16bd71a",
+    "page_sha256": "f61cf6d773f94c51ba01631b66915c277372764efcf387e7fa0ffc289b26aa22",
+    "walking_limit_m": 5000,
+    "route_schema_and_staged_pages": "pass",
+    "q3_release": "pass_draft_exclusion",
+    "q3_render": "blocked",
+    "q4": "open",
+    "q5": "partial",
+    "r2": "blocked",
+    "r3": "blocked",
+    "q4_open_findings": [
+      "Q4-0009-PARK",
+      "Q4-0009-MOBILE"
+    ],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0009/Q3_RENDER_CHECK.json"
+  }
+}
