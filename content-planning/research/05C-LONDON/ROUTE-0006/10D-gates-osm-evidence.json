@@ -1,0 +1,228 @@
+{
+  "source": "OSM API / open data ODbL; retrieved 2026-12-31",
+  "sources": {
+    "osm.xml": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.1935,51.5000,-0.1830,51.5060",
+      "sha256": "d83972929a802ee061e1e769706ecb1a6045131fbe2a62b8b75c57da81e39037"
+    },
+    "north.xml": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.1896,51.5096,-0.1864,51.5111",
+      "sha256": "77b0ec722ba2305a97dfbab50d3be343e6e889ec022c82a7ca04ef372f7a6974"
+    }
+  },
+  "elements": {
+    "20821084": {
+      "type": "node",
+      "attributes": {
+        "id": "20821084",
+        "version": "5",
+        "timestamp": "2014-09-02T07:45:17Z",
+        "lat": "51.5045722",
+        "lon": "-0.1853811"
+      },
+      "tags": {},
+      "nodes": []
+    },
+    "1109765916": {
+      "type": "node",
+      "attributes": {
+        "id": "1109765916",
+        "version": "6",
+        "timestamp": "2026-06-19T09:25:10Z",
+        "lat": "51.5018829",
+        "lon": "-0.1843018"
+      },
+      "tags": {
+        "access": "yes",
+        "barrier": "gate",
+        "bicycle": "yes",
+        "foot": "yes",
+        "name": "Palace Gate",
+        "note:opening_hours": "http://www.royalparks.org.uk/docs/kensington/Kensington_Gardens_and_Brompton_Cemetery_Closing_Times_2011.pdf",
+        "opening_hours": "Mo-Su 06:00-18:30",
+        "place": "locality"
+      },
+      "nodes": []
+    },
+    "1699764475": {
+      "type": "node",
+      "attributes": {
+        "id": "1699764475",
+        "version": "2",
+        "timestamp": "2024-03-19T20:38:31Z",
+        "lat": "51.5043816",
+        "lon": "-0.1869240"
+      },
+      "tags": {
+        "barrier": "gate",
+        "opening_hours": "Mo-Su 06:00-18:30"
+      },
+      "nodes": []
+    },
+    "3054882685": {
+      "type": "node",
+      "attributes": {
+        "id": "3054882685",
+        "version": "5",
+        "timestamp": "2024-03-19T20:38:31Z",
+        "lat": "51.5041396",
+        "lon": "-0.1883208"
+      },
+      "tags": {
+        "barrier": "gate",
+        "bicycle": "dismount",
+        "foot": "yes",
+        "name": "Studio Gate",
+        "opening_hours": "Mo-Su 06:00-18:30",
+        "place": "locality"
+      },
+      "nodes": []
+    },
+    "4339560161": {
+      "type": "node",
+      "attributes": {
+        "id": "4339560161",
+        "version": "6",
+        "timestamp": "2026-12-06T13:00:41Z",
+        "lat": "51.5100961",
+        "lon": "-0.1877996"
+      },
+      "tags": {
+        "barrier": "gate",
+        "maxwidth:physical": "2",
+        "name": "Black Lion Gate",
+        "place": "locality",
+        "wikidata": "Q26564921"
+      },
+      "nodes": []
+    },
+    "7710485220": {
+      "type": "node",
+      "attributes": {
+        "id": "7710485220",
+        "version": "2",
+        "timestamp": "2024-03-19T20:38:31Z",
+        "lat": "51.5024212",
+        "lon": "-0.1874404"
+      },
+      "tags": {
+        "barrier": "gate",
+        "opening_hours": "Mo-Su 06:00-18:30"
+      },
+      "nodes": []
+    },
+    "48647854": {
+      "type": "way",
+      "attributes": {
+        "id": "48647854",
+        "version": "12",
+        "timestamp": "2022-11-22T13:27:56Z"
+      },
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "pedestrian",
+        "lit": "no",
+        "name": "The Broad Walk",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        "20821088",
+        "1109765916",
+        "1109765914"
+      ]
+    },
+    "71797002": {
+      "type": "way",
+      "attributes": {
+        "id": "71797002",
+        "version": "25",
+        "timestamp": "2022-11-22T16:40:09Z"
+      },
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "pedestrian",
+        "lit": "no",
+        "name": "The Broad Walk",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        "20821078",
+        "779634664",
+        "759784922",
+        "86118858",
+        "727341604",
+        "759784947",
+        "20821075",
+        "3679143926",
+        "3679143934",
+        "1699764660",
+        "86118546",
+        "1699764597",
+        "7394547984",
+        "1699764569",
+        "3679100867",
+        "10210124861",
+        "20821084"
+      ]
+    },
+    "961264235": {
+      "type": "way",
+      "attributes": {
+        "id": "961264235",
+        "version": "3",
+        "timestamp": "2025-06-05T06:02:29Z"
+      },
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "pedestrian",
+        "lit": "no",
+        "name": "The Broad Walk",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        "20821084",
+        "298299283",
+        "298299280",
+        "20821088"
+      ]
+    },
+    "10047756841": {
+      "type": "node",
+      "attributes": {
+        "id": "10047756841",
+        "version": "2",
+        "timestamp": "2025-11-05T15:49:13Z",
+        "lat": "51.5104788",
+        "lon": "-0.1871803"
+      },
+      "tags": {
+        "railway": "subway_entrance",
+        "wheelchair": "no"
+      },
+      "nodes": []
+    },
+    "11926119620": {
+      "type": "node",
+      "attributes": {
+        "id": "11926119620",
+        "version": "1",
+        "timestamp": "2024-05-22T16:06:06Z",
+        "lat": "51.5103697",
+        "lon": "-0.1873504"
+      },
+      "tags": {
+        "railway": "subway_entrance"
+      },
+      "nodes": []
+    }
+  }
+}
