@@ -1,0 +1,1076 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.1193,51.4975,-0.1140,51.5078",
+  "source_sha256": "d7fe9397aaaa2b1343ef4aac03d4c31e41f3de38a2d62b2b2f2ac9d2e379cc42",
+  "checked_at": "2026-12-31",
+  "method": "Nodes tagged crossing/gate/entrance within 3m of retained candidate geometry; proximity is not proof of actual traversal or lawful/safe access",
+  "nodes": [
+    {
+      "id": "104387",
+      "lat": 51.5007115,
+      "lon": -0.117776,
+      "offset_m": 0.0,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "separate",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:countdown": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "507959018",
+          "tags": {
+            "highway": "primary",
+            "name": "Westminster Bridge Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1082623630",
+          "tags": {
+            "crossing": "traffic_signals",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1371184962",
+          "tags": {
+            "highway": "primary",
+            "name": "Westminster Bridge Road",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25473115",
+      "lat": 51.4982802,
+      "lon": -0.1175938,
+      "offset_m": 0.0,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:island": "yes",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      },
+      "connected_highways": [
+        {
+          "way": "564865636",
+          "tags": {
+            "highway": "primary",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1463268001",
+          "tags": {
+            "crossing": "unmarked",
+            "footway": "crossing",
+            "highway": "footway"
+          }
+        },
+        {
+          "way": "1497971492",
+          "tags": {
+            "highway": "primary",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1497971493",
+          "tags": {
+            "footway": "crossing",
+            "highway": "footway"
+          }
+        }
+      ]
+    },
+    {
+      "id": "33674195",
+      "lat": 51.5007894,
+      "lon": -0.1176636,
+      "offset_m": 0.02,
+      "tags": {
+        "bicycle": "yes",
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "tactile_paving:colour": "red",
+        "traffic_signals:countdown": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "318835971",
+          "tags": {
+            "highway": "primary",
+            "name": "Westminster Bridge Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "587355903",
+          "tags": {
+            "crossing": "traffic_signals",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1395812256",
+      "lat": 51.4983982,
+      "lon": -0.1176014,
+      "offset_m": 0.04,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      },
+      "connected_highways": [
+        {
+          "way": "564849147",
+          "tags": {
+            "access": "no",
+            "bridge": "yes",
+            "foot": "no",
+            "highway": "service",
+            "layer": "1"
+          }
+        },
+        {
+          "way": "1050125911",
+          "tags": {
+            "access": "no",
+            "foot": "yes",
+            "highway": "service"
+          }
+        },
+        {
+          "way": "1463268000",
+          "tags": {
+            "footway": "crossing",
+            "highway": "footway"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1630605810",
+      "lat": 51.5061858,
+      "lon": -0.1143415,
+      "offset_m": 0.04,
+      "tags": {
+        "highway": "crossing",
+        "surface": "paving_stones",
+        "traffic_calming": "table"
+      },
+      "connected_highways": [
+        {
+          "way": "25803166",
+          "tags": {
+            "highway": "pedestrian",
+            "name": "Theatre Avenue",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "545538484",
+          "tags": {
+            "highway": "unclassified",
+            "name": "Upper Ground",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1222144886",
+          "tags": {
+            "highway": "unclassified",
+            "name": "Upper Ground",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1530588074",
+          "tags": {
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "paving_stones"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1958044188",
+      "lat": 51.502665,
+      "lon": -0.1163457,
+      "offset_m": 0.02,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "kerb": "lowered",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "4253560",
+          "tags": {
+            "highway": "residential",
+            "name": "Chicheley Street",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1414987210",
+          "tags": {
+            "crossing": "traffic_signals",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2263204217",
+      "lat": 51.5006723,
+      "lon": -0.1177788,
+      "offset_m": 0.01,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:countdown": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "28104643",
+          "tags": {
+            "foot": "no",
+            "highway": "cycleway",
+            "name": "Westminster Bridge Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1082623630",
+          "tags": {
+            "crossing": "traffic_signals",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2625363572",
+      "lat": 51.5045903,
+      "lon": -0.1144019,
+      "offset_m": 0.02,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing_ref": "pelican",
+        "highway": "crossing",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "256918903",
+          "tags": {
+            "highway": "service",
+            "name": "Concert Hall Approach",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "769132992",
+          "tags": {
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1409631122",
+          "tags": {
+            "highway": "pedestrian",
+            "name": "Concert Hall Approach",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5441381228",
+      "lat": 51.4996812,
+      "lon": -0.1170157,
+      "offset_m": 0.02,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:island": "no",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      },
+      "connected_highways": [
+        {
+          "way": "4255152",
+          "tags": {
+            "highway": "service"
+          }
+        },
+        {
+          "way": "1233592479",
+          "tags": {
+            "crossing": "unmarked",
+            "footway": "crossing",
+            "highway": "footway",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8626406351",
+      "lat": 51.4993802,
+      "lon": -0.1170537,
+      "offset_m": 1.89,
+      "tags": {
+        "crossing": "marked",
+        "crossing:island": "no",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_calming": "table"
+      },
+      "connected_highways": [
+        {
+          "way": "1050122804",
+          "tags": {
+            "crossing": "zebra",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1349138208",
+          "tags": {
+            "foot": "no",
+            "highway": "cycleway",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9650488604",
+      "lat": 51.4990244,
+      "lon": -0.1171484,
+      "offset_m": 0.04,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:island": "no",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "tactile_paving": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "23484846",
+          "tags": {
+            "access": "no",
+            "bridge": "yes",
+            "foot": "no",
+            "highway": "service",
+            "layer": "1"
+          }
+        },
+        {
+          "way": "1050122806",
+          "tags": {
+            "crossing": "unmarked",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "paved"
+          }
+        },
+        {
+          "way": "1050125912",
+          "tags": {
+            "access": "no",
+            "foot": "yes",
+            "highway": "service"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9969478395",
+      "lat": 51.499849,
+      "lon": -0.1169814,
+      "offset_m": 0.03,
+      "tags": {
+        "barrier": "kerb",
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "kerb": "lowered"
+      },
+      "connected_highways": [
+        {
+          "way": "163827492",
+          "tags": {
+            "highway": "service"
+          }
+        },
+        {
+          "way": "1233592477",
+          "tags": {
+            "crossing": "unmarked",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1497971491",
+          "tags": {
+            "crossing": "unmarked",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "paved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "10111464425",
+      "lat": 51.5073596,
+      "lon": -0.1147305,
+      "offset_m": 0.06,
+      "tags": {
+        "entrance": "main"
+      },
+      "connected_highways": [
+        {
+          "way": "1364036175",
+          "tags": {
+            "highway": "pedestrian",
+            "name": "Christine Schwarzman Square",
+            "surface": "paving_stones"
+          }
+        },
+        {
+          "way": "1364036178",
+          "tags": {
+            "highway": "footway"
+          }
+        }
+      ]
+    }
+  ],
+  "revised_candidate_nodes": [
+    {
+      "id": "104387",
+      "lat": 51.5007115,
+      "lon": -0.117776,
+      "offset_m": 0.0,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "separate",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:countdown": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "507959018",
+          "tags": {
+            "highway": "primary",
+            "name": "Westminster Bridge Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1082623630",
+          "tags": {
+            "crossing": "traffic_signals",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1371184962",
+          "tags": {
+            "highway": "primary",
+            "name": "Westminster Bridge Road",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25472107",
+      "lat": 51.4987929,
+      "lon": -0.117049,
+      "offset_m": 0.0,
+      "tags": {
+        "bicycle": "yes",
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "toucan",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "yes",
+        "traffic_signals:vibration": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "632679937",
+          "tags": {
+            "highway": "cycleway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "632679944",
+          "tags": {
+            "highway": "primary",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1050122791",
+          "tags": {
+            "crossing": "traffic_signals",
+            "foot": "designated",
+            "highway": "cycleway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1050122794",
+          "tags": {
+            "crossing": "traffic_signals",
+            "foot": "designated",
+            "highway": "cycleway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1050122800",
+          "tags": {
+            "highway": "primary",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "33674195",
+      "lat": 51.5007894,
+      "lon": -0.1176636,
+      "offset_m": 0.02,
+      "tags": {
+        "bicycle": "yes",
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "tactile_paving:colour": "red",
+        "traffic_signals:countdown": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "318835971",
+          "tags": {
+            "highway": "primary",
+            "name": "Westminster Bridge Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "587355903",
+          "tags": {
+            "crossing": "traffic_signals",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1630605810",
+      "lat": 51.5061858,
+      "lon": -0.1143415,
+      "offset_m": 0.04,
+      "tags": {
+        "highway": "crossing",
+        "surface": "paving_stones",
+        "traffic_calming": "table"
+      },
+      "connected_highways": [
+        {
+          "way": "25803166",
+          "tags": {
+            "highway": "pedestrian",
+            "name": "Theatre Avenue",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "545538484",
+          "tags": {
+            "highway": "unclassified",
+            "name": "Upper Ground",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1222144886",
+          "tags": {
+            "highway": "unclassified",
+            "name": "Upper Ground",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1530588074",
+          "tags": {
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "paving_stones"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1958044188",
+      "lat": 51.502665,
+      "lon": -0.1163457,
+      "offset_m": 0.02,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "kerb": "lowered",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "4253560",
+          "tags": {
+            "highway": "residential",
+            "name": "Chicheley Street",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1414987210",
+          "tags": {
+            "crossing": "traffic_signals",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2263204217",
+      "lat": 51.5006723,
+      "lon": -0.1177788,
+      "offset_m": 0.01,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:countdown": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "28104643",
+          "tags": {
+            "foot": "no",
+            "highway": "cycleway",
+            "name": "Westminster Bridge Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1082623630",
+          "tags": {
+            "crossing": "traffic_signals",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2625363572",
+      "lat": 51.5045903,
+      "lon": -0.1144019,
+      "offset_m": 0.02,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing_ref": "pelican",
+        "highway": "crossing",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "256918903",
+          "tags": {
+            "highway": "service",
+            "name": "Concert Hall Approach",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "769132992",
+          "tags": {
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1409631122",
+          "tags": {
+            "highway": "pedestrian",
+            "name": "Concert Hall Approach",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5441381228",
+      "lat": 51.4996812,
+      "lon": -0.1170157,
+      "offset_m": 0.02,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:island": "no",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      },
+      "connected_highways": [
+        {
+          "way": "4255152",
+          "tags": {
+            "highway": "service"
+          }
+        },
+        {
+          "way": "1233592479",
+          "tags": {
+            "crossing": "unmarked",
+            "footway": "crossing",
+            "highway": "footway",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8626406351",
+      "lat": 51.4993802,
+      "lon": -0.1170537,
+      "offset_m": 1.89,
+      "tags": {
+        "crossing": "marked",
+        "crossing:island": "no",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_calming": "table"
+      },
+      "connected_highways": [
+        {
+          "way": "1050122804",
+          "tags": {
+            "crossing": "zebra",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1349138208",
+          "tags": {
+            "foot": "no",
+            "highway": "cycleway",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9248870252",
+      "lat": 51.4985743,
+      "lon": -0.1170948,
+      "offset_m": 0.0,
+      "tags": {
+        "crossing": "marked",
+        "crossing:island": "no",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      },
+      "connected_highways": [
+        {
+          "way": "632679937",
+          "tags": {
+            "highway": "cycleway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1050122797",
+          "tags": {
+            "crossing": "zebra",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9650488597",
+      "lat": 51.4988159,
+      "lon": -0.1171614,
+      "offset_m": 0.02,
+      "tags": {
+        "bicycle": "yes",
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "toucan",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "yes",
+        "traffic_signals:vibration": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "1035890996",
+          "tags": {
+            "crossing": "traffic_signals",
+            "foot": "designated",
+            "highway": "cycleway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1050122796",
+          "tags": {
+            "crossing": "traffic_signals",
+            "foot": "designated",
+            "highway": "cycleway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1050122799",
+          "tags": {
+            "highway": "primary",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1050124788",
+          "tags": {
+            "highway": "primary",
+            "name": "Lambeth Palace Road",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9650488604",
+      "lat": 51.4990244,
+      "lon": -0.1171484,
+      "offset_m": 0.04,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:island": "no",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "tactile_paving": "yes"
+      },
+      "connected_highways": [
+        {
+          "way": "23484846",
+          "tags": {
+            "access": "no",
+            "bridge": "yes",
+            "foot": "no",
+            "highway": "service",
+            "layer": "1"
+          }
+        },
+        {
+          "way": "1050122806",
+          "tags": {
+            "crossing": "unmarked",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "paved"
+          }
+        },
+        {
+          "way": "1050125912",
+          "tags": {
+            "access": "no",
+            "foot": "yes",
+            "highway": "service"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9969478395",
+      "lat": 51.499849,
+      "lon": -0.1169814,
+      "offset_m": 0.03,
+      "tags": {
+        "barrier": "kerb",
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "kerb": "lowered"
+      },
+      "connected_highways": [
+        {
+          "way": "163827492",
+          "tags": {
+            "highway": "service"
+          }
+        },
+        {
+          "way": "1233592477",
+          "tags": {
+            "crossing": "unmarked",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "way": "1497971491",
+          "tags": {
+            "crossing": "unmarked",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "paved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "10111464425",
+      "lat": 51.5073596,
+      "lon": -0.1147305,
+      "offset_m": 0.06,
+      "tags": {
+        "entrance": "main"
+      },
+      "connected_highways": [
+        {
+          "way": "1364036175",
+          "tags": {
+            "highway": "pedestrian",
+            "name": "Christine Schwarzman Square",
+            "surface": "paving_stones"
+          }
+        },
+        {
+          "way": "1364036178",
+          "tags": {
+            "highway": "footway"
+          }
+        }
+      ]
+    }
+  ]
+}
