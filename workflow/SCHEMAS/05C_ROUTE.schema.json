@@ -350,7 +350,10 @@
       ]
     },
     "publication_exception": {
-      "const": "ROUTE-0007:london-05c-v3:2026-12-31:manual-review"
+      "enum": [
+        "ROUTE-0007:london-05c-v3:2026-12-31:manual-review",
+        "ROUTE-0009:london-05c-v3:2026-12-31:manual-review"
+      ]
     }
   },
   "required": [
@@ -456,9 +459,6 @@
       },
       "then": {
         "properties": {
-          "id": {
-            "const": "ROUTE-0007"
-          },
           "route_revision": {
             "const": "london-05c-v3"
           },
@@ -478,9 +478,6 @@
           "material_blockers": {
             "maxItems": 0
           },
-          "complexity": {
-            "const": "ordinary"
-          },
           "legs": {
             "items": {
               "properties": {
@@ -490,7 +487,45 @@
               }
             }
           }
-        }
+        },
+        "oneOf": [
+          {
+            "properties": {
+              "id": {
+                "const": "ROUTE-0007"
+              },
+              "publication_exception": {
+                "const": "ROUTE-0007:london-05c-v3:2026-12-31:manual-review"
+              },
+              "complexity": {
+                "const": "ordinary"
+              }
+            }
+          },
+          {
+            "properties": {
+              "id": {
+                "const": "ROUTE-0009"
+              },
+              "publication_exception": {
+                "const": "ROUTE-0009:london-05c-v3:2026-12-31:manual-review"
+              },
+              "complexity": {
+                "const": "complex"
+              },
+              "extended_checks": {
+                "minItems": 1,
+                "items": {
+                  "properties": {
+                    "status": {
+                      "const": "verified"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
       }
     }
   ]

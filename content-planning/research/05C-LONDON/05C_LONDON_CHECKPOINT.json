@@ -73,9 +73,11 @@
       {
         "route_id": "ROUTE-0009",
         "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0009/CHECKPOINT.json",
-        "full_walking_m": 1794.0,
-        "maturity": "R1",
-        "eligible": false
+        "full_walking_m": 2143.808123207916,
+        "maturity": "R2",
+        "eligible": false,
+        "publication_status": "published",
+        "publication_exception": "ROUTE-0009:london-05c-v3:2026-12-31:manual-review"
       }
     ]
   },
@@ -99,8 +101,7 @@
       "ROUTE-0002",
       "ROUTE-0003",
       "ROUTE-0006",
-      "ROUTE-0008",
-      "ROUTE-0009"
+      "ROUTE-0008"
     ],
     "max_walking_m": 4697.1,
     "publication": "approved_for_main",
@@ -114,19 +115,21 @@
     "published": [
       "ROUTE-0004",
       "ROUTE-0005",
-      "ROUTE-0007"
+      "ROUTE-0007",
+      "ROUTE-0009"
     ],
-    "current_route": null,
+    "current_route": "ROUTE-0009",
     "approval_pending": [],
     "remaining_drafts": [
       "ROUTE-0001",
       "ROUTE-0002",
       "ROUTE-0003",
       "ROUTE-0006",
-      "ROUTE-0008",
-      "ROUTE-0009"
+      "ROUTE-0008"
     ],
-    "last_approved": "ROUTE-0007",
-    "last_approval": "שגיב אישר במפורש חריג חד־פעמי ל־ROUTE-0007 ב־31 בדצמבר 2026: פרסום לפני בדיקת תצוגת נייד וניווט ידנית וביקורת עצמאית מלאה. אין אישור R3 ואין חריג למסלולים אחרים."
+    "last_approved": "ROUTE-0009",
+    "last_approval": "שגיב אישר פרסום חד־פעמי של ROUTE-0009 בגרסה london-05c-v3 ברמת R2 ב־31 בדצמבר 2026 לפני בדיקה ידנית, שיבצע בעצמו. אין אישור R3, Q4 עצמאית או Q5 מלאה; החריג אינו חל על מסלולים או גרסאות אחרים.",
+    "current_status": "R2 owner exception; R3 not passed; CI/deployment pending",
+    "current_checkpoint": "content-planning/research/05C-LONDON/ROUTE-0009/CHECKPOINT.json"
   }
 }

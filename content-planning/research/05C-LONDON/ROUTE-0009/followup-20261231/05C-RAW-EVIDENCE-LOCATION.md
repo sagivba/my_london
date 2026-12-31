@@ -1,0 +1,2 @@
+# ROUTE-0009 v3 raw evidence
+The unchanged 05C-ROUTE-0009-V3-CHECKPOINT.zip in the owner's Library contains the original OSM-SNAPSHOT.xml (ODbL) and Royal Parks opening-times PDF; their hashes are listed in SHA256SUMS. The full geometry, graph results, access decision and scripts are retained here. The original source PDF is not redistributed in this public repository; restore the raw files from that checkpoint before replaying the scripts. No remeasurement was run for publication.

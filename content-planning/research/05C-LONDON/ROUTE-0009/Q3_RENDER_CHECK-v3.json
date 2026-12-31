@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-31",
+  "revision": "london-05c-v3",
+  "route_sha256": "eb64aaef5c873a8d0795420ae94bf4f79b7b03708e5b1ec555c12273967e5347",
+  "page_sha256": "f626677e69d93760ab9665fb609a853ffbd540c36ce0f3077a0ca02e93e0ff77",
+  "schema_pages_links": "pass, route and evidence binding",
+  "preview_build": "pass, Quartz v5.4.2; 69 notes",
+  "static_preview": {
+    "stops": 4,
+    "segments": 6,
+    "location_links": 4,
+    "walking_links": 0,
+    "geometry_matches_frontmatter": true,
+    "draft_excluded_from_regular_staging": true
+  },
+  "viewport": "not tested; owner manual check pending",
+  "independent_Q4": "pending",
+  "Q5": "pending publication decision",
+  "status": "static Q3 pass; rendering pending",
+  "release_route_sha256": "f2c0b9052c5184171804d0cddc4788117fc46a808b22af275bb4f440b4135421",
+  "release_page_sha256": "18514babf4cbfa418771e2ee4a66dc990bc7e2195c8ea2cfb3f877eec28ce211",
+  "publication_exception": "ROUTE-0009:london-05c-v3:2026-12-31:manual-review",
+  "release_status": "owner-approved R2 exception; CI deployment pending"
+}

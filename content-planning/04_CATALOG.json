@@ -1792,6 +1792,36 @@
       "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.1795,51.4938,-0.1725,51.5023",
       "checked_at": "2026-12-31",
       "verified_claim": "OSM mapped public-sidewalk nodes 3922716662, 7940805249 and Thurloe Street node 3158128762; no gate crossing required at endpoints. Public graph bypass of node 281608833."
+    },
+    {
+      "id": "ROUTE-0009-RMG-PUBLIC-ACCESS",
+      "url": "https://www.rmg.co.uk/plan-your-visit/maps-floor-plans",
+      "checked_at": "2026-12-31",
+      "verified_claim": "Official visitor map visually reviewed: distinct front approaches from Romney Road to both signed entrances; Queen’s House central path from front gate, not an assumed public through-route."
+    },
+    {
+      "id": "ROUTE-0009-QH-ACCESS",
+      "url": "https://www.rmg.co.uk/queens-house/plan-your-visit",
+      "checked_at": "2026-12-31",
+      "verified_claim": "Operator access statement: Romney Road arrival and horseshoe stairs doorway to Undercroft; site visits only during opening hours. No assurance for event closures."
+    },
+    {
+      "id": "ROUTE-0009-PARK-MAP",
+      "url": "https://www.royalparks.org.uk/sites/default/files/2026-03/GP%20Map%202025_A3_final%20low%20res.pdf",
+      "checked_at": "2026-12-31",
+      "verified_claim": "Official illustrated map inspected: St Mary’s Gate at northwestern The Avenue and nearby low park paths; short visit remains outside steep-hill area."
+    },
+    {
+      "id": "ROUTE-0009-PUBLIC-GRAPH",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.0118,51.4791,-0.0030,51.4824",
+      "checked_at": "2026-12-31",
+      "verified_claim": "Saved mapped walking edges, signal crossings, visitor gate approaches and matching-endpoint baselines. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0009-TFL129-RETURN",
+      "url": "https://tfl.gov.uk/bus/timetable/129?fromId=490006196G",
+      "checked_at": "2026-12-31",
+      "verified_claim": "National Maritime Museum G to Greenwich Town Centre/Nelson Road (E), timetable every 5–9 min 08:00–20:00; adjacent stops, off-peak 0 min rounded in TfL timetable; allow about 1 min as planning estimate. Ride order: https://tfl.gov.uk/bus/timetable/129?fromId=490006196G&intervalId=0&selectedDate=mondaytofriday"
     }
   ],
   "entries": [
@@ -4028,24 +4058,25 @@
         "ROUTE-0009-ST-MARYS-GATE",
         "ROUTE-0009-QH-CLOSURES",
         "ROUTE-0009-GREENWICH-MARKET",
-        "ROUTE-0009-TFL129-GREENWICH"
+        "ROUTE-0009-TFL129-GREENWICH",
+        "ROUTE-0009-RMG-PUBLIC-ACCESS",
+        "ROUTE-0009-QH-ACCESS",
+        "ROUTE-0009-PARK-MAP",
+        "ROUTE-0009-PUBLIC-GRAPH",
+        "ROUTE-0009-TFL129-RETURN"
       ],
       "scope_id": "LONDON-ROUTES",
-      "research_status": "partial",
+      "research_status": "reviewed",
       "implementation_status": "implemented",
-      "maturity": "R1",
+      "maturity": "R2",
       "image_status": "not_applicable",
-      "publication_status": "draft",
-      "gaps": [
-        "למדוד חלופת מדרכה ציבורית דרך Nelson Road ו־Romney Road העוקפת את השוק ואת מעברי מתחם המוזיאונים.",
-        "לוודא גישה בשער הפנימי בשלוחה הקצרה בפארק או לקבע נקודת חזרה לפניו.",
-        "לתאם קו ייחוס למקטע המוזיאונים על אותן נקודות קצה ולבדוק את תצוגת הנייד.",
-        "גלילה אופקית של כותרת הדף בתצוגת 390×844."
-      ],
-      "last_verified": "2026-12-30",
+      "publication_status": "published",
+      "gaps": [],
+      "last_verified": "2026-12-31",
       "species_group": null,
       "exceptional_species": false,
-      "exception_reason": null
+      "exception_reason": null,
+      "publication_exception": "ROUTE-0009:london-05c-v3:2026-12-31:manual-review"
     }
   ]
 }

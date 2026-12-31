@@ -2,48 +2,44 @@
   "route_id": "ROUTE-0009",
   "review_unit": "06",
   "variant": "06",
-  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
-  "checked_at": "2026-12-30",
+  "base_commit": "03a7d4113668a20a53551826ce944fe82ce77e6e",
+  "checked_at": "2026-12-31",
   "verification_method": "online",
   "season": "spring",
-  "publication_status": "draft",
-  "maturity": "R1",
-  "full_walking_m": 1794.0,
-  "full_walking_s": 1439.6,
+  "publication_status": "published",
+  "maturity": "R2",
+  "full_walking_m": 2143.808123207916,
+  "full_walking_s": 1715.046498566333,
   "visit_minutes": 125,
   "transport_segments_included": true,
   "route_access_and_recheck": [
-    "בדקו באתר המפעיל את סגירות בית המלכה. הבית סגור בין 18 בינואר ל־12 בפברואר 2027. המפה הרשמית של Royal Parks מציגה את שער St Mary’s. אם המעבר בין המוזיאונים סגור, חזרו לכיוון Romney Road לפי השילוט המקומי.",
-    "יש לבדוק מול Royal Parks ו־RMG איזה מעבר פתוח בין כניסות המוזיאונים ל־Romney Road בזמן העבודות.",
-    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
-    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
-    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
-    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+    "שעות שערי המוזיאונים והפארק; סגירה נקודתית או אירוע — דלגו על הכניסה הסגורה ולא על דרך לא בדוקה.",
+    "סגירה חלקית בבית המלכה 15.4.2027; מרתון 24–25.4.2027; הזמנות, תחבורה ושינויים ביום הביקור."
   ],
   "points": {
     "CS": {
-      "lat": 51.481541,
-      "lon": -0.010891,
+      "lat": 51.4816533,
+      "lon": -0.0108662,
       "label": "Cutty Sark DLR"
     },
     "49": {
-      "lat": 51.48123,
-      "lon": -0.00553,
+      "lat": 51.4812298,
+      "lon": -0.0055298,
       "label": "המוזיאון הימי הלאומי"
     },
     "51": {
-      "lat": 51.481384,
-      "lon": -0.003912,
-      "label": "בית המלכה בגריניץ'"
+      "lat": 51.4813841,
+      "lon": -0.0039124,
+      "label": "בית המלכה"
     },
     "ST": {
-      "lat": 51.480726,
-      "lon": -0.007639,
-      "label": "St Mary’s Gate, שער הפארק"
+      "lat": 51.4796421,
+      "lon": -0.0067256,
+      "label": "St Mary’s Gate"
     },
     "LP": {
-      "lat": 51.479644,
-      "lon": -0.006112,
+      "lat": 51.4794441,
+      "lon": -0.0057906,
       "label": "שביל הפארק התחתון"
     }
   },
@@ -51,133 +47,127 @@
     {
       "start": "CS",
       "end": "49",
-      "distance_m": 503.8,
-      "duration_s": 403.2,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/01-CS-49.json",
-      "access": "uncertain",
-      "baseline_walk_m": 494,
+      "distance_m": 520.3266011162101,
+      "duration_s": 416.2612808929681,
+      "baseline_walk_m": 515.0024910819217,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/FINAL-MEASUREMENTS.json",
+      "geometry_key": "1727068707-2541359479",
+      "access": "verified",
       "transit_review": "alternative_found"
     },
     {
       "start": "49",
       "end": "51",
-      "distance_m": 166.7,
-      "duration_s": 136.6,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/02-49-51.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
+      "distance_m": 289.2114274636756,
+      "duration_s": 231.36914197094046,
+      "baseline_walk_m": 166.3753836480811,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/FINAL-MEASUREMENTS.json",
+      "geometry_key": "2541359479-10307215439",
+      "access": "verified",
       "transit_review": "not_required"
     },
     {
       "start": "51",
       "end": "ST",
-      "distance_m": 418.6,
-      "duration_s": 336.3,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/03-51-ST.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "distance_m": 559.0114612026659,
+      "duration_s": 447.20916896213276,
+      "baseline_walk_m": 558.936511771504,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/FINAL-MEASUREMENTS.json",
+      "geometry_key": "10307215439-10078452544",
+      "access": "verified",
+      "transit_review": "no_practical_alternative"
     },
     {
       "start": "ST",
       "end": "LP",
-      "distance_m": 185.9,
-      "duration_s": 148.6,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/04-ST-LP.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
+      "distance_m": 73.35870133812631,
+      "duration_s": 58.68696107050105,
+      "baseline_walk_m": 73.35870133812631,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/FINAL-MEASUREMENTS.json",
+      "geometry_key": "10078452544-496131625",
+      "access": "verified",
       "transit_review": "not_required"
     },
     {
       "start": "LP",
       "end": "ST",
-      "distance_m": 185.9,
-      "duration_s": 148.6,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/05-LP-ST.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
+      "distance_m": 73.35870133812631,
+      "duration_s": 58.68696107050105,
+      "baseline_walk_m": 73.35870133812631,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/FINAL-MEASUREMENTS.json",
+      "geometry_key": "496131625-10078452544",
+      "access": "verified",
       "transit_review": "not_required"
     },
     {
       "start": "ST",
       "end": "CS",
-      "distance_m": 333.1,
-      "duration_s": 266.3,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/06-ST-CS.json",
-      "access": "uncertain",
-      "baseline_walk_m": 317,
-      "transit_review": "not_required"
+      "distance_m": 628.541230749112,
+      "duration_s": 502.83298459928955,
+      "baseline_walk_m": 468.1741575734402,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/FINAL-MEASUREMENTS.json",
+      "geometry_key": "10078452544-1727068707",
+      "access": "verified",
+      "transit_review": "alternative_found"
     }
   ],
   "alternatives": {
-    "06-flat": {
-      "distance_m": 648.2,
-      "duration_s": 519.8,
-      "evidence": "content-planning/research/05C-LONDON/ROUTE-0009/06-flat.json"
+    "early_return": {
+      "distance_m": 664.4699231011859,
+      "duration_s": 531.5759384809487,
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/FINAL-MEASUREMENTS.json"
     }
   },
-  "google_directions_candidates": [
-    "https://www.google.com/maps/dir/?api=1&origin=51.481541%2C-0.010891&destination=51.48123%2C-0.00553&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.48123%2C-0.00553&destination=51.481384%2C-0.003912&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.481384%2C-0.003912&destination=51.480726%2C-0.007639&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.480726%2C-0.007639&destination=51.479644%2C-0.006112&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.479644%2C-0.006112&destination=51.480726%2C-0.007639&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.480726%2C-0.007639&destination=51.481541%2C-0.010891&travelmode=walking"
-  ],
-  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "google_directions_candidates": [],
+  "google_directions_status": "No Google walking navigation published; coordinate search links only, manual review pending.",
   "osm_anchors": {
+    "CS": {
+      "osm_node": "1727068707",
+      "original_position": [
+        51.4816533,
+        -0.0108662
+      ],
+      "map_label": "Cutty Sark DLR"
+    },
     "49": {
+      "osm_node": "2541359479",
       "original_position": [
         51.4812298,
         -0.0055298
       ],
-      "map_label": "National Maritime Museum visitor approach from Romney Road",
-      "osm_node": "2541359479"
+      "map_label": "המוזיאון הימי הלאומי"
     },
     "51": {
+      "osm_node": "10307215439",
       "original_position": [
         51.4813841,
         -0.0039124
       ],
-      "map_label": "Queen's House visitor approach toward Romney Road",
-      "osm_node": "10307215439"
-    },
-    "CS": {
-      "original_position": [
-        51.4815498,
-        -0.0109385
-      ],
-      "map_label": "Cutty Sark DLR, outside station entrance",
-      "osm_node": "10101356950"
+      "map_label": "בית המלכה"
     },
     "ST": {
+      "osm_node": "10078452544",
       "original_position": [
-        51.4807258,
-        -0.0076388
+        51.4796421,
+        -0.0067256
       ],
-      "map_label": "St Mary's Gate park entrance",
-      "osm_node": "10099200591"
+      "map_label": "St Mary’s Gate"
     },
     "LP": {
+      "osm_node": "496131625",
       "original_position": [
-        51.47959,
-        -0.0061
+        51.4794441,
+        -0.0057906
       ],
-      "map_label": "Lower park level path west of Queen's House axis",
-      "osm_node": null
+      "map_label": "שביל הפארק התחתון"
     }
   },
-  "transit_review": "Cutty Sark הוא בסיס הלולאה. חלופה להגעה היא Greenwich Pier או תחנת Greenwich. קיצור רגלי מדוד חוזר ישירות מבית המלכה אל Cutty Sark.",
+  "transit_review": "קו 129 נבדק בשני הכיוונים; הליכה עדיפה. ראו ACCESS-DECISION-v3.md.",
   "required_place_entries": [
     "PLACE-0049",
     "PLACE-0051"
   ],
-  "remaining_blockers": [
-    "למדוד חלופת מדרכה ציבורית דרך Nelson Road ו־Romney Road העוקפת את השוק ואת מעברי מתחם המוזיאונים.",
-    "לוודא גישה בשער הפנימי בשלוחה הקצרה בפארק או לקבע נקודת חזרה לפניו.",
-    "לתאם קו ייחוס למקטע המוזיאונים על אותן נקודות קצה ולבדוק את תצוגת הנייד.",
-    "גלילה אופקית של כותרת הדף בתצוגת 390×844."
-  ],
+  "remaining_blockers": [],
   "followup_sources": [
     {
       "id": "ROUTE-0009-RMG-SITE-MAP",
@@ -208,6 +198,36 @@
       "url": "https://tfl.gov.uk/bus/timetable/129?direction=inbound&fromId=490007515C",
       "checked_at": "2026-12-30",
       "verified_claim": "קו 129 עוצר ב־Greenwich Town Centre וב־National Maritime Museum, במרווח יום של 7–11 דקות."
+    },
+    {
+      "id": "ROUTE-0009-RMG-PUBLIC-ACCESS",
+      "url": "https://www.rmg.co.uk/plan-your-visit/maps-floor-plans",
+      "checked_at": "2026-12-31",
+      "verified_claim": "Official visitor map visually reviewed: distinct front approaches from Romney Road to both signed entrances; Queen’s House central path from front gate, not an assumed public through-route."
+    },
+    {
+      "id": "ROUTE-0009-QH-ACCESS",
+      "url": "https://www.rmg.co.uk/queens-house/plan-your-visit",
+      "checked_at": "2026-12-31",
+      "verified_claim": "Operator access statement: Romney Road arrival and horseshoe stairs doorway to Undercroft; site visits only during opening hours. No assurance for event closures."
+    },
+    {
+      "id": "ROUTE-0009-PARK-MAP",
+      "url": "https://www.royalparks.org.uk/sites/default/files/2026-03/GP%20Map%202025_A3_final%20low%20res.pdf",
+      "checked_at": "2026-12-31",
+      "verified_claim": "Official illustrated map inspected: St Mary’s Gate at northwestern The Avenue and nearby low park paths; short visit remains outside steep-hill area."
+    },
+    {
+      "id": "ROUTE-0009-PUBLIC-GRAPH",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.0118,51.4791,-0.0030,51.4824",
+      "checked_at": "2026-12-31",
+      "verified_claim": "Saved mapped walking edges, signal crossings, visitor gate approaches and matching-endpoint baselines. Data © OpenStreetMap contributors, ODbL."
+    },
+    {
+      "id": "ROUTE-0009-TFL129-RETURN",
+      "url": "https://tfl.gov.uk/bus/timetable/129?fromId=490006196G",
+      "checked_at": "2026-12-31",
+      "verified_claim": "National Maritime Museum G to Greenwich Town Centre/Nelson Road (E), timetable every 5–9 min 08:00–20:00; adjacent stops, off-peak 0 min rounded in TfL timetable; allow about 1 min as planning estimate. Ride order: https://tfl.gov.uk/bus/timetable/129?fromId=490006196G&intervalId=0&selectedDate=mondaytofriday"
     }
   ],
   "followup_transit_evidence": [
@@ -228,6 +248,19 @@
       "walk_m": 397,
       "wait_s": 660,
       "ride_s": 60
+    },
+    {
+      "checked_at": "2026-12-31",
+      "source_ref": "ROUTE-0009-TFL129-RETURN",
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/ACCESS-DECISION-v3.md",
+        "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/FINAL-MEASUREMENTS.json"
+      ],
+      "outbound_walk_m": 522.14,
+      "return_walk_m": 500.73,
+      "return_wait_upper_s": 540,
+      "ride_estimate_s": 60,
+      "note": "Original C→F timetable retained; platform connectors measured for changed endpoints."
     }
   ],
   "rejected_measurements": [
@@ -244,20 +277,23 @@
   ],
   "followup_quality": {
     "checked_at": "2026-12-31",
-    "route_sha256": "64b4fe7874df6e1f81f1f7dec5a3322ae18bf739eccc2dfcd1ee806ea16bd71a",
-    "page_sha256": "f61cf6d773f94c51ba01631b66915c277372764efcf387e7fa0ffc289b26aa22",
-    "walking_limit_m": 5000,
-    "route_schema_and_staged_pages": "pass",
-    "q3_release": "pass_draft_exclusion",
-    "q3_render": "blocked",
-    "q4": "open",
-    "q5": "partial",
-    "r2": "blocked",
-    "r3": "blocked",
+    "r2": "pass access and measurement",
+    "r3": "not_passed",
+    "q3": "schema, links, isolated static preview pass; actual viewport pending",
     "q4_open_findings": [
       "Q4-0009-PARK",
       "Q4-0009-MOBILE"
     ],
-    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0009/Q3_RENDER_CHECK.json"
-  }
+    "route_sha256": "f2c0b9052c5184171804d0cddc4788117fc46a808b22af275bb4f440b4135421",
+    "page_sha256": "18514babf4cbfa418771e2ee4a66dc990bc7e2195c8ea2cfb3f877eec28ce211",
+    "q5": "pending_manual_owner_review",
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0009/Q3_RENDER_CHECK-v3.json",
+    "q4": "pending_independent_owner_approved_exception"
+  },
+  "publication_approval": "שגיב אישר פרסום חד־פעמי של ROUTE-0009 בגרסה london-05c-v3 ברמת R2 ב־31 בדצמבר 2026 לפני בדיקה ידנית, שיבצע בעצמו. אין אישור R3, Q4 עצמאית או Q5 מלאה; החריג אינו חל על מסלולים או גרסאות אחרים.",
+  "publication_exception": "ROUTE-0009:london-05c-v3:2026-12-31:manual-review",
+  "deferred_manual_checks": [
+    "בדיקת תצוגה ידנית בנייד 390×844 לאחר קיצור הכותרת (ממצא Q4-0009-MOBILE).",
+    "ביקורת Q4 עצמאית והכרעת Q5 לגרסה v3; קישורי הליכה אינם מוצגים עד אימות."
+  ]
 }

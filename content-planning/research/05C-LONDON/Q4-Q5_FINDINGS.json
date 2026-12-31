@@ -189,11 +189,11 @@
       "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
       "gate": "Q4",
       "severity": "major",
-      "evidence": "content-planning/research/05C-LONDON/ROUTE-0009/CHECKPOINT.json",
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0009/followup-20261231/ACCESS-DECISION-v3.md",
       "expected": "השלמת ראיה לרצף הציבורי, לכניסה לשער ולחלופה בתחבורה במקטע מעל 500 מ׳.",
       "observed": "המסלול מגיע לפארק התחתון. לוחות כלליים אינם מאמתים את המעבר המסוים בין המוזיאונים ואת גישת השער בימי אירוע.",
-      "status": "open",
-      "resolution": "בדיקת המשך תועדה ב־CHECKPOINT.json וב־Q3_RENDER_CHECK.json. הממצא נשאר פתוח לפי רשימת החסמים במסלול.",
+      "status": "accepted_risk",
+      "resolution": "מפת המפעיל הוצלבה עם שערי המבקרים ועם התוואי הממופה; הגישה הרגילה והחלופות תועדו בגרסה v3. ממתין לביקורת Q4 עצמאית; לא מסומן verified. שגיב אישר פרסום חד־פעמי של ROUTE-0009 בגרסה london-05c-v3 ברמת R2 ב־31 בדצמבר 2026 לפני בדיקה ידנית, שיבצע בעצמו. אין אישור R3, Q4 עצמאית או Q5 מלאה; החריג אינו חל על מסלולים או גרסאות אחרים. הראיות המקוונות נשמרו; בדיקת השטח/הביקורת העצמאית טרם בוצעה.",
       "verified_at": null
     },
     {
@@ -306,11 +306,11 @@
       "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
       "gate": "Q4",
       "severity": "major",
-      "evidence": "content-planning/research/05C-LONDON/ROUTE-0009/Q3_RENDER_CHECK.json",
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0009/Q3_RENDER_CHECK-v3.json",
       "expected": "כל מספרי התחנות קריאים בתצוגת המפה הראשונית בנייד והדף נשאר בגבולות המסך.",
       "observed": "נמצאה גלילה אופקית ברמת הדף לאחר טעינת המפה.",
-      "status": "open",
-      "resolution": null,
+      "status": "accepted_risk",
+      "resolution": "כותרת קוצרה; תצוגה סטטית עברה. נדרש אימות נייד 390×844 בפועל. שגיב אישר פרסום חד־פעמי של ROUTE-0009 בגרסה london-05c-v3 ברמת R2 ב־31 בדצמבר 2026 לפני בדיקה ידנית, שיבצע בעצמו. אין אישור R3, Q4 עצמאית או Q5 מלאה; החריג אינו חל על מסלולים או גרסאות אחרים. הראיות המקוונות נשמרו; בדיקת השטח/הביקורת העצמאית טרם בוצעה.",
       "verified_at": null
     }
   ]

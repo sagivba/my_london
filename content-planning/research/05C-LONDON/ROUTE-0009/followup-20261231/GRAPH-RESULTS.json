@@ -1,0 +1,1946 @@
+{
+  "1727068707-9735983106": {
+    "distance_m": 179.99668655955486,
+    "nodes": [
+      "1727068707",
+      "4708915180",
+      "1092764557",
+      "1092764555",
+      "4708915161",
+      "10222140659",
+      "12739915291",
+      "10222140664",
+      "10222140665",
+      "10222140663",
+      "10222140662",
+      "8213974031",
+      "1727038202",
+      "9735982939",
+      "9735982949",
+      "9735982938",
+      "1727038191",
+      "9735982934",
+      "9735982950",
+      "9735983100",
+      "9735983101",
+      "9735983061",
+      "9735983092",
+      "9735983102",
+      "9735983103",
+      "9735983104",
+      "12673541752",
+      "12673541753",
+      "9735983091",
+      "9735983089",
+      "12673541750",
+      "9735983105",
+      "9735983106"
+    ],
+    "points": [
+      [
+        51.4816533,
+        -0.0108662
+      ],
+      [
+        51.4816388,
+        -0.0108296
+      ],
+      [
+        51.4816079,
+        -0.0108558
+      ],
+      [
+        51.4815541,
+        -0.0108846
+      ],
+      [
+        51.4815014,
+        -0.0109106
+      ],
+      [
+        51.4814922,
+        -0.0109104
+      ],
+      [
+        51.4814901,
+        -0.0106887
+      ],
+      [
+        51.4814857,
+        -0.0102247
+      ],
+      [
+        51.4814865,
+        -0.0101951
+      ],
+      [
+        51.4814954,
+        -0.0101681
+      ],
+      [
+        51.4815113,
+        -0.0101506
+      ],
+      [
+        51.4815007,
+        -0.0101346
+      ],
+      [
+        51.4814743,
+        -0.0101165
+      ],
+      [
+        51.4814518,
+        -0.0101003
+      ],
+      [
+        51.4814135,
+        -0.0100778
+      ],
+      [
+        51.4814234,
+        -0.0100241
+      ],
+      [
+        51.4814281,
+        -0.0099925
+      ],
+      [
+        51.4814327,
+        -0.0099609
+      ],
+      [
+        51.4814354,
+        -0.0099426
+      ],
+      [
+        51.4814013,
+        -0.0099292
+      ],
+      [
+        51.4813617,
+        -0.0099047
+      ],
+      [
+        51.4813103,
+        -0.0098667
+      ],
+      [
+        51.4812941,
+        -0.0098529
+      ],
+      [
+        51.4812773,
+        -0.0098377
+      ],
+      [
+        51.4812375,
+        -0.0097966
+      ],
+      [
+        51.4811646,
+        -0.0097167
+      ],
+      [
+        51.4810618,
+        -0.0095516
+      ],
+      [
+        51.4810071,
+        -0.009445
+      ],
+      [
+        51.4809761,
+        -0.0094047
+      ],
+      [
+        51.4809365,
+        -0.0093565
+      ],
+      [
+        51.4808723,
+        -0.0092988
+      ],
+      [
+        51.4808605,
+        -0.0092609
+      ],
+      [
+        51.4808623,
+        -0.0092162
+      ]
+    ],
+    "way_sequence": [
+      "1375958824",
+      "228860622",
+      "228860622",
+      "228860622",
+      "228860622",
+      "1117660961",
+      "1117660961",
+      "1117660961",
+      "1117660961",
+      "1117660961",
+      "1368435219",
+      "1059692161",
+      "1059692161",
+      "1059692159",
+      "1059692159",
+      "1059692160",
+      "1059692160",
+      "1368435221",
+      "1059692183",
+      "1059692183",
+      "1059692183",
+      "1059692178",
+      "1059692178",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1157485334",
+      "1157485334"
+    ],
+    "ways": {
+      "1157485333": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Greenwich Church Street",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "228860622": {
+        "bicycle": "dismount",
+        "highway": "footway",
+        "lit": "yes",
+        "name": "Crescent Arcade",
+        "surface": "paving_stones"
+      },
+      "1059692178": {
+        "highway": "footway",
+        "lit": "yes",
+        "note": "not a crossing",
+        "surface": "sett"
+      },
+      "1117660961": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Creek Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1368435221": {
+        "footway": "link",
+        "highway": "footway"
+      },
+      "1157485334": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Nelson Road",
+        "surface": "paving_stones"
+      },
+      "1059692161": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing:signals": "yes",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "1059692183": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Greenwich Church Street",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1375958824": {
+        "highway": "footway"
+      },
+      "1059692159": {
+        "footway": "traffic_island",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "1059692160": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing:signals": "yes",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "1368435219": {
+        "footway": "link",
+        "highway": "footway",
+        "is_sidepath:of:name": "Greenwich Church Street",
+        "lit": "yes",
+        "surface": "paving_stones"
+      }
+    },
+    "barriers": {
+      "8213974031": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "1727038202": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes"
+      },
+      "9735982939": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "9735982938": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "1727038191": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes"
+      },
+      "9735982934": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      }
+    }
+  },
+  "9735983106-9735983041": {
+    "distance_m": 267.79586181730537,
+    "nodes": [
+      "9735983106",
+      "9735983088",
+      "9735983107",
+      "9735983108",
+      "9735983109",
+      "9735983110",
+      "9735931912",
+      "7686369419",
+      "9735931911",
+      "9735983051",
+      "9735983044",
+      "9735983045",
+      "9735983046",
+      "9735983047",
+      "9735983048",
+      "9735983050",
+      "9735931910",
+      "282879078",
+      "9735931909",
+      "7686369416",
+      "9735983043",
+      "2813959164",
+      "10031350957",
+      "9735983041"
+    ],
+    "points": [
+      [
+        51.4808623,
+        -0.0092162
+      ],
+      [
+        51.4810568,
+        -0.0086271
+      ],
+      [
+        51.4811851,
+        -0.0082383
+      ],
+      [
+        51.4812081,
+        -0.008216
+      ],
+      [
+        51.4812318,
+        -0.0082162
+      ],
+      [
+        51.4812792,
+        -0.0082424
+      ],
+      [
+        51.4812858,
+        -0.0082209
+      ],
+      [
+        51.4813013,
+        -0.0081704
+      ],
+      [
+        51.4813201,
+        -0.0081073
+      ],
+      [
+        51.4813274,
+        -0.0080829
+      ],
+      [
+        51.481305,
+        -0.0080544
+      ],
+      [
+        51.4812926,
+        -0.0080236
+      ],
+      [
+        51.4812864,
+        -0.0079876
+      ],
+      [
+        51.4812875,
+        -0.0079511
+      ],
+      [
+        51.4812955,
+        -0.0079164
+      ],
+      [
+        51.4813398,
+        -0.0077842
+      ],
+      [
+        51.4813254,
+        -0.0077714
+      ],
+      [
+        51.4812881,
+        -0.0077383
+      ],
+      [
+        51.4812564,
+        -0.0077105
+      ],
+      [
+        51.4812425,
+        -0.0076983
+      ],
+      [
+        51.4814583,
+        -0.0070526
+      ],
+      [
+        51.4816339,
+        -0.006529
+      ],
+      [
+        51.4816458,
+        -0.0064938
+      ],
+      [
+        51.4818041,
+        -0.0060265
+      ]
+    ],
+    "way_sequence": [
+      "1157485334",
+      "1157485334",
+      "1157485334",
+      "1157485335",
+      "1157485335",
+      "1059692147",
+      "1059692175",
+      "1059692175",
+      "1059692146",
+      "1157485342",
+      "1157485342",
+      "1157485342",
+      "1059692174",
+      "1059692174",
+      "1059692174",
+      "1059692145",
+      "823306272",
+      "1206621504",
+      "1059692144",
+      "1059692173",
+      "1059692173",
+      "1095028874",
+      "1095028874"
+    ],
+    "ways": {
+      "1095028874": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "smoothness": "excellent",
+        "surface": "paving_stones"
+      },
+      "1157485335": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "King William Walk",
+        "surface": "paving_stones"
+      },
+      "1206621504": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "823306272": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "1157485334": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Nelson Road",
+        "surface": "paving_stones"
+      },
+      "1059692174": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1059692146": {
+        "footway": "link",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1157485342": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "King William Walk",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1059692144": {
+        "footway": "link",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "1059692173": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1059692175": {
+        "crossing": "traffic_signals",
+        "crossing:markings": "dots",
+        "crossing:signals": "yes",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "1059692145": {
+        "footway": "link",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "1059692147": {
+        "footway": "link",
+        "highway": "footway",
+        "surface": "paving_stones"
+      }
+    },
+    "barriers": {
+      "9735931912": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "7686369419": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "yes",
+        "traffic_signals:vibration": "yes"
+      },
+      "9735931911": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "9735931910": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "282879078": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "9735931909": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      }
+    }
+  },
+  "9735983041-10028392696": {
+    "distance_m": 105.5579994878503,
+    "nodes": [
+      "9735983041",
+      "10028392696"
+    ],
+    "points": [
+      [
+        51.4818041,
+        -0.0060265
+      ],
+      [
+        51.4822587,
+        -0.0046883
+      ]
+    ],
+    "way_sequence": [
+      "1095028873"
+    ],
+    "ways": {
+      "1095028873": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      }
+    },
+    "barriers": {}
+  },
+  "9735983041-2541359479": {
+    "distance_m": 72.5340527393499,
+    "nodes": [
+      "9735983041",
+      "10079948982",
+      "2541359477",
+      "88804458",
+      "2541359479"
+    ],
+    "points": [
+      [
+        51.4818041,
+        -0.0060265
+      ],
+      [
+        51.4817646,
+        -0.0059922
+      ],
+      [
+        51.4815176,
+        -0.0057777
+      ],
+      [
+        51.4813186,
+        -0.0056047
+      ],
+      [
+        51.4812298,
+        -0.0055298
+      ]
+    ],
+    "way_sequence": [
+      "276815348",
+      "276815348",
+      "276815348",
+      "247205309"
+    ],
+    "ways": {
+      "247205309": {
+        "highway": "footway",
+        "lit": "no",
+        "surface": "chipseal"
+      },
+      "276815348": {
+        "highway": "footway",
+        "lit": "no",
+        "surface": "chipseal"
+      }
+    },
+    "barriers": {
+      "10079948982": {
+        "access": "yes",
+        "barrier": "gate"
+      }
+    }
+  },
+  "10028392696-10307215439": {
+    "distance_m": 111.1193752364754,
+    "nodes": [
+      "10028392696",
+      "8973057491",
+      "88804321",
+      "88804508",
+      "8948948100",
+      "10307215439"
+    ],
+    "points": [
+      [
+        51.4822587,
+        -0.0046883
+      ],
+      [
+        51.4822475,
+        -0.0046782
+      ],
+      [
+        51.4817722,
+        -0.0042638
+      ],
+      [
+        51.4815288,
+        -0.0040508
+      ],
+      [
+        51.4814247,
+        -0.0039525
+      ],
+      [
+        51.4813841,
+        -0.0039124
+      ]
+    ],
+    "way_sequence": [
+      "1365980022",
+      "10405943",
+      "10405943",
+      "10405943",
+      "1372108999"
+    ],
+    "ways": {
+      "1372108999": {
+        "highway": "footway",
+        "surface": "gravel"
+      },
+      "1365980022": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "10405943": {
+        "foot": "yes",
+        "highway": "footway",
+        "lit": "no",
+        "surface": "chipseal"
+      }
+    },
+    "barriers": {
+      "8973057491": {
+        "barrier": "gate"
+      }
+    }
+  },
+  "10028392696-2541409567": {
+    "distance_m": 311.9333160132151,
+    "nodes": [
+      "10028392696",
+      "9735983041",
+      "10031350957",
+      "2813959164",
+      "9735983043",
+      "7686369416",
+      "2541409520",
+      "9735983010",
+      "9735983009",
+      "7686369408",
+      "7686369414",
+      "10154967535",
+      "10266440548",
+      "10266440546",
+      "2541409567"
+    ],
+    "points": [
+      [
+        51.4822587,
+        -0.0046883
+      ],
+      [
+        51.4818041,
+        -0.0060265
+      ],
+      [
+        51.4816458,
+        -0.0064938
+      ],
+      [
+        51.4816339,
+        -0.006529
+      ],
+      [
+        51.4814583,
+        -0.0070526
+      ],
+      [
+        51.4812425,
+        -0.0076983
+      ],
+      [
+        51.4811925,
+        -0.0078497
+      ],
+      [
+        51.4811534,
+        -0.0079638
+      ],
+      [
+        51.481143,
+        -0.0079781
+      ],
+      [
+        51.4811298,
+        -0.0079804
+      ],
+      [
+        51.4811164,
+        -0.0079739
+      ],
+      [
+        51.4810959,
+        -0.0079573
+      ],
+      [
+        51.480992,
+        -0.0078732
+      ],
+      [
+        51.4809075,
+        -0.0078048
+      ],
+      [
+        51.4807197,
+        -0.0076529
+      ]
+    ],
+    "way_sequence": [
+      "1095028873",
+      "1095028874",
+      "1095028874",
+      "1059692173",
+      "1059692173",
+      "823306269",
+      "823306269",
+      "823306269",
+      "823306269",
+      "823306269",
+      "1110040660",
+      "823306271",
+      "823306271",
+      "823306271"
+    ],
+    "ways": {
+      "1110040660": {
+        "foot": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones",
+        "width": "1"
+      },
+      "1095028874": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "smoothness": "excellent",
+        "surface": "paving_stones"
+      },
+      "823306271": {
+        "foot": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "King William Walk",
+        "lit": "yes",
+        "surface": "paving_stones",
+        "width": "1"
+      },
+      "823306269": {
+        "bicycle": "dismount",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "1059692173": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1095028873": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      }
+    },
+    "barriers": {}
+  },
+  "2541409567-10078452544": {
+    "distance_m": 135.95876995297544,
+    "nodes": [
+      "2541409567",
+      "12392852264",
+      "9735983008",
+      "9735983007",
+      "10099148599",
+      "13422149934",
+      "9735983006",
+      "13422149930",
+      "9735983004",
+      "9556346461",
+      "10144946095",
+      "10078452544"
+    ],
+    "points": [
+      [
+        51.4807197,
+        -0.0076529
+      ],
+      [
+        51.4805029,
+        -0.0074748
+      ],
+      [
+        51.4804403,
+        -0.0074234
+      ],
+      [
+        51.480277,
+        -0.0072808
+      ],
+      [
+        51.480122,
+        -0.0071439
+      ],
+      [
+        51.4799778,
+        -0.0070169
+      ],
+      [
+        51.4799542,
+        -0.0069957
+      ],
+      [
+        51.4799303,
+        -0.0069741
+      ],
+      [
+        51.4798553,
+        -0.0069065
+      ],
+      [
+        51.4797444,
+        -0.0068124
+      ],
+      [
+        51.4796545,
+        -0.0067361
+      ],
+      [
+        51.4796421,
+        -0.0067256
+      ]
+    ],
+    "way_sequence": [
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271"
+    ],
+    "ways": {
+      "823306271": {
+        "foot": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "King William Walk",
+        "lit": "yes",
+        "surface": "paving_stones",
+        "width": "1"
+      }
+    },
+    "barriers": {
+      "10078452544": {
+        "access": "yes",
+        "access:conditional": "no @ (Oct-Feb 06:00-18:00; Mar-Apr,Sep 06:00-20:00; May-Aug 06:00-21:00)",
+        "barrier": "gate",
+        "motor_vehicle": "no",
+        "wikidata": "Q27085783"
+      }
+    }
+  },
+  "10078452544-496131625": {
+    "distance_m": 73.35870133812631,
+    "nodes": [
+      "10078452544",
+      "64745885",
+      "10034052524",
+      "8254934765",
+      "496131625"
+    ],
+    "points": [
+      [
+        51.4796421,
+        -0.0067256
+      ],
+      [
+        51.479572,
+        -0.0066686
+      ],
+      [
+        51.4795968,
+        -0.0065915
+      ],
+      [
+        51.4795418,
+        -0.0064629
+      ],
+      [
+        51.4794441,
+        -0.0057906
+      ]
+    ],
+    "way_sequence": [
+      "1181813750",
+      "1180664240",
+      "968859072",
+      "968859072"
+    ],
+    "ways": {
+      "1180664240": {
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "968859072": {
+        "bicycle": "no",
+        "foot": "yes",
+        "highway": "footway",
+        "lit": "no",
+        "surface": "asphalt"
+      },
+      "1181813750": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "no",
+        "surface": "asphalt"
+      }
+    },
+    "barriers": {
+      "10078452544": {
+        "access": "yes",
+        "access:conditional": "no @ (Oct-Feb 06:00-18:00; Mar-Apr,Sep 06:00-20:00; May-Aug 06:00-21:00)",
+        "barrier": "gate",
+        "motor_vehicle": "no",
+        "wikidata": "Q27085783"
+      }
+    }
+  },
+  "496131625-10078452544": {
+    "distance_m": 73.35870133812631,
+    "nodes": [
+      "496131625",
+      "8254934765",
+      "10034052524",
+      "64745885",
+      "10078452544"
+    ],
+    "points": [
+      [
+        51.4794441,
+        -0.0057906
+      ],
+      [
+        51.4795418,
+        -0.0064629
+      ],
+      [
+        51.4795968,
+        -0.0065915
+      ],
+      [
+        51.479572,
+        -0.0066686
+      ],
+      [
+        51.4796421,
+        -0.0067256
+      ]
+    ],
+    "way_sequence": [
+      "968859072",
+      "968859072",
+      "1180664240",
+      "1181813750"
+    ],
+    "ways": {
+      "968859072": {
+        "bicycle": "no",
+        "foot": "yes",
+        "highway": "footway",
+        "lit": "no",
+        "surface": "asphalt"
+      },
+      "1180664240": {
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "1181813750": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "no",
+        "surface": "asphalt"
+      }
+    },
+    "barriers": {
+      "10078452544": {
+        "access": "yes",
+        "access:conditional": "no @ (Oct-Feb 06:00-18:00; Mar-Apr,Sep 06:00-20:00; May-Aug 06:00-21:00)",
+        "barrier": "gate",
+        "motor_vehicle": "no",
+        "wikidata": "Q27085783"
+      }
+    }
+  },
+  "10078452544-2541409567": {
+    "distance_m": 135.95876995297544,
+    "nodes": [
+      "10078452544",
+      "10144946095",
+      "9556346461",
+      "9735983004",
+      "13422149930",
+      "9735983006",
+      "13422149934",
+      "10099148599",
+      "9735983007",
+      "9735983008",
+      "12392852264",
+      "2541409567"
+    ],
+    "points": [
+      [
+        51.4796421,
+        -0.0067256
+      ],
+      [
+        51.4796545,
+        -0.0067361
+      ],
+      [
+        51.4797444,
+        -0.0068124
+      ],
+      [
+        51.4798553,
+        -0.0069065
+      ],
+      [
+        51.4799303,
+        -0.0069741
+      ],
+      [
+        51.4799542,
+        -0.0069957
+      ],
+      [
+        51.4799778,
+        -0.0070169
+      ],
+      [
+        51.480122,
+        -0.0071439
+      ],
+      [
+        51.480277,
+        -0.0072808
+      ],
+      [
+        51.4804403,
+        -0.0074234
+      ],
+      [
+        51.4805029,
+        -0.0074748
+      ],
+      [
+        51.4807197,
+        -0.0076529
+      ]
+    ],
+    "way_sequence": [
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271",
+      "823306271"
+    ],
+    "ways": {
+      "823306271": {
+        "foot": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "King William Walk",
+        "lit": "yes",
+        "surface": "paving_stones",
+        "width": "1"
+      }
+    },
+    "barriers": {
+      "10078452544": {
+        "access": "yes",
+        "access:conditional": "no @ (Oct-Feb 06:00-18:00; Mar-Apr,Sep 06:00-20:00; May-Aug 06:00-21:00)",
+        "barrier": "gate",
+        "motor_vehicle": "no",
+        "wikidata": "Q27085783"
+      }
+    }
+  },
+  "2541409567-9735983043": {
+    "distance_m": 125.58261447232053,
+    "nodes": [
+      "2541409567",
+      "10266440546",
+      "10266440548",
+      "10154967535",
+      "7686369414",
+      "7686369408",
+      "9735983009",
+      "9735983010",
+      "2541409520",
+      "7686369416",
+      "9735983043"
+    ],
+    "points": [
+      [
+        51.4807197,
+        -0.0076529
+      ],
+      [
+        51.4809075,
+        -0.0078048
+      ],
+      [
+        51.480992,
+        -0.0078732
+      ],
+      [
+        51.4810959,
+        -0.0079573
+      ],
+      [
+        51.4811164,
+        -0.0079739
+      ],
+      [
+        51.4811298,
+        -0.0079804
+      ],
+      [
+        51.481143,
+        -0.0079781
+      ],
+      [
+        51.4811534,
+        -0.0079638
+      ],
+      [
+        51.4811925,
+        -0.0078497
+      ],
+      [
+        51.4812425,
+        -0.0076983
+      ],
+      [
+        51.4814583,
+        -0.0070526
+      ]
+    ],
+    "way_sequence": [
+      "823306271",
+      "823306271",
+      "823306271",
+      "1110040660",
+      "823306269",
+      "823306269",
+      "823306269",
+      "823306269",
+      "823306269",
+      "1059692173"
+    ],
+    "ways": {
+      "1059692173": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1110040660": {
+        "foot": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones",
+        "width": "1"
+      },
+      "823306271": {
+        "foot": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "King William Walk",
+        "lit": "yes",
+        "surface": "paving_stones",
+        "width": "1"
+      },
+      "823306269": {
+        "bicycle": "dismount",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "asphalt"
+      }
+    },
+    "barriers": {}
+  },
+  "9735983043-9735983106": {
+    "distance_m": 187.00315976426108,
+    "nodes": [
+      "9735983043",
+      "7686369416",
+      "9735931909",
+      "282879078",
+      "9735931910",
+      "9735983050",
+      "9735983048",
+      "9735983047",
+      "9735983046",
+      "9735983045",
+      "9735983044",
+      "9735983051",
+      "9735931911",
+      "7686369419",
+      "9735931912",
+      "9735983110",
+      "9735983109",
+      "9735983108",
+      "9735983107",
+      "9735983088",
+      "9735983106"
+    ],
+    "points": [
+      [
+        51.4814583,
+        -0.0070526
+      ],
+      [
+        51.4812425,
+        -0.0076983
+      ],
+      [
+        51.4812564,
+        -0.0077105
+      ],
+      [
+        51.4812881,
+        -0.0077383
+      ],
+      [
+        51.4813254,
+        -0.0077714
+      ],
+      [
+        51.4813398,
+        -0.0077842
+      ],
+      [
+        51.4812955,
+        -0.0079164
+      ],
+      [
+        51.4812875,
+        -0.0079511
+      ],
+      [
+        51.4812864,
+        -0.0079876
+      ],
+      [
+        51.4812926,
+        -0.0080236
+      ],
+      [
+        51.481305,
+        -0.0080544
+      ],
+      [
+        51.4813274,
+        -0.0080829
+      ],
+      [
+        51.4813201,
+        -0.0081073
+      ],
+      [
+        51.4813013,
+        -0.0081704
+      ],
+      [
+        51.4812858,
+        -0.0082209
+      ],
+      [
+        51.4812792,
+        -0.0082424
+      ],
+      [
+        51.4812318,
+        -0.0082162
+      ],
+      [
+        51.4812081,
+        -0.008216
+      ],
+      [
+        51.4811851,
+        -0.0082383
+      ],
+      [
+        51.4810568,
+        -0.0086271
+      ],
+      [
+        51.4808623,
+        -0.0092162
+      ]
+    ],
+    "way_sequence": [
+      "1059692173",
+      "1059692144",
+      "1206621504",
+      "823306272",
+      "1059692145",
+      "1059692174",
+      "1059692174",
+      "1059692174",
+      "1157485342",
+      "1157485342",
+      "1157485342",
+      "1059692146",
+      "1059692175",
+      "1059692175",
+      "1059692147",
+      "1157485335",
+      "1157485335",
+      "1157485334",
+      "1157485334",
+      "1157485334"
+    ],
+    "ways": {
+      "1157485335": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "King William Walk",
+        "surface": "paving_stones"
+      },
+      "1206621504": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "823306272": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "1157485334": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Nelson Road",
+        "surface": "paving_stones"
+      },
+      "1059692174": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1059692144": {
+        "footway": "link",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "1157485342": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "King William Walk",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1059692173": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Romney Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1059692146": {
+        "footway": "link",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1059692175": {
+        "crossing": "traffic_signals",
+        "crossing:markings": "dots",
+        "crossing:signals": "yes",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "1059692145": {
+        "footway": "link",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "1059692147": {
+        "footway": "link",
+        "highway": "footway",
+        "surface": "paving_stones"
+      }
+    },
+    "barriers": {
+      "9735931909": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "282879078": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "9735931910": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "9735931911": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "7686369419": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "yes",
+        "traffic_signals:vibration": "yes"
+      },
+      "9735931912": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      }
+    }
+  },
+  "9735983106-1727068707": {
+    "distance_m": 179.99668655955483,
+    "nodes": [
+      "9735983106",
+      "9735983105",
+      "12673541750",
+      "9735983089",
+      "9735983091",
+      "12673541753",
+      "12673541752",
+      "9735983104",
+      "9735983103",
+      "9735983102",
+      "9735983092",
+      "9735983061",
+      "9735983101",
+      "9735983100",
+      "9735982950",
+      "9735982934",
+      "1727038191",
+      "9735982938",
+      "9735982949",
+      "9735982939",
+      "1727038202",
+      "8213974031",
+      "10222140662",
+      "10222140663",
+      "10222140665",
+      "10222140664",
+      "12739915291",
+      "10222140659",
+      "4708915161",
+      "1092764555",
+      "1092764557",
+      "4708915180",
+      "1727068707"
+    ],
+    "points": [
+      [
+        51.4808623,
+        -0.0092162
+      ],
+      [
+        51.4808605,
+        -0.0092609
+      ],
+      [
+        51.4808723,
+        -0.0092988
+      ],
+      [
+        51.4809365,
+        -0.0093565
+      ],
+      [
+        51.4809761,
+        -0.0094047
+      ],
+      [
+        51.4810071,
+        -0.009445
+      ],
+      [
+        51.4810618,
+        -0.0095516
+      ],
+      [
+        51.4811646,
+        -0.0097167
+      ],
+      [
+        51.4812375,
+        -0.0097966
+      ],
+      [
+        51.4812773,
+        -0.0098377
+      ],
+      [
+        51.4812941,
+        -0.0098529
+      ],
+      [
+        51.4813103,
+        -0.0098667
+      ],
+      [
+        51.4813617,
+        -0.0099047
+      ],
+      [
+        51.4814013,
+        -0.0099292
+      ],
+      [
+        51.4814354,
+        -0.0099426
+      ],
+      [
+        51.4814327,
+        -0.0099609
+      ],
+      [
+        51.4814281,
+        -0.0099925
+      ],
+      [
+        51.4814234,
+        -0.0100241
+      ],
+      [
+        51.4814135,
+        -0.0100778
+      ],
+      [
+        51.4814518,
+        -0.0101003
+      ],
+      [
+        51.4814743,
+        -0.0101165
+      ],
+      [
+        51.4815007,
+        -0.0101346
+      ],
+      [
+        51.4815113,
+        -0.0101506
+      ],
+      [
+        51.4814954,
+        -0.0101681
+      ],
+      [
+        51.4814865,
+        -0.0101951
+      ],
+      [
+        51.4814857,
+        -0.0102247
+      ],
+      [
+        51.4814901,
+        -0.0106887
+      ],
+      [
+        51.4814922,
+        -0.0109104
+      ],
+      [
+        51.4815014,
+        -0.0109106
+      ],
+      [
+        51.4815541,
+        -0.0108846
+      ],
+      [
+        51.4816079,
+        -0.0108558
+      ],
+      [
+        51.4816388,
+        -0.0108296
+      ],
+      [
+        51.4816533,
+        -0.0108662
+      ]
+    ],
+    "way_sequence": [
+      "1157485334",
+      "1157485334",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1157485333",
+      "1059692178",
+      "1059692178",
+      "1059692183",
+      "1059692183",
+      "1059692183",
+      "1368435221",
+      "1059692160",
+      "1059692160",
+      "1059692159",
+      "1059692159",
+      "1059692161",
+      "1059692161",
+      "1368435219",
+      "1117660961",
+      "1117660961",
+      "1117660961",
+      "1117660961",
+      "1117660961",
+      "228860622",
+      "228860622",
+      "228860622",
+      "228860622",
+      "1375958824"
+    ],
+    "ways": {
+      "1157485333": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Greenwich Church Street",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "228860622": {
+        "bicycle": "dismount",
+        "highway": "footway",
+        "lit": "yes",
+        "name": "Crescent Arcade",
+        "surface": "paving_stones"
+      },
+      "1059692178": {
+        "highway": "footway",
+        "lit": "yes",
+        "note": "not a crossing",
+        "surface": "sett"
+      },
+      "1117660961": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Creek Road",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1368435221": {
+        "footway": "link",
+        "highway": "footway"
+      },
+      "1157485334": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Nelson Road",
+        "surface": "paving_stones"
+      },
+      "1059692161": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing:signals": "yes",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "1059692183": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "is_sidepath:of:name": "Greenwich Church Street",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1375958824": {
+        "highway": "footway"
+      },
+      "1059692160": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing:signals": "yes",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "1059692159": {
+        "footway": "traffic_island",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "1368435219": {
+        "footway": "link",
+        "highway": "footway",
+        "is_sidepath:of:name": "Greenwich Church Street",
+        "lit": "yes",
+        "surface": "paving_stones"
+      }
+    },
+    "barriers": {
+      "9735982934": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      },
+      "1727038191": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes"
+      },
+      "9735982938": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "9735982939": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "1727038202": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "tactile_paving": "yes"
+      },
+      "8213974031": {
+        "barrier": "kerb",
+        "kerb": "lowered",
+        "tactile_paving": "yes"
+      }
+    }
+  }
+}

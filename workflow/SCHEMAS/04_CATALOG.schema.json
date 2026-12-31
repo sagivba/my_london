@@ -301,7 +301,10 @@
             ]
           },
           "publication_exception": {
-            "const": "ROUTE-0007:london-05c-v3:2026-12-31:manual-review"
+            "enum": [
+              "ROUTE-0007:london-05c-v3:2026-12-31:manual-review",
+              "ROUTE-0009:london-05c-v3:2026-12-31:manual-review"
+            ]
           }
         },
         "required": [
@@ -515,9 +518,6 @@
             },
             "then": {
               "properties": {
-                "id": {
-                  "const": "ROUTE-0007"
-                },
                 "kind": {
                   "const": "route"
                 },
@@ -533,7 +533,29 @@
                 "gaps": {
                   "maxItems": 0
                 }
-              }
+              },
+              "oneOf": [
+                {
+                  "properties": {
+                    "id": {
+                      "const": "ROUTE-0007"
+                    },
+                    "publication_exception": {
+                      "const": "ROUTE-0007:london-05c-v3:2026-12-31:manual-review"
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "id": {
+                      "const": "ROUTE-0009"
+                    },
+                    "publication_exception": {
+                      "const": "ROUTE-0009:london-05c-v3:2026-12-31:manual-review"
+                    }
+                  }
+                }
+              ]
             }
           }
         ]
