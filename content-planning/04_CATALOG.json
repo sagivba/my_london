@@ -1732,6 +1732,60 @@
       "url": "https://tfl.gov.uk/bus/timetable/15?direction=outbound&fromId=490013573X",
       "checked_at": "2026-12-31",
       "verified_claim": "קו 15 מ־Tower Hill TA ל־Cannon St Stn / Bank Station MA. יום כל 10–13 דקות. בלוח הנסיעה מחוץ לשעות השיא כשש דקות."
+    },
+    {
+      "id": "ROUTE-0004-UCL-SOUTH-GATE",
+      "url": "https://www.ucl.ac.uk/engage/sites/engage/files/project-bricks-mortals-podcast-transcript.pdf#page=7",
+      "checked_at": "2026-12-31",
+      "verified_claim": "סיור ההליכה של UCL מוליך מ־Torrington Place דרך שער הברזל ל־Malet Place ועד דלת פיטרי בצד שמאל."
+    },
+    {
+      "id": "ROUTE-0004-OSM-PETRIE-DOOR",
+      "url": "https://www.openstreetmap.org/node/1448848430",
+      "checked_at": "2026-12-31",
+      "verified_claim": "נקודת דלת על מעטפת מבנה פיטרי ובשפת רחבת הולכי הרגל של Malet Place, 51.523627, -0.1327689."
+    },
+    {
+      "id": "ROUTE-0004-OSM-WELLCOME-DOOR",
+      "url": "https://www.openstreetmap.org/node/2617821322",
+      "checked_at": "2026-12-31",
+      "verified_claim": "דלת Wellcome Collection ב־183 Euston Road, על חזית המבנה."
+    },
+    {
+      "id": "ROUTE-0004-TFL205-RIDE",
+      "url": "https://tfl.gov.uk/bus/timetable/205?direction=inbound&fromId=490004937W&intervalId=0&selectedDate=daily",
+      "checked_at": "2026-12-31",
+      "verified_claim": "בלוח יום: British Library B בדקה 9 ו־Euston Station H בדקה 14. כחמש דקות נסיעה במקטע."
+    },
+    {
+      "id": "ROUTE-0004-TFL73-SOUTH",
+      "url": "https://tfl.gov.uk/bus/timetable/73?direction=inbound&fromId=490009498W&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2026-12-31",
+      "verified_claim": "תזמון יום חול ב־73: Euston Square P עד Capper Street N, כשלוש דקות. מכיוון British Library, דקה 6 עד דקה 9."
+    },
+    {
+      "id": "ROUTE-0004-TFL73-SOUTH-FREQUENCY",
+      "url": "https://tfl.gov.uk/bus/timetable/73?fromId=490000078P",
+      "checked_at": "2026-12-31",
+      "verified_claim": "תדירות 5–9 דקות ביציאה מ־Euston Square P ברוב שעות היום."
+    },
+    {
+      "id": "ROUTE-0004-TFL73-RETURN",
+      "url": "https://tfl.gov.uk/bus/timetable/73?direction=outbound&fromId=490000089A&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2026-12-31",
+      "verified_claim": "קו 73 מ־Goodge Street A אל Euston Square Q בכשלוש דקות לפי הלוח ליום חול."
+    },
+    {
+      "id": "ROUTE-0004-TFL73-RETURN-FREQUENCY",
+      "url": "https://tfl.gov.uk/bus/timetable/73/?direction=outbound&fromId=490000089A",
+      "checked_at": "2026-12-31",
+      "verified_claim": "תדירות 6–8 דקות בתחנת Goodge Street A ברוב שעות היום."
+    },
+    {
+      "id": "ROUTE-0004-TFL-EUSTON-SQUARE",
+      "url": "https://tfl.gov.uk/hub/stop/940GZZLUESQ/euston-square-underground-station/",
+      "checked_at": "2026-12-31",
+      "verified_claim": "בתחנת Euston Square יש לבדוק נגישות לפי כיוון הרציף וכניסה מעודכנת."
     }
   ],
   "entries": [
@@ -3763,18 +3817,24 @@
         "ROUTE-0004-OSM",
         "ROUTE-0004-UCL-PETRIE-ACCESS",
         "ROUTE-0004-MALET-PLACE",
-        "ROUTE-0004-TFL205-EUSTON"
+        "ROUTE-0004-TFL205-EUSTON",
+        "ROUTE-0004-UCL-SOUTH-GATE",
+        "ROUTE-0004-OSM-PETRIE-DOOR",
+        "ROUTE-0004-OSM-WELLCOME-DOOR",
+        "ROUTE-0004-TFL205-RIDE",
+        "ROUTE-0004-TFL73-SOUTH",
+        "ROUTE-0004-TFL73-SOUTH-FREQUENCY",
+        "ROUTE-0004-TFL73-RETURN",
+        "ROUTE-0004-TFL73-RETURN-FREQUENCY",
+        "ROUTE-0004-TFL-EUSTON-SQUARE"
       ],
       "scope_id": "LONDON-ROUTES",
-      "research_status": "partial",
+      "research_status": "reviewed",
       "implementation_status": "implemented",
-      "maturity": "R1",
+      "maturity": "R3",
       "image_status": "not_applicable",
-      "publication_status": "draft",
-      "gaps": [
-        "לזהות את נקודת הדלת במפה ולמדוד בין שער Malet Place לדלת, לרבות החזרה לשער.",
-        "להשלים התאמת קווי הייחוס וחלופות התחבורה, כולל אלה שמתחילות בשער פיטרי."
-      ],
+      "publication_status": "published",
+      "gaps": [],
       "last_verified": "2026-12-30",
       "species_group": null,
       "exceptional_species": false,

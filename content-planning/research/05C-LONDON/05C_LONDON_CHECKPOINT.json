@@ -30,9 +30,9 @@
       {
         "route_id": "ROUTE-0004",
         "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0004/CHECKPOINT.json",
-        "full_walking_m": 2084.9,
-        "maturity": "R1",
-        "eligible": false
+        "full_walking_m": 2366.14,
+        "maturity": "R3",
+        "eligible": true
       },
       {
         "route_id": "ROUTE-0005",
@@ -80,7 +80,8 @@
   "route_count": 9,
   "measured_primary_segments": 47,
   "eligible": [
-    "ROUTE-0005"
+    "ROUTE-0005",
+    "ROUTE-0004"
   ],
   "publication": "approved_for_main",
   "branch": "main",
@@ -95,7 +96,6 @@
       "ROUTE-0001",
       "ROUTE-0002",
       "ROUTE-0003",
-      "ROUTE-0004",
       "ROUTE-0006",
       "ROUTE-0007",
       "ROUTE-0008",
@@ -106,5 +106,26 @@
     "git_state": "main_release",
     "evidence": "Q3_RENDER_CHECK.json in each route folder",
     "approval": "שגיב אישר לפרסם את בלומסברי והולבורן בשיחה ב־31 בדצמבר 2026."
+  },
+  "route_by_route": {
+    "workflow": "one route through publication before starting the next",
+    "checked_at": "2026-12-31",
+    "published": [
+      "ROUTE-0004",
+      "ROUTE-0005"
+    ],
+    "current_route": null,
+    "approval_pending": [],
+    "remaining_drafts": [
+      "ROUTE-0001",
+      "ROUTE-0002",
+      "ROUTE-0003",
+      "ROUTE-0006",
+      "ROUTE-0007",
+      "ROUTE-0008",
+      "ROUTE-0009"
+    ],
+    "last_approved": "ROUTE-0004",
+    "last_approval": "שגיב אישר לפרסם את בלומסברי צפון בשיחה ב־31 בדצמבר 2026."
   }
 }

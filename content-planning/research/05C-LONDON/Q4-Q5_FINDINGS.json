@@ -88,9 +88,9 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0004/CHECKPOINT.json",
       "expected": "מדידת הקטע הפנימי לפי גישה רשמית והשלמת השוואת התחבורה ב־Euston Road.",
       "observed": "ההליכה מהשער לדלת פיטרי טרם נמדדה ברצף שתואם להרשאת מבקרים.",
-      "status": "open",
-      "resolution": "בדיקת המשך תועדה ב־CHECKPOINT.json וב־Q3_RENDER_CHECK.json. הממצא נשאר פתוח לפי רשימת החסמים במסלול.",
-      "verified_at": null
+      "status": "verified",
+      "resolution": "הביקורת העצמאית אימתה את דלתות וולקם ופיטרי ואת רצף הגישה דרך שער Torrington Place. הגישה לפיטרי כלולה בשני הכיוונים. החלופות נבדקו לפי מדידות הליכה ולוחות TfL. פלט Quartz אומת עם שלושה קישורי הליכה מוגבלים לרחוב.",
+      "verified_at": "2026-12-31T03:32:14+00:00"
     },
     {
       "finding_id": "Q4-0005-SOANE",

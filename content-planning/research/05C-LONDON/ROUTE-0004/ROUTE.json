@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "ROUTE-0004",
-  "route_revision": "london-05c-v2",
+  "route_revision": "london-05c-v3",
   "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
   "stops": [
     {
@@ -18,22 +18,22 @@
     {
       "entry_id": "PLACE-0025",
       "point": {
-        "lat": 51.526001,
-        "lon": -0.134239,
+        "lat": 51.5259739,
+        "lon": -0.1340195,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0004-S25",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0004-OSM-WELLCOME-DOOR",
+        "accuracy": "OSM entrance node tied to the visitor frontage. See door-approach evidence."
       },
       "visit_minutes": 60
     },
     {
       "entry_id": "PLACE-0024",
       "point": {
-        "lat": 51.522797,
-        "lon": -0.131799,
+        "lat": 51.523627,
+        "lon": -0.1327689,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0004-S24",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0004-OSM-PETRIE-DOOR",
+        "accuracy": "OSM entrance node tied to the visitor frontage. See door-approach evidence."
       },
       "visit_minutes": 45
     }
@@ -43,31 +43,36 @@
       "from_id": "PLACE-0023",
       "to_id": "PLACE-0025",
       "mode": "walking",
-      "distance_m": 676,
-      "duration_s": 541,
+      "distance_m": 698,
+      "duration_s": 558,
       "source_ref": "ROUTE-0004-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/02-23-25.json",
+      "checked_at": "2026-12-31",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/10-02-replay.json",
       "access": "verified",
-      "transit_alternative": null,
-      "transit_check": "pending",
-      "baseline_walk_m": null,
+      "transit_alternative": {
+        "source_ref": "ROUTE-0004-TFL205-EUSTON",
+        "walk_m": 320,
+        "wait_s": 780,
+        "ride_s": 300
+      },
+      "transit_check": "alternative_found",
+      "baseline_walk_m": 673,
       "detour_reason": null
     },
     {
       "from_id": "PLACE-0025",
       "to_id": "PLACE-0024",
       "mode": "walking",
-      "distance_m": 681,
-      "duration_s": 549,
+      "distance_m": 821,
+      "duration_s": 661,
       "source_ref": "ROUTE-0004-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/03-25-24.json",
-      "access": "uncertain",
+      "checked_at": "2026-12-31",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/10-03-replay.json",
+      "access": "verified",
       "transit_alternative": null,
-      "transit_check": "pending",
-      "baseline_walk_m": null,
-      "detour_reason": "הצמדת התוואי לטיילת הציבורית ולמעברים שהוגדרו מראש. אין להסתמך על קיצורי דרך של מנוע הניווט."
+      "transit_check": "no_practical_alternative",
+      "baseline_walk_m": 631,
+      "detour_reason": "דרך מדרכות Gower Street ו־Torrington Place, דרך שער המבקרים הדרומי. כך נמנעים ממעברים פנימיים בקמפוס."
     }
   ],
   "sources": [
@@ -124,26 +129,77 @@
       "url": "https://tfl.gov.uk/bus/timetable/205/?direction=inbound&fromId=490009498W",
       "checked_at": "2026-12-30",
       "verified_claim": "קו 205 מערבה מתחנת British Library B לאורך Euston Road. בשעות היום מרווח של 9–13 דקות."
+    },
+    {
+      "id": "ROUTE-0004-UCL-SOUTH-GATE",
+      "url": "https://www.ucl.ac.uk/engage/sites/engage/files/project-bricks-mortals-podcast-transcript.pdf#page=7",
+      "checked_at": "2026-12-31",
+      "verified_claim": "סיור ההליכה של UCL מוליך מ־Torrington Place דרך שער הברזל ל־Malet Place ועד דלת פיטרי בצד שמאל."
+    },
+    {
+      "id": "ROUTE-0004-OSM-PETRIE-DOOR",
+      "url": "https://www.openstreetmap.org/node/1448848430",
+      "checked_at": "2026-12-31",
+      "verified_claim": "נקודת דלת על מעטפת מבנה פיטרי ובשפת רחבת הולכי הרגל של Malet Place, 51.523627, -0.1327689."
+    },
+    {
+      "id": "ROUTE-0004-OSM-WELLCOME-DOOR",
+      "url": "https://www.openstreetmap.org/node/2617821322",
+      "checked_at": "2026-12-31",
+      "verified_claim": "דלת Wellcome Collection ב־183 Euston Road, על חזית המבנה."
+    },
+    {
+      "id": "ROUTE-0004-TFL205-RIDE",
+      "url": "https://tfl.gov.uk/bus/timetable/205?direction=inbound&fromId=490004937W&intervalId=0&selectedDate=daily",
+      "checked_at": "2026-12-31",
+      "verified_claim": "בלוח יום: British Library B בדקה 9 ו־Euston Station H בדקה 14. כחמש דקות נסיעה במקטע."
+    },
+    {
+      "id": "ROUTE-0004-TFL73-SOUTH",
+      "url": "https://tfl.gov.uk/bus/timetable/73?direction=inbound&fromId=490009498W&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2026-12-31",
+      "verified_claim": "תזמון יום חול ב־73: Euston Square P עד Capper Street N, כשלוש דקות. מכיוון British Library, דקה 6 עד דקה 9."
+    },
+    {
+      "id": "ROUTE-0004-TFL73-SOUTH-FREQUENCY",
+      "url": "https://tfl.gov.uk/bus/timetable/73?fromId=490000078P",
+      "checked_at": "2026-12-31",
+      "verified_claim": "תדירות 5–9 דקות ביציאה מ־Euston Square P ברוב שעות היום."
+    },
+    {
+      "id": "ROUTE-0004-TFL73-RETURN",
+      "url": "https://tfl.gov.uk/bus/timetable/73?direction=outbound&fromId=490000089A&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2026-12-31",
+      "verified_claim": "קו 73 מ־Goodge Street A אל Euston Square Q בכשלוש דקות לפי הלוח ליום חול."
+    },
+    {
+      "id": "ROUTE-0004-TFL73-RETURN-FREQUENCY",
+      "url": "https://tfl.gov.uk/bus/timetable/73/?direction=outbound&fromId=490000089A",
+      "checked_at": "2026-12-31",
+      "verified_claim": "תדירות 6–8 דקות בתחנת Goodge Street A ברוב שעות היום."
+    },
+    {
+      "id": "ROUTE-0004-TFL-EUSTON-SQUARE",
+      "url": "https://tfl.gov.uk/hub/stop/940GZZLUESQ/euston-square-underground-station/",
+      "checked_at": "2026-12-31",
+      "verified_claim": "בתחנת Euston Square יש לבדוק נגישות לפי כיוון הרציף וכניסה מעודכנת."
     }
   ],
-  "walking_total_m": 1357,
-  "walking_total_s": 1090,
+  "walking_total_m": 1519,
+  "walking_total_s": 1219,
   "visit_total_minutes": 155,
   "transit_total_s": 0,
   "route_summary": "נתחיל בתצוגת האוצרות של הספרייה הבריטית, נעצור באוסף וולקם ונגיע למוזיאון פיטרי בקמפוס UCL. שלושתם מציגים דרכים שונות לשמור ידע ולהעמיד אותו לעיון הציבור.",
   "complexity": "ordinary",
   "extended_checks": [],
-  "material_blockers": [
-    "לזהות את נקודת הדלת במפה ולמדוד בין שער Malet Place לדלת, לרבות החזרה לשער.",
-    "להשלים התאמת קווי הייחוס וחלופות התחבורה, כולל אלה שמתחילות בשער פיטרי."
-  ],
+  "material_blockers": [],
   "recheck_before_visit": [
     "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
     "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
   ],
-  "maturity": "R1",
-  "independent_qa": "pending",
-  "human_approval": null,
+  "maturity": "R3",
+  "independent_qa": "passed",
+  "human_approval": "שגיב אישר לפרסם את בלומסברי צפון בשיחה ב־31 בדצמבר 2026.",
   "verification_method": "online",
-  "publication_status": "draft"
+  "publication_status": "published"
 }

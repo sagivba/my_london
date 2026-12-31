@@ -20,6 +20,12 @@ test("missing explicit section or no approved walking link fails closed", () => 
   assert.deepEqual(reviewedWalkingLinks(root(heading("מקורות"), anchor(first))), [])
   assert.deepEqual(reviewedWalkingLinks(root(heading("תוואי וניווט"), anchor("https://maps.app.goo.gl/x"))), [])
 })
+test("Quartz heading wrappers preserve the reviewed navigation section boundary", () => {
+  const wrapped = (label) => el("div", [heading(label)], { className: ["el-h2"] })
+  const tree = root(wrapped("תוואי וניווט"), el("div", [el("p", [anchor(first)])]),
+    wrapped("מקורות"), el("div", [el("p", [anchor(second)])]))
+  assert.deepEqual(reviewedWalkingLinks(tree), [{ label: "הליכה", url: first }])
+})
 test("only exact HTTPS Google walking URLs with coordinate endpoints and at most three waypoints", () => {
   assert.equal(isReviewedWalkingUrl(first), true)
   assert.equal(isReviewedWalkingUrl(prefix + "&waypoints=1%2C2%7C3%2C4%7C5%2C6"), true)

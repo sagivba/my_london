@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-12-31",
+  "viewport": "390x844",
+  "purpose": "Street legs only. Google may choose other crossings from the measured paths.",
+  "links": [
+    {
+      "url": "https://www.google.com/maps/dir/?api=1&origin=51.529059%2C-0.127264&destination=51.5259739%2C-0.1340195&travelmode=walking",
+      "http": 200,
+      "final_url": "https://www.google.com/maps/dir/?api=1&origin=51.529059%2C-0.127264&destination=51.5259739%2C-0.1340195&travelmode=walking",
+      "summary": [
+        "9 min",
+        "via Euston Rd./A501",
+        "11 min",
+        "via Endsleigh Gardens and Euston Rd./A501"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps/dir/?api=1&origin=51.5259739%2C-0.1340195&destination=51.5227968%2C-0.1317987&travelmode=walking",
+      "http": 200,
+      "final_url": "https://www.google.com/maps/dir/?api=1&origin=51.5259739%2C-0.1340195&destination=51.5227968%2C-0.1317987&travelmode=walking",
+      "summary": [
+        "9 min",
+        "via Gower St",
+        "10 min",
+        "via Gower Pl",
+        "9 min"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps/dir/?api=1&origin=51.5227968%2C-0.1317987&destination=51.525539%2C-0.135895&travelmode=walking",
+      "http": 200,
+      "final_url": "https://www.google.com/maps/dir/?api=1&origin=51.5227968%2C-0.1317987&destination=51.525539%2C-0.135895&travelmode=walking",
+      "summary": [
+        "3 min",
+        "6 min",
+        "3 min",
+        "6 min",
+        "via Gower St"
+      ]
+    }
+  ]
+}

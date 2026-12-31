@@ -1,13 +1,13 @@
 {
   "date": "2026-12-31",
-  "environment": "Isolated local Quartz preview of drafts",
-  "leaflet": "1.9.4, integrity-verified pinned bytes",
+  "environment": "Quartz 5.4.2 route-only preview; verified Google Maps links in body and map controls",
+  "leaflet": "1.9.4",
   "viewports": {
     "390x844": {
       "http": 200,
       "locations": 3,
-      "walkingLinksInBody": 0,
-      "buttons": 0,
+      "walkingLinksInBody": 3,
+      "buttons": 3,
       "attribution": "Leaflet | © OpenStreetMap",
       "segments": 7,
       "tiles": 4,
@@ -23,8 +23,8 @@
     "1366x768": {
       "http": 200,
       "locations": 3,
-      "walkingLinksInBody": 0,
-      "buttons": 0,
+      "walkingLinksInBody": 3,
+      "buttons": 3,
       "attribution": "Leaflet | © OpenStreetMap",
       "segments": 7,
       "tiles": 12,
@@ -40,8 +40,8 @@
     "no_javascript": {
       "http": 200,
       "locations": 3,
-      "walkingLinksInBody": 0,
-      "buttons": 0,
+      "walkingLinksInBody": 3,
+      "buttons": 3,
       "attribution": null,
       "segments": 0,
       "tiles": 0,

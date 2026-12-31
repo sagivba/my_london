@@ -4,6 +4,8 @@ export type WalkingLink = { label: string; url: string }
 const children = (node: Node): Node[] =>
   "children" in node && Array.isArray(node.children) ? (node as Parent).children : []
 const isElement = (node: Node): node is Element => node.type === "element"
+const isSectionHeading = (node: Node): node is Element =>
+  isElement(node) && (node.tagName === "h1" || node.tagName === "h2")
 const text = (node: Node, skipAnchor = false): string =>
   node.type === "text" ? (node as Text).value :
     skipAnchor && isElement(node) && node.tagName === "a" ? "" :
@@ -56,8 +58,10 @@ export function reviewedWalkingLinks(tree: Node): WalkingLink[] {
     }
   }
   for (const node of children(tree)) {
-    if (isElement(node) && (node.tagName === "h1" || node.tagName === "h2")) {
-      inNavigation = node.tagName === "h2" && text(node, true).trim() === "תוואי וניווט"
+    // Quartz wraps article headings before this component receives the rendered tree.
+    const heading = isSectionHeading(node) ? node : children(node).find(isSectionHeading)
+    if (heading) {
+      inNavigation = heading.tagName === "h2" && text(heading, true).trim() === "תוואי וניווט"
     } else if (inNavigation) {
       collect(node)
     }

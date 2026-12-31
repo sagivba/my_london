@@ -6,18 +6,15 @@
   "checked_at": "2026-12-30",
   "verification_method": "online",
   "season": "spring",
-  "publication_status": "draft",
-  "maturity": "R1",
-  "full_walking_m": 2084.9,
-  "full_walking_s": 1676.0,
+  "publication_status": "published",
+  "maturity": "R3",
+  "full_walking_m": 2366.14,
+  "full_walking_s": 1900.992,
   "visit_minutes": 155,
   "transport_segments_included": true,
   "route_access_and_recheck": [
-    "המדידה מסתיימת בשער Malet Place מכיוון Torrington Place. בהמשך לכו לדלת המוזיאון ב־Malet Place. אם נדרשת מעלית, צלצלו בפעמון Museum מימין לדלת. צוות המוזיאון יכוון למעלית בספריית המדעים הסמוכה.",
-    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
-    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
-    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
-    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+    "מ־Torrington Place נכנסים בשער Malet Place בשעות ביקור פיטרי. חוזרים באותו שער. בדקו עבודות זמניות, סגירת השער ושעות הביקור.",
+    "הכניסה הראשית לפיטרי במדרגות. מי שזקוק לגישה במעלית יכול לצלצל בפעמון Museum לקבלת ליווי דרך ספריית המדעים."
   ],
   "points": {
     "KC": {
@@ -31,8 +28,8 @@
       "label": "הספרייה הבריטית"
     },
     "25": {
-      "lat": 51.526001,
-      "lon": -0.134239,
+      "lat": 51.5259739,
+      "lon": -0.1340195,
       "label": "מוזיאון וולקום"
     },
     "GOW": {
@@ -41,14 +38,19 @@
       "label": "GOW"
     },
     "24": {
-      "lat": 51.522797,
-      "lon": -0.131799,
+      "lat": 51.523627,
+      "lon": -0.1327689,
       "label": "מוזיאון פטרי לארכיאולוגיה מצרית"
     },
     "ES": {
       "lat": 51.525539,
       "lon": -0.135895,
       "label": "Euston Square"
+    },
+    "MG": {
+      "lat": 51.522797,
+      "lon": -0.131799,
+      "label": "שער Malet Place מכיוון Torrington Place"
     }
   },
   "segments": [
@@ -57,50 +59,49 @@
       "end": "23",
       "distance_m": 153,
       "duration_s": 122.3,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/01-KC-23.json",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/10-01-replay.json",
       "access": "verified",
-      "baseline_walk_m": null,
+      "baseline_walk_m": 152.736,
       "transit_review": "not_required"
     },
     {
       "start": "23",
       "end": "25",
-      "distance_m": 675.9,
-      "duration_s": 540.7,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/02-23-25.json",
+      "distance_m": 697.755,
+      "duration_s": 558.184,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/10-02-replay.json",
       "access": "verified",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "baseline_walk_m": 672.851,
+      "transit_review": "alternative_found"
     },
     {
       "start": "25",
       "end": "24",
-      "distance_m": 680.7,
-      "duration_s": 548.7,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/03-25-24.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "distance_m": 821.32,
+      "duration_s": 661.196,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/10-03-replay.json",
+      "access": "verified",
+      "baseline_walk_m": 631.458,
+      "transit_review": "no_practical_alternative"
     },
     {
       "start": "24",
       "end": "ES",
-      "distance_m": 575.3,
-      "duration_s": 464.3,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/04-24-ES.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "distance_m": 694.065,
+      "duration_s": 559.312,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0004/10-04-replay.json",
+      "access": "verified",
+      "baseline_walk_m": 594.765,
+      "transit_review": "no_practical_alternative"
     }
   ],
   "alternatives": {},
   "google_directions_candidates": [
-    "https://www.google.com/maps/dir/?api=1&origin=51.529918%2C-0.126594&destination=51.529059%2C-0.127264&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.529059%2C-0.127264&destination=51.526001%2C-0.134239&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.526001%2C-0.134239&destination=51.522797%2C-0.131799&travelmode=walking&waypoints=51.523735%2C-0.134804",
-    "https://www.google.com/maps/dir/?api=1&origin=51.522797%2C-0.131799&destination=51.525539%2C-0.135895&travelmode=walking&waypoints=51.523735%2C-0.134804"
+    "https://www.google.com/maps/dir/?api=1&origin=51.529059%2C-0.127264&destination=51.5259739%2C-0.1340195&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.5259739%2C-0.1340195&destination=51.5227968%2C-0.1317987&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.5227968%2C-0.1317987&destination=51.525539%2C-0.135895&travelmode=walking"
   ],
-  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "google_directions_status": "שלושה קישורי הליכה נבדקו בנייד ברחובות הציבוריים, עד שער הקמפוס וממנו. המעבר בשער והגישה לדלת פיטרי מוצגים במפה ובהוראות הטקסט.",
   "osm_anchors": {
     "23": {
       "original_position": [
@@ -112,19 +113,19 @@
     },
     "24": {
       "original_position": [
-        51.5227968,
-        -0.1317987
+        51.523627,
+        -0.1327689
       ],
-      "map_label": "Malet Place visitor gate from Torrington Place",
-      "osm_node": "185620597"
+      "map_label": "Petrie Museum main door from Malet Place",
+      "osm_node": "1448848430"
     },
     "25": {
       "original_position": [
-        51.52586,
-        -0.13411
+        51.5259739,
+        -0.1340195
       ],
-      "map_label": "183 Euston Road visitor frontage",
-      "osm_node": null
+      "map_label": "Wellcome Collection entrance, 183 Euston Road",
+      "osm_node": "2617821322"
     },
     "KC": {
       "original_position": [
@@ -151,16 +152,13 @@
       "osm_node": null
     }
   },
-  "transit_review": "הקטע הארוך הוא לאורך Euston Road. אפשר להתחיל ב־Euston אם מדלגים על הספרייה, או לבדוק אוטובוס על Euston Road. אין כאן זמן המתנה שנבדק לתאריך מסוים.",
+  "transit_review": "205 נבדק כחלופה בין הספרייה לוולקם. בשני המקטעים ליד פיטרי קו 73 כמעט שאינו מקצר את ההליכה.",
   "required_place_entries": [
     "PLACE-0023",
     "PLACE-0025",
     "PLACE-0024"
   ],
-  "remaining_blockers": [
-    "לזהות את נקודת הדלת במפה ולמדוד בין שער Malet Place לדלת, לרבות החזרה לשער.",
-    "להשלים התאמת קווי הייחוס וחלופות התחבורה, כולל אלה שמתחילות בשער פיטרי."
-  ],
+  "remaining_blockers": [],
   "followup_sources": [
     {
       "id": "ROUTE-0004-UCL-PETRIE-ACCESS",
@@ -192,31 +190,75 @@
         9,
         13
       ],
-      "remaining": "יש לאמת את משך הנסיעה בלוח בכיוון מערב.",
       "source_ref": "ROUTE-0004-TFL205-EUSTON",
-      "walk_m": 297.9,
-      "walk_s": 238.2,
+      "walk_m": 319.8,
+      "walk_s": 255.7,
       "evidence": [
         "content-planning/research/05C-LONDON/ROUTE-0004/06-bus-walk-library-stop.json",
         "content-planning/research/05C-LONDON/ROUTE-0004/07-bus-walk-euston-wellcome.json"
+      ],
+      "ride_s": 300,
+      "wait_s": 780,
+      "ride_source_ref": "ROUTE-0004-TFL205-RIDE",
+      "includes_wellcome_door_approach": "content-planning/research/05C-LONDON/ROUTE-0004/08-05C-door-approaches.json"
+    },
+    {
+      "from_point": "25",
+      "to_point": "24",
+      "line": "73",
+      "boarding": "Euston Square P",
+      "alighting": "Capper Street N",
+      "walk_m": 792.9,
+      "walk_s": 634.2,
+      "ride_s": 180,
+      "headway_range_minutes": [
+        5,
+        9
+      ],
+      "source_ref": "ROUTE-0004-TFL73-SOUTH",
+      "frequency_ref": "ROUTE-0004-TFL73-SOUTH-FREQUENCY",
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0004/09-wc-euston-p.json",
+        "content-planning/research/05C-LONDON/ROUTE-0004/09-capper-malet-south.json",
+        "content-planning/research/05C-LONDON/ROUTE-0004/08-05C-door-approaches.json"
+      ]
+    },
+    {
+      "from_point": "24",
+      "to_point": "ES",
+      "line": "73",
+      "boarding": "Goodge Street A",
+      "alighting": "Euston Square Q",
+      "walk_m": 694.3,
+      "walk_s": 555.5,
+      "ride_s": 180,
+      "headway_range_minutes": [
+        6,
+        8
+      ],
+      "source_ref": "ROUTE-0004-TFL73-RETURN",
+      "frequency_ref": "ROUTE-0004-TFL73-RETURN-FREQUENCY",
+      "evidence": [
+        "content-planning/research/05C-LONDON/ROUTE-0004/09-malet-south-goodge-a.json",
+        "content-planning/research/05C-LONDON/ROUTE-0004/09-euston-q-station.json",
+        "content-planning/research/05C-LONDON/ROUTE-0004/08-05C-door-approaches.json"
       ]
     }
   ],
   "followup_quality": {
     "checked_at": "2026-12-31",
-    "route_sha256": "2e60b7acdfdce284cce64b5e3163bae4459b64258861ee63f1254a31a8935c91",
-    "page_sha256": "edfaf4c9ab2c0f02277ffa54e20c65b748b8e0bfa99540e55f3551f4c747601f",
+    "route_sha256": "c91ef933f622c884927eaba117aa6b44342316ee7d267cec7ee86eef89c34f61",
+    "page_sha256": "9e013c974c8ed777a20791a76dbc24c8cd5419399de3d76c4231097c7f4bdcc2",
     "walking_limit_m": 5000,
     "route_schema_and_staged_pages": "pass",
     "q3_release": "pass_draft_exclusion",
     "q3_render": "pass",
-    "q4": "open",
-    "q5": "partial",
-    "r2": "blocked",
-    "r3": "blocked",
-    "q4_open_findings": [
-      "Q4-0004-DOOR"
-    ],
+    "q4": "pass_independent",
+    "q5": "verified",
+    "r2": "pass",
+    "r3": "pass",
+    "q4_open_findings": [],
     "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0004/Q3_RENDER_CHECK.json"
-  }
+  },
+  "publication_approval": "שגיב אישר לפרסם את בלומסברי צפון בשיחה ב־31 בדצמבר 2026."
 }
