@@ -74,6 +74,36 @@
         "ROUTE-0008",
         "ROUTE-0009"
       ]
+    },
+    {
+      "id": "LONDON-NATURE-REUSE",
+      "description": "23 ערכי מין קיימים מתוך 95 בקטלוג 05D; תוכן כללי בלבד שאושר לשימוש חוזר",
+      "denominator_known": true,
+      "entry_ids": [
+        "NATURE-0005",
+        "NATURE-0006",
+        "NATURE-0007",
+        "NATURE-0046",
+        "NATURE-0051",
+        "NATURE-0055",
+        "NATURE-0058",
+        "NATURE-0059",
+        "NATURE-0060",
+        "NATURE-0062",
+        "NATURE-0063",
+        "NATURE-0064",
+        "NATURE-0065",
+        "NATURE-0068",
+        "NATURE-0069",
+        "NATURE-0071",
+        "NATURE-0072",
+        "NATURE-0075",
+        "NATURE-0077",
+        "NATURE-0084",
+        "NATURE-0087",
+        "NATURE-0088",
+        "NATURE-0095"
+      ]
     }
   ],
   "sources": [
@@ -1822,6 +1852,144 @@
       "url": "https://tfl.gov.uk/bus/timetable/129?fromId=490006196G",
       "checked_at": "2026-12-31",
       "verified_claim": "National Maritime Museum G to Greenwich Town Centre/Nelson Road (E), timetable every 5–9 min 08:00–20:00; adjacent stops, off-peak 0 min rounded in TfL timetable; allow about 1 min as planning estimate. Ride order: https://tfl.gov.uk/bus/timetable/129?fromId=490006196G&intervalId=0&selectedDate=mondaytofriday"
+    },
+    {
+      "id": "NATURE-0005-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Flora/European-Beech.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0006-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Flora/Horse-Chestnut.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0007-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Flora/European-Hornbeam.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0046-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Flora/Common-Reed.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0051-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Birds/Mute-Swan.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0055-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Anas-platyrhynchos.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0058-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Birds/Eurasian-Coot.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0059-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Birds/Great-Crested-Grebe.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0060-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Ardea-cinerea.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0062-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Columba-livia.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0063-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Columba-palumbus.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0064-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Psittacula-krameri.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0065-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Dendrocopos-major.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0068-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Birds/Eurasian-Jackdaw.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0069-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Birds/Eurasian-Magpie.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0071-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Parus-major.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0072-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Cyanistes-caeruleus.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0075-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Turdus-merula.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0077-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Birds/House-Sparrow.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0084-REUSE",
+      "url": "https://github.com/sagivba/my_rome/blob/634628b6c9eb631955a645ae89e827d5c480a2e8/60-Nature/nature/Vulpes-vulpes.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0087-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Mammals/Soprano-Pipistrelle.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0088-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Mammals/Common-Noctule.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "NATURE-0095-REUSE",
+      "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Reptiles/Slow-Worm.md",
+      "checked_at": "2026-12-31",
+      "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
     }
   ],
   "entries": [
@@ -4077,6 +4245,696 @@
       "exceptional_species": false,
       "exception_reason": null,
       "publication_exception": "ROUTE-0009:london-05c-v3:2026-12-31:manual-review"
+    },
+    {
+      "id": "NATURE-0005",
+      "kind": "species",
+      "name_he": "אשור אירופי",
+      "name": "European Beech",
+      "name_local": "European Beech",
+      "aliases": [
+        "Fagus sylvatica"
+      ],
+      "area": null,
+      "path": "60-Nature/Fagus-sylvatica.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0005-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "flora",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0006",
+      "kind": "species",
+      "name_he": "ערמון הסוסים",
+      "name": "Horse Chestnut",
+      "name_local": "Horse Chestnut",
+      "aliases": [
+        "Aesculus hippocastanum"
+      ],
+      "area": null,
+      "path": "60-Nature/Aesculus-hippocastanum.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0006-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "flora",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0007",
+      "kind": "species",
+      "name_he": "קרפינוס מצוי",
+      "name": "European Hornbeam",
+      "name_local": "European Hornbeam",
+      "aliases": [
+        "Carpinus betulus"
+      ],
+      "area": null,
+      "path": "60-Nature/Carpinus-betulus.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0007-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "flora",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0046",
+      "kind": "species",
+      "name_he": "קנה מצוי",
+      "name": "Common Reed",
+      "name_local": "Common Reed",
+      "aliases": [
+        "Phragmites australis"
+      ],
+      "area": null,
+      "path": "60-Nature/Phragmites-australis.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0046-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "flora",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0051",
+      "kind": "species",
+      "name_he": "ברבור מצוי",
+      "name": "Mute Swan",
+      "name_local": "Mute Swan",
+      "aliases": [
+        "Cygnus olor"
+      ],
+      "area": null,
+      "path": "60-Nature/Cygnus-olor.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0051-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0055",
+      "kind": "species",
+      "name_he": "ברכייה",
+      "name": "Mallard",
+      "name_local": "Mallard",
+      "aliases": [
+        "Anas platyrhynchos"
+      ],
+      "area": null,
+      "path": "60-Nature/Anas-platyrhynchos.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0055-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0058",
+      "kind": "species",
+      "name_he": "אגמית מצויה",
+      "name": "Eurasian Coot",
+      "name_local": "Eurasian Coot",
+      "aliases": [
+        "Fulica atra"
+      ],
+      "area": null,
+      "path": "60-Nature/Fulica-atra.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0058-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0059",
+      "kind": "species",
+      "name_he": "טבלן מצויץ",
+      "name": "Great Crested Grebe",
+      "name_local": "Great Crested Grebe",
+      "aliases": [
+        "Podiceps cristatus"
+      ],
+      "area": null,
+      "path": "60-Nature/Podiceps-cristatus.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0059-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0060",
+      "kind": "species",
+      "name_he": "אנפה אפורה",
+      "name": "Grey heron",
+      "name_local": "Grey heron",
+      "aliases": [
+        "Ardea cinerea"
+      ],
+      "area": null,
+      "path": "60-Nature/Ardea-cinerea.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0060-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0062",
+      "kind": "species",
+      "name_he": "יונת סלעים (אוכלוסייה עירונית)",
+      "name": "Rock dove",
+      "name_local": "Rock dove",
+      "aliases": [
+        "Columba livia"
+      ],
+      "area": null,
+      "path": "60-Nature/Columba-livia.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0062-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0063",
+      "kind": "species",
+      "name_he": "יונת ענק",
+      "name": "Common wood pigeon",
+      "name_local": "Common wood pigeon",
+      "aliases": [
+        "Columba palumbus"
+      ],
+      "area": null,
+      "path": "60-Nature/Columba-palumbus.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0063-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0064",
+      "kind": "species",
+      "name_he": "דררה מצויה",
+      "name": "Rose-ringed parakeet",
+      "name_local": "Rose-ringed parakeet",
+      "aliases": [
+        "Psittacula krameri"
+      ],
+      "area": null,
+      "path": "60-Nature/Psittacula-krameri.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0064-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0065",
+      "kind": "species",
+      "name_he": "נקר עקוד גדול",
+      "name": "Great spotted woodpecker",
+      "name_local": "Great spotted woodpecker",
+      "aliases": [
+        "Dendrocopos major"
+      ],
+      "area": null,
+      "path": "60-Nature/Dendrocopos-major.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0065-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0068",
+      "kind": "species",
+      "name_he": "קאק",
+      "name": "Eurasian Jackdaw",
+      "name_local": "Eurasian Jackdaw",
+      "aliases": [
+        "Coloeus monedula"
+      ],
+      "area": null,
+      "path": "60-Nature/Coloeus-monedula.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0068-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0069",
+      "kind": "species",
+      "name_he": "עקעק זנבתן",
+      "name": "Eurasian Magpie",
+      "name_local": "Eurasian Magpie",
+      "aliases": [
+        "Pica pica"
+      ],
+      "area": null,
+      "path": "60-Nature/Pica-pica.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0069-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0071",
+      "kind": "species",
+      "name_he": "ירגזי מצוי",
+      "name": "Great tit",
+      "name_local": "Great tit",
+      "aliases": [
+        "Parus major"
+      ],
+      "area": null,
+      "path": "60-Nature/Parus-major.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0071-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0072",
+      "kind": "species",
+      "name_he": "ירגזי כחול",
+      "name": "Eurasian blue tit",
+      "name_local": "Eurasian blue tit",
+      "aliases": [
+        "Cyanistes caeruleus"
+      ],
+      "area": null,
+      "path": "60-Nature/Cyanistes-caeruleus.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0072-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0075",
+      "kind": "species",
+      "name_he": "שחרור",
+      "name": "Common blackbird",
+      "name_local": "Common blackbird",
+      "aliases": [
+        "Turdus merula"
+      ],
+      "area": null,
+      "path": "60-Nature/Turdus-merula.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0075-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0077",
+      "kind": "species",
+      "name_he": "דרור הבית",
+      "name": "House Sparrow",
+      "name_local": "House Sparrow",
+      "aliases": [
+        "Passer domesticus"
+      ],
+      "area": null,
+      "path": "60-Nature/Passer-domesticus.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0077-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0084",
+      "kind": "species",
+      "name_he": "שועל מצוי",
+      "name": "Red fox",
+      "name_local": "Red fox",
+      "aliases": [
+        "Vulpes vulpes"
+      ],
+      "area": null,
+      "path": "60-Nature/Vulpes-vulpes.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0084-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "mammals",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0087",
+      "kind": "species",
+      "name_he": "עטלפון סופרן",
+      "name": "Soprano Pipistrelle",
+      "name_local": "Soprano Pipistrelle",
+      "aliases": [
+        "Pipistrellus pygmaeus"
+      ],
+      "area": null,
+      "path": "60-Nature/Pipistrellus-pygmaeus.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0087-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "mammals",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0088",
+      "kind": "species",
+      "name_he": "עטלף לילן מצוי",
+      "name": "Common Noctule",
+      "name_local": "Common Noctule",
+      "aliases": [
+        "Nyctalus noctula"
+      ],
+      "area": null,
+      "path": "60-Nature/Nyctalus-noctula.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0088-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "mammals",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0095",
+      "kind": "species",
+      "name_he": "קמטן שביר",
+      "name": "Slow Worm",
+      "name_local": "Slow Worm",
+      "aliases": [
+        "Anguis fragilis"
+      ],
+      "area": null,
+      "path": "60-Nature/Anguis-fragilis.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "NATURE-0095-REUSE"
+      ],
+      "scope_id": "LONDON-NATURE-REUSE",
+      "research_status": "reviewed",
+      "implementation_status": "implemented",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "published",
+      "gaps": [
+        "תוכן כללי מאושר ע״י בעל האתר; אימות תחנות תצפית ועונתיות בלונדון טרם הושלם."
+      ],
+      "last_verified": "2026-12-31",
+      "species_group": "reptiles",
+      "exceptional_species": false,
+      "exception_reason": null
     }
   ]
 }

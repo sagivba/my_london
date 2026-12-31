@@ -1142,3 +1142,179 @@ images:
     manifest_cache_refs:
     - 882d6d37f72a179077f7.json
   modifications: הקטנה בתצוגת Wikimedia
+- page: 60-Nature/Fagus-sylvatica.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Fagus%20sylvatica.png?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Fagus_sylvatica.png
+  creator: Lisa Nicvert
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-08-29'
+  entry_id: NATURE-0005
+- page: 60-Nature/Aesculus-hippocastanum.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Aesculus%20Hippocastanum.png?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Aesculus_Hippocastanum.png
+  creator: Andrikkos
+  license: Public Domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-08-29'
+  entry_id: NATURE-0006
+- page: 60-Nature/Carpinus-betulus.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Carpinus%20betulus.png?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Carpinus_betulus.png
+  creator: Lisa Nicvert
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-08-29'
+  entry_id: NATURE-0007
+- page: 60-Nature/Phragmites-australis.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Phragmites%20australis%20sl11.jpg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Phragmites_australis_sl11.jpg
+  creator: Stefan.lefnaer
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-08-29'
+  entry_id: NATURE-0046
+- page: 60-Nature/Cygnus-olor.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Mute%20swan%20%28Cygnus%20olor%29.jpg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Mute_swan_(Cygnus_olor).jpg
+  creator: Aidan Gribble
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-08-28'
+  entry_id: NATURE-0051
+- page: 60-Nature/Anas-platyrhynchos.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Mallard_Anas_platyrhynchos.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Mallard_Anas_platyrhynchos.jpg
+  creator: Andreas Trepte
+  license: CC BY-SA 2.5
+  license_url: https://creativecommons.org/licenses/by-sa/2.5/
+  verification_date: '2026-12-04'
+  entry_id: NATURE-0055
+- page: 60-Nature/Fulica-atra.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Fulica%20atra-Black%20Coot.jpg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Fulica_atra-Black_Coot.jpg
+  creator: T.Voekler
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-08-28'
+  entry_id: NATURE-0058
+- page: 60-Nature/Podiceps-cristatus.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Great%20crested%20grebes%20%28Podiceps%20cristatus%29%20juvenile%20with%20adult%20Haff%20Reimech%202.jpg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Great_crested_grebes_(Podiceps_cristatus)_juvenile_with_adult_Haff_Reimech_2.jpg
+  creator: Charles J. Sharp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-08-28'
+  entry_id: NATURE-0059
+- page: 60-Nature/Ardea-cinerea.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/5/59/Ardea_cinerea_or_Grey_Heron.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Ardea_cinerea_or_Grey_Heron.jpg
+  creator: Ebla-ebla
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-03'
+  entry_id: NATURE-0060
+- page: 60-Nature/Columba-livia.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/4/49/Pigeon_Columba_livia_amk.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Pigeon_Columba_livia_amk.jpg
+  creator: AngMoKio
+  license: CC BY-SA 2.5
+  license_url: https://creativecommons.org/licenses/by-sa/2.5/
+  verification_date: '2026-12-03'
+  entry_id: NATURE-0062
+- page: 60-Nature/Columba-palumbus.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/5/57/Columba_palumbus2.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Columba_palumbus2.jpg
+  creator: Algirdas
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-04'
+  entry_id: NATURE-0063
+- page: 60-Nature/Psittacula-krameri.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Psittacula_krameri_-_male_pet.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-_male_pet.jpg
+  creator: Jhwodchuck
+  license: Public Domain
+  license_url: https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-_male_pet.jpg#Licensing
+  verification_date: '2026-12-03'
+  entry_id: NATURE-0064
+- page: 60-Nature/Dendrocopos-major.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Dendrocopos_major.png
+  source_url: https://commons.wikimedia.org/wiki/File:Dendrocopos_major.png
+  creator: ViiruPesonen
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-04'
+  entry_id: NATURE-0065
+- page: 60-Nature/Coloeus-monedula.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20Jackdaw%20Coloeus%20monedula.jpg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Eurasian_Jackdaw_Coloeus_monedula.jpg
+  creator: Иван Везенковић
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-08-28'
+  entry_id: NATURE-0068
+- page: 60-Nature/Pica-pica.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Urraca%20%28Pica%20pica%29%2C%20Almuradiel%2C%20Ciudad%20Real%2C%20Espa%C3%B1a%2C%202021-12-19%2C%20DD%2017.jpg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_17.jpg
+  creator: Diego Delso
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-08-28'
+  entry_id: NATURE-0069
+- page: 60-Nature/Parus-major.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Parus_major.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Parus_major.jpg
+  creator: Adam Kumiszcza
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0/
+  verification_date: '2026-12-04'
+  entry_id: NATURE-0071
+- page: 60-Nature/Cyanistes-caeruleus.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Cyanistes_caeruleus_116793431.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_116793431.jpg
+  creator: Michel Langeveld
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-04'
+  entry_id: NATURE-0072
+- page: 60-Nature/Turdus-merula.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/7/75/Blackbird_-_Turdus_merula_-_Male.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Blackbird_-_Turdus_merula_-_Male.jpg
+  creator: caroline legg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0/
+  verification_date: '2026-12-03'
+  entry_id: NATURE-0075
+- page: 60-Nature/Passer-domesticus.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Passer%20domesticus%20landing.jpg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Passer_domesticus_landing.jpg
+  creator: SimonWaldherr
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-08-28'
+  entry_id: NATURE-0077
+- page: 60-Nature/Pipistrellus-pygmaeus.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Pipistrellus%20pygmaeus01.jpg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Pipistrellus_pygmaeus01.jpg
+  creator: Evgeniy Yakhontov
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-08-28'
+  entry_id: NATURE-0087
+- page: 60-Nature/Nyctalus-noctula.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Nyctalus%20noctula.jpg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Nyctalus_noctula.jpg
+  creator: Mnolf
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-08-28'
+  entry_id: NATURE-0088
+- page: 60-Nature/Anguis-fragilis.md
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Anguis%20fragilis%20detail.jpeg?width=1600
+  source_url: https://commons.wikimedia.org/wiki/File:Anguis_fragilis_detail.jpeg
+  creator: Kristian Peters
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-08-28'
+  entry_id: NATURE-0095

@@ -12,6 +12,7 @@ tags: [index, trip]
 - [[Day-Trips|טיולי יום]]
 - [[Routes|מסלולים]]
 - [[People|אנשים]]
+- [[60-Nature/index|חי וצומח בלונדון]]
 - [[Practical-Trip-Index|מידע מעשי]]
 
 ## עקרונות עבודה
