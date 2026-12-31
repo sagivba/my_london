@@ -118,7 +118,7 @@
       "ROUTE-0007",
       "ROUTE-0009"
     ],
-    "current_route": "ROUTE-0009",
+    "current_route": "ROUTE-0001",
     "approval_pending": [],
     "remaining_drafts": [
       "ROUTE-0001",
@@ -129,7 +129,56 @@
     ],
     "last_approved": "ROUTE-0009",
     "last_approval": "שגיב אישר פרסום חד־פעמי של ROUTE-0009 בגרסה london-05c-v3 ברמת R2 ב־31 בדצמבר 2026 לפני בדיקה ידנית, שיבצע בעצמו. אין אישור R3, Q4 עצמאית או Q5 מלאה; החריג אינו חל על מסלולים או גרסאות אחרים.",
-    "current_status": "R2 owner exception; R3 not passed; CI/deployment pending",
-    "current_checkpoint": "content-planning/research/05C-LONDON/ROUTE-0009/CHECKPOINT.json"
+    "current_status": "ROUTE-0009 deployed; targeted follow-up saved for five remaining R1 drafts, resume ROUTE-0001 from its new checkpoint",
+    "current_checkpoint": "content-planning/research/05C-LONDON/ROUTE-0001/05C-ACCESS-ROUTE-0001-TARGETED-FOLLOWUP-20261231.md",
+    "last_deployment": {
+      "route_id": "ROUTE-0009",
+      "revision": "london-05c-v3",
+      "commit": "3ae48fef1ac44acd2da520dba24440d44961e3b9",
+      "workflow_run": 52980109771,
+      "ci_ubuntu": "success",
+      "ci_windows": "success",
+      "pages_deployment": "success",
+      "live_url": "https://sagivba.github.io/my_london/80-routes/route-0009",
+      "http_status": 200,
+      "manual_review": "deferred",
+      "r3": "not_passed"
+    },
+    "targeted_followup": {
+      "ROUTE-0001": {
+        "commit": "fa3ee35f64918578045c935e7160cb5a5ecae896",
+        "state": "R1 draft",
+        "finding": "High bridge approach independent of lift; Globe gate requires public anchor; unresolved baselines/transit",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0001/05C-ACCESS-ROUTE-0001-TARGETED-FOLLOWUP-20261231.md"
+      },
+      "ROUTE-0002": {
+        "commit": "faa93d2aba9856d38207d02255721e589e315eb3",
+        "state": "R1 draft",
+        "finding": "Canada Gate side entrance; Victoria Memorial anchor unresolved; existing 592m candidate retained",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0002/05C-ACCESS-ROUTE-0002-TARGETED-FOLLOWUP-20261231.md"
+      },
+      "ROUTE-0003": {
+        "commit": "0ab523e35c946e1da88e309fc5181fa844e8d129",
+        "state": "R1 draft",
+        "candidate_m": 1927.4,
+        "finding": "Two changed public sidewalk endpoints measured; public access/crossings and baseline remain",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0003/05C-ACCESS-ROUTE-0003-TARGETED-FOLLOWUP-20261231.md"
+      },
+      "ROUTE-0006": {
+        "commit": "980bc7658c04a6335e7107583d7976cfeb9593da",
+        "state": "R1 draft",
+        "candidate_m": 4182.9,
+        "rejected_m": 5148.6,
+        "finding": "Queensway exit candidate; check changed endpoints/access and transit",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0006/05C-ACCESS-ROUTE-0006-TARGETED-FOLLOWUP-20261231.md"
+      },
+      "ROUTE-0008": {
+        "commit": "2b903a622ad226b5159e7d98c0ccf835981b1bad",
+        "state": "R1 draft",
+        "candidate_m": 4276.1,
+        "finding": "Signalised street bypass measured; check remaining accesses and transit",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0008/05C-ACCESS-ROUTE-0008-TARGETED-FOLLOWUP-20261231.md"
+      }
+    }
   }
 }
