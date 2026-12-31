@@ -5,7 +5,7 @@ import { siteHref } from "../util/siteIdentity"
 
 export const knowledgePath = "00-Index/Knowledge"
 
-type CatalogNote = { slug: FullSlug; title: string }
+type CatalogNote = { slug: FullSlug; title: string; speciesGroup?: string }
 type CatalogProps = { current: FullSlug; allFiles: QuartzPluginData[] }
 
 const knowledgeFolders = new Set(["01-Destination", "02-Day-Trips", "60-Nature", "70-People"])
@@ -24,7 +24,12 @@ function publicCatalog(allFiles: QuartzPluginData[]) {
     if (!relativePath?.toLowerCase().endsWith(".md") || !slug || !frontmatter ||
         frontmatter.draft === true || frontmatter.type === "index" || seen.has(slug)) continue
     const folder = relativePath.split(/[/\\]/)[0]
-    const note = { slug, title: frontmatter.title || slug }
+    const group = (frontmatter as { species_group?: unknown }).species_group
+    const note: CatalogNote = {
+      slug,
+      title: frontmatter.title || slug,
+      speciesGroup: typeof group === "string" ? group : undefined,
+    }
     seen.add(slug)
 
     if (folder === "80-Routes" && frontmatter.type === "route") routes.push(note)
@@ -66,6 +71,41 @@ export function HomeStatistics({ current, allFiles }: CatalogProps) {
   )
 }
 
+const natureGroups = [
+  { id: "flora", title: "צמחים" },
+  { id: "birds", title: "ציפורים" },
+  { id: "mammals", title: "יונקים" },
+  { id: "reptiles", title: "זוחלים" },
+] as const
+
+function sortedNoteList(current: FullSlug, notes: CatalogNote[]) {
+  return (
+    <ul>
+      {[...notes].sort((left, right) => left.title.localeCompare(right.title, "he")).map(({ slug, title }) => (
+        <li key={slug}><a class="internal" href={resolveRelative(current, slug)}>{title}</a></li>
+      ))}
+    </ul>
+  )
+}
+
+function natureNoteGroups(current: FullSlug, notes: CatalogNote[]) {
+  const known = new Set<string>(natureGroups.map(group => group.id))
+  const groups = [
+    ...natureGroups.map(group => ({ ...group, notes: notes.filter(note => note.speciesGroup === group.id) })),
+    { id: "unclassified", title: "ערכי טבע נוספים", notes: notes.filter(note => !note.speciesGroup || !known.has(note.speciesGroup)) },
+  ]
+  return (
+    <div>
+      {groups.filter(group => group.notes.length > 0).map(group => (
+        <section key={group.id} aria-labelledby={`nature-${group.id}`}>
+          <h3 id={`nature-${group.id}`}>{group.title} (<bdi>{numberFormat.format(group.notes.length)}</bdi>)</h3>
+          {sortedNoteList(current, group.notes)}
+        </section>
+      ))}
+    </div>
+  )
+}
+
 export function KnowledgeCatalog({ current, allFiles }: CatalogProps) {
   const { places, routes, nature, other } = publicCatalog(allFiles)
   const sections = [
@@ -82,12 +122,10 @@ export function KnowledgeCatalog({ current, allFiles }: CatalogProps) {
           <h2 id={id}>{title}</h2>
           {notes.length === 0 ? (
             <p>עדיין אין ערכים שפורסמו בקטגוריה זו.</p>
+          ) : id === "nature" ? (
+            natureNoteGroups(current, notes)
           ) : (
-            <ul>
-              {notes.sort((left, right) => left.title.localeCompare(right.title, "he")).map(({ slug, title }) => (
-                <li key={slug}><a class="internal" href={resolveRelative(current, slug)}>{title}</a></li>
-              ))}
-            </ul>
+            sortedNoteList(current, notes)
           )}
         </section>
       ))}
