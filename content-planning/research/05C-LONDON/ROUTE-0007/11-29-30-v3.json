@@ -1,0 +1,200 @@
+{
+  "checked_at": "2026-12-31",
+  "start": "29",
+  "end": "30",
+  "source": "content-planning/research/05C-LONDON/ROUTE-0007/08-anchors-osrm-raw.json",
+  "raw_leg_index": 2,
+  "requested_positions": [
+    [
+      -0.1736505,
+      51.4968804
+    ],
+    [
+      -0.1742334,
+      51.4977643
+    ]
+  ],
+  "waypoints": [
+    {
+      "hint": "kQEajpgBGo5PAAAAAAAAAAAAAAAJAAAAKSAXQQAAAAAAAAAAyWeIP0wAAAAAAAAAAAAAAAkAAAB3AAAArVn9_7DHEQOtWf3_sMcRAwAAPwUAAAAA",
+      "location": [
+        -0.173651,
+        51.49688
+      ],
+      "name": "",
+      "distance": 0
+    },
+    {
+      "hint": "6lPqk-5T6pMoAAAAAAAAAAAAAAAAAAAAsh6aQAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAAAAAAB3AAAAZ1f9_yTLEQNnV_3_JMsRAwAAHxYAAAAA7FPqk0rZlZQAAAAARgAAAAAAAAAMAQAAAAAAAM6LBkEAAAAAhdIAQgAAAABDAAAAAAAAAAEBAAB3AAAAZ1f9_yTLEQNnV_3_JMsRAwAADxYAAAAAj0_qk-1T6pMHAAAAAAAAAAAAAAAAAAAAdlRXPwAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAAAAAAB3AAAAZ1f9_yTLEQNnV_3_JMsRAwAALwUAAAAA71Pqk0fZlZQAAAAAOAAAAAAAAAAAAAAAAAAAAHZU10AAAAAAAAAAAAAAAAA2AAAAAAAAAAAAAAB3AAAAZ1f9_yTLEQNnV_3_JMsRAwAALwUAAAAA",
+      "location": [
+        -0.174233,
+        51.497764
+      ],
+      "name": "",
+      "distance": 0
+    }
+  ],
+  "distance_m": 138.8,
+  "duration_s": 111.1,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -0.173651,
+        51.49688
+      ],
+      [
+        -0.173786,
+        51.49687
+      ],
+      [
+        -0.173781,
+        51.496832
+      ],
+      [
+        -0.173847,
+        51.496824
+      ],
+      [
+        -0.173908,
+        51.497127
+      ],
+      [
+        -0.173942,
+        51.497298
+      ],
+      [
+        -0.173995,
+        51.497561
+      ],
+      [
+        -0.174095,
+        51.497555
+      ],
+      [
+        -0.174192,
+        51.497549
+      ],
+      [
+        -0.174225,
+        51.497721
+      ],
+      [
+        -0.174233,
+        51.497764
+      ]
+    ]
+  },
+  "shortest_graph_comparison": {
+    "distance_m": 130.33307720933493,
+    "nodes": [
+      "7940805249",
+      "5000470946",
+      "25473594",
+      "6561682325",
+      "7940805233",
+      "6561682324",
+      "8014249395",
+      "8339646084",
+      "6067140588",
+      "8014249399",
+      "8014249400"
+    ],
+    "points": [
+      [
+        51.4968804,
+        -0.1736505
+      ],
+      [
+        51.4968703,
+        -0.1737855
+      ],
+      [
+        51.4971321,
+        -0.1738368
+      ],
+      [
+        51.4973056,
+        -0.1738653
+      ],
+      [
+        51.4975006,
+        -0.1739061
+      ],
+      [
+        51.4975648,
+        -0.1739173
+      ],
+      [
+        51.4975605,
+        -0.1739951
+      ],
+      [
+        51.4975549,
+        -0.1740948
+      ],
+      [
+        51.4975494,
+        -0.1741919
+      ],
+      [
+        51.4977207,
+        -0.1742249
+      ],
+      [
+        51.4977643,
+        -0.1742334
+      ]
+    ],
+    "way_sequence": [
+      "511130879",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "698770300",
+      "698770300",
+      "698770300",
+      "859819493",
+      "859819493"
+    ],
+    "ways": {
+      "859819493": {
+        "area": "yes",
+        "highway": "pedestrian",
+        "lit": "yes",
+        "smoothness": "good",
+        "surface": "paving_stones"
+      },
+      "2693172": {
+        "cycleway:both": "no",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "maxspeed:type": "sign",
+        "name": "Exhibition Road",
+        "postal_code": "SW7",
+        "sidewalk": "both",
+        "sidewalk:both:kerb": "flush",
+        "sidewalk:both:surface": "paving_stones",
+        "smoothness": "good",
+        "surface": "paving_stones",
+        "wikidata": "Q2905663"
+      },
+      "698770300": {
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "511130879": {
+        "highway": "footway",
+        "lit": "no",
+        "surface": "paving_stones"
+      }
+    },
+    "barriers": {}
+  },
+  "baseline_source": "content-planning/research/05C-LONDON/ROUTE-0007/09-public-graph.json",
+  "access": "public approach; online review; no controlled gate crossing in chosen geometry"
+}

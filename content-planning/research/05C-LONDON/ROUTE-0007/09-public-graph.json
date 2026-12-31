@@ -1,0 +1,884 @@
+{
+  "checked_at": "2026-12-31",
+  "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.1795,51.4938,-0.1725,51.5023",
+  "source_sha256": "aff2d00087afd88fd33b0c062a0a48f1453b2f493f7f0970e4fd14b3b0c2bc46",
+  "method": "Dijkstra, Haversine segment lengths, foot-compatible mapped ways, excludes private/no-access, gate, underground and non-foot cycleways; road centerlines represent sidewalk-tagged streets; polygon boundary edges only, not unrestricted area shortcuts. 33 snap 0.012m.",
+  "results": {
+    "33-3922716662": {
+      "distance_m": 274.8875778195049,
+      "nodes": [
+        "33",
+        "33-projection",
+        "20947177",
+        "13207711639",
+        "13207711623",
+        "3765173477",
+        "3765183161",
+        "13207711642",
+        "13038676297",
+        "13387418080",
+        "13387418081",
+        "13387418084",
+        "13387418082",
+        "13387418083",
+        "3922716662"
+      ],
+      "points": [
+        [
+          51.50114,
+          -0.178161
+        ],
+        [
+          51.50113999987553,
+          -0.17816083012945064
+        ],
+        [
+          51.5012617,
+          -0.1781606
+        ],
+        [
+          51.5015011,
+          -0.1781452
+        ],
+        [
+          51.5015014,
+          -0.1781006
+        ],
+        [
+          51.501498,
+          -0.1777539
+        ],
+        [
+          51.5014991,
+          -0.1770989
+        ],
+        [
+          51.5015024,
+          -0.1768881
+        ],
+        [
+          51.5015026,
+          -0.1768438
+        ],
+        [
+          51.5015029,
+          -0.1767901
+        ],
+        [
+          51.5015027,
+          -0.1767173
+        ],
+        [
+          51.5015054,
+          -0.1766286
+        ],
+        [
+          51.5016016,
+          -0.175461
+        ],
+        [
+          51.5016214,
+          -0.1751073
+        ],
+        [
+          51.5016361,
+          -0.1747671
+        ]
+      ],
+      "way_sequence": [
+        "841660799",
+        "841660799",
+        "841660799",
+        "1437019534",
+        "372969896",
+        "372969896",
+        "372969896",
+        "1437019537",
+        "1437019537",
+        "1459661250",
+        "1459661250",
+        "1459661250",
+        "1459661250",
+        "1459661250"
+      ],
+      "ways": {
+        "1459661250": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "372969896": {
+          "bicycle": "dismount",
+          "check_date:surface": "2025-04-27",
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "841660799": {
+          "highway": "residential",
+          "mapillary": "434290735188987",
+          "maxspeed": "20 mph",
+          "maxspeed:type": "GB:zone20",
+          "name": "Kensington Gore",
+          "sidewalk": "both",
+          "surface": "asphalt",
+          "survey:date": "2022-05-26",
+          "wikidata": "Q6391447"
+        },
+        "1437019537": {
+          "bicycle": "dismount",
+          "check_date:surface": "2025-04-27",
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "foot": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1437019534": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        }
+      },
+      "barriers": {
+        "13207711639": {
+          "crossing": "unmarked",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "highway": "crossing",
+          "tactile_paving": "yes"
+        },
+        "13207711623": {
+          "barrier": "kerb",
+          "kerb": "flush",
+          "tactile_paving": "yes"
+        },
+        "13207711642": {
+          "barrier": "kerb",
+          "kerb": "flush",
+          "tactile_paving": "no"
+        },
+        "13038676297": {
+          "check_date": "2026-03-09",
+          "check_date:tactile_paving": "2026-03-09",
+          "crossing": "unmarked",
+          "crossing:continuous": "no",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "highway": "crossing",
+          "kerb": "flush",
+          "surface": "asphalt",
+          "tactile_paving": "no",
+          "traffic_calming": "table"
+        },
+        "13387418080": {
+          "barrier": "kerb",
+          "kerb": "flush",
+          "tactile_paving": "no"
+        }
+      }
+    },
+    "3922716662-7940805249": {
+      "distance_m": 557.2653086386852,
+      "nodes": [
+        "3922716662",
+        "3922716661",
+        "3922716665",
+        "3922716664",
+        "306461357",
+        "387940200",
+        "1166236912",
+        "1166236904",
+        "387939690",
+        "276548",
+        "8014230166",
+        "26389375",
+        "7652058102",
+        "7652058104",
+        "25473586",
+        "7369674876",
+        "34519894",
+        "281610884",
+        "6561682324",
+        "7940805233",
+        "6561682325",
+        "25473594",
+        "5000470946",
+        "7940805249"
+      ],
+      "points": [
+        [
+          51.5016361,
+          -0.1747671
+        ],
+        [
+          51.5016394,
+          -0.1746908
+        ],
+        [
+          51.5016443,
+          -0.1745735
+        ],
+        [
+          51.5015941,
+          -0.1745691
+        ],
+        [
+          51.5015666,
+          -0.1745676
+        ],
+        [
+          51.5011764,
+          -0.1745364
+        ],
+        [
+          51.5007974,
+          -0.1745062
+        ],
+        [
+          51.5005317,
+          -0.174485
+        ],
+        [
+          51.500263,
+          -0.1744636
+        ],
+        [
+          51.500067,
+          -0.174448
+        ],
+        [
+          51.4999994,
+          -0.1743976
+        ],
+        [
+          51.4997905,
+          -0.1743629
+        ],
+        [
+          51.4992857,
+          -0.1742664
+        ],
+        [
+          51.4991104,
+          -0.1742332
+        ],
+        [
+          51.498641,
+          -0.1741348
+        ],
+        [
+          51.4981811,
+          -0.1740447
+        ],
+        [
+          51.4981715,
+          -0.1740421
+        ],
+        [
+          51.497785,
+          -0.173969
+        ],
+        [
+          51.4975648,
+          -0.1739173
+        ],
+        [
+          51.4975006,
+          -0.1739061
+        ],
+        [
+          51.4973056,
+          -0.1738653
+        ],
+        [
+          51.4971321,
+          -0.1738368
+        ],
+        [
+          51.4968703,
+          -0.1737855
+        ],
+        [
+          51.4968804,
+          -0.1736505
+        ]
+      ],
+      "way_sequence": [
+        "389104331",
+        "389104335",
+        "389104336",
+        "389104336",
+        "34401602",
+        "34401602",
+        "34401602",
+        "34401602",
+        "34401602",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "511130879"
+      ],
+      "ways": {
+        "389104336": {
+          "bicycle": "yes",
+          "cycleway:both": "no",
+          "highway": "unclassified",
+          "lanes": "4",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "maxspeed:type": "GB:zone20",
+          "name": "Exhibition Road",
+          "note": "Exhibition Road Project",
+          "shoulder": "no",
+          "sidewalk": "both",
+          "smoothness": "good",
+          "surface": "asphalt",
+          "wikidata": "Q2905663"
+        },
+        "389104331": {
+          "check_date:surface": "2025-06-04",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "389104335": {
+          "check_date:surface": "2025-06-04",
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "2693172": {
+          "cycleway:both": "no",
+          "highway": "unclassified",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "maxspeed:type": "sign",
+          "name": "Exhibition Road",
+          "postal_code": "SW7",
+          "sidewalk": "both",
+          "sidewalk:both:kerb": "flush",
+          "sidewalk:both:surface": "paving_stones",
+          "smoothness": "good",
+          "surface": "paving_stones",
+          "wikidata": "Q2905663"
+        },
+        "511130879": {
+          "highway": "footway",
+          "lit": "no",
+          "surface": "paving_stones"
+        },
+        "34401602": {
+          "bicycle": "designated",
+          "highway": "living_street",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Exhibition Road",
+          "note": "Exhibition Road Project",
+          "sidewalk": "both",
+          "surface": "paving_stones",
+          "wikidata": "Q2905663"
+        }
+      },
+      "barriers": {
+        "3922716661": {
+          "barrier": "kerb",
+          "kerb": "flush",
+          "tactile_paving": "yes"
+        },
+        "3922716665": {
+          "button_operated": "yes",
+          "crossing": "traffic_signals",
+          "crossing:island": "yes",
+          "crossing:markings": "dots",
+          "crossing_ref": "pelican",
+          "crossing:signals": "yes",
+          "highway": "crossing",
+          "kerb": "lowered",
+          "sloped_curb": "yes",
+          "tactile_paving": "yes",
+          "traffic_signals:sound": "yes",
+          "traffic_signals:vibration": "yes"
+        }
+      }
+    },
+    "7940805249-8014249400": {
+      "distance_m": 130.33307720933493,
+      "nodes": [
+        "7940805249",
+        "5000470946",
+        "25473594",
+        "6561682325",
+        "7940805233",
+        "6561682324",
+        "8014249395",
+        "8339646084",
+        "6067140588",
+        "8014249399",
+        "8014249400"
+      ],
+      "points": [
+        [
+          51.4968804,
+          -0.1736505
+        ],
+        [
+          51.4968703,
+          -0.1737855
+        ],
+        [
+          51.4971321,
+          -0.1738368
+        ],
+        [
+          51.4973056,
+          -0.1738653
+        ],
+        [
+          51.4975006,
+          -0.1739061
+        ],
+        [
+          51.4975648,
+          -0.1739173
+        ],
+        [
+          51.4975605,
+          -0.1739951
+        ],
+        [
+          51.4975549,
+          -0.1740948
+        ],
+        [
+          51.4975494,
+          -0.1741919
+        ],
+        [
+          51.4977207,
+          -0.1742249
+        ],
+        [
+          51.4977643,
+          -0.1742334
+        ]
+      ],
+      "way_sequence": [
+        "511130879",
+        "2693172",
+        "2693172",
+        "2693172",
+        "2693172",
+        "698770300",
+        "698770300",
+        "698770300",
+        "859819493",
+        "859819493"
+      ],
+      "ways": {
+        "859819493": {
+          "area": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "2693172": {
+          "cycleway:both": "no",
+          "highway": "unclassified",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "maxspeed:type": "sign",
+          "name": "Exhibition Road",
+          "postal_code": "SW7",
+          "sidewalk": "both",
+          "sidewalk:both:kerb": "flush",
+          "sidewalk:both:surface": "paving_stones",
+          "smoothness": "good",
+          "surface": "paving_stones",
+          "wikidata": "Q2905663"
+        },
+        "698770300": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "511130879": {
+          "highway": "footway",
+          "lit": "no",
+          "surface": "paving_stones"
+        }
+      },
+      "barriers": {}
+    },
+    "8014249400-3158128762": {
+      "distance_m": 448.0157839672173,
+      "nodes": [
+        "8014249400",
+        "8014249399",
+        "6067140588",
+        "8339646084",
+        "8014249395",
+        "8014249393",
+        "8014249392",
+        "8014249391",
+        "8014249389",
+        "8014230173",
+        "8339646080",
+        "8014249390",
+        "5898995363",
+        "9036675328",
+        "9036675327",
+        "5898995364",
+        "9036675326",
+        "3925919743",
+        "8339646078",
+        "3925964619",
+        "13021902030",
+        "2290501003",
+        "13021902031",
+        "3925964622",
+        "1115670805",
+        "1668506741",
+        "1668506704",
+        "3925964632",
+        "3158128762"
+      ],
+      "points": [
+        [
+          51.4977643,
+          -0.1742334
+        ],
+        [
+          51.4977207,
+          -0.1742249
+        ],
+        [
+          51.4975494,
+          -0.1741919
+        ],
+        [
+          51.4975549,
+          -0.1740948
+        ],
+        [
+          51.4975605,
+          -0.1739951
+        ],
+        [
+          51.4972978,
+          -0.1739421
+        ],
+        [
+          51.4971265,
+          -0.1739075
+        ],
+        [
+          51.4968244,
+          -0.1738466
+        ],
+        [
+          51.4958664,
+          -0.1736533
+        ],
+        [
+          51.4958503,
+          -0.1736501
+        ],
+        [
+          51.4958459,
+          -0.1737316
+        ],
+        [
+          51.4958155,
+          -0.1737205
+        ],
+        [
+          51.495778,
+          -0.1737127
+        ],
+        [
+          51.4957414,
+          -0.1737052
+        ],
+        [
+          51.4957254,
+          -0.1737018
+        ],
+        [
+          51.4956894,
+          -0.1736944
+        ],
+        [
+          51.4956623,
+          -0.1736888
+        ],
+        [
+          51.4956344,
+          -0.173683
+        ],
+        [
+          51.4956133,
+          -0.1736786
+        ],
+        [
+          51.4952409,
+          -0.1736351
+        ],
+        [
+          51.4951969,
+          -0.1736216
+        ],
+        [
+          51.4951558,
+          -0.1736125
+        ],
+        [
+          51.4951203,
+          -0.1736046
+        ],
+        [
+          51.4950755,
+          -0.1735959
+        ],
+        [
+          51.4950979,
+          -0.1735195
+        ],
+        [
+          51.4950542,
+          -0.1735114
+        ],
+        [
+          51.4945954,
+          -0.1734149
+        ],
+        [
+          51.4945234,
+          -0.1733978
+        ],
+        [
+          51.4943878,
+          -0.174183
+        ]
+      ],
+      "way_sequence": [
+        "859819493",
+        "859819493",
+        "698770300",
+        "698770300",
+        "859819493",
+        "859819493",
+        "859819493",
+        "859819493",
+        "859819493",
+        "859819493",
+        "389417954",
+        "624686990",
+        "624686990",
+        "976522840",
+        "624687000",
+        "624687000",
+        "976522839",
+        "976522839",
+        "976522838",
+        "1417080865",
+        "389420703",
+        "389420703",
+        "1417080866",
+        "96251522",
+        "96251522",
+        "96251522",
+        "96251522",
+        "117357207"
+      ],
+      "ways": {
+        "389420703": {
+          "check_date:surface": "2021-07-19",
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "96251522": {
+          "area": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "976522838": {
+          "highway": "pedestrian",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "389417954": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "976522839": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1417080865": {
+          "check_date:surface": "2021-07-19",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1417080866": {
+          "check_date:surface": "2021-07-19",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "698770300": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "117357207": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "motor_vehicle": "no",
+          "name": "Thurloe Street",
+          "name:etymology:wikidata": "Q544680",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "624687000": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "624686990": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "976522840": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "859819493": {
+          "area": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        }
+      },
+      "barriers": {
+        "8014249390": {
+          "barrier": "kerb",
+          "kerb": "flush",
+          "tactile_paving": "yes"
+        },
+        "5898995363": {
+          "button_operated": "yes",
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "highway": "crossing",
+          "lit": "yes",
+          "tactile_paving": "yes",
+          "traffic_signals:sound": "no",
+          "traffic_signals:vibration": "yes"
+        },
+        "9036675328": {
+          "barrier": "kerb",
+          "kerb": "flush",
+          "tactile_paving": "yes"
+        },
+        "9036675327": {
+          "barrier": "kerb",
+          "kerb": "flush",
+          "tactile_paving": "yes"
+        },
+        "5898995364": {
+          "button_operated": "yes",
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "highway": "crossing",
+          "lit": "yes",
+          "tactile_paving": "yes",
+          "traffic_signals:sound": "no",
+          "traffic_signals:vibration": "yes"
+        },
+        "9036675326": {
+          "barrier": "kerb",
+          "kerb": "flush",
+          "tactile_paving": "yes"
+        },
+        "2290501003": {
+          "button_operated": "yes",
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "crossing_ref": "pelican",
+          "crossing:signals": "yes",
+          "highway": "crossing",
+          "kerb": "lowered",
+          "tactile_paving": "yes",
+          "traffic_signals:sound": "no",
+          "traffic_signals:vibration": "yes"
+        },
+        "13021902031": {
+          "barrier": "kerb",
+          "kerb": "flush",
+          "tactile_paving": "yes"
+        }
+      }
+    }
+  }
+}

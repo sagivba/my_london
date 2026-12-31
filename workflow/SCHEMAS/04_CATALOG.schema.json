@@ -299,6 +299,9 @@
                 "type": "null"
               }
             ]
+          },
+          "publication_exception": {
+            "const": "ROUTE-0007:london-05c-v3:2026-12-31:manual-review"
           }
         },
         "required": [
@@ -500,6 +503,35 @@
                 },
                 "research_status": {
                   "const": "reviewed"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "publication_exception"
+              ]
+            },
+            "then": {
+              "properties": {
+                "id": {
+                  "const": "ROUTE-0007"
+                },
+                "kind": {
+                  "const": "route"
+                },
+                "maturity": {
+                  "const": "R2"
+                },
+                "publication_status": {
+                  "const": "published"
+                },
+                "research_status": {
+                  "const": "reviewed"
+                },
+                "gaps": {
+                  "maxItems": 0
                 }
               }
             }

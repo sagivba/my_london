@@ -49,10 +49,11 @@ export async function renderRouteMap(section: HTMLElement) {
       leaflet.polyline(segment.points, { color, dashArray: segment.advisory ? "5 7" : undefined })
         .addTo(renderedMap)
     }
+    const markerSize = canvas.dataset.markerSize === "16" ? 16 : 26
     stops.forEach(({ label }, index) => {
       const number = document.createElement("span")
       number.textContent = String(index + 1)
-      const icon = leaflet.divIcon({ className: "route-map__marker", html: number, iconSize: [26, 26] })
+      const icon = leaflet.divIcon({ className: markerSize === 16 ? "route-map__marker route-map__marker--compact" : "route-map__marker", html: number, iconSize: [markerSize, markerSize] })
       leaflet.marker(points[index], { icon, title: `${index + 1}. ${label}` }).addTo(renderedMap)
     })
     renderedMap.fitBounds([...segments.flatMap(({ points }) => points), ...points], {

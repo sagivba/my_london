@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-31",
+  "revision": "london-05c-v3",
+  "route_sha256": "af242c68ab3880f33911713f4fd7f28df9f6c6949339caf92bdcaa4a0b4853d9",
+  "page_sha256": "a539ae674e20b56f2e2642af2f919ccc1ad8110bfb3ceab27f1746bd62edf252",
+  "schema_pages_links": "pass local CLI for draft v3",
+  "preview_build": "pass Quartz v5.4.2; 68 notes",
+  "preview_google_location_links": "pass 9 total stations including previously published routes",
+  "draft_release_build": "pass; 67 notes, ROUTE-0007 excluded",
+  "walking_links_tests": "6 passed",
+  "render_browser": "not_run: Chromium executable missing, download failed",
+  "manual_checks_deferred": true,
+  "approval": "שגיב אישר במפורש חריג חד־פעמי ל־ROUTE-0007 ב־31 בדצמבר 2026: פרסום לפני בדיקת תצוגת נייד וניווט ידנית וביקורת עצמאית מלאה. אין אישור R3 ואין חריג למסלולים אחרים."
+}

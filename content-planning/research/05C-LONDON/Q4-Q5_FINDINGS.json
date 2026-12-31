@@ -153,9 +153,9 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0007/CHECKPOINT.json",
       "expected": "השלמת בדיקת הגישה והשוואת חלופת תחבורה במקטע מעל 500 מ׳.",
       "observed": "דרוש אישור מפורט למעבר ברחבת Exhibition Road ולגישה לארקדת South Kensington.",
-      "status": "open",
-      "resolution": "בדיקת המשך תועדה ב־CHECKPOINT.json וב־Q3_RENDER_CHECK.json. הממצא נשאר פתוח לפי רשימת החסמים במסלול.",
-      "verified_at": null
+      "status": "verified",
+      "resolution": "v3: נקודת מדרכה מחוץ לשער V&A; סיום מחוץ לארקדה; גרף ציבורי עוקף את השער 281608833; חלופת 360 נמדדה מחדש רק בקצוות ששונו. ראיות 08–14 ב-ROUTE-0007.",
+      "verified_at": "2026-12-31T10:11:12+00:00"
     },
     {
       "finding_id": "Q4-0008-ANCHORS",
@@ -283,8 +283,8 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0007/Q3_RENDER_CHECK.json",
       "expected": "כל מספרי התחנות קריאים בתצוגת המפה הראשונית בנייד והדף נשאר בגבולות המסך.",
       "observed": "נמצאה חפיפה בין סמנים 3 / 4.",
-      "status": "open",
-      "resolution": null,
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר במפורש חריג חד־פעמי ל־ROUTE-0007 ב־31 בדצמבר 2026: פרסום לפני בדיקת תצוגת נייד וניווט ידנית וביקורת עצמאית מלאה. אין אישור R3 ואין חריג למסלולים אחרים. סמנים קומפקטיים 16px מופעלים במסלול זה בלבד. לא נבדקו ב-Chromium.",
       "verified_at": null
     },
     {

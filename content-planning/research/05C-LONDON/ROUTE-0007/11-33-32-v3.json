@@ -1,0 +1,284 @@
+{
+  "checked_at": "2026-12-31",
+  "start": "33",
+  "end": "32",
+  "source": "content-planning/research/05C-LONDON/ROUTE-0007/08-anchors-osrm-raw.json",
+  "raw_leg_index": 0,
+  "requested_positions": [
+    [
+      -0.178161,
+      51.50114
+    ],
+    [
+      -0.1747671,
+      51.5016361
+    ]
+  ],
+  "waypoints": [
+    {
+      "hint": "2IiOhNQ2tp3aAAAAiAAAAAsBAAAKAQAA-nOuQR0tWUEFxdVBS-nUQa4AAABtAAAA1gAAANUAAAB3AAAAD0j9_1TYEQMPSP3_VNgRAwIADwAAAAAA",
+      "location": [
+        -0.178161,
+        51.50114
+      ],
+      "name": "Kensington Gore",
+      "distance": 0
+    },
+    {
+      "hint": "qu0JjJnoXZ0AAAAAxQAAAAAAAADyAwAAAAAAABM_vUEAAAAAdrnyQgAAAAC9AAAAAAAAAMsDAAB3AAAAUVX9_0TaEQNRVf3_RNoRAwAAnxAAAAAAqe0JjLDtCYwAAAAALAAAAAAAAABEAAAAAAAAAOEfqUAAAAAA3jkCQQAAAAAqAAAAAAAAAEEAAAB3AAAAUVX9_0TaEQNRVf3_RNoRAwAAbwUAAAAAA1Lhg6jtCYwZAAAAAAAAADwAAAAAAAAAMrdAQAAAAAB1jORAAAAAABgAAAAAAAAAOQAAAAAAAAB3AAAAUVX9_0TaEQNRVf3_RNoRAwIADwsAAAAA",
+      "location": [
+        -0.174767,
+        51.501636
+      ],
+      "name": "",
+      "distance": 0
+    }
+  ],
+  "distance_m": 275.5,
+  "duration_s": 220.4,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -0.178161,
+        51.50114
+      ],
+      [
+        -0.178161,
+        51.501262
+      ],
+      [
+        -0.178145,
+        51.501501
+      ],
+      [
+        -0.178101,
+        51.501501
+      ],
+      [
+        -0.177754,
+        51.501498
+      ],
+      [
+        -0.177099,
+        51.501499
+      ],
+      [
+        -0.176888,
+        51.501502
+      ],
+      [
+        -0.176844,
+        51.501503
+      ],
+      [
+        -0.17679,
+        51.501503
+      ],
+      [
+        -0.176717,
+        51.501503
+      ],
+      [
+        -0.176629,
+        51.501505
+      ],
+      [
+        -0.175461,
+        51.501602
+      ],
+      [
+        -0.175107,
+        51.501621
+      ],
+      [
+        -0.174767,
+        51.501636
+      ]
+    ]
+  },
+  "shortest_graph_comparison": {
+    "distance_m": 274.8875778195049,
+    "nodes": [
+      "33",
+      "33-projection",
+      "20947177",
+      "13207711639",
+      "13207711623",
+      "3765173477",
+      "3765183161",
+      "13207711642",
+      "13038676297",
+      "13387418080",
+      "13387418081",
+      "13387418084",
+      "13387418082",
+      "13387418083",
+      "3922716662"
+    ],
+    "points": [
+      [
+        51.50114,
+        -0.178161
+      ],
+      [
+        51.50113999987553,
+        -0.17816083012945064
+      ],
+      [
+        51.5012617,
+        -0.1781606
+      ],
+      [
+        51.5015011,
+        -0.1781452
+      ],
+      [
+        51.5015014,
+        -0.1781006
+      ],
+      [
+        51.501498,
+        -0.1777539
+      ],
+      [
+        51.5014991,
+        -0.1770989
+      ],
+      [
+        51.5015024,
+        -0.1768881
+      ],
+      [
+        51.5015026,
+        -0.1768438
+      ],
+      [
+        51.5015029,
+        -0.1767901
+      ],
+      [
+        51.5015027,
+        -0.1767173
+      ],
+      [
+        51.5015054,
+        -0.1766286
+      ],
+      [
+        51.5016016,
+        -0.175461
+      ],
+      [
+        51.5016214,
+        -0.1751073
+      ],
+      [
+        51.5016361,
+        -0.1747671
+      ]
+    ],
+    "way_sequence": [
+      "841660799",
+      "841660799",
+      "841660799",
+      "1437019534",
+      "372969896",
+      "372969896",
+      "372969896",
+      "1437019537",
+      "1437019537",
+      "1459661250",
+      "1459661250",
+      "1459661250",
+      "1459661250",
+      "1459661250"
+    ],
+    "ways": {
+      "1459661250": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "372969896": {
+        "bicycle": "dismount",
+        "check_date:surface": "2025-04-27",
+        "foot": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "841660799": {
+        "highway": "residential",
+        "mapillary": "434290735188987",
+        "maxspeed": "20 mph",
+        "maxspeed:type": "GB:zone20",
+        "name": "Kensington Gore",
+        "sidewalk": "both",
+        "surface": "asphalt",
+        "survey:date": "2022-05-26",
+        "wikidata": "Q6391447"
+      },
+      "1437019537": {
+        "bicycle": "dismount",
+        "check_date:surface": "2025-04-27",
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "foot": "yes",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1437019534": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      }
+    },
+    "barriers": {
+      "13207711639": {
+        "crossing": "unmarked",
+        "crossing:island": "no",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "tactile_paving": "yes"
+      },
+      "13207711623": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "13207711642": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "no"
+      },
+      "13038676297": {
+        "check_date": "2026-03-09",
+        "check_date:tactile_paving": "2026-03-09",
+        "crossing": "unmarked",
+        "crossing:continuous": "no",
+        "crossing:island": "no",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "kerb": "flush",
+        "surface": "asphalt",
+        "tactile_paving": "no",
+        "traffic_calming": "table"
+      },
+      "13387418080": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "no"
+      }
+    }
+  },
+  "baseline_source": "content-planning/research/05C-LONDON/ROUTE-0007/09-public-graph.json",
+  "access": "public approach; online review; no controlled gate crossing in chosen geometry"
+}

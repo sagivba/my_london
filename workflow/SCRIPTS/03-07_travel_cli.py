@@ -64,7 +64,7 @@ def catalog_check(catalog,root=None):
             exceptional[group]+=1
             require(exceptional[group]<=2,f'{eid}: more than two exceptional species in {group}')
         if kind=='route' and e['publication_status'] in ('eligible','published'):
-            require(e['maturity'] in ('R3','R4'),f'{eid}: route below R3')
+            require(e['maturity'] in ('R3','R4') or (eid=='ROUTE-0007' and e['maturity']=='R2' and e.get('publication_exception')=='ROUTE-0007:london-05c-v3:2026-12-31:manual-review'),f'{eid}: route below R3')
     for scope in scopes.values():
         for eid in scope['entry_ids']:
             require(eid in entries and entries[eid]['scope_id']==scope['id'],f"{scope['id']}: inconsistent member {eid}")
@@ -116,6 +116,9 @@ def route_check(route,catalog,profile=None,evidence_root=None):
     for s in stops:
         require(s['entry_id'] in entries and entries[s['entry_id']]['kind'] in ('place','day-trip'),f"{eid}: invalid stop {s['entry_id']}")
         refs([s['point']['source_ref']],sources,eid)
+    if route.get('publication_exception'):
+        require(route['publication_exception']==entries[eid].get('publication_exception'),f'{eid}: publication exception mismatch')
+        require(all(l['access']=='verified' for l in legs) and not route['material_blockers'],f'{eid}: exception does not waive access blockers')
     measured=route['maturity']!='R1'
     if measured or legs:
         require([(l['from_id'],l['to_id']) for l in legs]==[(a['entry_id'],b['entry_id']) for a,b in zip(stops,stops[1:])],f'{eid}: leg sequence mismatch')
@@ -170,6 +173,9 @@ def findings_check(findings,catalog):
     entries,_,_=catalog_check(catalog)
     for f in unique(findings['findings'],'finding_id','findings').values():
         require(f['entry_id'] in entries,f"{f['finding_id']}: unknown entry")
+        if (f['finding_id']=='Q4-0007-MOBILE' and f['entry_id']=='ROUTE-0007' and f['status']=='accepted_risk'
+                and entries[f['entry_id']].get('publication_exception')=='ROUTE-0007:london-05c-v3:2026-12-31:manual-review'):
+            continue  # explicit one-time owner-approved manual presentation check only
         if f['severity'] in ('critical','major') and f['status']!='verified':
             require(entries[f['entry_id']]['publication_status'] not in ('eligible','published'),f"{f['finding_id']}: unresolved material finding on publishable entry")
 

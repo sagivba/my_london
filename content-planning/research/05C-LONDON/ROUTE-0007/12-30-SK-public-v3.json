@@ -1,0 +1,472 @@
+{
+  "checked_at": "2026-12-31",
+  "start": "30",
+  "end": "SK",
+  "source": "content-planning/research/05C-LONDON/ROUTE-0007/09-public-graph.json",
+  "distance_m": 448.0157839672173,
+  "duration_s": 358.41262717377384,
+  "duration_method": "estimated at 1.25 m/s; not provider duration",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -0.1742334,
+        51.4977643
+      ],
+      [
+        -0.1742249,
+        51.4977207
+      ],
+      [
+        -0.1741919,
+        51.4975494
+      ],
+      [
+        -0.1740948,
+        51.4975549
+      ],
+      [
+        -0.1739951,
+        51.4975605
+      ],
+      [
+        -0.1739421,
+        51.4972978
+      ],
+      [
+        -0.1739075,
+        51.4971265
+      ],
+      [
+        -0.1738466,
+        51.4968244
+      ],
+      [
+        -0.1736533,
+        51.4958664
+      ],
+      [
+        -0.1736501,
+        51.4958503
+      ],
+      [
+        -0.1737316,
+        51.4958459
+      ],
+      [
+        -0.1737205,
+        51.4958155
+      ],
+      [
+        -0.1737127,
+        51.495778
+      ],
+      [
+        -0.1737052,
+        51.4957414
+      ],
+      [
+        -0.1737018,
+        51.4957254
+      ],
+      [
+        -0.1736944,
+        51.4956894
+      ],
+      [
+        -0.1736888,
+        51.4956623
+      ],
+      [
+        -0.173683,
+        51.4956344
+      ],
+      [
+        -0.1736786,
+        51.4956133
+      ],
+      [
+        -0.1736351,
+        51.4952409
+      ],
+      [
+        -0.1736216,
+        51.4951969
+      ],
+      [
+        -0.1736125,
+        51.4951558
+      ],
+      [
+        -0.1736046,
+        51.4951203
+      ],
+      [
+        -0.1735959,
+        51.4950755
+      ],
+      [
+        -0.1735195,
+        51.4950979
+      ],
+      [
+        -0.1735114,
+        51.4950542
+      ],
+      [
+        -0.1734149,
+        51.4945954
+      ],
+      [
+        -0.1733978,
+        51.4945234
+      ],
+      [
+        -0.174183,
+        51.4943878
+      ]
+    ]
+  },
+  "shortest_graph_comparison": {
+    "distance_m": 448.0157839672173,
+    "nodes": [
+      "8014249400",
+      "8014249399",
+      "6067140588",
+      "8339646084",
+      "8014249395",
+      "8014249393",
+      "8014249392",
+      "8014249391",
+      "8014249389",
+      "8014230173",
+      "8339646080",
+      "8014249390",
+      "5898995363",
+      "9036675328",
+      "9036675327",
+      "5898995364",
+      "9036675326",
+      "3925919743",
+      "8339646078",
+      "3925964619",
+      "13021902030",
+      "2290501003",
+      "13021902031",
+      "3925964622",
+      "1115670805",
+      "1668506741",
+      "1668506704",
+      "3925964632",
+      "3158128762"
+    ],
+    "points": [
+      [
+        51.4977643,
+        -0.1742334
+      ],
+      [
+        51.4977207,
+        -0.1742249
+      ],
+      [
+        51.4975494,
+        -0.1741919
+      ],
+      [
+        51.4975549,
+        -0.1740948
+      ],
+      [
+        51.4975605,
+        -0.1739951
+      ],
+      [
+        51.4972978,
+        -0.1739421
+      ],
+      [
+        51.4971265,
+        -0.1739075
+      ],
+      [
+        51.4968244,
+        -0.1738466
+      ],
+      [
+        51.4958664,
+        -0.1736533
+      ],
+      [
+        51.4958503,
+        -0.1736501
+      ],
+      [
+        51.4958459,
+        -0.1737316
+      ],
+      [
+        51.4958155,
+        -0.1737205
+      ],
+      [
+        51.495778,
+        -0.1737127
+      ],
+      [
+        51.4957414,
+        -0.1737052
+      ],
+      [
+        51.4957254,
+        -0.1737018
+      ],
+      [
+        51.4956894,
+        -0.1736944
+      ],
+      [
+        51.4956623,
+        -0.1736888
+      ],
+      [
+        51.4956344,
+        -0.173683
+      ],
+      [
+        51.4956133,
+        -0.1736786
+      ],
+      [
+        51.4952409,
+        -0.1736351
+      ],
+      [
+        51.4951969,
+        -0.1736216
+      ],
+      [
+        51.4951558,
+        -0.1736125
+      ],
+      [
+        51.4951203,
+        -0.1736046
+      ],
+      [
+        51.4950755,
+        -0.1735959
+      ],
+      [
+        51.4950979,
+        -0.1735195
+      ],
+      [
+        51.4950542,
+        -0.1735114
+      ],
+      [
+        51.4945954,
+        -0.1734149
+      ],
+      [
+        51.4945234,
+        -0.1733978
+      ],
+      [
+        51.4943878,
+        -0.174183
+      ]
+    ],
+    "way_sequence": [
+      "859819493",
+      "859819493",
+      "698770300",
+      "698770300",
+      "859819493",
+      "859819493",
+      "859819493",
+      "859819493",
+      "859819493",
+      "859819493",
+      "389417954",
+      "624686990",
+      "624686990",
+      "976522840",
+      "624687000",
+      "624687000",
+      "976522839",
+      "976522839",
+      "976522838",
+      "1417080865",
+      "389420703",
+      "389420703",
+      "1417080866",
+      "96251522",
+      "96251522",
+      "96251522",
+      "96251522",
+      "117357207"
+    ],
+    "ways": {
+      "389420703": {
+        "check_date:surface": "2021-07-19",
+        "crossing": "traffic_signals",
+        "crossing:markings": "dots",
+        "crossing:signals": "yes",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "96251522": {
+        "area": "yes",
+        "highway": "pedestrian",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "976522838": {
+        "highway": "pedestrian",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "389417954": {
+        "highway": "footway",
+        "lit": "yes",
+        "smoothness": "good",
+        "surface": "paving_stones"
+      },
+      "976522839": {
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "1417080865": {
+        "check_date:surface": "2021-07-19",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "1417080866": {
+        "check_date:surface": "2021-07-19",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "698770300": {
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "117357207": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "pedestrian",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "motor_vehicle": "no",
+        "name": "Thurloe Street",
+        "name:etymology:wikidata": "Q544680",
+        "smoothness": "good",
+        "surface": "paving_stones"
+      },
+      "624687000": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "624686990": {
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "976522840": {
+        "highway": "footway",
+        "lit": "yes",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "859819493": {
+        "area": "yes",
+        "highway": "pedestrian",
+        "lit": "yes",
+        "smoothness": "good",
+        "surface": "paving_stones"
+      }
+    },
+    "barriers": {
+      "8014249390": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "5898995363": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "highway": "crossing",
+        "lit": "yes",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "9036675328": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "9036675327": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "5898995364": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "highway": "crossing",
+        "lit": "yes",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "9036675326": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "2290501003": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "kerb": "lowered",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "yes"
+      },
+      "13021902031": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      }
+    }
+  },
+  "access": "graph bypass of gate 281608833, no arcade or subway; finish on Thurloe Street at node 3158128762"
+}

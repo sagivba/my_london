@@ -13,6 +13,7 @@ type RouteMapData = {
   notice?: string
   verified?: string | boolean
   source?: string
+  marker_size?: number
 }
 
 const googleDirectionsUrl = (stops: MapStop[]) => {
@@ -64,7 +65,8 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles, tree }: QuartzComponent
       {!measured.length && <p>המפה מציגה את מיקומי התחנות.</p>}
       <div class="route-map__canvas" role="region" aria-label="מפה אינטראקטיבית של תחנות המסלול" hidden
         data-stops={JSON.stringify(stops.map(({ lat, lon, label }) => ({ lat, lon, label })))}
-        data-segments={JSON.stringify(measured)} />
+        data-segments={JSON.stringify(measured)}
+        data-marker-size={map?.marker_size === 16 ? "16" : undefined} />
       <p class="route-map__status" role="status" hidden />
       <ol class="route-map__legend">
         {stops.map((stop) => {

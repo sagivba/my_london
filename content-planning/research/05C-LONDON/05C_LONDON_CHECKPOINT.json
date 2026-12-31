@@ -53,9 +53,11 @@
       {
         "route_id": "ROUTE-0007",
         "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0007/CHECKPOINT.json",
-        "full_walking_m": 1642.4,
-        "maturity": "R1",
-        "eligible": false
+        "full_walking_m": 1527.016,
+        "maturity": "R2",
+        "eligible": false,
+        "publication_exception": "ROUTE-0007:london-05c-v3:2026-12-31:manual-review",
+        "publication_status": "published"
       }
     ],
     "05": [
@@ -97,7 +99,6 @@
       "ROUTE-0002",
       "ROUTE-0003",
       "ROUTE-0006",
-      "ROUTE-0007",
       "ROUTE-0008",
       "ROUTE-0009"
     ],
@@ -112,7 +113,8 @@
     "checked_at": "2026-12-31",
     "published": [
       "ROUTE-0004",
-      "ROUTE-0005"
+      "ROUTE-0005",
+      "ROUTE-0007"
     ],
     "current_route": null,
     "approval_pending": [],
@@ -121,11 +123,10 @@
       "ROUTE-0002",
       "ROUTE-0003",
       "ROUTE-0006",
-      "ROUTE-0007",
       "ROUTE-0008",
       "ROUTE-0009"
     ],
-    "last_approved": "ROUTE-0004",
-    "last_approval": "שגיב אישר לפרסם את בלומסברי צפון בשיחה ב־31 בדצמבר 2026."
+    "last_approved": "ROUTE-0007",
+    "last_approval": "שגיב אישר במפורש חריג חד־פעמי ל־ROUTE-0007 ב־31 בדצמבר 2026: פרסום לפני בדיקת תצוגת נייד וניווט ידנית וביקורת עצמאית מלאה. אין אישור R3 ואין חריג למסלולים אחרים."
   }
 }

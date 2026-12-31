@@ -1,0 +1,389 @@
+{
+  "checked_at": "2026-12-31",
+  "start": "32",
+  "end": "29",
+  "source": "content-planning/research/05C-LONDON/ROUTE-0007/08-anchors-osrm-raw.json",
+  "raw_leg_index": 1,
+  "requested_positions": [
+    [
+      -0.1747671,
+      51.5016361
+    ],
+    [
+      -0.1736505,
+      51.4968804
+    ]
+  ],
+  "waypoints": [
+    {
+      "hint": "qu0JjJnoXZ0AAAAAxQAAAAAAAADyAwAAAAAAABM_vUEAAAAAdrnyQgAAAAC9AAAAAAAAAMsDAAB3AAAAUVX9_0TaEQNRVf3_RNoRAwAAnxAAAAAAqe0JjLDtCYwAAAAALAAAAAAAAABEAAAAAAAAAOEfqUAAAAAA3jkCQQAAAAAqAAAAAAAAAEEAAAB3AAAAUVX9_0TaEQNRVf3_RNoRAwAAbwUAAAAAA1Lhg6jtCYwZAAAAAAAAADwAAAAAAAAAMrdAQAAAAAB1jORAAAAAABgAAAAAAAAAOQAAAAAAAAB3AAAAUVX9_0TaEQNRVf3_RNoRAwIADwsAAAAA",
+      "location": [
+        -0.174767,
+        51.501636
+      ],
+      "name": "",
+      "distance": 0
+    },
+    {
+      "hint": "kQEajpgBGo5PAAAAAAAAAAAAAAAJAAAAKSAXQQAAAAAAAAAAyWeIP0wAAAAAAAAAAAAAAAkAAAB3AAAArVn9_7DHEQOtWf3_sMcRAwAAPwUAAAAA",
+      "location": [
+        -0.173651,
+        51.49688
+      ],
+      "name": "",
+      "distance": 0
+    }
+  ],
+  "distance_m": 580.5,
+  "duration_s": 466.4,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -0.174767,
+        51.501636
+      ],
+      [
+        -0.174691,
+        51.501639
+      ],
+      [
+        -0.174574,
+        51.501644
+      ],
+      [
+        -0.174569,
+        51.501594
+      ],
+      [
+        -0.174568,
+        51.501567
+      ],
+      [
+        -0.174536,
+        51.501176
+      ],
+      [
+        -0.174506,
+        51.500797
+      ],
+      [
+        -0.174485,
+        51.500532
+      ],
+      [
+        -0.174464,
+        51.500263
+      ],
+      [
+        -0.174448,
+        51.500067
+      ],
+      [
+        -0.17457,
+        51.499913
+      ],
+      [
+        -0.174438,
+        51.499273
+      ],
+      [
+        -0.174404,
+        51.499095
+      ],
+      [
+        -0.174213,
+        51.498168
+      ],
+      [
+        -0.174197,
+        51.498074
+      ],
+      [
+        -0.174195,
+        51.498067
+      ],
+      [
+        -0.174099,
+        51.498074
+      ],
+      [
+        -0.174039,
+        51.49778
+      ],
+      [
+        -0.173995,
+        51.497561
+      ],
+      [
+        -0.173942,
+        51.497298
+      ],
+      [
+        -0.173908,
+        51.497127
+      ],
+      [
+        -0.173847,
+        51.496824
+      ],
+      [
+        -0.173781,
+        51.496832
+      ],
+      [
+        -0.173786,
+        51.49687
+      ],
+      [
+        -0.173651,
+        51.49688
+      ]
+    ]
+  },
+  "shortest_graph_comparison": {
+    "distance_m": 557.2653086386852,
+    "nodes": [
+      "3922716662",
+      "3922716661",
+      "3922716665",
+      "3922716664",
+      "306461357",
+      "387940200",
+      "1166236912",
+      "1166236904",
+      "387939690",
+      "276548",
+      "8014230166",
+      "26389375",
+      "7652058102",
+      "7652058104",
+      "25473586",
+      "7369674876",
+      "34519894",
+      "281610884",
+      "6561682324",
+      "7940805233",
+      "6561682325",
+      "25473594",
+      "5000470946",
+      "7940805249"
+    ],
+    "points": [
+      [
+        51.5016361,
+        -0.1747671
+      ],
+      [
+        51.5016394,
+        -0.1746908
+      ],
+      [
+        51.5016443,
+        -0.1745735
+      ],
+      [
+        51.5015941,
+        -0.1745691
+      ],
+      [
+        51.5015666,
+        -0.1745676
+      ],
+      [
+        51.5011764,
+        -0.1745364
+      ],
+      [
+        51.5007974,
+        -0.1745062
+      ],
+      [
+        51.5005317,
+        -0.174485
+      ],
+      [
+        51.500263,
+        -0.1744636
+      ],
+      [
+        51.500067,
+        -0.174448
+      ],
+      [
+        51.4999994,
+        -0.1743976
+      ],
+      [
+        51.4997905,
+        -0.1743629
+      ],
+      [
+        51.4992857,
+        -0.1742664
+      ],
+      [
+        51.4991104,
+        -0.1742332
+      ],
+      [
+        51.498641,
+        -0.1741348
+      ],
+      [
+        51.4981811,
+        -0.1740447
+      ],
+      [
+        51.4981715,
+        -0.1740421
+      ],
+      [
+        51.497785,
+        -0.173969
+      ],
+      [
+        51.4975648,
+        -0.1739173
+      ],
+      [
+        51.4975006,
+        -0.1739061
+      ],
+      [
+        51.4973056,
+        -0.1738653
+      ],
+      [
+        51.4971321,
+        -0.1738368
+      ],
+      [
+        51.4968703,
+        -0.1737855
+      ],
+      [
+        51.4968804,
+        -0.1736505
+      ]
+    ],
+    "way_sequence": [
+      "389104331",
+      "389104335",
+      "389104336",
+      "389104336",
+      "34401602",
+      "34401602",
+      "34401602",
+      "34401602",
+      "34401602",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "2693172",
+      "511130879"
+    ],
+    "ways": {
+      "389104336": {
+        "bicycle": "yes",
+        "cycleway:both": "no",
+        "highway": "unclassified",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "maxspeed:type": "GB:zone20",
+        "name": "Exhibition Road",
+        "note": "Exhibition Road Project",
+        "shoulder": "no",
+        "sidewalk": "both",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "wikidata": "Q2905663"
+      },
+      "389104331": {
+        "check_date:surface": "2025-06-04",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "smoothness": "good",
+        "surface": "paving_stones"
+      },
+      "389104335": {
+        "check_date:surface": "2025-06-04",
+        "crossing": "traffic_signals",
+        "crossing:markings": "dots",
+        "crossing:signals": "yes",
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "smoothness": "good",
+        "surface": "asphalt"
+      },
+      "2693172": {
+        "cycleway:both": "no",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "maxspeed:type": "sign",
+        "name": "Exhibition Road",
+        "postal_code": "SW7",
+        "sidewalk": "both",
+        "sidewalk:both:kerb": "flush",
+        "sidewalk:both:surface": "paving_stones",
+        "smoothness": "good",
+        "surface": "paving_stones",
+        "wikidata": "Q2905663"
+      },
+      "511130879": {
+        "highway": "footway",
+        "lit": "no",
+        "surface": "paving_stones"
+      },
+      "34401602": {
+        "bicycle": "designated",
+        "highway": "living_street",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Exhibition Road",
+        "note": "Exhibition Road Project",
+        "sidewalk": "both",
+        "surface": "paving_stones",
+        "wikidata": "Q2905663"
+      }
+    },
+    "barriers": {
+      "3922716661": {
+        "barrier": "kerb",
+        "kerb": "flush",
+        "tactile_paving": "yes"
+      },
+      "3922716665": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "yes",
+        "crossing:markings": "dots",
+        "crossing_ref": "pelican",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "kerb": "lowered",
+        "sloped_curb": "yes",
+        "tactile_paving": "yes",
+        "traffic_signals:sound": "yes",
+        "traffic_signals:vibration": "yes"
+      }
+    }
+  },
+  "baseline_source": "content-planning/research/05C-LONDON/ROUTE-0007/09-public-graph.json",
+  "access": "public approach; online review; no controlled gate crossing in chosen geometry"
+}
