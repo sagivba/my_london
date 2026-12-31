@@ -45,7 +45,7 @@
   .primary-navigation {
     position: relative;
     box-sizing: border-box;
-    padding: 0.5rem 1rem;
+    padding: 0;
 
     .primary-navigation-toggle {
       display: flex;
@@ -62,7 +62,8 @@
       font: inherit;
       font-weight: 600;
       cursor: pointer;
-      margin-inline-start: auto;
+      margin-inline-start: 0;
+      margin-inline-end: auto;
 
       svg {
         fill: none;

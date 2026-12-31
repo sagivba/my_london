@@ -153,89 +153,51 @@
       inline-size: 100%;
       margin: 0;
       padding: 0;
+      direction: rtl;
+      height: auto;
+      align-items: center;
 
       > .mobile-only.spacer {
         display: none;
       }
-
-      .explorer {
-        direction: rtl;
-        position: absolute;
-        min-block-size: 0;
-        order: initial;
-        overflow: visible;
-
-        .explorer-content {
-          position: fixed;
-          inset-block: 0;
-          inset-inline-start: 0;
-          inset-inline-end: auto;
-          left: auto;
-          right: 0;
-          inline-size: min(84vw, 24rem);
-          max-inline-size: 100%;
-          block-size: 100dvh;
-          max-block-size: 100dvh;
-          padding: 3.5rem 0.85rem 0.75rem;
-          border-inline-end: 1px solid var(--lightgray);
-          box-shadow: 0 0 1.5rem rgb(0 0 0 / 14%);
-          background: var(--light);
-          overflow: hidden;
-          overscroll-behavior: contain;
-          z-index: 100;
-          transform: translateX(100%);
-
-          .explorer-ul {
-            block-size: 100%;
-            overflow-y: auto;
-            overflow-x: hidden;
-            padding-inline: 0.15rem;
-
-            li {
-              margin-block: 0.1rem;
-            }
-
-            li > a,
-            .folder-container {
-              min-block-size: 2.35rem;
-              padding-block: 0.3rem;
-              box-sizing: border-box;
-            }
-          }
-        }
-
-        &:not(.collapsed) .explorer-content {
-          transform: translateX(0);
-        }
-      }
     }
 
-    &.lock-scroll > :not(.sidebar.left:has(.explorer)) {
-      transform: none;
+    // Keep the desktop explorer, but expose only the primary navigation on mobile.
+    &:has(.primary-navigation) .sidebar.left .explorer {
+      display: none;
     }
 
     .page-title {
-      flex: 0 1 auto;
-      overflow: hidden;
-      margin-inline-end: auto;
+      flex: 1 1 auto;
+      min-inline-size: 0;
+      overflow-wrap: anywhere;
+      font-size: clamp(1.15rem, 4.5vw, 1.75rem);
+      margin: 0;
     }
 
+    // The page header is nested in main, not a direct grid item. Stacking
+    // header and popover-hint prevents the navigation from consuming a column.
     .page-header {
-      display: flex;
-      align-items: center;
+      display: block;
       margin: 0;
+
+      > header {
+        margin: 0 0 0.5rem;
+      }
+
+      > .popover-hint {
+        min-inline-size: 0;
+      }
     }
 
     .center {
       grid-area: grid-center;
     }
 
-    .primary-navigation-toggle {
-      margin-inline-start: auto;
-    }
-
     .primary-navigation .primary-navigation-toggle {
       min-inline-size: 44px;
+      margin-inline-start: 0;
+      margin-inline-end: auto;
     }
 
     .search {
@@ -330,10 +292,60 @@
       }
     }
 
-    .breadcrumbs {
+    // Quartz's actual breadcrumb and metadata selectors; isolate mixed
+    // Hebrew/Latin text and keep each segment in logical reading order.
+    .breadcrumb-container {
+      direction: rtl;
+      justify-content: flex-start;
+      gap: 0.25rem 0.5rem;
       margin-block: 0.5rem;
       font-size: 0.9rem;
       line-height: 1.4;
+
+      .breadcrumb-element {
+        min-inline-size: 0;
+        max-inline-size: 100%;
+        justify-content: flex-start;
+        gap: 0.35rem;
+
+        a {
+          unicode-bidi: plaintext;
+          overflow-wrap: anywhere;
+        }
+
+        p {
+          direction: ltr;
+          unicode-bidi: isolate;
+          margin: 0;
+        }
+      }
+    }
+
+    .content-meta {
+      direction: rtl;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.2rem 0.65rem;
+
+      > time,
+      > span {
+        unicode-bidi: isolate;
+        margin: 0;
+      }
+
+      &[show-comma="true"] > :not(:last-child) {
+        margin: 0;
+
+        &::after {
+          content: none;
+        }
+      }
+
+      > time + span::before {
+        content: "·";
+        margin-inline-end: 0.65rem;
+      }
     }
 
     .sidebar.right {
