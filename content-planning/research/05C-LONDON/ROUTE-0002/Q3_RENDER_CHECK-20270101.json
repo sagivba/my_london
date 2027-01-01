@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "status": "static_pass_live_blocked",
+  "preview_sha256": "6aab4c3f2e66099a673b58d3876db35d5707e0a9700968ef8d329906cbd89e8b",
+  "release_build_excluded": true,
+  "html_static": {
+    "stops": 4,
+    "segments": 5,
+    "locations": [
+      "https://www.google.com/maps/search/?api=1&query=51.5016952%2C-0.1409414",
+      "https://www.google.com/maps/search/?api=1&query=51.502212%2C-0.129301",
+      "https://www.google.com/maps/search/?api=1&query=51.5010571%2C-0.1248866",
+      "https://www.google.com/maps/search/?api=1&query=51.5001573%2C-0.1271955"
+    ],
+    "automatic_walking_links": 0,
+    "location_links_available_without_js": true,
+    "marker_size": 16
+  },
+  "live_browser": "Chromium wrapper exists but executable /usr/lib/chromium/chromium absent; Playwright launch exit 127. No actual viewport, tile or attribution rendering asserted.",
+  "simulated_marker_fit": [
+    {
+      "assumed_canvas_width": 230,
+      "assumed_canvas_height": 256,
+      "fit_zoom": 13,
+      "predicted_16px_rect_overlap": [
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "assumed_canvas_width": 250,
+      "assumed_canvas_height": 256,
+      "fit_zoom": 14,
+      "predicted_16px_rect_overlap": []
+    },
+    {
+      "assumed_canvas_width": 300,
+      "assumed_canvas_height": 256,
+      "fit_zoom": 14,
+      "predicted_16px_rect_overlap": []
+    },
+    {
+      "assumed_canvas_width": 320,
+      "assumed_canvas_height": 256,
+      "fit_zoom": 14,
+      "predicted_16px_rect_overlap": []
+    },
+    {
+      "assumed_canvas_width": 700,
+      "assumed_canvas_height": 400,
+      "fit_zoom": 15,
+      "predicted_16px_rect_overlap": []
+    }
+  ],
+  "simulation_limit": "Approximate EPSG:3857 integer zoom, 18 px padding and 16 px marker rectangles, assumed canvas sizes; not an actual viewport rendering. Actual overlap and layout remain open.",
+  "r3": "not_passed",
+  "publication_exception": "ROUTE-0002:london-05c-v3:2027-01-01:manual-review",
+  "publication_approval": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0002 בגרסה london-05c-v3 ברמת R2, כחריג לדרישת replay ופרופיל הגובה ולבדיקה החזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים."
+}

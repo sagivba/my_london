@@ -64,7 +64,7 @@ def catalog_check(catalog,root=None):
             exceptional[group]+=1
             require(exceptional[group]<=2,f'{eid}: more than two exceptional species in {group}')
         if kind=='route' and e['publication_status'] in ('eligible','published'):
-            require(e['maturity'] in ('R3','R4') or (e['maturity']=='R2' and ((eid in ('ROUTE-0007','ROUTE-0009') and e.get('publication_exception')==f'{eid}:london-05c-v3:2026-12-31:manual-review') or (eid=='ROUTE-0001' and e.get('publication_exception')=='ROUTE-0001:london-05c-v4:2027-01-01:manual-review'))),f'{eid}: route below R3')
+            require(e['maturity'] in ('R3','R4') or (e['maturity']=='R2' and ((eid in ('ROUTE-0007','ROUTE-0009') and e.get('publication_exception')==f'{eid}:london-05c-v3:2026-12-31:manual-review') or (eid=='ROUTE-0001' and e.get('publication_exception')=='ROUTE-0001:london-05c-v4:2027-01-01:manual-review') or (eid=='ROUTE-0002' and e.get('publication_exception')=='ROUTE-0002:london-05c-v3:2027-01-01:manual-review'))),f'{eid}: route below R3')
     for scope in scopes.values():
         for eid in scope['entry_ids']:
             require(eid in entries and entries[eid]['scope_id']==scope['id'],f"{scope['id']}: inconsistent member {eid}")
@@ -182,6 +182,9 @@ def findings_check(findings,catalog):
         if (f['entry_id']=='ROUTE-0001' and f['finding_id'] in ('Q4-0001-MOBILE','Q4-0001-REPLAY') and f['status']=='accepted_risk'
                 and entries[f['entry_id']].get('publication_exception')=='ROUTE-0001:london-05c-v4:2027-01-01:manual-review'):
             continue  # v4 only: owner-approved map/replay deferral, no access waiver
+        if (f['entry_id']=='ROUTE-0002' and f['finding_id'] in ('Q4-0002-MOBILE','Q4-0002-REPLAY') and f['status']=='accepted_risk'
+                and entries[f['entry_id']].get('publication_exception')=='ROUTE-0002:london-05c-v3:2027-01-01:manual-review'):
+            continue  # v3 only: owner-approved map/replay deferral, no access waiver
         if f['severity'] in ('critical','major') and f['status']!='verified':
             require(entries[f['entry_id']]['publication_status'] not in ('eligible','published'),f"{f['finding_id']}: unresolved material finding on publishable entry")
 

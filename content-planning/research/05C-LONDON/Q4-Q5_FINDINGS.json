@@ -36,9 +36,9 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0002/CHECKPOINT.json",
       "expected": "אימות נקודת התצפית, המעבר הציבורי והחלופה לפי יום ואירוע.",
       "observed": "הכניסה לפארק תלויה בשערים, Clive Steps הוא מעבר במדרגות והמנוע מצמיד את תצפית בקינגהאם בכ־33 מ׳.",
-      "status": "open",
-      "resolution": "בדיקת המשך תועדה ב־CHECKPOINT.json וב־Q3_RENDER_CHECK.json. הממצא נשאר פתוח לפי רשימת החסמים במסלול.",
-      "verified_at": null
+      "status": "verified",
+      "resolution": "Independent Q4 confirmed public outdoor route except 3.57 m out-and-back carriageway spike. Q5 corrected via exact signal node 2670610655; independent recheck passed. Surface geometry 2,661.7 m; ordinary walking, no step-free claim. See v3 remote closure and independent review.",
+      "verified_at": "2027-01-01T20:14:55+00:00"
     },
     {
       "finding_id": "Q4-0003-STRAND",
@@ -244,8 +244,8 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0002/Q3_RENDER_CHECK.json",
       "expected": "כל מספרי התחנות קריאים בתצוגת המפה הראשונית בנייד והדף נשאר בגבולות המסך.",
       "observed": "נמצאה חפיפה בין סמנים 2 / 3, 2 / 4, 3 / 4.",
-      "status": "open",
-      "resolution": null,
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0002 בגרסה london-05c-v3 ברמת R2, כחריג לדרישת replay ופרופיל הגובה ולבדיקה החזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
       "verified_at": null
     },
     {
@@ -338,6 +338,19 @@
       "status": "verified",
       "resolution": "Independent Q5 reviewer confirmed all 8 visit estimates, conditional visit days, bus 76 timing and garden hours against existing route evidence; map geometry unchanged.",
       "verified_at": "2027-01-01T14:01:26+00:00"
+    },
+    {
+      "finding_id": "Q4-0002-REPLAY",
+      "entry_id": "ROUTE-0002",
+      "base_commit": "b7bc87be4c2e9581f6138e03a5008815b0ddc42a",
+      "gate": "Q4",
+      "severity": "major",
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0002/05C-REMOTE-CLOSURE-20270101.md",
+      "expected": "Successful compatible recorded route replay including baseline and required elevation.",
+      "observed": "measure-route exit 2: recorded provider unavailable or evidence version unsupported. Raw OSRM and separate mapped public baseline are retained; no full elevation profile.",
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0002 בגרסה london-05c-v3 ברמת R2, כחריג לדרישת replay ופרופיל הגובה ולבדיקה החזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
+      "verified_at": null
     }
   ]
 }

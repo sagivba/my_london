@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "id": "ROUTE-0002",
-  "route_revision": "london-05c-v2",
-  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "route_revision": "london-05c-v3",
+  "base_commit": "b7bc87be4c2e9581f6138e03a5008815b0ddc42a",
   "stops": [
     {
       "entry_id": "PLACE-0018",
       "point": {
-        "lat": 51.501605,
-        "lon": -0.141367,
+        "lat": 51.5016952,
+        "lon": -0.1409414,
         "point_type": "viewpoint",
-        "source_ref": "ROUTE-0002-S18",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0002-OSM-SURFACE",
+        "accuracy": "Public pavement facing palace, outside private gate; OSM node 1784656231, online only, not field surveyed."
       },
       "visit_minutes": 15
     },
@@ -21,30 +21,30 @@
         "lat": 51.502212,
         "lon": -0.129301,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0002-S13",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0002-OSM-SURFACE",
+        "accuracy": "Horse Guards Road / foot of Clive Steps; OSM node 13002630762, online only, not field surveyed."
       },
       "visit_minutes": 90
     },
     {
       "entry_id": "PLACE-0011",
       "point": {
-        "lat": 51.501086,
-        "lon": -0.124986,
+        "lat": 51.5010571,
+        "lon": -0.1248866,
         "point_type": "viewpoint",
-        "source_ref": "ROUTE-0002-S11",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0002-OSM-SURFACE",
+        "accuracy": "Public pavement at Bridge Street; OSM node 9914358350, online only, not field surveyed."
       },
       "visit_minutes": 10
     },
     {
       "entry_id": "PLACE-0012",
       "point": {
-        "lat": 51.499716,
-        "lon": -0.127275,
+        "lat": 51.5001573,
+        "lon": -0.1271955,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0002-S12",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0002-OSM-SURFACE",
+        "accuracy": "Public pavement outside North Green gate; OSM node 8785392259, online only, not field surveyed."
       },
       "visit_minutes": 90
     }
@@ -54,45 +54,45 @@
       "from_id": "PLACE-0018",
       "to_id": "PLACE-0013",
       "mode": "walking",
-      "distance_m": 996,
-      "duration_s": 797,
+      "distance_m": 1012,
+      "duration_s": 812,
       "source_ref": "ROUTE-0002-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/02-18-13.json",
-      "access": "uncertain",
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/02-18-13-public-20270101.json",
+      "access": "verified",
       "transit_alternative": null,
-      "transit_check": "pending",
-      "baseline_walk_m": null,
+      "transit_check": "no_practical_alternative",
+      "baseline_walk_m": 1011,
       "detour_reason": null
     },
     {
       "from_id": "PLACE-0013",
       "to_id": "PLACE-0011",
       "mode": "walking",
-      "distance_m": 519,
-      "duration_s": 417,
+      "distance_m": 516,
+      "duration_s": 413,
       "source_ref": "ROUTE-0002-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/03-13-11.json",
-      "access": "uncertain",
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/03-13-11-surface-20270101.json",
+      "access": "verified",
       "transit_alternative": null,
-      "transit_check": "pending",
-      "baseline_walk_m": 451,
-      "detour_reason": null
+      "transit_check": "no_practical_alternative",
+      "baseline_walk_m": 449,
+      "detour_reason": "Public surface bypass avoids Clive Steps and Underground; +67 m vs mapped baseline."
     },
     {
       "from_id": "PLACE-0011",
       "to_id": "PLACE-0012",
       "mode": "walking",
-      "distance_m": 383,
-      "duration_s": 306,
+      "distance_m": 258,
+      "duration_s": 207,
       "source_ref": "ROUTE-0002-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/04-11-12.json",
-      "access": "uncertain",
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/04-11-12-surface-20270101.json",
+      "access": "verified",
       "transit_alternative": null,
       "transit_check": "not_required",
-      "baseline_walk_m": 309,
+      "baseline_walk_m": 258,
       "detour_reason": null
     }
   ],
@@ -168,33 +168,70 @@
       "url": "https://memorials.iwm.org.uk/memorial/54977",
       "checked_at": "2026-12-30",
       "verified_claim": "IWM ממקם את תחתית Clive Steps בצד Horse Guards Road."
+    },
+    {
+      "id": "ROUTE-0002-OSM-SURFACE",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.1450,51.4983,-0.1230,51.5080",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Public pedestrian network snapshot; anchors and way evidence in baseline report."
+    },
+    {
+      "id": "ROUTE-0002-ROYAL-PARKS-MAP",
+      "url": "https://www.royalparks.org.uk/visit/parks/st-jamess-park",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Public park map and visitor access, check event closures."
+    },
+    {
+      "id": "ROUTE-0002-ABBEY-NORTH",
+      "url": "https://www.westminster-abbey.org/visit-us",
+      "checked_at": "2027-01-01",
+      "verified_claim": "North Door visitor entrance from North Green; public approach only."
+    },
+    {
+      "id": "ROUTE-0002-TFL-WESTMINSTER",
+      "url": "https://tfl.gov.uk/tube/stop/940GZZLUWSM/westminster-underground-station",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Westminster station and Bridge Street access."
+    },
+    {
+      "id": "ROUTE-0002-TFL-9",
+      "url": "https://tfl.gov.uk/bus/timetable/9",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Published line 9 stop timetable; compare walk and wait."
+    },
+    {
+      "id": "ROUTE-0002-TFL-11",
+      "url": "https://tfl.gov.uk/bus/timetable/11",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Published line 11 stop timetable; compare walk and wait."
     }
   ],
-  "walking_total_m": 1898,
-  "walking_total_s": 1520,
+  "walking_total_m": 1786,
+  "walking_total_s": 1432,
   "visit_total_minutes": 205,
   "transit_total_s": 0,
   "route_summary": "נתחיל מול שערי בקינגהאם, נמשיך אל חדרי המלחמה של צ׳רצ׳יל ונגיע אל הפרלמנט ומנזר ווסטמינסטר. ארבע התחנות מקרבות זו לזו את המלוכה, הממשלה, הפרלמנט והכנסייה.",
   "complexity": "complex",
   "extended_checks": [
     {
-      "check": "גישה, שינויי מפלס או מעבר מבוקר",
-      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0002/CHECKPOINT.json",
-      "status": "pending"
+      "check": "Online public surface route, crossing and gate review; mapped street bypass, no step-free claim",
+      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0002/05C-REMOTE-CLOSURE-20270101.md",
+      "status": "verified"
     }
   ],
-  "material_blockers": [
-    "לעגן ולמדוד מחדש את התצפית על בקינגהאם בצד הציבורי של Victoria Memorial. סטיית ההצמדה המקורית כ־33 מ׳.",
-    "נמדד תוואי רחוב מועמד של 592 מ׳ סביב Clive Steps. נותר לאמת את החציות והמפלסים ולהשוות חלופות תחבורה.",
-    "לטפל בחפיפת סמנים בנייד."
-  ],
+  "material_blockers": [],
   "recheck_before_visit": [
-    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
-    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+    "תצפית על בקינגהאם מהמדרכה הציבורית לצד Victoria Memorial; בדקו חסימות באירועים ובטקסים.",
+    "המעבר ליד Canada Gate ציבורי בשעות הפעילות; חלק משערי הפארק פתוחים בשגרה 05:00–חצות. בדקו שערים וסגירות.",
+    "בין חדרי המלחמה לביג בן הולכים בגובה הרחוב דרך Horse Guards Road ו־Great George Street, לא דרך תחנת הרכבת התחתית.",
+    "למנזר מגיעים מצד North Green; סמן המפה מצביע על המדרכה הציבורית שלפני השער. הכניסה והיציאה מהמבנה לפי שילוט וכרטיס.",
+    "המסלול אומת מרחוק להולכי רגל בלבד, לא כנתיב נגיש ללא מדרגות. בדקו שילוט זמני ותנאי גישה לפני הביקור.",
+    "מרתון לונדון 24–25 באפריל 2027: יש לבדוק את לוח הסגירות."
   ],
-  "maturity": "R1",
+  "maturity": "R2",
   "independent_qa": "pending",
-  "human_approval": null,
+  "human_approval": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0002 בגרסה london-05c-v3 ברמת R2, כחריג לדרישת replay ופרופיל הגובה ולבדיקה החזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
   "verification_method": "online",
-  "publication_status": "draft"
+  "publication_status": "published",
+  "publication_exception": "ROUTE-0002:london-05c-v3:2027-01-01:manual-review"
 }

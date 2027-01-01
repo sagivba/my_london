@@ -2146,6 +2146,42 @@
       "url": "https://bustimes.org/stops/490004063SL",
       "checked_at": "2027-01-01",
       "verified_claim": "Mapped location for Blackfriars Road SL."
+    },
+    {
+      "id": "ROUTE-0002-OSM-SURFACE",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.1450,51.4983,-0.1230,51.5080",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Public pedestrian network snapshot; anchors and way evidence in baseline report."
+    },
+    {
+      "id": "ROUTE-0002-ROYAL-PARKS-MAP",
+      "url": "https://www.royalparks.org.uk/visit/parks/st-jamess-park",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Public park map and visitor access, check event closures."
+    },
+    {
+      "id": "ROUTE-0002-ABBEY-NORTH",
+      "url": "https://www.westminster-abbey.org/visit-us",
+      "checked_at": "2027-01-01",
+      "verified_claim": "North Door visitor entrance from North Green; public approach only."
+    },
+    {
+      "id": "ROUTE-0002-TFL-WESTMINSTER",
+      "url": "https://tfl.gov.uk/tube/stop/940GZZLUWSM/westminster-underground-station",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Westminster station and Bridge Street access."
+    },
+    {
+      "id": "ROUTE-0002-TFL-9",
+      "url": "https://tfl.gov.uk/bus/timetable/9",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Published line 9 stop timetable; compare walk and wait."
+    },
+    {
+      "id": "ROUTE-0002-TFL-11",
+      "url": "https://tfl.gov.uk/bus/timetable/11",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Published line 11 stop timetable; compare walk and wait."
     }
   ],
   "entries": [
@@ -4124,23 +4160,26 @@
         "ROUTE-0002-OSM",
         "ROUTE-0002-GREEN-PARK-GATES",
         "ROUTE-0002-ROYAL-PARKS-GATES",
-        "ROUTE-0002-IWM-STEPS"
+        "ROUTE-0002-IWM-STEPS",
+        "ROUTE-0002-OSM-SURFACE",
+        "ROUTE-0002-ROYAL-PARKS-MAP",
+        "ROUTE-0002-ABBEY-NORTH",
+        "ROUTE-0002-TFL-WESTMINSTER",
+        "ROUTE-0002-TFL-9",
+        "ROUTE-0002-TFL-11"
       ],
       "scope_id": "LONDON-ROUTES",
-      "research_status": "partial",
+      "research_status": "reviewed",
       "implementation_status": "implemented",
-      "maturity": "R1",
+      "maturity": "R2",
       "image_status": "not_applicable",
-      "publication_status": "draft",
-      "gaps": [
-        "לעגן ולמדוד מחדש את התצפית על בקינגהאם בצד הציבורי של Victoria Memorial. סטיית ההצמדה המקורית כ־33 מ׳.",
-        "נמדד תוואי רחוב מועמד של 592 מ׳ סביב Clive Steps. נותר לאמת את החציות והמפלסים ולהשוות חלופות תחבורה.",
-        "לטפל בחפיפת סמנים בנייד."
-      ],
-      "last_verified": "2026-12-30",
+      "publication_status": "published",
+      "gaps": [],
+      "last_verified": "2027-01-01",
       "species_group": null,
       "exceptional_species": false,
-      "exception_reason": null
+      "exception_reason": null,
+      "publication_exception": "ROUTE-0002:london-05c-v3:2027-01-01:manual-review"
     },
     {
       "id": "ROUTE-0003",

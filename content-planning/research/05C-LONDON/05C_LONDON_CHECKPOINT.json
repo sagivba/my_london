@@ -16,9 +16,11 @@
       {
         "route_id": "ROUTE-0002",
         "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0002/CHECKPOINT.json",
-        "full_walking_m": 2904.7,
-        "maturity": "R1",
-        "eligible": false
+        "full_walking_m": 2661.7,
+        "maturity": "R2",
+        "eligible": false,
+        "publication_status": "published",
+        "publication_exception": "ROUTE-0002:london-05c-v3:2027-01-01:manual-review"
       },
       {
         "route_id": "ROUTE-0003",
@@ -99,7 +101,6 @@
       "ROUTE-0005"
     ],
     "pending": [
-      "ROUTE-0002",
       "ROUTE-0003",
       "ROUTE-0006",
       "ROUTE-0008"
@@ -118,20 +119,20 @@
       "ROUTE-0005",
       "ROUTE-0007",
       "ROUTE-0009",
-      "ROUTE-0001"
+      "ROUTE-0001",
+      "ROUTE-0002"
     ],
-    "current_route": "ROUTE-0001",
+    "current_route": "ROUTE-0002",
     "approval_pending": [],
     "remaining_drafts": [
-      "ROUTE-0002",
       "ROUTE-0003",
       "ROUTE-0006",
       "ROUTE-0008"
     ],
-    "last_approved": "ROUTE-0001",
-    "last_approval": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0001 בגרסה london-05c-v4 ברמת R2, כחריג לדרישת replay ולבדיקה חזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
-    "current_status": "ROUTE-0001 v4 owner-approved R2 publication; delivery verification pending",
-    "current_checkpoint": "content-planning/research/05C-LONDON/ROUTE-0001/CHECKPOINT.json",
+    "last_approved": "ROUTE-0002",
+    "last_approval": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0002 בגרסה london-05c-v3 ברמת R2, כחריג לדרישת replay ופרופיל הגובה ולבדיקה החזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
+    "current_status": "ROUTE-0002 v3 owner-approved R2 publication; delivery verification pending",
+    "current_checkpoint": "content-planning/research/05C-LONDON/ROUTE-0002/CHECKPOINT.json",
     "last_deployment": {
       "route_id": "ROUTE-0009",
       "revision": "london-05c-v3",
@@ -154,9 +155,9 @@
       },
       "ROUTE-0002": {
         "commit": "faa93d2aba9856d38207d02255721e589e315eb3",
-        "state": "R1 draft",
-        "finding": "Canada Gate side entrance; Victoria Memorial anchor unresolved; existing 592m candidate retained",
-        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0002/05C-ACCESS-ROUTE-0002-TARGETED-FOLLOWUP-20261231.md"
+        "state": "R2 owner-approved published",
+        "finding": "Independent public surface access and Q5 correction passed; mobile map and replay deferred under exact owner exception.",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0002/CHECKPOINT.json"
       },
       "ROUTE-0003": {
         "commit": "0ab523e35c946e1da88e309fc5181fa844e8d129",

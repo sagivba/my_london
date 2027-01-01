@@ -1,0 +1,3274 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.1450,51.4983,-0.1230,51.5080",
+  "checked_at": "2027-01-01",
+  "raw_sha256": "be584df3709d38ca19371917e3d52b1ef591cd96f5043100bee933062e38e267",
+  "method": "Independent local planar distance shortest mapped public foot edges at identical snapped endpoints; exclude indoor, nonzero layer, tunnel, private, turnstile and gates without affirmative evidence. Allow mapped public park gates; ordinary pedestrian, not step-free. Approximate and bounded by provided OSM graph. Every chosen vertex and midpoint compared against eligible graph.",
+  "legs": {
+    "01-GP-18-surface": {
+      "distance_m": 617.1,
+      "duration_s": 494.6,
+      "baseline": {
+        "distance_m": 616.99,
+        "network_distance_m": 616.97,
+        "start_snap": [
+          0.008128073545635037,
+          1905896400,
+          7190311297,
+          27.36474733497639,
+          0.0008088592951279959,
+          67261800
+        ],
+        "end_snap": [
+          0.0055000522275016304,
+          1784656200,
+          1784656231,
+          8.971114524507039,
+          0.9960855371359734,
+          167059075
+        ],
+        "nodes": [
+          7190311297,
+          3249342738,
+          3249342736,
+          3249342730,
+          12752192665,
+          12752192666,
+          11595990584,
+          12752192667,
+          3249342726,
+          3249342725,
+          345400641,
+          799284712,
+          345400643,
+          812264833,
+          937175314,
+          223698436,
+          4853355492,
+          4853355491,
+          2921635484,
+          78594243,
+          10316751150,
+          2921635487,
+          4487890193,
+          108287,
+          2921613880,
+          2921613883,
+          8354769361,
+          2921613881,
+          8354769360,
+          1571381852,
+          8354769359,
+          3783284317,
+          1784656176,
+          8354769326,
+          1784656231
+        ],
+        "way_ids": [
+          67261800,
+          769434115,
+          769434115,
+          769434116,
+          769434116,
+          769434116,
+          769434116,
+          769434116,
+          769434116,
+          318527270,
+          318527270,
+          318527270,
+          318527270,
+          67261504,
+          67261504,
+          67261504,
+          67261504,
+          67261504,
+          67261504,
+          451981995,
+          451981995,
+          7848383,
+          7848383,
+          7848383,
+          1528726068,
+          1528726068,
+          1528726068,
+          1528726068,
+          1528726069,
+          1528726069,
+          451981994,
+          1528726067,
+          167059083,
+          167059083
+        ],
+        "points": [
+          [
+            51.5063854,
+            -0.1423317
+          ],
+          [
+            51.5063624,
+            -0.1423093
+          ],
+          [
+            51.5063498,
+            -0.1423274
+          ],
+          [
+            51.5063342,
+            -0.142338
+          ],
+          [
+            51.5063173,
+            -0.1423399
+          ],
+          [
+            51.506301,
+            -0.142333
+          ],
+          [
+            51.5062869,
+            -0.1423179
+          ],
+          [
+            51.5062766,
+            -0.1422963
+          ],
+          [
+            51.5062711,
+            -0.1422706
+          ],
+          [
+            51.5062712,
+            -0.1422433
+          ],
+          [
+            51.5058564,
+            -0.1421497
+          ],
+          [
+            51.5046326,
+            -0.1419319
+          ],
+          [
+            51.504476,
+            -0.1418481
+          ],
+          [
+            51.5041812,
+            -0.1417831
+          ],
+          [
+            51.5036584,
+            -0.1418219
+          ],
+          [
+            51.5033244,
+            -0.1418424
+          ],
+          [
+            51.5030129,
+            -0.1418692
+          ],
+          [
+            51.5027694,
+            -0.1419164
+          ],
+          [
+            51.5025272,
+            -0.1419632
+          ],
+          [
+            51.5023317,
+            -0.1419121
+          ],
+          [
+            51.5023048,
+            -0.1419199
+          ],
+          [
+            51.5022722,
+            -0.1419293
+          ],
+          [
+            51.5022571,
+            -0.1419349
+          ],
+          [
+            51.5021822,
+            -0.1419397
+          ],
+          [
+            51.5021317,
+            -0.1419421
+          ],
+          [
+            51.5021073,
+            -0.1419459
+          ],
+          [
+            51.5021034,
+            -0.1418693
+          ],
+          [
+            51.5021014,
+            -0.1418286
+          ],
+          [
+            51.5019376,
+            -0.1416491
+          ],
+          [
+            51.5019206,
+            -0.1416304
+          ],
+          [
+            51.5019032,
+            -0.1416116
+          ],
+          [
+            51.5016031,
+            -0.1412878
+          ],
+          [
+            51.5015732,
+            -0.1412572
+          ],
+          [
+            51.501683,
+            -0.1409712
+          ],
+          [
+            51.5016952,
+            -0.1409414
+          ]
+        ],
+        "way_tags": {
+          "67261504": {
+            "bicycle": "no",
+            "check_date:surface": "2023-02-08",
+            "highway": "footway",
+            "lit": "no",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "769434115": {
+            "highway": "footway",
+            "lit": "no",
+            "surface": "pebblestone"
+          },
+          "769434116": {
+            "bicycle": "no",
+            "highway": "footway",
+            "lit": "no",
+            "surface": "asphalt"
+          },
+          "318527270": {
+            "bicycle": "no",
+            "highway": "footway",
+            "lit": "no",
+            "smoothness": "excellent",
+            "surface": "asphalt"
+          },
+          "67261800": {
+            "bicycle": "no",
+            "highway": "footway",
+            "incline": "up",
+            "lit": "yes",
+            "surface": "paving_stones",
+            "wheelchair": "yes"
+          },
+          "451981994": {
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "paving_stones"
+          },
+          "451981995": {
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "asphalt"
+          },
+          "167059083": {
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "asphalt"
+          },
+          "1528726067": {
+            "crossing": "unmarked",
+            "crossing:island": "no",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paved"
+          },
+          "1528726068": {
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "paving_stones"
+          },
+          "1528726069": {
+            "crossing": "unmarked",
+            "crossing:island": "no",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paved"
+          },
+          "7848383": {
+            "covered": "no",
+            "crossing": "traffic_signals",
+            "crossing:island": "no",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          }
+        }
+      },
+      "graph_max_sample_gap_m": 0.04802032992739294,
+      "graph_max_gap_way": 1528726069,
+      "sample_count": 70,
+      "route_way_ids": [
+        7848383,
+        32214633,
+        32214698,
+        65489541,
+        67261504,
+        67261800,
+        71799582,
+        167059083,
+        288609760,
+        318527270,
+        374946176,
+        374946373,
+        451981994,
+        451981995,
+        769434115,
+        769434116,
+        1528726067,
+        1528726068,
+        1528726069
+      ],
+      "route_way_tags": {
+        "374946176": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "motor_vehicle": "private",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "769434115": {
+          "highway": "footway",
+          "lit": "no",
+          "surface": "pebblestone"
+        },
+        "769434116": {
+          "bicycle": "no",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt"
+        },
+        "65489541": {
+          "highway": "footway",
+          "lit": "no",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "167059083": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "71799582": {
+          "bicycle": "no",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt"
+        },
+        "318527270": {
+          "bicycle": "no",
+          "highway": "footway",
+          "lit": "no",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "32214698": {
+          "bicycle": "no",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "The Broadwalk",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "451981995": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "451981994": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "1528726067": {
+          "crossing": "unmarked",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paved"
+        },
+        "1528726068": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "1528726069": {
+          "crossing": "unmarked",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paved"
+        },
+        "7848383": {
+          "covered": "no",
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "67261504": {
+          "bicycle": "no",
+          "check_date:surface": "2023-02-08",
+          "highway": "footway",
+          "lit": "no",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "374946373": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "motor_vehicle": "no",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "288609760": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "67261800": {
+          "bicycle": "no",
+          "highway": "footway",
+          "incline": "up",
+          "lit": "yes",
+          "surface": "paving_stones",
+          "wheelchair": "yes"
+        },
+        "32214633": {
+          "bicycle": "no",
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "asphalt"
+        }
+      }
+    },
+    "02-18-13-public": {
+      "distance_m": 1011.7,
+      "duration_s": 811.6,
+      "baseline": {
+        "distance_m": 1010.53,
+        "network_distance_m": 1010.5,
+        "start_snap": [
+          0.0055000522275016304,
+          1784656200,
+          1784656231,
+          8.971114524507039,
+          0.9960855371359734,
+          167059075
+        ],
+        "end_snap": [
+          0.029869114950418583,
+          13002630762,
+          13002630763,
+          6.545161360883657,
+          0,
+          1414996013
+        ],
+        "nodes": [
+          1784656231,
+          8354769326,
+          1784656176,
+          8354769327,
+          3783256218,
+          6226833739,
+          3783256213,
+          1784656288,
+          12905943662,
+          3783356950,
+          108286,
+          2527756283,
+          3783356949,
+          3783348776,
+          3783348778,
+          3783348777,
+          3783348768,
+          3783348770,
+          1936005006,
+          5142050237,
+          3783348774,
+          3783348775,
+          8354769329,
+          3783348769,
+          10313555616,
+          8881148389,
+          8881148393,
+          10313534508,
+          8881148391,
+          10313783614,
+          8881148392,
+          10313773499,
+          8881148395,
+          12147812790,
+          12147812802,
+          12147812746,
+          12147812747,
+          12147799083,
+          140688472,
+          12147812743,
+          12147812742,
+          12147812828,
+          8785162071,
+          13062478380,
+          603749189,
+          13062478381,
+          8785162084,
+          3783460449,
+          3783460188,
+          13002630771,
+          13002630763
+        ],
+        "way_ids": [
+          167059083,
+          167059083,
+          1528726067,
+          1528726066,
+          1528726065,
+          1528726064,
+          1051130420,
+          1051130420,
+          1051130420,
+          1017564786,
+          1017564786,
+          1128064500,
+          1128064499,
+          374952335,
+          374952334,
+          374952334,
+          1075922543,
+          374952337,
+          374952337,
+          374952337,
+          1075922544,
+          374950742,
+          374950742,
+          374950742,
+          374950742,
+          1002232302,
+          949012573,
+          949012573,
+          949012573,
+          949012573,
+          949012573,
+          949012573,
+          1312433695,
+          1312433698,
+          1312433698,
+          1312433689,
+          1312433689,
+          1312433677,
+          1312433688,
+          1312433688,
+          1312433707,
+          1312433707,
+          1421436997,
+          419361755,
+          419361755,
+          1421436996,
+          997294419,
+          419361754,
+          419361754,
+          1414996017
+        ],
+        "points": [
+          [
+            51.5016952,
+            -0.1409414
+          ],
+          [
+            51.501683,
+            -0.1409712
+          ],
+          [
+            51.5015732,
+            -0.1412572
+          ],
+          [
+            51.5015443,
+            -0.1412265
+          ],
+          [
+            51.50123,
+            -0.1409199
+          ],
+          [
+            51.5012097,
+            -0.1409007
+          ],
+          [
+            51.5011949,
+            -0.1408864
+          ],
+          [
+            51.5011829,
+            -0.1408747
+          ],
+          [
+            51.5010181,
+            -0.1406986
+          ],
+          [
+            51.5010081,
+            -0.1406587
+          ],
+          [
+            51.5009851,
+            -0.1405512
+          ],
+          [
+            51.5009583,
+            -0.1404253
+          ],
+          [
+            51.5009535,
+            -0.1403993
+          ],
+          [
+            51.5009918,
+            -0.1403768
+          ],
+          [
+            51.5011202,
+            -0.1400303
+          ],
+          [
+            51.5010944,
+            -0.1400144
+          ],
+          [
+            51.5008241,
+            -0.1397445
+          ],
+          [
+            51.5008397,
+            -0.1397055
+          ],
+          [
+            51.5008647,
+            -0.1396449
+          ],
+          [
+            51.5009199,
+            -0.1395125
+          ],
+          [
+            51.5009323,
+            -0.1394829
+          ],
+          [
+            51.5009418,
+            -0.1394617
+          ],
+          [
+            51.5008733,
+            -0.1393842
+          ],
+          [
+            51.5006819,
+            -0.1391862
+          ],
+          [
+            51.5005458,
+            -0.1390217
+          ],
+          [
+            51.5005191,
+            -0.1389489
+          ],
+          [
+            51.5005346,
+            -0.138775
+          ],
+          [
+            51.5005458,
+            -0.1386577
+          ],
+          [
+            51.5005663,
+            -0.1384779
+          ],
+          [
+            51.5007868,
+            -0.136315
+          ],
+          [
+            51.5010301,
+            -0.1339249
+          ],
+          [
+            51.5010944,
+            -0.1332932
+          ],
+          [
+            51.501112,
+            -0.1331246
+          ],
+          [
+            51.5011302,
+            -0.1330467
+          ],
+          [
+            51.5012423,
+            -0.1319626
+          ],
+          [
+            51.5012717,
+            -0.1316833
+          ],
+          [
+            51.5016599,
+            -0.1311141
+          ],
+          [
+            51.5018169,
+            -0.1308596
+          ],
+          [
+            51.5018177,
+            -0.1308235
+          ],
+          [
+            51.5018171,
+            -0.1307888
+          ],
+          [
+            51.5023119,
+            -0.1300043
+          ],
+          [
+            51.5023104,
+            -0.129833
+          ],
+          [
+            51.5023295,
+            -0.1298083
+          ],
+          [
+            51.5023291,
+            -0.129785
+          ],
+          [
+            51.5023268,
+            -0.1297111
+          ],
+          [
+            51.5023246,
+            -0.1296385
+          ],
+          [
+            51.5023235,
+            -0.1296121
+          ],
+          [
+            51.5023221,
+            -0.1295799
+          ],
+          [
+            51.5022553,
+            -0.1295902
+          ],
+          [
+            51.502243,
+            -0.1295921
+          ],
+          [
+            51.502222,
+            -0.1293945
+          ]
+        ],
+        "way_tags": {
+          "167059083": {
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "asphalt"
+          },
+          "1312433677": {
+            "area": "yes",
+            "bicycle": "dismount",
+            "highway": "pedestrian",
+            "surface": "asphalt"
+          },
+          "374952334": {
+            "bicycle": "dismount",
+            "foot": "yes",
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "Spur Road",
+            "surface": "paving_stones"
+          },
+          "374952335": {
+            "bicycle": "dismount",
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "374952337": {
+            "bicycle": "dismount",
+            "crossing": "traffic_signals",
+            "crossing:markings": "dots",
+            "crossing_ref": "pelican",
+            "foot": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "asphalt"
+          },
+          "1312433688": {
+            "area": "yes",
+            "bicycle": "dismount",
+            "highway": "pedestrian",
+            "surface": "asphalt"
+          },
+          "1312433689": {
+            "area": "yes",
+            "bicycle": "dismount",
+            "highway": "pedestrian",
+            "surface": "asphalt"
+          },
+          "1312433695": {
+            "area": "yes",
+            "bicycle": "dismount",
+            "highway": "pedestrian",
+            "surface": "asphalt"
+          },
+          "1312433698": {
+            "area": "yes",
+            "bicycle": "dismount",
+            "highway": "pedestrian",
+            "surface": "asphalt"
+          },
+          "1312433707": {
+            "area": "yes",
+            "bicycle": "dismount",
+            "highway": "pedestrian",
+            "surface": "asphalt"
+          },
+          "1528726064": {
+            "crossing": "unmarked",
+            "crossing:island": "no",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paved"
+          },
+          "1528726065": {
+            "crossing": "unmarked",
+            "crossing:island": "no",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paved"
+          },
+          "1528726066": {
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "paving_stones"
+          },
+          "1528726067": {
+            "crossing": "unmarked",
+            "crossing:island": "no",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paved"
+          },
+          "1051130420": {
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "paving_stones"
+          },
+          "1414996017": {
+            "highway": "footway"
+          },
+          "1421436996": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1421436997": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "997294419": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "374950742": {
+            "bicycle": "dismount",
+            "foot": "yes",
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "Spur Road",
+            "surface": "paving_stones"
+          },
+          "419361754": {
+            "bicycle": "dismount",
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "paving_stones"
+          },
+          "419361755": {
+            "crossing": "unmarked",
+            "crossing:continuous": "no",
+            "crossing:island": "no",
+            "crossing:markings": "no",
+            "crossing:signals": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "949012573": {
+            "bicycle": "dismount",
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "Birdcage Walk",
+            "street:name": "Birdcage Walk",
+            "surface": "asphalt"
+          },
+          "1002232302": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "name": "Birdcage Walk",
+            "surface": "asphalt"
+          },
+          "1075922543": {
+            "bicycle": "dismount",
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "excellent",
+            "surface": "paving_stones"
+          },
+          "1075922544": {
+            "bicycle": "dismount",
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "good",
+            "surface": "paving_stones"
+          },
+          "1017564786": {
+            "crossing": "traffic_signals",
+            "crossing:island": "no",
+            "crossing:markings": "dots",
+            "crossing_ref": "pelican",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          },
+          "1128064499": {
+            "bicycle": "dismount",
+            "foot": "yes",
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1128064500": {
+            "crossing": "marked",
+            "crossing:island": "no",
+            "crossing:markings": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        }
+      },
+      "graph_max_sample_gap_m": 0.05597252132175402,
+      "graph_max_gap_way": 997294419,
+      "sample_count": 102,
+      "route_way_ids": [
+        167059075,
+        167059083,
+        374946176,
+        374946520,
+        374946521,
+        374950742,
+        374952329,
+        374952331,
+        374952334,
+        374952335,
+        374952337,
+        419361754,
+        419361755,
+        522733535,
+        949012573,
+        997294419,
+        1002232302,
+        1017564786,
+        1051130420,
+        1075922543,
+        1075922544,
+        1128019073,
+        1128064499,
+        1128064500,
+        1128091959,
+        1196613715,
+        1312433677,
+        1312433684,
+        1312433688,
+        1312433689,
+        1312433695,
+        1312433698,
+        1312433704,
+        1312433706,
+        1312433707,
+        1394168934,
+        1414996013,
+        1414996017,
+        1421436996,
+        1421436997,
+        1528726064,
+        1528726065,
+        1528726066,
+        1528726067
+      ],
+      "route_way_tags": {
+        "374946176": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "motor_vehicle": "private",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "1128019073": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Spur Road",
+          "smoothness": "good",
+          "street:name": "Spur Road",
+          "surface": "paving_stones"
+        },
+        "167059075": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "374952329": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "167059083": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "374952331": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "1312433677": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "pedestrian",
+          "surface": "asphalt"
+        },
+        "374952334": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Spur Road",
+          "surface": "paving_stones"
+        },
+        "374952335": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "374952337": {
+          "bicycle": "dismount",
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing_ref": "pelican",
+          "foot": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "asphalt"
+        },
+        "1312433684": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "pedestrian",
+          "surface": "asphalt"
+        },
+        "1312433688": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "pedestrian",
+          "surface": "asphalt"
+        },
+        "1312433689": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "pedestrian",
+          "surface": "asphalt"
+        },
+        "1312433695": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "pedestrian",
+          "surface": "asphalt"
+        },
+        "1312433698": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "pedestrian",
+          "surface": "asphalt"
+        },
+        "1312433704": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "pedestrian",
+          "surface": "asphalt"
+        },
+        "1312433706": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "pedestrian",
+          "surface": "asphalt"
+        },
+        "1312433707": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "highway": "pedestrian",
+          "surface": "asphalt"
+        },
+        "1414996013": {
+          "highway": "footway"
+        },
+        "1528726064": {
+          "crossing": "unmarked",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paved"
+        },
+        "1528726065": {
+          "crossing": "unmarked",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paved"
+        },
+        "1528726066": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "1528726067": {
+          "crossing": "unmarked",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paved"
+        },
+        "1051130420": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "1414996017": {
+          "highway": "footway"
+        },
+        "1128091959": {
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt"
+        },
+        "1421436996": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1421436997": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1196613715": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "name": "Horse Guards Road",
+          "street:name": "Horse Guards Road",
+          "surface": "asphalt"
+        },
+        "997294419": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "374950742": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Spur Road",
+          "surface": "paving_stones"
+        },
+        "374946520": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "motor_vehicle": "no",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "374946521": {
+          "area": "yes",
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "yes",
+          "motor_vehicle": "no",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "419361754": {
+          "bicycle": "dismount",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "419361755": {
+          "crossing": "unmarked",
+          "crossing:continuous": "no",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "crossing:signals": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "949012573": {
+          "bicycle": "dismount",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Birdcage Walk",
+          "street:name": "Birdcage Walk",
+          "surface": "asphalt"
+        },
+        "522733535": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt"
+        },
+        "1394168934": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "1002232302": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "name": "Birdcage Walk",
+          "surface": "asphalt"
+        },
+        "1075922543": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "1075922544": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "1017564786": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "crossing_ref": "pelican",
+          "footway": "crossing",
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "1128064499": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1128064500": {
+          "crossing": "marked",
+          "crossing:island": "no",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    "03-13-11-surface": {
+      "distance_m": 516.1,
+      "duration_s": 412.8,
+      "baseline": {
+        "distance_m": 449.44,
+        "network_distance_m": 449.39,
+        "start_snap": [
+          0.029869114950418583,
+          13002630762,
+          13002630763,
+          6.545161360883657,
+          0,
+          1414996013
+        ],
+        "end_snap": [
+          0.012625556850848717,
+          12793293902,
+          9914358350,
+          2.8455656296371368,
+          0.990487118863802,
+          245382828
+        ],
+        "nodes": [
+          13002630763,
+          3070670619,
+          3783460443,
+          3783460442,
+          12905513200,
+          12363632433,
+          12363632434,
+          12363632436,
+          12363632435,
+          5287535092,
+          5287535093,
+          10363909440,
+          10363909439,
+          10363909441,
+          10363909442,
+          10363909443,
+          10363909444,
+          4194445843,
+          8785165380,
+          2389980703,
+          2623091032,
+          10363909418,
+          2525918314,
+          2525918328,
+          10363909417,
+          2623091030,
+          2525918292,
+          10363909456,
+          9914358352,
+          9914358354,
+          9914358355,
+          9914358357,
+          9914358337,
+          9914358358,
+          9914358351,
+          9914358359,
+          9914358347,
+          12793293902
+        ],
+        "way_ids": [
+          1414996013,
+          4256955,
+          1172590383,
+          1172590385,
+          1394129043,
+          1336691481,
+          1336691483,
+          1336691483,
+          1336691482,
+          547238379,
+          1394129045,
+          1128951591,
+          1128951592,
+          1128951593,
+          1128951593,
+          1128951593,
+          1128951593,
+          1081732849,
+          769160833,
+          769160833,
+          769160834,
+          769160834,
+          769160834,
+          769160834,
+          769160834,
+          245381643,
+          245381643,
+          245381643,
+          1081732848,
+          1081732847,
+          1081732847,
+          1081732847,
+          1081732847,
+          1081732846,
+          1081732846,
+          245382828,
+          245382828
+        ],
+        "points": [
+          [
+            51.502222,
+            -0.1293945
+          ],
+          [
+            51.5023131,
+            -0.1293832
+          ],
+          [
+            51.5022819,
+            -0.1293284
+          ],
+          [
+            51.5022742,
+            -0.1292006
+          ],
+          [
+            51.5022713,
+            -0.1291496
+          ],
+          [
+            51.502233,
+            -0.1291561
+          ],
+          [
+            51.5021502,
+            -0.1277755
+          ],
+          [
+            51.5021482,
+            -0.1277469
+          ],
+          [
+            51.5021463,
+            -0.1277185
+          ],
+          [
+            51.5020795,
+            -0.12662
+          ],
+          [
+            51.5020761,
+            -0.1265588
+          ],
+          [
+            51.5020566,
+            -0.1263615
+          ],
+          [
+            51.5020546,
+            -0.1263161
+          ],
+          [
+            51.5020536,
+            -0.1262861
+          ],
+          [
+            51.501609,
+            -0.1263532
+          ],
+          [
+            51.5013398,
+            -0.1263937
+          ],
+          [
+            51.5013281,
+            -0.1263884
+          ],
+          [
+            51.5012871,
+            -0.1263943
+          ],
+          [
+            51.5012853,
+            -0.1263608
+          ],
+          [
+            51.5012836,
+            -0.1263201
+          ],
+          [
+            51.501282,
+            -0.1262782
+          ],
+          [
+            51.5012817,
+            -0.126271
+          ],
+          [
+            51.5012806,
+            -0.1262444
+          ],
+          [
+            51.5011328,
+            -0.1262599
+          ],
+          [
+            51.5011317,
+            -0.1262341
+          ],
+          [
+            51.5011314,
+            -0.1262269
+          ],
+          [
+            51.5011295,
+            -0.1261597
+          ],
+          [
+            51.5011251,
+            -0.1260546
+          ],
+          [
+            51.5011238,
+            -0.1260214
+          ],
+          [
+            51.5011219,
+            -0.1259433
+          ],
+          [
+            51.5010997,
+            -0.1259448
+          ],
+          [
+            51.5010864,
+            -0.1259143
+          ],
+          [
+            51.5010853,
+            -0.1258398
+          ],
+          [
+            51.5010805,
+            -0.1255226
+          ],
+          [
+            51.5010784,
+            -0.125484
+          ],
+          [
+            51.5010772,
+            -0.1254571
+          ],
+          [
+            51.501077,
+            -0.1254511
+          ],
+          [
+            51.5010585,
+            -0.1249276
+          ]
+        ],
+        "way_tags": {
+          "769160833": {
+            "crossing": "traffic_signals",
+            "crossing:island": "separate",
+            "crossing:markings": "dots",
+            "crossing_ref": "pelican",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "769160834": {
+            "footway": "traffic_island",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "245381643": {
+            "crossing": "traffic_signals",
+            "crossing:island": "separate",
+            "crossing:markings": "dots",
+            "crossing_ref": "pelican",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1394129043": {
+            "highway": "footway"
+          },
+          "1394129045": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "surface": "paving_stones"
+          },
+          "1336691481": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "1336691482": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "surface": "paving_stones"
+          },
+          "1336691483": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "1128951591": {
+            "bicycle": "dismount",
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1128951592": {
+            "bicycle": "dismount",
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1128951593": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "Parliament Street",
+            "name:etymology:wikidata": "Q62408",
+            "smoothness": "excellent",
+            "street:name": "Parliament Street",
+            "surface": "paving_stones"
+          },
+          "245382828": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1414996013": {
+            "highway": "footway"
+          },
+          "1172590383": {
+            "check_date:handrail": "2025-07-30",
+            "handrail": "no",
+            "highway": "steps",
+            "incline": "down",
+            "lit": "yes",
+            "name": "Clive Steps",
+            "ramp": "no",
+            "step_count": "15",
+            "surface": "paving_stones"
+          },
+          "1172590385": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "4256955": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "547238379": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "surface": "paving_stones",
+            "tunnel": "building_passage"
+          },
+          "1081732846": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081732847": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081732848": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081732849": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          }
+        }
+      },
+      "graph_max_sample_gap_m": 0.054935400480477695,
+      "graph_max_gap_way": 1081732847,
+      "sample_count": 94,
+      "route_way_ids": [
+        4259628,
+        245381643,
+        245382828,
+        245384251,
+        419361752,
+        419361754,
+        769160833,
+        769160834,
+        949012578,
+        959886227,
+        996642535,
+        1081732842,
+        1081732846,
+        1081732847,
+        1081732848,
+        1081732849,
+        1083743507,
+        1128473599,
+        1128473600,
+        1128951593,
+        1128951596,
+        1128951597,
+        1381804779,
+        1414996013,
+        1414996017
+      ],
+      "route_way_tags": {
+        "1128473600": {
+          "bicycle": "dismount",
+          "crossing": "unmarked",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "foot": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "sett"
+        },
+        "769160833": {
+          "crossing": "traffic_signals",
+          "crossing:island": "separate",
+          "crossing:markings": "dots",
+          "crossing_ref": "pelican",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "769160834": {
+          "footway": "traffic_island",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "245381643": {
+          "crossing": "traffic_signals",
+          "crossing:island": "separate",
+          "crossing:markings": "dots",
+          "crossing_ref": "pelican",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1083743507": {
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "959886227": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Great George Street",
+          "name:etymology:wikidata": "Q131981",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "1128951593": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Parliament Street",
+          "name:etymology:wikidata": "Q62408",
+          "smoothness": "excellent",
+          "street:name": "Parliament Street",
+          "surface": "paving_stones"
+        },
+        "1128951596": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Parliament Street",
+          "name:etymology:wikidata": "Q62408",
+          "street:name": "Parliament Street",
+          "surface": "paving_stones"
+        },
+        "1414996013": {
+          "highway": "footway"
+        },
+        "1128951597": {
+          "cycleway:left": "shared_lane",
+          "cycleway:left:lane": "pictogram",
+          "cycleway:right": "lane",
+          "cycleway:right:lane": "exclusive",
+          "dual_carriageway": "yes",
+          "highway": "primary",
+          "lanes": "2",
+          "lit": "yes",
+          "mapillary": "1345705379663705",
+          "maxspeed": "20 mph",
+          "name": "Parliament Street",
+          "name:be": "Парламентская вул.",
+          "name:en": "Parliament Street",
+          "name:etymology:wikidata": "Q62408",
+          "name:ru": "Парламентская ул.",
+          "oneway": "yes",
+          "postal_code": "SW1",
+          "ref": "A3212",
+          "ref:GB:usrn": "8400208",
+          "sidewalk": "both",
+          "sidewalk:both": "no",
+          "surface": "asphalt",
+          "survey:date": "2023-08-06",
+          "turn:lanes": "through|through",
+          "wikidata": "Q63986036"
+        },
+        "4259628": {
+          "highway": "service",
+          "name": "Canon Row",
+          "postal_code": "SW1",
+          "ref:GB:usrn": "8402095",
+          "sidewalk": "both",
+          "surface": "paving_stones",
+          "wikidata": "Q21592291",
+          "wikipedia": "en:Canon Row"
+        },
+        "245382828": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1414996017": {
+          "highway": "footway"
+        },
+        "245384251": {
+          "cycleway:left": "share_busway",
+          "dual_carriageway": "yes",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Parliament Street",
+          "name:be": "Парламентская вул.",
+          "name:en": "Parliament Street",
+          "name:etymology:wikidata": "Q62408",
+          "name:ru": "Парламентская ул.",
+          "oneway": "yes",
+          "ref": "A3212",
+          "ref:GB:usrn": "8400208",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "no",
+          "source:maxspeed": "survey",
+          "surface": "asphalt",
+          "wikidata": "Q63986036"
+        },
+        "419361752": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Great George Street",
+          "name:etymology:wikidata": "Q131981",
+          "surface": "paving_stones"
+        },
+        "419361754": {
+          "bicycle": "dismount",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "excellent",
+          "surface": "paving_stones"
+        },
+        "949012578": {
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing_ref": "pelican",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "996642535": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1081732842": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1381804779": {
+          "highway": "footway",
+          "level": "0",
+          "surface": "paving_stones"
+        },
+        "1081732846": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081732847": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081732848": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081732849": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1128473599": {
+          "bicycle": "dismount",
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Great George Street",
+          "name:etymology:wikidata": "Q131981",
+          "street:name": "Great George Street",
+          "surface": "paving_stones"
+        }
+      }
+    },
+    "04-11-12-surface": {
+      "distance_m": 258.1,
+      "duration_s": 206.5,
+      "baseline": {
+        "distance_m": 258.05,
+        "network_distance_m": 258.01,
+        "start_snap": [
+          0.012625556850848717,
+          12793293902,
+          9914358350,
+          2.8455656296371368,
+          0.990487118863802,
+          245382828
+        ],
+        "end_snap": [
+          0.03254985256296533,
+          8785392259,
+          8785392249,
+          8.976838937685221,
+          0.003946407467314538,
+          949040379
+        ],
+        "nodes": [
+          12793293902,
+          9914358347,
+          9914358359,
+          9914358351,
+          9914358358,
+          9914358337,
+          9914358338,
+          9914358339,
+          2623091028,
+          1782019879,
+          1782020473,
+          4143784846,
+          9913723049,
+          9913723048,
+          13718988600,
+          1782019949,
+          2968828403,
+          1782020075,
+          1782019981,
+          2968828406,
+          1782020289,
+          14097867123,
+          9913723045,
+          5826110892,
+          2525903420,
+          5826110893,
+          2525903418,
+          5826110895,
+          740384612,
+          9913723050,
+          1782019931,
+          8785392253,
+          10309754983,
+          8785392252,
+          8785392250,
+          8785392249
+        ],
+        "way_ids": [
+          245382828,
+          245382828,
+          1081732846,
+          1081732846,
+          1081732847,
+          1081732842,
+          1081732842,
+          192397197,
+          192397197,
+          192397197,
+          1081664177,
+          1081664175,
+          1081664175,
+          1081664175,
+          1497992034,
+          1081664172,
+          1081664172,
+          1081664171,
+          1081664170,
+          1081664170,
+          1081664169,
+          1081664169,
+          1081664173,
+          616198152,
+          616198152,
+          616198148,
+          616198148,
+          245380685,
+          245380685,
+          1081664179,
+          1081729866,
+          949040379,
+          949040379,
+          949040379,
+          949040379
+        ],
+        "points": [
+          [
+            51.5010585,
+            -0.1249276
+          ],
+          [
+            51.501077,
+            -0.1254511
+          ],
+          [
+            51.5010772,
+            -0.1254571
+          ],
+          [
+            51.5010784,
+            -0.125484
+          ],
+          [
+            51.5010805,
+            -0.1255226
+          ],
+          [
+            51.5010853,
+            -0.1258398
+          ],
+          [
+            51.5010708,
+            -0.1258432
+          ],
+          [
+            51.5010622,
+            -0.1258445
+          ],
+          [
+            51.5009953,
+            -0.1258513
+          ],
+          [
+            51.5009116,
+            -0.12586
+          ],
+          [
+            51.5008934,
+            -0.1258602
+          ],
+          [
+            51.5008688,
+            -0.1258501
+          ],
+          [
+            51.5007884,
+            -0.125974
+          ],
+          [
+            51.5007387,
+            -0.1259767
+          ],
+          [
+            51.5006566,
+            -0.1259837
+          ],
+          [
+            51.5006333,
+            -0.1259857
+          ],
+          [
+            51.5006109,
+            -0.1259864
+          ],
+          [
+            51.500586,
+            -0.1259886
+          ],
+          [
+            51.5005411,
+            -0.1259919
+          ],
+          [
+            51.5005203,
+            -0.1259938
+          ],
+          [
+            51.5004974,
+            -0.1259946
+          ],
+          [
+            51.5003599,
+            -0.1260051
+          ],
+          [
+            51.5001526,
+            -0.1260209
+          ],
+          [
+            51.5001536,
+            -0.126083
+          ],
+          [
+            51.5001546,
+            -0.1261136
+          ],
+          [
+            51.5001555,
+            -0.1261442
+          ],
+          [
+            51.5001659,
+            -0.1261896
+          ],
+          [
+            51.5001521,
+            -0.1262242
+          ],
+          [
+            51.5001313,
+            -0.1262799
+          ],
+          [
+            51.5001106,
+            -0.1263356
+          ],
+          [
+            51.5001044,
+            -0.1263576
+          ],
+          [
+            51.5000995,
+            -0.1263722
+          ],
+          [
+            51.5001261,
+            -0.1264535
+          ],
+          [
+            51.5001314,
+            -0.1265101
+          ],
+          [
+            51.5001387,
+            -0.1266921
+          ],
+          [
+            51.5001554,
+            -0.127066
+          ]
+        ],
+        "way_tags": {
+          "616198148": {
+            "footway": "traffic_island",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "616198152": {
+            "crossing": "traffic_signals",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "192397197": {
+            "crossing": "traffic_signals",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1081664169": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "St. Margaret Street",
+            "name:etymology:wikidata": "Q823412",
+            "street:name": "St. Margaret Street",
+            "surface": "paving_stones"
+          },
+          "1081664170": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1081664171": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "245382828": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081664172": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1081664173": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081664175": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "St. Margaret Street",
+            "name:etymology:wikidata": "Q823412",
+            "street:name": "St. Margaret Street",
+            "surface": "paving_stones"
+          },
+          "1081664177": {
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081664179": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081729866": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "245380685": {
+            "crossing": "traffic_signals",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1497992034": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "St. Margaret Street",
+            "name:etymology:wikidata": "Q823412",
+            "street:name": "St. Margaret Street",
+            "surface": "paving_stones"
+          },
+          "1081732842": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081732846": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081732847": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "949040379": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          }
+        }
+      },
+      "graph_max_sample_gap_m": 0.05621678342799971,
+      "graph_max_gap_way": 616198152,
+      "sample_count": 72,
+      "route_way_ids": [
+        4259628,
+        153342403,
+        192397197,
+        245380685,
+        245382828,
+        449612411,
+        616198148,
+        616198152,
+        616198155,
+        949040379,
+        1081664169,
+        1081664170,
+        1081664171,
+        1081664172,
+        1081664173,
+        1081664175,
+        1081664177,
+        1081664179,
+        1081729866,
+        1081732842,
+        1081732846,
+        1081732847,
+        1381804779,
+        1497992034
+      ],
+      "route_way_tags": {
+        "616198148": {
+          "footway": "traffic_island",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "616198152": {
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "616198155": {
+          "footway": "traffic_island",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "192397197": {
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "949040379": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081664169": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "street:name": "St. Margaret Street",
+          "surface": "paving_stones"
+        },
+        "1081664170": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1081664171": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "4259628": {
+          "highway": "service",
+          "name": "Canon Row",
+          "postal_code": "SW1",
+          "ref:GB:usrn": "8402095",
+          "sidewalk": "both",
+          "surface": "paving_stones",
+          "wikidata": "Q21592291",
+          "wikipedia": "en:Canon Row"
+        },
+        "245382828": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081664172": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1081664175": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "street:name": "St. Margaret Street",
+          "surface": "paving_stones"
+        },
+        "1081664173": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081664177": {
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081664179": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "153342403": {
+          "cycleway:left": "no",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "maxspeed:type": "GB:zone20",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "oneway": "yes",
+          "ref": "A3212",
+          "ref:GB:usrn": "8400617",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "no",
+          "source:maxspeed": "survey",
+          "surface": "asphalt"
+        },
+        "1081729866": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "245380685": {
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1497992034": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "street:name": "St. Margaret Street",
+          "surface": "paving_stones"
+        },
+        "1081732842": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1381804779": {
+          "highway": "footway",
+          "level": "0",
+          "surface": "paving_stones"
+        },
+        "1081732846": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081732847": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "449612411": {
+          "dual_carriageway": "yes",
+          "highway": "primary",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "maxspeed:type": "GB:zone20",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "oneway": "yes",
+          "ref": "A3212",
+          "ref:GB:usrn": "8400617",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "no",
+          "source:maxspeed": "survey",
+          "surface": "asphalt"
+        }
+      }
+    },
+    "05-12-WE-surface": {
+      "distance_m": 258.7,
+      "duration_s": 206.9,
+      "baseline": {
+        "distance_m": 258.05,
+        "network_distance_m": 258.01,
+        "start_snap": [
+          0.03254985256296533,
+          8785392259,
+          8785392249,
+          8.976838937685221,
+          0.003946407467314538,
+          949040379
+        ],
+        "end_snap": [
+          0.012625556850848717,
+          12793293902,
+          9914358350,
+          2.8455656296371368,
+          0.990487118863802,
+          245382828
+        ],
+        "nodes": [
+          8785392249,
+          8785392250,
+          8785392252,
+          10309754983,
+          8785392253,
+          1782019931,
+          9913723050,
+          740384612,
+          5826110895,
+          2525903418,
+          5826110893,
+          2525903420,
+          5826110892,
+          9913723045,
+          14097867123,
+          1782020289,
+          2968828406,
+          1782019981,
+          1782020075,
+          2968828403,
+          1782019949,
+          13718988600,
+          9913723048,
+          9913723049,
+          4143784846,
+          1782020473,
+          1782019879,
+          2623091028,
+          9914358339,
+          9914358338,
+          9914358337,
+          9914358358,
+          9914358351,
+          9914358359,
+          9914358347,
+          12793293902
+        ],
+        "way_ids": [
+          949040379,
+          949040379,
+          949040379,
+          949040379,
+          1081729866,
+          1081664179,
+          245380685,
+          245380685,
+          616198148,
+          616198148,
+          616198152,
+          616198152,
+          1081664173,
+          1081664169,
+          1081664169,
+          1081664170,
+          1081664170,
+          1081664171,
+          1081664172,
+          1081664172,
+          1497992034,
+          1081664175,
+          1081664175,
+          1081664175,
+          1081664177,
+          192397197,
+          192397197,
+          192397197,
+          1081732842,
+          1081732842,
+          1081732847,
+          1081732846,
+          1081732846,
+          245382828,
+          245382828
+        ],
+        "points": [
+          [
+            51.5001554,
+            -0.127066
+          ],
+          [
+            51.5001387,
+            -0.1266921
+          ],
+          [
+            51.5001314,
+            -0.1265101
+          ],
+          [
+            51.5001261,
+            -0.1264535
+          ],
+          [
+            51.5000995,
+            -0.1263722
+          ],
+          [
+            51.5001044,
+            -0.1263576
+          ],
+          [
+            51.5001106,
+            -0.1263356
+          ],
+          [
+            51.5001313,
+            -0.1262799
+          ],
+          [
+            51.5001521,
+            -0.1262242
+          ],
+          [
+            51.5001659,
+            -0.1261896
+          ],
+          [
+            51.5001555,
+            -0.1261442
+          ],
+          [
+            51.5001546,
+            -0.1261136
+          ],
+          [
+            51.5001536,
+            -0.126083
+          ],
+          [
+            51.5001526,
+            -0.1260209
+          ],
+          [
+            51.5003599,
+            -0.1260051
+          ],
+          [
+            51.5004974,
+            -0.1259946
+          ],
+          [
+            51.5005203,
+            -0.1259938
+          ],
+          [
+            51.5005411,
+            -0.1259919
+          ],
+          [
+            51.500586,
+            -0.1259886
+          ],
+          [
+            51.5006109,
+            -0.1259864
+          ],
+          [
+            51.5006333,
+            -0.1259857
+          ],
+          [
+            51.5006566,
+            -0.1259837
+          ],
+          [
+            51.5007387,
+            -0.1259767
+          ],
+          [
+            51.5007884,
+            -0.125974
+          ],
+          [
+            51.5008688,
+            -0.1258501
+          ],
+          [
+            51.5008934,
+            -0.1258602
+          ],
+          [
+            51.5009116,
+            -0.12586
+          ],
+          [
+            51.5009953,
+            -0.1258513
+          ],
+          [
+            51.5010622,
+            -0.1258445
+          ],
+          [
+            51.5010708,
+            -0.1258432
+          ],
+          [
+            51.5010853,
+            -0.1258398
+          ],
+          [
+            51.5010805,
+            -0.1255226
+          ],
+          [
+            51.5010784,
+            -0.125484
+          ],
+          [
+            51.5010772,
+            -0.1254571
+          ],
+          [
+            51.501077,
+            -0.1254511
+          ],
+          [
+            51.5010585,
+            -0.1249276
+          ]
+        ],
+        "way_tags": {
+          "616198148": {
+            "footway": "traffic_island",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "616198152": {
+            "crossing": "traffic_signals",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "192397197": {
+            "crossing": "traffic_signals",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1081664169": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "St. Margaret Street",
+            "name:etymology:wikidata": "Q823412",
+            "street:name": "St. Margaret Street",
+            "surface": "paving_stones"
+          },
+          "1081664170": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1081664171": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081664172": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1081664173": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "245382828": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081664175": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "St. Margaret Street",
+            "name:etymology:wikidata": "Q823412",
+            "street:name": "St. Margaret Street",
+            "surface": "paving_stones"
+          },
+          "1081664177": {
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081664179": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081729866": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "245380685": {
+            "crossing": "traffic_signals",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1497992034": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "St. Margaret Street",
+            "name:etymology:wikidata": "Q823412",
+            "street:name": "St. Margaret Street",
+            "surface": "paving_stones"
+          },
+          "1081732842": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081732846": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1081732847": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "949040379": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          }
+        }
+      },
+      "graph_max_sample_gap_m": 0.05621678342799971,
+      "graph_max_gap_way": 616198152,
+      "sample_count": 72,
+      "route_way_ids": [
+        4259628,
+        153342403,
+        192397197,
+        245380685,
+        245382828,
+        449612411,
+        616198148,
+        616198152,
+        616198155,
+        949040379,
+        1081664169,
+        1081664170,
+        1081664171,
+        1081664172,
+        1081664173,
+        1081664175,
+        1081664177,
+        1081664179,
+        1081729866,
+        1081732842,
+        1081732846,
+        1081732847,
+        1381804779,
+        1497992034
+      ],
+      "route_way_tags": {
+        "616198148": {
+          "footway": "traffic_island",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "616198152": {
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "616198155": {
+          "footway": "traffic_island",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "192397197": {
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1081664169": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "street:name": "St. Margaret Street",
+          "surface": "paving_stones"
+        },
+        "1081664170": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1081664171": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081664172": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1081664173": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "4259628": {
+          "highway": "service",
+          "name": "Canon Row",
+          "postal_code": "SW1",
+          "ref:GB:usrn": "8402095",
+          "sidewalk": "both",
+          "surface": "paving_stones",
+          "wikidata": "Q21592291",
+          "wikipedia": "en:Canon Row"
+        },
+        "1081664175": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "street:name": "St. Margaret Street",
+          "surface": "paving_stones"
+        },
+        "245382828": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081664177": {
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081664179": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "449612411": {
+          "dual_carriageway": "yes",
+          "highway": "primary",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "maxspeed:type": "GB:zone20",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "oneway": "yes",
+          "ref": "A3212",
+          "ref:GB:usrn": "8400617",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "no",
+          "source:maxspeed": "survey",
+          "surface": "asphalt"
+        },
+        "153342403": {
+          "cycleway:left": "no",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "maxspeed:type": "GB:zone20",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "oneway": "yes",
+          "ref": "A3212",
+          "ref:GB:usrn": "8400617",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "no",
+          "source:maxspeed": "survey",
+          "surface": "asphalt"
+        },
+        "1081729866": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "245380685": {
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1497992034": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "St. Margaret Street",
+          "name:etymology:wikidata": "Q823412",
+          "street:name": "St. Margaret Street",
+          "surface": "paving_stones"
+        },
+        "1081732842": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1381804779": {
+          "highway": "footway",
+          "level": "0",
+          "surface": "paving_stones"
+        },
+        "1081732846": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1081732847": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "949040379": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        }
+      }
+    }
+  }
+}

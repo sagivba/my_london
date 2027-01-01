@@ -304,7 +304,8 @@
             "enum": [
               "ROUTE-0007:london-05c-v3:2026-12-31:manual-review",
               "ROUTE-0009:london-05c-v3:2026-12-31:manual-review",
-              "ROUTE-0001:london-05c-v4:2027-01-01:manual-review"
+              "ROUTE-0001:london-05c-v4:2027-01-01:manual-review",
+              "ROUTE-0002:london-05c-v3:2027-01-01:manual-review"
             ]
           }
         },
@@ -563,6 +564,16 @@
                     },
                     "publication_exception": {
                       "const": "ROUTE-0001:london-05c-v4:2027-01-01:manual-review"
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "id": {
+                      "const": "ROUTE-0002"
+                    },
+                    "publication_exception": {
+                      "const": "ROUTE-0002:london-05c-v3:2027-01-01:manual-review"
                     }
                   }
                 }

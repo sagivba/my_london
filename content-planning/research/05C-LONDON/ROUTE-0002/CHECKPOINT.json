@@ -2,33 +2,33 @@
   "route_id": "ROUTE-0002",
   "review_unit": "02",
   "variant": "02A",
-  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
-  "checked_at": "2026-12-30",
+  "base_commit": "b7bc87be4c2e9581f6138e03a5008815b0ddc42a",
+  "checked_at": "2027-01-01",
   "verification_method": "online",
   "season": "spring",
-  "publication_status": "draft",
-  "maturity": "R1",
-  "full_walking_m": 2904.7,
-  "full_walking_s": 2326.1,
+  "publication_status": "published",
+  "maturity": "R2",
+  "full_walking_m": 2661.7,
+  "full_walking_s": 2132.4,
   "visit_minutes": 205,
   "transport_segments_included": true,
   "route_access_and_recheck": [
-    "ביציאה הדרומית מ־Green Park, המעבר הציבורי נמצא לצד השער בקצה המערבי של מסך Canada Gate, ליד Constitution Hill. חלק משערי הפארק פתוחים בשגרה מ־05:00 עד חצות. בדקו את הודעות הפארק ואת סגירות הרחובות ביום טקס או מרוץ.",
-    "Clive Steps כוללות מדרגות. מעבר בגובה הרחוב דורש מדידה ואימות בפני עצמו.",
-    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
-    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
-    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
-    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+    "תצפית על בקינגהאם מהמדרכה הציבורית לצד Victoria Memorial; בדקו חסימות באירועים ובטקסים.",
+    "המעבר ליד Canada Gate ציבורי בשעות הפעילות; חלק משערי הפארק פתוחים בשגרה 05:00–חצות. בדקו שערים וסגירות.",
+    "בין חדרי המלחמה לביג בן הולכים בגובה הרחוב דרך Horse Guards Road ו־Great George Street, לא דרך תחנת הרכבת התחתית.",
+    "למנזר מגיעים מצד North Green; סמן המפה מצביע על המדרכה הציבורית שלפני השער. הכניסה והיציאה מהמבנה לפי שילוט וכרטיס.",
+    "המסלול אומת מרחוק להולכי רגל בלבד, לא כנתיב נגיש ללא מדרגות. בדקו שילוט זמני ותנאי גישה לפני הביקור.",
+    "מרתון לונדון 24–25 באפריל 2027: יש לבדוק את לוח הסגירות."
   ],
   "points": {
     "GP": {
-      "lat": 51.506784,
-      "lon": -0.142775,
+      "lat": 51.5065691,
+      "lon": -0.1425943,
       "label": "Green Park"
     },
     "18": {
-      "lat": 51.501605,
-      "lon": -0.141367,
+      "lat": 51.5016952,
+      "lon": -0.1409414,
       "label": "ארמון בקינגהאם"
     },
     "13": {
@@ -37,18 +37,18 @@
       "label": "חדרי המלחמה של צ'רצ'יל"
     },
     "11": {
-      "lat": 51.501086,
-      "lon": -0.124986,
+      "lat": 51.5010571,
+      "lon": -0.1248866,
       "label": "ארמון ווסטמינסטר – הביג בן והפרלמנט"
     },
     "12": {
-      "lat": 51.499716,
-      "lon": -0.127275,
+      "lat": 51.5001573,
+      "lon": -0.1271955,
       "label": "מנזר ווסטמינסטר"
     },
     "WE": {
-      "lat": 51.501168,
-      "lon": -0.124531,
+      "lat": 51.5010615,
+      "lon": -0.1248863,
       "label": "Westminster"
     }
   },
@@ -56,52 +56,57 @@
     {
       "start": "GP",
       "end": "18",
-      "distance_m": 663.5,
-      "duration_s": 530.9,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/01-GP-18.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "distance_m": 617.1,
+      "duration_s": 494.6,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/01-GP-18-surface-20270101.json",
+      "access": "verified",
+      "baseline_walk_m": 616.99,
+      "transit_review": "no_practical_alternative",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0002/BASELINE-SURFACE-20270101.json"
     },
     {
       "start": "18",
       "end": "13",
-      "distance_m": 995.6,
-      "duration_s": 796.8,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/02-18-13.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "distance_m": 1011.7,
+      "duration_s": 811.6,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/02-18-13-public-20270101.json",
+      "access": "verified",
+      "baseline_walk_m": 1010.53,
+      "transit_review": "no_practical_alternative",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0002/BASELINE-SURFACE-20270101.json"
     },
     {
       "start": "13",
       "end": "11",
-      "distance_m": 519.2,
-      "duration_s": 417.3,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/03-13-11.json",
-      "access": "uncertain",
-      "baseline_walk_m": 451,
-      "transit_review": "pending"
+      "distance_m": 516.1,
+      "duration_s": 412.8,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/03-13-11-surface-20270101.json",
+      "access": "verified",
+      "baseline_walk_m": 449.44,
+      "transit_review": "no_practical_alternative",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0002/BASELINE-SURFACE-20270101.json"
     },
     {
       "start": "11",
       "end": "12",
-      "distance_m": 383,
-      "duration_s": 306.4,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/04-11-12.json",
-      "access": "uncertain",
-      "baseline_walk_m": 309,
-      "transit_review": "not_required"
+      "distance_m": 258.1,
+      "duration_s": 206.5,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/04-11-12-surface-20270101.json",
+      "access": "verified",
+      "baseline_walk_m": 258.05,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0002/BASELINE-SURFACE-20270101.json"
     },
     {
       "start": "12",
       "end": "WE",
-      "distance_m": 343.4,
-      "duration_s": 274.7,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/05-12-WE.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "distance_m": 258.7,
+      "duration_s": 206.9,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0002/05-12-WE-surface-20270101.json",
+      "access": "verified",
+      "baseline_walk_m": 258.05,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0002/BASELINE-SURFACE-20270101.json"
     }
   ],
   "alternatives": {
@@ -110,80 +115,94 @@
       "duration_s": 475.9,
       "full_route_candidate_m": 2977.5,
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0002/06-clive-steps-street-candidate.json",
-      "status": "pending_crossing_and_gradient_review",
-      "note": "דרך Horse Guards Road ו־Great George Street. נתיב מועמד עוקף את המדרגות. רמת הנגישות והחציות טעונות אימות."
+      "status": "rejected_indoor_turnstile",
+      "note": "Existing 592 m candidate contained underground station and turnstile; retained as historical evidence. Superseded by 516.1 m surface-only geometry."
     }
   },
-  "google_directions_candidates": [
-    "https://www.google.com/maps/dir/?api=1&origin=51.506784%2C-0.142775&destination=51.501605%2C-0.141367&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.501605%2C-0.141367&destination=51.502212%2C-0.129301&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.502212%2C-0.129301&destination=51.501086%2C-0.124986&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.501086%2C-0.124986&destination=51.499716%2C-0.127275&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.499716%2C-0.127275&destination=51.501168%2C-0.124531&travelmode=walking"
-  ],
-  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "google_directions_candidates": [],
+  "google_directions_status": "Location links only; Google walking itinerary not verified, automatic directions disabled.",
   "osm_anchors": {
     "11": {
       "original_position": [
         51.501086,
         -0.124986
       ],
-      "map_label": "Public pavement at Bridge Street and Parliament Street",
-      "osm_node": null
+      "map_label": "Public pavement at Bridge Street",
+      "osm_node": "9914358350",
+      "published_position": [
+        51.5010571,
+        -0.1248866
+      ]
     },
     "12": {
       "original_position": [
         51.4997159,
         -0.1272746
       ],
-      "map_label": "North side of Westminster Abbey",
-      "osm_node": "5899251575"
+      "map_label": "Public pavement outside North Green gate",
+      "osm_node": "8785392259",
+      "published_position": [
+        51.5001573,
+        -0.1271955
+      ]
     },
     "13": {
       "original_position": [
         51.5022121,
         -0.1293014
       ],
-      "map_label": "Clive Steps entrance approach",
-      "osm_node": "13002630762"
+      "map_label": "Horse Guards Road / foot of Clive Steps",
+      "osm_node": "13002630762",
+      "published_position": [
+        51.502212,
+        -0.129301
+      ]
     },
     "18": {
       "original_position": [
         51.50144,
         -0.14176
       ],
-      "map_label": "Victoria Memorial public pavement facing palace",
-      "osm_node": null
+      "map_label": "Public pavement facing palace, outside private gate",
+      "osm_node": "1784656231",
+      "published_position": [
+        51.5016952,
+        -0.1409414
+      ]
     },
     "GP": {
       "original_position": [
         51.50678,
         -0.14277
       ],
-      "map_label": "Green Park station Piccadilly",
-      "osm_node": null
+      "map_label": "Green Park park-side street entrance",
+      "osm_node": "1905896400",
+      "published_position": [
+        51.5065691,
+        -0.1425943
+      ]
     },
     "WE": {
       "original_position": [
         51.501168,
         -0.124531
       ],
-      "map_label": "Westminster station public Bridge Street approach",
-      "osm_node": null
+      "map_label": "Westminster entrance 4, Bridge Street",
+      "osm_node": "10671686470",
+      "published_position": [
+        51.5010615,
+        -0.1248863
+      ]
     }
   },
-  "transit_review": "קו 9 מקשר בין Green Park לתחנת Green Park / Constitution Hill. אל חדרי המלחמה ומתחם הפרלמנט ממשיכים ברגל. בדקו זמן המתנה ותחנת ירידה ב־TfL לפי יום הביקור.",
+  "transit_review": "Three public transport options compared: all increase walking and add wait/ride time.",
   "required_place_entries": [
     "PLACE-0018",
     "PLACE-0013",
     "PLACE-0011",
     "PLACE-0012"
   ],
-  "remaining_blockers": [
-    "לעגן ולמדוד מחדש את התצפית על בקינגהאם בצד הציבורי של Victoria Memorial. סטיית ההצמדה המקורית כ־33 מ׳.",
-    "נמדד תוואי רחוב מועמד של 592 מ׳ סביב Clive Steps. נותר לאמת את החציות והמפלסים ולהשוות חלופות תחבורה.",
-    "לטפל בחפיפת סמנים בנייד."
-  ],
+  "remaining_blockers": [],
   "followup_sources": [
     {
       "id": "ROUTE-0002-GREEN-PARK-GATES",
@@ -202,25 +221,109 @@
       "url": "https://memorials.iwm.org.uk/memorial/54977",
       "checked_at": "2026-12-30",
       "verified_claim": "IWM ממקם את תחתית Clive Steps בצד Horse Guards Road."
+    },
+    {
+      "id": "ROUTE-0002-OSM-SURFACE",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.1450,51.4983,-0.1230,51.5080",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Public pedestrian network snapshot; anchors and way evidence in baseline report."
+    },
+    {
+      "id": "ROUTE-0002-ROYAL-PARKS-MAP",
+      "url": "https://www.royalparks.org.uk/visit/parks/st-jamess-park",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Public park map and visitor access, check event closures."
+    },
+    {
+      "id": "ROUTE-0002-ABBEY-NORTH",
+      "url": "https://www.westminster-abbey.org/visit-us",
+      "checked_at": "2027-01-01",
+      "verified_claim": "North Door visitor entrance from North Green; public approach only."
+    },
+    {
+      "id": "ROUTE-0002-TFL-WESTMINSTER",
+      "url": "https://tfl.gov.uk/tube/stop/940GZZLUWSM/westminster-underground-station",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Westminster station and Bridge Street access."
+    },
+    {
+      "id": "ROUTE-0002-TFL-9",
+      "url": "https://tfl.gov.uk/bus/timetable/9",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Published line 9 stop timetable; compare walk and wait."
+    },
+    {
+      "id": "ROUTE-0002-TFL-11",
+      "url": "https://tfl.gov.uk/bus/timetable/11",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Published line 11 stop timetable; compare walk and wait."
     }
   ],
-  "followup_transit_evidence": [],
+  "followup_transit_evidence": [
+    {
+      "leg": "GP-18",
+      "line": "9",
+      "stops": "Green Park H → Green Park / Constitution Hill E",
+      "walk_m": 860.9,
+      "ride_minutes": "1–2 (rounded off-peak timetable)",
+      "wait_upper_minutes": 14,
+      "direct_m": 617.1,
+      "decision": "no_practical_alternative"
+    },
+    {
+      "leg": "18-13",
+      "line": "11",
+      "stops": "Westminster Cathedral N → Westminster Abbey S",
+      "walk_m": 1243.8,
+      "ride_minutes": "6–7",
+      "wait_upper_minutes": 13,
+      "direct_m": 1011.7,
+      "decision": "no_practical_alternative"
+    },
+    {
+      "leg": "13-11",
+      "line": "11",
+      "stops": "Westminster Abbey S → Westminster Pier H",
+      "walk_m": 563.4,
+      "ride_minutes": "~1 (adjacent timetable stops)",
+      "wait_upper_minutes": 13,
+      "direct_m": 516.1,
+      "decision": "no_practical_alternative"
+    }
+  ],
   "followup_quality": {
-    "checked_at": "2026-12-31",
-    "route_sha256": "61e0317a809bf2b2f3ba3c13efe39f1c0df4d7d80f3d29f4589526483432f80c",
-    "page_sha256": "d3b7582d327ba3b7cabb7e798397f764f7b9cd9b9eac5feae66debe903c14af5",
+    "checked_at": "2027-01-01",
+    "route_sha256": "d4e3e870bb264e48de9ba1b09bbe629f07ee8a2a876437e78f60c618077731a1",
+    "page_sha256": "027efbfbe430c8f52bc7c97ed93158a8c9c4aa24ad365f458ec7c383014ed759",
     "walking_limit_m": 5000,
     "route_schema_and_staged_pages": "pass",
     "q3_release": "pass_draft_exclusion",
-    "q3_render": "blocked",
-    "q4": "open",
-    "q5": "partial",
-    "r2": "blocked",
-    "r3": "blocked",
-    "q4_open_findings": [
-      "Q4-0002-ACCESS",
-      "Q4-0002-MOBILE"
-    ],
-    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0002/Q3_RENDER_CHECK.json"
-  }
+    "q3_render": "manual_owner_review_after_publication",
+    "q4": "independent_access_pass; manual_map_and_replay_not_passed_owner_exception",
+    "q5": "independent_targeted_correction_pass; overall_not_passed_owner_exception",
+    "r2": "pass_online",
+    "r3": "not_passed",
+    "q4_open_findings": [],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0002/Q3_RENDER_CHECK-20270101.json",
+    "independent_access_review": "pass_after_targeted_Q5",
+    "q4_accepted_risk_findings": [
+      "Q4-0002-MOBILE",
+      "Q4-0002-REPLAY"
+    ]
+  },
+  "remote_followup": "content-planning/research/05C-LONDON/ROUTE-0002/05C-REMOTE-CLOSURE-20270101.md",
+  "evidence_sha256": {
+    "content-planning/research/05C-LONDON/ROUTE-0002/01-GP-18-surface-20270101.json": "5a27dedf995bfe2cfc1bf29cc71b21ba42afb930a39b3636f8d4ffc0256a43e6",
+    "content-planning/research/05C-LONDON/ROUTE-0002/02-18-13-public-20270101.json": "1bde1819bbbb54537962693a6064cc71f9db400510125be322817c1142a9e01e",
+    "content-planning/research/05C-LONDON/ROUTE-0002/03-13-11-surface-20270101.json": "368407df48f7e3ded2e4073822e6b289be06077856fac0826109ed8454ebf028",
+    "content-planning/research/05C-LONDON/ROUTE-0002/04-11-12-surface-20270101.json": "a297cc65f7cfe593f855d52e2c6685df59a19795c9410c69b935a9acc59c65c0",
+    "content-planning/research/05C-LONDON/ROUTE-0002/05-12-WE-surface-20270101.json": "75692aae83db46b87081af521173c668f37a93c54f7a649d647436182afa45ad",
+    "content-planning/research/05C-LONDON/ROUTE-0002/BASELINE-SURFACE-20270101.json": "daec8ac56bfb0dea6cbccef6d40d3b6c9ebceda45c9baa92c4fb95cfcfad1738",
+    "content-planning/research/05C-LONDON/ROUTE-0002/TRANSIT-FOLLOWUP-20270101.json": "d7bb322bd162e0109e9a1fb0eaf9a8654a16b50c1973786654b1810e1602add1",
+    "content-planning/research/05C-LONDON/ROUTE-0002/Q3_RENDER_CHECK-20270101.json": "af4add1c9a0be43c2605144187a7670b191f93b1c1af9c579bdaa1fac3fed312",
+    "content-planning/research/05C-LONDON/ROUTE-0002/Q4-INDEPENDENT-REVIEW-20270101.md": "a04adc9d6dfbc0290db4493b35dd148c953f80d60cb20f186adb66aaa66b3558",
+    "content-planning/research/05C-LONDON/ROUTE-0002/05C-REMOTE-CLOSURE-20270101.md": "f3483867503d503eaf49e6c727d62cc4b8dd91922197f2ca418637d8ca25f81c"
+  },
+  "publication_exception": "ROUTE-0002:london-05c-v3:2027-01-01:manual-review",
+  "human_approval": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0002 בגרסה london-05c-v3 ברמת R2, כחריג לדרישת replay ופרופיל הגובה ולבדיקה החזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים."
 }
