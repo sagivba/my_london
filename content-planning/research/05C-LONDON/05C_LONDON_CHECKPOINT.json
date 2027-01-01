@@ -5,9 +5,11 @@
       {
         "route_id": "ROUTE-0001",
         "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0001/CHECKPOINT.json",
-        "full_walking_m": 4484.7,
-        "maturity": "R1",
-        "eligible": false
+        "full_walking_m": 4463.0,
+        "maturity": "R2",
+        "eligible": false,
+        "publication_status": "published",
+        "publication_exception": "ROUTE-0001:london-05c-v4:2027-01-01:manual-review"
       }
     ],
     "02": [
@@ -97,7 +99,6 @@
       "ROUTE-0005"
     ],
     "pending": [
-      "ROUTE-0001",
       "ROUTE-0002",
       "ROUTE-0003",
       "ROUTE-0006",
@@ -111,26 +112,26 @@
   },
   "route_by_route": {
     "workflow": "one route through publication before starting the next",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "published": [
       "ROUTE-0004",
       "ROUTE-0005",
       "ROUTE-0007",
-      "ROUTE-0009"
+      "ROUTE-0009",
+      "ROUTE-0001"
     ],
     "current_route": "ROUTE-0001",
     "approval_pending": [],
     "remaining_drafts": [
-      "ROUTE-0001",
       "ROUTE-0002",
       "ROUTE-0003",
       "ROUTE-0006",
       "ROUTE-0008"
     ],
-    "last_approved": "ROUTE-0009",
-    "last_approval": "שגיב אישר פרסום חד־פעמי של ROUTE-0009 בגרסה london-05c-v3 ברמת R2 ב־31 בדצמבר 2026 לפני בדיקה ידנית, שיבצע בעצמו. אין אישור R3, Q4 עצמאית או Q5 מלאה; החריג אינו חל על מסלולים או גרסאות אחרים.",
-    "current_status": "ROUTE-0009 deployed; targeted follow-up saved for five remaining R1 drafts, resume ROUTE-0001 from its new checkpoint",
-    "current_checkpoint": "content-planning/research/05C-LONDON/ROUTE-0001/05C-ACCESS-ROUTE-0001-TARGETED-FOLLOWUP-20261231.md",
+    "last_approved": "ROUTE-0001",
+    "last_approval": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0001 בגרסה london-05c-v4 ברמת R2, כחריג לדרישת replay ולבדיקה חזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
+    "current_status": "ROUTE-0001 v4 owner-approved R2 publication; delivery verification pending",
+    "current_checkpoint": "content-planning/research/05C-LONDON/ROUTE-0001/CHECKPOINT.json",
     "last_deployment": {
       "route_id": "ROUTE-0009",
       "revision": "london-05c-v3",
@@ -147,9 +148,9 @@
     "targeted_followup": {
       "ROUTE-0001": {
         "commit": "fa3ee35f64918578045c935e7160cb5a5ecae896",
-        "state": "R1 draft",
-        "finding": "High bridge approach independent of lift; Globe gate requires public anchor; unresolved baselines/transit",
-        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0001/05C-ACCESS-ROUTE-0001-TARGETED-FOLLOWUP-20261231.md"
+        "state": "R2 owner-approved published",
+        "finding": "Online access and independent non-map Q4/Q5 passed. Mobile map and replay deferred under exact owner exception.",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0001/CHECKPOINT.json"
       },
       "ROUTE-0002": {
         "commit": "faa93d2aba9856d38207d02255721e589e315eb3",

@@ -5,26 +5,27 @@ entry_id: ROUTE-0001
 name: London walk 01
 name_he: הסיטי | ממגדל לונדון אל הגלוב
 visit_status: planned
-content_status: draft
-draft: true
+content_status: reviewed
+draft: false
 tags:
 - route
 estimated_duration_minutes: 360
 physical_effort: הליכה עירונית
-route_revision: london-05c-v2
-route_evidence_sha256: aea84acacb811c862fcaef164f133a127acc07c9ff2d48fbca2ccef4a76d03b6
+route_revision: london-05c-v4
+route_evidence_sha256: 784be96d0f21fb8f43267193fb14f44cc790ce317fdfa073b5f7fc51b783525a
 route_evidence_files:
   content-planning/research/05C-LONDON/ROUTE-0001/02-1-8.json: b419401949bf895b3dc930a350ad971b83b85e0012f03898e2e651581b88496f
   content-planning/research/05C-LONDON/ROUTE-0001/03-8-3.json: 3ee2c98c00e207268b4a1e204142194e431b8ceb8947a5185f5680133cabcff1
   content-planning/research/05C-LONDON/ROUTE-0001/04-3-5.json: f8388f65c9370b825ee105c1d74f08ad971158eb2870bada626729761a27e1be
   content-planning/research/05C-LONDON/ROUTE-0001/05-5-6.json: 7481dde18a200f70df319d7da642108e1425a852ff0689198fceeae28b710deb
+  content-planning/research/05C-LONDON/ROUTE-0001/05C-REMOTE-CLOSURE-20270101.md: 0a5f48319d5d31cdf75e9c3507c140dddfdc31230ec71895679917d01223a325
   content-planning/research/05C-LONDON/ROUTE-0001/06-6-2.json: 91fd9ee800d8033536f4824fff4978ad226e5e55d4834c8ec49533bb11fd24d0
   content-planning/research/05C-LONDON/ROUTE-0001/07-2-9.json: 520c459e9a7f4716015a3b640a9fe39a5b57935e5ff527eb0f059c673c65d1c5
-  content-planning/research/05C-LONDON/ROUTE-0001/08-9-10.json: 3e07c87e41289963e885f89f4b4292b2783a033b524eaf3161769b1771f60293
+  content-planning/research/05C-LONDON/ROUTE-0001/08-9-10-public-20270101.json: bb34421052cb971de08ba84ee1076d977d571037ba4f71f9d2f1b0cc2ea13ed7
 route_map:
   verified: false
   source: https://routing.openstreetmap.de/
-  notice: התוואי נמדד במפה. קישורי המיקום פותחים תחנה. יש לבדוק את המקטעים המסומנים לפני שיוצאים לדרך.
+  notice: אימות מקוון בלבד (R2). בדיקה חזותית של המפה טרם הושלמה. המסלול מיועד להולכי רגל, כולל מדרגות ושיפועים, ולא אומת כנגיש ללא מדרגות. בדקו שעות, עבודות ומעברים לפני הביקור. ניווט הליכה אוטומטי עדיין לא אושר.
   stops:
   - page: 01-Destination/PLACE-0001
     label: מגדל לונדון
@@ -56,7 +57,7 @@ route_map:
     lon: -0.098515
   - page: 01-Destination/PLACE-0010
     label: תיאטרון הגלוב של שייקספיר
-    lat: 51.508253
+    lat: 51.50835
     lon: -0.096934
   segments:
   - points:
@@ -158,7 +159,6 @@ route_map:
       - -0.078673
     - - 51.508155
       - -0.078683
-    advisory: true
   - points:
     - - 51.508155
       - -0.078683
@@ -420,7 +420,6 @@ route_map:
       - -0.090675
     - - 51.512359
       - -0.090406
-    advisory: true
   - points:
     - - 51.512359
       - -0.090406
@@ -755,7 +754,6 @@ route_map:
       - -0.099731
     - - 51.51376
       - -0.099556
-    advisory: true
   - points:
     - - 51.51376
       - -0.099556
@@ -865,7 +863,6 @@ route_map:
       - -0.098476
     - - 51.50976
       - -0.098515
-    advisory: true
   - points:
     - - 51.50976
       - -0.098515
@@ -905,24 +902,7 @@ route_map:
       - -0.096978
     - - 51.50835
       - -0.096934
-    - - 51.508307
-      - -0.096931
-    - - 51.508282
-      - -0.096928
-    - - 51.508275
-      - -0.096927
-    - - 51.508253
-      - -0.096934
-    advisory: true
   - points:
-    - - 51.508253
-      - -0.096934
-    - - 51.508275
-      - -0.096927
-    - - 51.508282
-      - -0.096928
-    - - 51.508307
-      - -0.096931
     - - 51.50835
       - -0.096934
     - - 51.508349
@@ -1019,7 +999,7 @@ route_map:
       - -0.104073
     - - 51.508215
       - -0.104078
-    advisory: true
+  marker_size: 16
 ---
 
 # הסיטי | ממגדל לונדון אל הגלוב
@@ -1028,14 +1008,14 @@ route_map:
 
 ## סדר התחנות
 
-1. [[01-Destination/PLACE-0001|מגדל לונדון]] — הגישה לביקור ממערב, מאזור Tower Wharf. כרטיס ליום הביקור. יש מדרגות וריצוף אבן לא אחיד.
-2. [[01-Destination/PLACE-0008|מוזיאון המיתרידאום של לונדון]] — 12 Walbrook. חינם, מומלץ להזמין. בשגרה ג׳–ש׳ 10:00–18:00, א׳ 12:00–17:00. בימי ד׳ בתקופת לימודים פותחים ב־12:30.
-3. [[01-Destination/PLACE-0003|בנק אנגליה והמוזיאון שלו]] — הכניסה מרחוב Bartholomew Lane. חינם, ב׳–ו׳ 10:00–17:00 בשגרה. סגור בסופי שבוע ובחגים.
-4. [[01-Destination/PLACE-0005|גילדהול והגלריה לאמנות]] — תצפית בחצר Guildhall Yard. האולם ההיסטורי משמש לאירועים ועלול להיות סגור.
-5. [[01-Destination/PLACE-0006|האמפיתיאטרון הרומי בגילדהול]] — דרך Guildhall Art Gallery, חינם, בדרך כלל 10:00–17:00. יש לבדוק סגירת מתחם או גלריה.
-6. [[01-Destination/PLACE-0002|קתדרלת סנט פול]] — לתצפית עמדו ב־St Paul’s Churchyard. ביקורי פנים בתשלום, בדרך כלל ב׳–ש׳. שעות התיירות משתנות לפי פעילות הקתדרלה. העלייה לכיפה דורשת מדרגות.
-7. [[01-Destination/PLACE-0009|גשר המילניום]] — חצייה להולכי רגל. הגישה מצפון דרך אזור Peter’s Hill, והיציאה בדרום אל Bankside. בדקו סגירות גשר סמוך להליכה.
-8. [[01-Destination/PLACE-0010|תיאטרון הגלוב של שייקספיר]] — תצפית על החזית ב־Bankside. לסיור מודרך או להצגה קונים כרטיס לפי לוח המופעים.
+1. [[01-Destination/PLACE-0001|מגדל לונדון]] — הגישה לביקור ממערב, מאזור Tower Wharf. כרטיס ליום הביקור. יש מדרגות וריצוף אבן לא אחיד. זמן ביקור משוער: 120 דקות.
+2. [[01-Destination/PLACE-0008|מוזיאון המיתרידאום של לונדון]] — 12 Walbrook. חינם, מומלץ להזמין. בשגרה ג׳–ש׳ 10:00–18:00, א׳ 12:00–17:00. בימי ד׳ בתקופת לימודים פותחים ב־12:30. זמן ביקור משוער: 40 דקות.
+3. [[01-Destination/PLACE-0003|בנק אנגליה והמוזיאון שלו]] — הכניסה מרחוב Bartholomew Lane. חינם, ב׳–ו׳ 10:00–17:00 בשגרה. סגור בסופי שבוע ובחגים. זמן ביקור משוער: 35 דקות.
+4. [[01-Destination/PLACE-0005|גילדהול והגלריה לאמנות]] — תצפית בחצר Guildhall Yard. האולם ההיסטורי משמש לאירועים ועלול להיות סגור. זמן ביקור משוער: 10 דקות.
+5. [[01-Destination/PLACE-0006|האמפיתיאטרון הרומי בגילדהול]] — דרך Guildhall Art Gallery, חינם, בדרך כלל 10:00–17:00. יש לבדוק סגירת מתחם או גלריה. זמן ביקור משוער: 20 דקות.
+6. [[01-Destination/PLACE-0002|קתדרלת סנט פול]] — לתצפית עמדו ב־St Paul’s Churchyard. ביקורי פנים בתשלום, בדרך כלל ב׳–ש׳. שעות התיירות משתנות לפי פעילות הקתדרלה. העלייה לכיפה דורשת מדרגות. זמן ביקור משוער: 60 דקות.
+7. [[01-Destination/PLACE-0009|גשר המילניום]] — חצייה להולכי רגל. הגישה מצפון דרך אזור Peter’s Hill, והיציאה בדרום אל Bankside. בדקו סגירות גשר סמוך להליכה. זמן ביקור משוער: 5 דקות.
+8. [[01-Destination/PLACE-0010|תיאטרון הגלוב של שייקספיר]] — תצפית על החזית ממפלס Bankside, לפני שער הגלוב. לסיור מודרך או להצגה קונים כרטיס לפי לוח המופעים. זמן ביקור משוער: 10 דקות.
 
 ## תוואי וניווט
 
@@ -1050,17 +1030,19 @@ route_map:
 | גילדהול והגלריה לאמנות → האמפיתיאטרון הרומי בגילדהול | 37 | 1 |
 | האמפיתיאטרון הרומי בגילדהול → קתדרלת סנט פול | 770 | 11 |
 | קתדרלת סנט פול → גשר המילניום | 539 | 8 |
-| גשר המילניום → תיאטרון הגלוב של שייקספיר | 343 | 5 |
-| תיאטרון הגלוב של שייקספיר → Blackfriars, כניסת Bankside | 560 | 8 |
+| גשר המילניום → תיאטרון הגלוב של שייקספיר | 332 | 5 |
+| תיאטרון הגלוב של שייקספיר → Blackfriars, כניסת Bankside | 549 | 8 |
 
-- בצד הדרומי, אחרי הירידה מהגשר, פונים מזרחה ב־Bankside אל הגלוב. בצד הצפוני מגיעים מ־Peter’s Hill במפלס הגשר. אם מגיעים ממפלס הנהר ב־Paul’s Walk, יש לבדוק בשטח את גישת המדרגות ואת זמינות המעלית. מסמכי העירייה מתארים עבודות באזור.
-- בצד הצפוני של Millennium Bridge יש שינוי מפלס. נדרש לבדוק חלופה ללא מדרגות וגישה מהגשר אל Bankside לפני אישור רצף הניווט.
+- מצפון ממשיכים דרך Peter’s Hill במפלס הגשר, ללא ירידה לשביל Paul’s Walk. באזור החצייה של Queen Victoria Street יש מדרגות רדודות ורמפות; יש לבדוק הודעות עבודות ושילוט זמני סמוך לביקור. המעלית ממפלס הנהר אינה חלק מהתוואי ואין להסתמך על זמינותה.
+- לאחר החצייה לכיוון Tate Modern יורדים ברמפה אל מפלס Bankside וממשיכים מזרחה, כשהנהר משמאל. הרמפה עלולה להיות תלולה. נקודת התצפית בגלוב ממוקמת על Bankside לפני המדרגות והשער; אין להיכנס בשער כדי להמשיך למסלול. אין אישור נגישות ללא מדרגות לכל התוואי. עמדו על המדרכה הציבורית בלי לחסום את התנועה; בדקו סגירות זמניות לפני היציאה.
+
+- הגישה מתחנת Tower Hill עוברת בגנים הציבוריים Trinity Square Gardens ובגישה החיצונית של המצודה. הגנים פתוחים בדרך כלל מ־08:00 ועד כחצי שעה לפני החשכה, וה־Wharf ב־07:00–19:00 לפי מפעיל המצודה; ייתכנו סגירות מיוחדות. בדקו לפני הביקור.
 
 ## קצב וזמנים
 
-כ־4.48 ק״מ וכ־60 דקות הליכה נטו, כולל ההליכה לתחבורה שמופיעה בטבלה. לביקור בכל התחנות לפי ההיקף המוצע הקצו כ־300 דקות ועוד זמן לתורים, בידוק ומנוחה. המרחק אינו כולל תנועה בתוך המבנים.
+כ־4.46 ק״מ וכ־60 דקות הליכה נטו, כולל ההליכה לתחבורה שמופיעה בטבלה. לביקור בכל התחנות לפי ההיקף המוצע הקצו כ־300 דקות ועוד זמן לתורים, בידוק ומנוחה. המרחק אינו כולל תנועה בתוך המבנים.
 
-מהמצודה עד הגלוב אפשר למלא יום שלם. עדיף להקדיש למצודה ביקור נפרד, או לסייר בה בבוקר ולהתחיל את ההליכה מוולברוק אחרי הפסקה. אם רוצים רק שני ביקורי פנים, בחרו במיתריאום ובסנט פול.
+לביקורי פנים בכל האתרים, עדיף לתכנן את המסלול בימים ג׳–ו׳, בכפוף לשעות הפעילות, לחגים ולהזמנות. מהמצודה עד הגלוב אפשר למלא יום שלם. עדיף להקדיש למצודה ביקור נפרד, או לסייר בה בבוקר ולהתחיל את ההליכה מוולברוק אחרי הפסקה. אם רוצים רק שני ביקורי פנים, בחרו במיתריאום ובסנט פול.
 
 ## יציאה מוקדמת ומנוחה
 
@@ -1068,6 +1050,8 @@ route_map:
 
 לקיצור ההליכה מהמצודה למיתרידאום אפשר לעלות על קו 15 בתחנת Tower Hill TA ולרדת ב־Cannon Street MA. לתחנות ומהן נמדדו כ־520 מ׳ הליכה. הנסיעה כ־6 דקות ומרווח השירות בשעות היום 10–13 דקות. חציית הנהר ב־Millennium Bridge היא חלק מהביקור. Blackfriars הוא סיום לתחנת הרכבת בצד Bankside.
 
+- גילדהול לסנט פול: קו 76 מ־London Wall BH ל־St Paul’s Cathedral SJ כולל כ־593 מ׳ הליכה לעומת 770 מ׳ ישירה; כ־4 דקות נסיעה ועד 12 דקות המתנה בשגרה. ההליכה עדיפה לרוב.
+- מסנט פול לגשר: קו 4 דורש יותר הליכה מהדרך הישירה. גם קו 381 מהגלוב ל־Blackfriars מאריך את ההליכה. אין בהם יתרון מעשי במסלול זה.
 - דילוג על הבנק וגילדהול, מוולברוק לקתדרלה — 0.79 ק״מ בקטע החלופי.
 
 ## לפני היציאה
@@ -1090,3 +1074,31 @@ route_map:
 - [GLA-BRIDGE](<https://www.london.gov.uk/sites/default/files/london_curriculum_cross_curricular_adult_guide.pdf#page=18>)
 - [CITY-RAMP](<https://democracy.cityoflondon.gov.uk/documents/s202147/RWE_Millennium_Bridge_Hse_GW3-4_v4.pdf>)
 - [TfL - קו 15 מערבה](<https://tfl.gov.uk/bus/timetable/15?direction=outbound&fromId=490013573X>)
+
+- [CITY-HIGH](<https://newsite.cityoflondon.gov.uk/assets/Services-Environment/REP-R0220-004b-St-Pauls-Setting-Study-EiP-Version-March-2025-EIP-Rev-Appendix2.pdf#page=209>)
+- [CBF-CLOSURES](<https://www.citybridgefoundation.org.uk/what-we-do/bridges/bridge-works-and-closures>)
+- [CRY-RAMP](<https://www.c-r-y.org.uk/wp-content/uploads/2024/06/Accessible-Route.pdf#page=6>)
+- [THAMES-ACCESS](<https://thames-explorer.org.uk/self-guided-walks/accessibility/>)
+- [LIFT-NATIONAL-TRAIL](<https://walks.gojauntly.com/walks/globe-view-thames-path-step-free-9082490543085851121?cId=72>)
+- [CITY-RAMP-2026](<https://democracy.cityoflondon.gov.uk/documents/b86522/Information%20Pack%2025th-Mar-2026%2010.00%20Planning%20Applications%20Sub-Committee%20pre%20October%202026.pdf?T=9#page=35>)
+- [CITY-GYRATORY](<https://newsite.cityoflondon.gov.uk/services/streets/projects-and-proposals/st-pauls-gyratory-transformation-project>)
+
+- [TRINITY-PARK](<https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/parks_and_open_spaces/Trinity_Square_Gardens.aspx>)
+- [TRINITY-HOURS](<https://www.parksandgardens.org/places/trinity-square-gardens>)
+- [TOWER-WHARF](<https://www.hrp.org.uk/tower-of-london/visit/opening-and-closing-times/>)
+- [TOWER-APPROACH](<https://www.hrp.org.uk/tower-of-london/visit/getting-here/>)
+- [GLOBE-EXTERIOR](<https://cdn.shakespearesglobe.com/uploads/2020/02/Relaxed-Tour-Visual-Story.pdf#page=3>)
+- [GLOBE-FOOTPATH](<https://www.shakespearesglobe.com/visit/getting-here/>)
+- [CITY-CROSSINGS](<https://www.cityoflondon.gov.uk/assets/Services-Environment/st-pauls-gyratory-places-to-cross-the-street.pdf>)
+- [OSM-EXACT](<https://www.openstreetmap.org/copyright>)
+- [TFL76-BH](<https://tfl.gov.uk/bus/timetable/76?direction=outbound&fromId=490010130W&intervalId=0&selectedDate=mondaytothursday>)
+- [TFL76-FREQ](<https://tfl.gov.uk/bus/timetable/76?fromId=490010130W>)
+- [TFL4-ROUTE](<https://tfl.gov.uk/bus/route/4/?direction=outbound&redirect=true>)
+- [TFL4-FREQ](<https://tfl.gov.uk/bus/timetable/4?fromId=490016494W>)
+- [TFL381](<https://tfl.gov.uk/bus/timetable/381?fromId=490012356W1&intervalId=0&selectedDate=mondaytothursday>)
+- [TFL381-FREQ](<https://tfl.gov.uk/bus/timetable/381?fromId=490012356W1>)
+- [TFL344](<https://tfl.gov.uk/bus/route/344/?direction=inbound&redirect=true>)
+- [TFL-BF](<https://tfl.gov.uk/bus/stop/490013934N/blackfriars-station-south-entrance>)
+- [BUS-BH-COORD](<https://bustimes.org/stops/490010130W>)
+- [BUS-BM-COORD](<https://bustimes.org/stops/490012356W1>)
+- [BUS-SL-COORD](<https://bustimes.org/stops/490004063SL>)

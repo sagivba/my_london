@@ -6,19 +6,18 @@
   "checked_at": "2026-12-30",
   "verification_method": "online",
   "season": "spring",
-  "publication_status": "draft",
-  "maturity": "R1",
-  "full_walking_m": 4484.7,
-  "full_walking_s": 3591.6,
+  "publication_status": "published",
+  "maturity": "R2",
+  "full_walking_m": 4463.0,
+  "full_walking_s": 3574.4,
   "visit_minutes": 300,
   "transport_segments_included": true,
   "route_access_and_recheck": [
-    "בצד הדרומי, אחרי הירידה מהגשר, פונים מזרחה ב־Bankside אל הגלוב. בצד הצפוני מגיעים מ־Peter’s Hill במפלס הגשר. אם מגיעים ממפלס הנהר ב־Paul’s Walk, יש לבדוק בשטח את גישת המדרגות ואת זמינות המעלית. מסמכי העירייה מתארים עבודות באזור.",
-    "בצד הצפוני של Millennium Bridge יש שינוי מפלס. נדרש לבדוק חלופה ללא מדרגות וגישה מהגשר אל Bankside לפני אישור רצף הניווט.",
-    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
-    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
-    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
-    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+    "התוואי הציבורי אומת מרחוק להולכי רגל המסוגלים להתמודד עם מדרגות ושיפועים; אינו מבטיח נגישות ללא מדרגות.",
+    "הגישה ל־Trinity Square Gardens ול־Tower Wharf מוגבלת לשעות פתיחה; בדקו סגירות ואירועים ביום ההליכה.",
+    "מצפון עוברים במפלס העליון של Peter’s Hill ללא תלות במעלית; בדרום רמפה והמשך ציבורי ב־Bankside.",
+    "בדקו הסדרי חצייה ועבודות זמניות סמוך לביקור והישמעו לשילוט.",
+    "Inter-POI route JSON totals 3586 m / 2872 s (rounded); full checkpoint totals 4463.0 m / 3574.4 s include approach and exit to transport anchors."
   ],
   "points": {
     "TH": {
@@ -62,7 +61,7 @@
       "label": "גשר המילניום"
     },
     "10": {
-      "lat": 51.508253,
+      "lat": 51.50835,
       "lon": -0.096934,
       "label": "תיאטרון הגלוב של שייקספיר"
     },
@@ -79,9 +78,10 @@
       "distance_m": 328.7,
       "duration_s": 262.8,
       "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/01-TH-1.json",
-      "access": "uncertain",
-      "baseline_walk_m": 327,
-      "transit_review": "not_required"
+      "access": "verified",
+      "baseline_walk_m": 328.54,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/BASELINE-EXACT-ENDPOINTS-20270101.json"
     },
     {
       "start": "1",
@@ -89,9 +89,10 @@
       "distance_m": 1120.1,
       "duration_s": 898.2,
       "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/02-1-8.json",
-      "access": "uncertain",
-      "baseline_walk_m": 1118,
-      "transit_review": "alternative_found"
+      "access": "verified",
+      "baseline_walk_m": 1118.19,
+      "transit_review": "alternative_found",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/BASELINE-EXACT-ENDPOINTS-20270101.json"
     },
     {
       "start": "8",
@@ -100,8 +101,9 @@
       "duration_s": 279.2,
       "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/03-8-3.json",
       "access": "verified",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "baseline_walk_m": 348.38,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/BASELINE-EXACT-ENDPOINTS-20270101.json"
     },
     {
       "start": "3",
@@ -110,8 +112,9 @@
       "duration_s": 350.8,
       "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/04-3-5.json",
       "access": "verified",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "baseline_walk_m": 437.97,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/BASELINE-EXACT-ENDPOINTS-20270101.json"
     },
     {
       "start": "5",
@@ -120,8 +123,9 @@
       "duration_s": 29.8,
       "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/05-5-6.json",
       "access": "verified",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "baseline_walk_m": 37.32,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/BASELINE-EXACT-ENDPOINTS-20270101.json"
     },
     {
       "start": "6",
@@ -129,9 +133,10 @@
       "distance_m": 769.5,
       "duration_s": 615.4,
       "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/06-6-2.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "access": "verified",
+      "baseline_walk_m": 768.8,
+      "transit_review": "alternative_found",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/BASELINE-EXACT-ENDPOINTS-20270101.json"
     },
     {
       "start": "2",
@@ -139,29 +144,32 @@
       "distance_m": 539.3,
       "duration_s": 433.4,
       "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/07-2-9.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "access": "verified",
+      "baseline_walk_m": 539.3,
+      "transit_review": "no_practical_alternative",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/BASELINE-EXACT-ENDPOINTS-20270101.json"
     },
     {
       "start": "9",
       "end": "10",
-      "distance_m": 342.7,
-      "duration_s": 274.1,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/08-9-10.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "distance_m": 331.9,
+      "duration_s": 265.5,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/08-9-10-public-20270101.json",
+      "access": "verified",
+      "baseline_walk_m": 331.69,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/BASELINE-EXACT-ENDPOINTS-20270101.json"
     },
     {
       "start": "10",
       "end": "BF",
-      "distance_m": 559.6,
-      "duration_s": 447.9,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/09-10-BF.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "distance_m": 548.7,
+      "duration_s": 439.3,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0001/09-10-BF-public-20270101.json",
+      "access": "verified",
+      "baseline_walk_m": 548.7,
+      "transit_review": "no_practical_alternative",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/BASELINE-EXACT-ENDPOINTS-20270101.json"
     }
   ],
   "alternatives": {
@@ -179,10 +187,10 @@
     "https://www.google.com/maps/dir/?api=1&origin=51.515738%2C-0.092016&destination=51.515565%2C-0.09175&travelmode=walking",
     "https://www.google.com/maps/dir/?api=1&origin=51.515565%2C-0.09175&destination=51.51376%2C-0.099556&travelmode=walking",
     "https://www.google.com/maps/dir/?api=1&origin=51.51376%2C-0.099556&destination=51.50976%2C-0.098515&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.50976%2C-0.098515&destination=51.508253%2C-0.096934&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.508253%2C-0.096934&destination=51.508215%2C-0.104078&travelmode=walking"
+    "https://www.google.com/maps/dir/?api=1&origin=51.50976%2C-0.098515&destination=51.50835%2C-0.096934&travelmode=walking",
+    "https://www.google.com/maps/dir/?api=1&origin=51.50835%2C-0.096934&destination=51.508215%2C-0.104078&travelmode=walking"
   ],
-  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "google_directions_status": "Coordinates and ordered endpoints previously validated in generated HTML. Live Google walking itinerary not independently verified; automatic walking links remain disabled.",
   "osm_anchors": {
     "1": {
       "original_position": [
@@ -242,11 +250,11 @@
     },
     "10": {
       "original_position": [
-        51.5082427,
-        -0.0970668
+        51.5083504,
+        -0.0969341
       ],
-      "map_label": "Bankside frontage outside Globe",
-      "osm_node": "12877115217"
+      "map_label": "Bankside candidate in front of Globe, before steps and gate",
+      "osm_node": "1779037873"
     },
     "TH": {
       "original_position": [
@@ -276,11 +284,7 @@
     "PLACE-0009",
     "PLACE-0010"
   ],
-  "remaining_blockers": [
-    "לאמת את הגישה העדכנית ב־Peter’s Hill, לרבות מפלסי הרמפה והמעלית, ואת רצף הירידה ל־Bankside.",
-    "לקבע קווי ייחוס על אותן נקודות קצה ולהשלים חלופות תחבורה למקטעים מעל 500 מ׳.",
-    "לתקן חפיפת סמנים בגילדהול ובתחנות סמוכות בתצוגה הראשונית."
-  ],
+  "remaining_blockers": [],
   "followup_sources": [
     {
       "id": "ROUTE-0001-GLA-BRIDGE",
@@ -293,6 +297,162 @@
       "url": "https://democracy.cityoflondon.gov.uk/documents/s202147/RWE_Millennium_Bridge_Hse_GW3-4_v4.pdf",
       "checked_at": "2026-12-30",
       "verified_claim": "תכנית Peter’s Hill מבדילה בין מפלס הגשר ל־Paul’s Walk וכוללת תכנון רמפה ומעלית. המסמך אינו אישור הפעלה."
+    },
+    {
+      "id": "ROUTE-0001-CITY-HIGH",
+      "url": "https://newsite.cityoflondon.gov.uk/assets/Services-Environment/REP-R0220-004b-St-Pauls-Setting-Study-EiP-Version-March-2025-EIP-Rev-Appendix2.pdf#page=209",
+      "checked_at": "2027-01-01",
+      "verified_claim": "§§12.40–12.41: high-level cathedral approach distinct from river stairs; ramps and shallow steps near Queen Victoria Street."
+    },
+    {
+      "id": "ROUTE-0001-CBF-CLOSURES",
+      "url": "https://www.citybridgefoundation.org.uk/what-we-do/bridges/bridge-works-and-closures",
+      "checked_at": "2027-01-01",
+      "verified_claim": "No major works or closures listed for Millennium Bridge; approach/lift not covered."
+    },
+    {
+      "id": "ROUTE-0001-CRY-RAMP",
+      "url": "https://www.c-r-y.org.uk/wp-content/uploads/2024/06/Accessible-Route.pdf#page=6",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Accessible walking guide documents southern slope back towards river then right/east towards Globe."
+    },
+    {
+      "id": "ROUTE-0001-THAMES-ACCESS",
+      "url": "https://thames-explorer.org.uk/self-guided-walks/accessibility/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Steep approach slopes; flat paved path on south bank towards Globe."
+    },
+    {
+      "id": "ROUTE-0001-LIFT-NATIONAL-TRAIL",
+      "url": "https://walks.gojauntly.com/walks/globe-view-thames-path-step-free-9082490543085851121?cId=72",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Notice dated 15 June 2026 reports Millennium Bridge lift out of service; present operation unknown."
+    },
+    {
+      "id": "ROUTE-0001-CITY-RAMP-2026",
+      "url": "https://democracy.cityoflondon.gov.uk/documents/b86522/Information%20Pack%2025th-Mar-2026%2010.00%20Planning%20Applications%20Sub-Committee%20pre%20October%202026.pdf?T=9#page=35",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Application 26/00186/MDC submitted 5 February 2026 for ramp/public realm levels and materials; not completion proof."
+    },
+    {
+      "id": "ROUTE-0001-CITY-GYRATORY",
+      "url": "https://newsite.cityoflondon.gov.uk/services/streets/projects-and-proposals/st-pauls-gyratory-transformation-project",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Updated November 2026, road changes and crossing relocation; opening of exact crossing unconfirmed."
+    },
+    {
+      "id": "ROUTE-0001-TRINITY-PARK",
+      "url": "https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/parks_and_open_spaces/Trinity_Square_Gardens.aspx",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Council-managed public garden for residents and visitors; gate on OSM footway 245703046 within garden."
+    },
+    {
+      "id": "ROUTE-0001-TRINITY-HOURS",
+      "url": "https://www.parksandgardens.org/places/trinity-square-gardens",
+      "checked_at": "2027-01-01",
+      "verified_claim": "London Parks and Gardens Trust lists public access 08:00 until half hour before dusk; check opening on date."
+    },
+    {
+      "id": "ROUTE-0001-TOWER-WHARF",
+      "url": "https://www.hrp.org.uk/tower-of-london/visit/opening-and-closing-times/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Wharf public access daily 07:00–19:00 normally; special closures and gun-salute exceptions."
+    },
+    {
+      "id": "ROUTE-0001-TOWER-APPROACH",
+      "url": "https://www.hrp.org.uk/tower-of-london/visit/getting-here/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator supports short pedestrian approach Tower Hill to entrance; visitor approach differs from ticketed interior."
+    },
+    {
+      "id": "ROUTE-0001-GLOBE-EXTERIOR",
+      "url": "https://cdn.shakespearesglobe.com/uploads/2020/02/Relaxed-Tour-Visual-Story.pdf#page=3",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator photo of Globe frontage viewed from Bankside pavement and wide pedestrian approach."
+    },
+    {
+      "id": "ROUTE-0001-GLOBE-FOOTPATH",
+      "url": "https://www.shakespearesglobe.com/visit/getting-here/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator supports public riverside footpaths and Blackfriars south entrance."
+    },
+    {
+      "id": "ROUTE-0001-CITY-CROSSINGS",
+      "url": "https://www.cityoflondon.gov.uk/assets/Services-Environment/st-pauls-gyratory-places-to-cross-the-street.pdf",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Official 2026 map includes improved Cheapside pedestrian crossings."
+    },
+    {
+      "id": "ROUTE-0001-OSM-EXACT",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Live OSM API graph same-endpoint shortest public path comparison recorded with method, points, tags and raw data hashes."
+    },
+    {
+      "id": "ROUTE-0001-TFL76-BH",
+      "url": "https://tfl.gov.uk/bus/timetable/76?direction=outbound&fromId=490010130W&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "76 from London Wall to St Pauls Cathedral 4 min offpeak; route serves BH to SJ."
+    },
+    {
+      "id": "ROUTE-0001-TFL76-FREQ",
+      "url": "https://tfl.gov.uk/bus/timetable/76?fromId=490010130W",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Daytime interval typically 8–12 min; recheck date."
+    },
+    {
+      "id": "ROUTE-0001-TFL4-ROUTE",
+      "url": "https://tfl.gov.uk/bus/route/4/?direction=outbound&redirect=true",
+      "checked_at": "2027-01-01",
+      "verified_claim": "New Change / Cannon Street SM to Millennium Bridge SF; 2 min offpeak on published timetable."
+    },
+    {
+      "id": "ROUTE-0001-TFL4-FREQ",
+      "url": "https://tfl.gov.uk/bus/timetable/4?fromId=490016494W",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Published timetable varies by day; 8–12 min typical, 12–13 min on observed holiday schedule."
+    },
+    {
+      "id": "ROUTE-0001-TFL381",
+      "url": "https://tfl.gov.uk/bus/timetable/381?fromId=490012356W1&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "381 Great Guildford Street BM to Blackfriars Road 3 minutes offpeak."
+    },
+    {
+      "id": "ROUTE-0001-TFL381-FREQ",
+      "url": "https://tfl.gov.uk/bus/timetable/381?fromId=490012356W1",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Daytime interval typically 10–14 min."
+    },
+    {
+      "id": "ROUTE-0001-TFL344",
+      "url": "https://tfl.gov.uk/bus/route/344/?direction=inbound&redirect=true",
+      "checked_at": "2027-01-01",
+      "verified_claim": "344 from Bankside Pier heads toward Marshalsea Road and does not serve Blackfriars south entrance."
+    },
+    {
+      "id": "ROUTE-0001-TFL-BF",
+      "url": "https://tfl.gov.uk/bus/stop/490013934N/blackfriars-station-south-entrance",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Blackfriars south entrance served by 40,63,N63,N89; not 344."
+    },
+    {
+      "id": "ROUTE-0001-BUS-BH-COORD",
+      "url": "https://bustimes.org/stops/490010130W",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Mapped location for London Wall BH; other bus anchors from OSM or bustimes stop maps."
+    },
+    {
+      "id": "ROUTE-0001-BUS-BM-COORD",
+      "url": "https://bustimes.org/stops/490012356W1",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Mapped location for Great Guildford Street BM."
+    },
+    {
+      "id": "ROUTE-0001-BUS-SL-COORD",
+      "url": "https://bustimes.org/stops/490004063SL",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Mapped location for Blackfriars Road SL."
     }
   ],
   "followup_transit_evidence": [
@@ -308,24 +468,71 @@
         "content-planning/research/05C-LONDON/ROUTE-0001/10-bus-walk-to-tower-hill.json",
         "content-planning/research/05C-LONDON/ROUTE-0001/11-bus-walk-from-cannon-street.json"
       ]
+    },
+    {
+      "leg": "6-2",
+      "line": "76",
+      "from_stop": "London Wall BH 490010130W",
+      "to_stop": "St Pauls Cathedral SJ 490012873B",
+      "walking_m": 593.2,
+      "walking_s": 476.3,
+      "ride_s": 240,
+      "wait_upper_s": 720,
+      "decision": "alternative_found; saves ~176m but has extra time",
+      "walking_direct_m": 769.5
+    },
+    {
+      "leg": "2-9",
+      "line": "4",
+      "from_stop": "New Change / Cannon Street SM 490010199E",
+      "to_stop": "Millennium Bridge SF 490016494W",
+      "walking_m": 578.0,
+      "walking_s": 462.6,
+      "ride_s": 120,
+      "wait_upper_s": 780,
+      "decision": "no_practical_alternative; more walking plus wait",
+      "walking_direct_m": 539.3
+    },
+    {
+      "leg": "10-BF",
+      "line": "381",
+      "from_stop": "Great Guildford Street BM 490012356W1",
+      "to_stop": "Blackfriars Road SL 490004063SL",
+      "walking_m": 750.9,
+      "walking_s": 600.5,
+      "ride_s": 180,
+      "wait_upper_s": 840,
+      "decision": "no_practical_alternative; more walking plus wait; 344 does not serve Blackfriars South Entrance",
+      "walking_direct_m": 548.7
     }
   ],
   "followup_quality": {
-    "checked_at": "2026-12-31",
-    "route_sha256": "aea84acacb811c862fcaef164f133a127acc07c9ff2d48fbca2ccef4a76d03b6",
-    "page_sha256": "b6e7b7d12980de51d673ea88ab09f10e6c9ba3490d8a8ecc80d4e12565811715",
+    "checked_at": "2027-01-01",
+    "route_sha256": "784be96d0f21fb8f43267193fb14f44cc790ce317fdfa073b5f7fc51b783525a",
+    "page_sha256": "13a89080d5721bd1cb3658102c4e301b47c64bae5843535679ac16cceef13fb3",
     "walking_limit_m": 5000,
     "route_schema_and_staged_pages": "pass",
     "q3_release": "pass_draft_exclusion",
-    "q3_render": "blocked",
-    "q4": "open",
-    "q5": "partial",
-    "r2": "blocked",
-    "r3": "blocked",
-    "q4_open_findings": [
+    "q3_render": "manual_owner_review_after_publication",
+    "q4": "independent_content_access_pass; manual_map_and_replay_not_passed_owner_exception",
+    "q5": "independent_targeted_content_pass; overall_not_passed_owner_exception",
+    "r2": "pass_online",
+    "r3": "not_passed",
+    "q4_open_findings": [],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/Q3_RENDER_CHECK-20270101.json",
+    "independent_review": "content-planning/research/05C-LONDON/ROUTE-0001/Q4-INDEPENDENT-REVIEW-20270101.md",
+    "measure_route_replay": "exit_2_unsupported_recorded_provider_evidence",
+    "q5_verified_findings": [
       "Q4-0001-BRIDGE",
-      "Q4-0001-MOBILE"
+      "Q4-0001-PRACTICAL"
     ],
-    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0001/Q3_RENDER_CHECK.json"
-  }
+    "q4_accepted_risk_findings": [
+      "Q4-0001-MOBILE",
+      "Q4-0001-REPLAY"
+    ]
+  },
+  "targeted_followup_20270101": "content-planning/research/05C-LONDON/ROUTE-0001/05C-ACCESS-ROUTE-0001-BRIDGE-20270101.md",
+  "remote_followup": "content-planning/research/05C-LONDON/ROUTE-0001/05C-REMOTE-CLOSURE-20270101.md",
+  "publication_exception": "ROUTE-0001:london-05c-v4:2027-01-01:manual-review",
+  "human_approval": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0001 בגרסה london-05c-v4 ברמת R2, כחריג לדרישת replay ולבדיקה חזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים."
 }

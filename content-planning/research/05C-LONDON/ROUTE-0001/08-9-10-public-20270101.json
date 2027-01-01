@@ -1,0 +1,644 @@
+{
+  "checked_at": "2027-01-01",
+  "start": "9",
+  "end": "10",
+  "via": [],
+  "chosen": {
+    "profile": "foot",
+    "url": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-0.0985,51.50976;-0.0969341,51.5083504?steps=true&geometries=geojson&overview=full&continue_straight=false",
+    "requested_positions": [
+      [
+        -0.0985,
+        51.50976
+      ],
+      [
+        -0.0969341,
+        51.5083504
+      ]
+    ],
+    "response": {
+      "code": "Ok",
+      "routes": [
+        {
+          "legs": [
+            {
+              "steps": [
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        182
+                      ],
+                      "location": [
+                        -0.098515,
+                        51.50976
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.098515,
+                        51.50976
+                      ],
+                      [
+                        -0.098562,
+                        51.509059
+                      ],
+                      [
+                        -0.09859,
+                        51.508602
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 182,
+                    "bearing_before": 0,
+                    "location": [
+                      -0.098515,
+                      51.50976
+                    ],
+                    "type": "depart"
+                  },
+                  "name": "Millennium Bridge",
+                  "mode": "walking",
+                  "weight": 10.75,
+                  "duration": 103.1,
+                  "distance": 128.9
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 1,
+                      "in": 0,
+                      "entry": [
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        0,
+                        165,
+                        210
+                      ],
+                      "location": [
+                        -0.09859,
+                        51.508602
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.09859,
+                        51.508602
+                      ],
+                      [
+                        -0.098572,
+                        51.508571
+                      ],
+                      [
+                        -0.098554,
+                        51.508139
+                      ],
+                      [
+                        -0.09862,
+                        51.50814
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 170,
+                    "bearing_before": 181,
+                    "location": [
+                      -0.09859,
+                      51.508602
+                    ],
+                    "modifier": "slight left",
+                    "type": "fork"
+                  },
+                  "name": "Millennium Bridge",
+                  "mode": "walking",
+                  "weight": 4.7,
+                  "duration": 45.1,
+                  "distance": 56.3
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        0,
+                        45,
+                        330
+                      ],
+                      "location": [
+                        -0.09862,
+                        51.50814
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.09862,
+                        51.50814
+                      ],
+                      [
+                        -0.098607,
+                        51.508358
+                      ],
+                      [
+                        -0.098606,
+                        51.508371
+                      ],
+                      [
+                        -0.098604,
+                        51.5084
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 1,
+                    "bearing_before": 219,
+                    "location": [
+                      -0.09862,
+                      51.50814
+                    ],
+                    "modifier": "sharp right",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 2.41,
+                  "duration": 23.2,
+                  "distance": 28.9
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        90,
+                        180,
+                        285
+                      ],
+                      "location": [
+                        -0.098604,
+                        51.5084
+                      ]
+                    },
+                    {
+                      "out": 1,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        0,
+                        90,
+                        270
+                      ],
+                      "location": [
+                        -0.098515,
+                        51.508402
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        45,
+                        180,
+                        270
+                      ],
+                      "location": [
+                        -0.09825,
+                        51.508403
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.098604,
+                        51.5084
+                      ],
+                      [
+                        -0.098549,
+                        51.508401
+                      ],
+                      [
+                        -0.098515,
+                        51.508402
+                      ],
+                      [
+                        -0.09825,
+                        51.508403
+                      ],
+                      [
+                        -0.098213,
+                        51.508423
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 87,
+                    "bearing_before": 1,
+                    "location": [
+                      -0.098604,
+                      51.5084
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 2.33,
+                  "duration": 22.4,
+                  "distance": 28
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 1,
+                      "in": 3,
+                      "entry": [
+                        true,
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        60,
+                        90,
+                        135,
+                        225,
+                        285
+                      ],
+                      "location": [
+                        -0.098213,
+                        51.508423
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.098213,
+                        51.508423
+                      ],
+                      [
+                        -0.097723,
+                        51.508409
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 91,
+                    "bearing_before": 47,
+                    "location": [
+                      -0.098213,
+                      51.508423
+                    ],
+                    "modifier": "slight right",
+                    "type": "turn"
+                  },
+                  "name": "Bankside",
+                  "mode": "walking",
+                  "weight": 2.84,
+                  "duration": 27.2,
+                  "distance": 34
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 1,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        90,
+                        105,
+                        270
+                      ],
+                      "location": [
+                        -0.097723,
+                        51.508409
+                      ]
+                    },
+                    {
+                      "out": 1,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        75,
+                        105,
+                        270,
+                        285
+                      ],
+                      "location": [
+                        -0.097292,
+                        51.508355
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.097723,
+                        51.508409
+                      ],
+                      [
+                        -0.097579,
+                        51.508381
+                      ],
+                      [
+                        -0.097292,
+                        51.508355
+                      ],
+                      [
+                        -0.097137,
+                        51.50834
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 106,
+                    "bearing_before": 91,
+                    "location": [
+                      -0.097723,
+                      51.508409
+                    ],
+                    "modifier": "slight right",
+                    "type": "fork"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 3.46,
+                  "duration": 33.2,
+                  "distance": 41.5
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        90,
+                        255,
+                        285
+                      ],
+                      "location": [
+                        -0.097137,
+                        51.50834
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.097137,
+                        51.50834
+                      ],
+                      [
+                        -0.096978,
+                        51.508349
+                      ],
+                      [
+                        -0.096934,
+                        51.50835
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 84,
+                    "bearing_before": 98,
+                    "location": [
+                      -0.097137,
+                      51.50834
+                    ],
+                    "modifier": "straight",
+                    "type": "turn"
+                  },
+                  "name": "Bankside",
+                  "mode": "walking",
+                  "weight": 1.42,
+                  "duration": 11.3,
+                  "distance": 14.1
+                },
+                {
+                  "intersections": [
+                    {
+                      "in": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        268
+                      ],
+                      "location": [
+                        -0.096934,
+                        51.50835
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.096934,
+                        51.50835
+                      ],
+                      [
+                        -0.096934,
+                        51.50835
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 88,
+                    "location": [
+                      -0.096934,
+                      51.50835
+                    ],
+                    "type": "arrive"
+                  },
+                  "name": "Bankside",
+                  "mode": "walking",
+                  "weight": 0,
+                  "duration": 0,
+                  "distance": 0
+                }
+              ],
+              "weight": 27.91,
+              "summary": "Millennium Bridge, Bankside",
+              "duration": 265.5,
+              "distance": 331.9
+            }
+          ],
+          "weight_name": "routability",
+          "geometry": {
+            "coordinates": [
+              [
+                -0.098515,
+                51.50976
+              ],
+              [
+                -0.098562,
+                51.509059
+              ],
+              [
+                -0.09859,
+                51.508602
+              ],
+              [
+                -0.098572,
+                51.508571
+              ],
+              [
+                -0.098554,
+                51.508139
+              ],
+              [
+                -0.09862,
+                51.50814
+              ],
+              [
+                -0.098607,
+                51.508358
+              ],
+              [
+                -0.098606,
+                51.508371
+              ],
+              [
+                -0.098604,
+                51.5084
+              ],
+              [
+                -0.098549,
+                51.508401
+              ],
+              [
+                -0.098515,
+                51.508402
+              ],
+              [
+                -0.09825,
+                51.508403
+              ],
+              [
+                -0.098213,
+                51.508423
+              ],
+              [
+                -0.097723,
+                51.508409
+              ],
+              [
+                -0.097579,
+                51.508381
+              ],
+              [
+                -0.097292,
+                51.508355
+              ],
+              [
+                -0.097137,
+                51.50834
+              ],
+              [
+                -0.096978,
+                51.508349
+              ],
+              [
+                -0.096934,
+                51.50835
+              ]
+            ],
+            "type": "LineString"
+          },
+          "weight": 27.91,
+          "duration": 265.5,
+          "distance": 331.9
+        }
+      ],
+      "waypoints": [
+        {
+          "hint": "-0gJgHF7IIaLAgAAEAIAAKgBAACjAgAA2h6cQox0fUJYh0tCyxyiQnACAAD7AQAAlwEAAIgCAAB3AAAALX_-_wD6EQM8f_7_APoRAwIALwAAAAAA",
+          "location": [
+            -0.098515,
+            51.50976
+          ],
+          "name": "Millennium Bridge",
+          "distance": 1.041037769
+        },
+        {
+          "hint": "5aYhhgfRF50AAAAAKAAAAAAAAAAFAQAAAAAAAIE8mUAAAAAAezz3QQAAAAAmAAAAAAAAAPcAAAB3AAAAWoX-_370EQNahf7_fvQRAwAAHwsAAAAA-uH6heOmIYYyAAAAAAAAAIYBAAAAAAAAReefQAAAAAB4MxxCAAAAACgAAAAAAAAAOQEAAAAAAAB3AAAAWoX-_370EQNahf7_fvQRAwQA7xAAAAAA5KYhhlwEgYoAAAAAHwAAAAAAAAAAAAAAAAAAADKRQ0AAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAB3AAAAWoX-_370EQNahf7_fvQRAwAAvxAAAAAA",
+          "location": [
+            -0.096934,
+            51.50835
+          ],
+          "name": "Bankside / Bankside",
+          "distance": 0
+        }
+      ]
+    }
+  },
+  "access": "uncertain",
+  "access_note": "Public Bankside candidate OSM node 1779037873 before Globe gate; exact access and standing space subject to verification. No shortest baseline asserted."
+}

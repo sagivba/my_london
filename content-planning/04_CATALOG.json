@@ -1990,6 +1990,162 @@
       "url": "https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Reptiles/Slow-Worm.md",
       "checked_at": "2026-12-31",
       "verified_claim": "שם מדעי וערך מין קיים; ידע כללי שהמשתמש אישר לשימוש חוזר בלבד, ללא הכרעת ראיות מקומיות."
+    },
+    {
+      "id": "ROUTE-0001-CITY-HIGH",
+      "url": "https://newsite.cityoflondon.gov.uk/assets/Services-Environment/REP-R0220-004b-St-Pauls-Setting-Study-EiP-Version-March-2025-EIP-Rev-Appendix2.pdf#page=209",
+      "checked_at": "2027-01-01",
+      "verified_claim": "§§12.40–12.41: high-level cathedral approach distinct from river stairs; ramps and shallow steps near Queen Victoria Street."
+    },
+    {
+      "id": "ROUTE-0001-CBF-CLOSURES",
+      "url": "https://www.citybridgefoundation.org.uk/what-we-do/bridges/bridge-works-and-closures",
+      "checked_at": "2027-01-01",
+      "verified_claim": "No major works or closures listed for Millennium Bridge; approach/lift not covered."
+    },
+    {
+      "id": "ROUTE-0001-CRY-RAMP",
+      "url": "https://www.c-r-y.org.uk/wp-content/uploads/2024/06/Accessible-Route.pdf#page=6",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Accessible walking guide documents southern slope back towards river then right/east towards Globe."
+    },
+    {
+      "id": "ROUTE-0001-THAMES-ACCESS",
+      "url": "https://thames-explorer.org.uk/self-guided-walks/accessibility/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Steep approach slopes; flat paved path on south bank towards Globe."
+    },
+    {
+      "id": "ROUTE-0001-LIFT-NATIONAL-TRAIL",
+      "url": "https://walks.gojauntly.com/walks/globe-view-thames-path-step-free-9082490543085851121?cId=72",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Notice dated 15 June 2026 reports Millennium Bridge lift out of service; present operation unknown."
+    },
+    {
+      "id": "ROUTE-0001-CITY-RAMP-2026",
+      "url": "https://democracy.cityoflondon.gov.uk/documents/b86522/Information%20Pack%2025th-Mar-2026%2010.00%20Planning%20Applications%20Sub-Committee%20pre%20October%202026.pdf?T=9#page=35",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Application 26/00186/MDC submitted 5 February 2026 for ramp/public realm levels and materials; not completion proof."
+    },
+    {
+      "id": "ROUTE-0001-CITY-GYRATORY",
+      "url": "https://newsite.cityoflondon.gov.uk/services/streets/projects-and-proposals/st-pauls-gyratory-transformation-project",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Updated November 2026, road changes and crossing relocation; opening of exact crossing unconfirmed."
+    },
+    {
+      "id": "ROUTE-0001-TRINITY-PARK",
+      "url": "https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/parks_and_open_spaces/Trinity_Square_Gardens.aspx",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Council-managed public garden for residents and visitors; gate on OSM footway 245703046 within garden."
+    },
+    {
+      "id": "ROUTE-0001-TRINITY-HOURS",
+      "url": "https://www.parksandgardens.org/places/trinity-square-gardens",
+      "checked_at": "2027-01-01",
+      "verified_claim": "London Parks and Gardens Trust lists public access 08:00 until half hour before dusk; check opening on date."
+    },
+    {
+      "id": "ROUTE-0001-TOWER-WHARF",
+      "url": "https://www.hrp.org.uk/tower-of-london/visit/opening-and-closing-times/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Wharf public access daily 07:00–19:00 normally; special closures and gun-salute exceptions."
+    },
+    {
+      "id": "ROUTE-0001-TOWER-APPROACH",
+      "url": "https://www.hrp.org.uk/tower-of-london/visit/getting-here/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator supports short pedestrian approach Tower Hill to entrance; visitor approach differs from ticketed interior."
+    },
+    {
+      "id": "ROUTE-0001-GLOBE-EXTERIOR",
+      "url": "https://cdn.shakespearesglobe.com/uploads/2020/02/Relaxed-Tour-Visual-Story.pdf#page=3",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator photo of Globe frontage viewed from Bankside pavement and wide pedestrian approach."
+    },
+    {
+      "id": "ROUTE-0001-GLOBE-FOOTPATH",
+      "url": "https://www.shakespearesglobe.com/visit/getting-here/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator supports public riverside footpaths and Blackfriars south entrance."
+    },
+    {
+      "id": "ROUTE-0001-CITY-CROSSINGS",
+      "url": "https://www.cityoflondon.gov.uk/assets/Services-Environment/st-pauls-gyratory-places-to-cross-the-street.pdf",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Official 2026 map includes improved Cheapside pedestrian crossings."
+    },
+    {
+      "id": "ROUTE-0001-OSM-EXACT",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Live OSM API graph same-endpoint shortest public path comparison recorded with method, points, tags and raw data hashes."
+    },
+    {
+      "id": "ROUTE-0001-TFL76-BH",
+      "url": "https://tfl.gov.uk/bus/timetable/76?direction=outbound&fromId=490010130W&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "76 from London Wall to St Pauls Cathedral 4 min offpeak; route serves BH to SJ."
+    },
+    {
+      "id": "ROUTE-0001-TFL76-FREQ",
+      "url": "https://tfl.gov.uk/bus/timetable/76?fromId=490010130W",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Daytime interval typically 8–12 min; recheck date."
+    },
+    {
+      "id": "ROUTE-0001-TFL4-ROUTE",
+      "url": "https://tfl.gov.uk/bus/route/4/?direction=outbound&redirect=true",
+      "checked_at": "2027-01-01",
+      "verified_claim": "New Change / Cannon Street SM to Millennium Bridge SF; 2 min offpeak on published timetable."
+    },
+    {
+      "id": "ROUTE-0001-TFL4-FREQ",
+      "url": "https://tfl.gov.uk/bus/timetable/4?fromId=490016494W",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Published timetable varies by day; 8–12 min typical, 12–13 min on observed holiday schedule."
+    },
+    {
+      "id": "ROUTE-0001-TFL381",
+      "url": "https://tfl.gov.uk/bus/timetable/381?fromId=490012356W1&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "381 Great Guildford Street BM to Blackfriars Road 3 minutes offpeak."
+    },
+    {
+      "id": "ROUTE-0001-TFL381-FREQ",
+      "url": "https://tfl.gov.uk/bus/timetable/381?fromId=490012356W1",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Daytime interval typically 10–14 min."
+    },
+    {
+      "id": "ROUTE-0001-TFL344",
+      "url": "https://tfl.gov.uk/bus/route/344/?direction=inbound&redirect=true",
+      "checked_at": "2027-01-01",
+      "verified_claim": "344 from Bankside Pier heads toward Marshalsea Road and does not serve Blackfriars south entrance."
+    },
+    {
+      "id": "ROUTE-0001-TFL-BF",
+      "url": "https://tfl.gov.uk/bus/stop/490013934N/blackfriars-station-south-entrance",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Blackfriars south entrance served by 40,63,N63,N89; not 344."
+    },
+    {
+      "id": "ROUTE-0001-BUS-BH-COORD",
+      "url": "https://bustimes.org/stops/490010130W",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Mapped location for London Wall BH; other bus anchors from OSM or bustimes stop maps."
+    },
+    {
+      "id": "ROUTE-0001-BUS-BM-COORD",
+      "url": "https://bustimes.org/stops/490012356W1",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Mapped location for Great Guildford Street BM."
+    },
+    {
+      "id": "ROUTE-0001-BUS-SL-COORD",
+      "url": "https://bustimes.org/stops/490004063SL",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Mapped location for Blackfriars Road SL."
     }
   ],
   "entries": [
@@ -3904,23 +4060,46 @@
         "ROUTE-0001-OSM",
         "ROUTE-0001-GLA-BRIDGE",
         "ROUTE-0001-CITY-RAMP",
-        "ROUTE-0001-TFL15-WEST"
+        "ROUTE-0001-TFL15-WEST",
+        "ROUTE-0001-CITY-HIGH",
+        "ROUTE-0001-CBF-CLOSURES",
+        "ROUTE-0001-CRY-RAMP",
+        "ROUTE-0001-THAMES-ACCESS",
+        "ROUTE-0001-LIFT-NATIONAL-TRAIL",
+        "ROUTE-0001-CITY-RAMP-2026",
+        "ROUTE-0001-CITY-GYRATORY",
+        "ROUTE-0001-TRINITY-PARK",
+        "ROUTE-0001-TRINITY-HOURS",
+        "ROUTE-0001-TOWER-WHARF",
+        "ROUTE-0001-TOWER-APPROACH",
+        "ROUTE-0001-GLOBE-EXTERIOR",
+        "ROUTE-0001-GLOBE-FOOTPATH",
+        "ROUTE-0001-CITY-CROSSINGS",
+        "ROUTE-0001-OSM-EXACT",
+        "ROUTE-0001-TFL76-BH",
+        "ROUTE-0001-TFL76-FREQ",
+        "ROUTE-0001-TFL4-ROUTE",
+        "ROUTE-0001-TFL4-FREQ",
+        "ROUTE-0001-TFL381",
+        "ROUTE-0001-TFL381-FREQ",
+        "ROUTE-0001-TFL344",
+        "ROUTE-0001-TFL-BF",
+        "ROUTE-0001-BUS-BH-COORD",
+        "ROUTE-0001-BUS-BM-COORD",
+        "ROUTE-0001-BUS-SL-COORD"
       ],
       "scope_id": "LONDON-ROUTES",
-      "research_status": "partial",
+      "research_status": "reviewed",
       "implementation_status": "implemented",
-      "maturity": "R1",
+      "maturity": "R2",
       "image_status": "not_applicable",
-      "publication_status": "draft",
-      "gaps": [
-        "לאמת את הגישה העדכנית ב־Peter’s Hill, לרבות מפלסי הרמפה והמעלית, ואת רצף הירידה ל־Bankside.",
-        "לקבע קווי ייחוס על אותן נקודות קצה ולהשלים חלופות תחבורה למקטעים מעל 500 מ׳.",
-        "לתקן חפיפת סמנים בגילדהול ובתחנות סמוכות בתצוגה הראשונית."
-      ],
-      "last_verified": "2026-12-30",
+      "publication_status": "published",
+      "gaps": [],
+      "last_verified": "2027-01-01",
       "species_group": null,
       "exceptional_species": false,
-      "exception_reason": null
+      "exception_reason": null,
+      "publication_exception": "ROUTE-0001:london-05c-v4:2027-01-01:manual-review"
     },
     {
       "id": "ROUTE-0002",

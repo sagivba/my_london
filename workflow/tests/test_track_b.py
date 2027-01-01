@@ -30,15 +30,16 @@ class EvidenceTests(unittest.TestCase):
         # exception (2026-12-31; implementation commit 42054ac). Preserve the
         # historical manifest and pin both exact approved replacement schemas.
         # Further exact revision: ROUTE-0009 london-05c-v3 owner exception.
+        # ROUTE-0001 v4 owner-approved 2027-01-01 map/replay exception only.
         # This is not a wildcard, a skipped file, or a new publication policy.
         approved_schema_revisions = {
             'SCHEMAS/04_CATALOG.schema.json': (
                 '401d27b6e361e5f266156c609cceca72879a4b181c529322e0e29cdb728d4711',
-                '54ac4ade46fba440bbe7d0d5d33bb88c03442a27d0e3449ece29c0746005ea57',
+                'cb5f54fde0da3608b676217c2277c82a521faf74336fe633de88c2fac2c5fdf1',
             ),
             'SCHEMAS/05C_ROUTE.schema.json': (
                 '2d9a9bb42c89cfb85d631fed275250c5cca38c89a296921f34ee69477361404a',
-                '6cc9989055fc45bd27d56bb961547e30b410979e4010cb6b90993f0ab4a6dd52',
+                '8938d3639935a3ed45702552521227b45dc272bcc54e9e97b340351994a43090',
             ),
         }
         for path, (original, _) in approved_schema_revisions.items():
@@ -104,6 +105,36 @@ class EvidenceTests(unittest.TestCase):
         blocked = deepcopy(route)
         blocked['legs'][0]['access'] = 'uncertain'
         self.assertFalse(validator.is_valid(blocked))
+
+    def test_route_0001_publication_exception_is_revision_scoped(self):
+        from jsonschema import Draft202012Validator
+        schema = read_json(ROOT / 'SCHEMAS/05C_ROUTE.schema.json')
+        validator = Draft202012Validator(schema)
+        route = fixture('05C_ROUTE')
+        route.update(
+            id='ROUTE-0001', route_revision='london-05c-v4', maturity='R2',
+            publication_status='published', independent_qa='pending',
+            human_approval='Synthetic owner approval',
+            publication_exception='ROUTE-0001:london-05c-v4:2027-01-01:manual-review',
+            complexity='complex', extended_checks=[{
+                'check': 'Gate evidence', 'evidence_ref': 'evidence.json', 'status': 'verified'
+            }],
+        )
+        validator.validate(route)
+        for changes in (
+            {'id': 'ROUTE-0002'}, {'route_revision': 'london-05c-v5'},
+            {'route_revision': 'london-05c-v3'}, {'material_blockers': ['closed gate']},
+            {'human_approval': None}, {'extended_checks': []}, {'complexity': 'ordinary'},
+            {'publication_exception': 'ROUTE-0009:london-05c-v3:2026-12-31:manual-review'},
+        ):
+            with self.subTest(changes=changes):
+                self.assertFalse(validator.is_valid({**route, **changes}))
+        blocked = deepcopy(route)
+        blocked['legs'][0]['access'] = 'uncertain'
+        self.assertFalse(validator.is_valid(blocked))
+        no_exception = deepcopy(route)
+        del no_exception['publication_exception']
+        self.assertFalse(validator.is_valid(no_exception))
 
     def test_ac1_recovered_and_missing_provenance(self):
         files = read_json(ROOT / 'PROVENANCE/legacy-sha256.json')

@@ -20,12 +20,12 @@
       "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
       "gate": "Q4",
       "severity": "major",
-      "evidence": "content-planning/research/05C-LONDON/ROUTE-0001/CHECKPOINT.json",
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0001/Q4-INDEPENDENT-REVIEW-20270101.md",
       "expected": "ראיה לדרך ציבורית, מידע על מפלסים ובדיקת תצוגה בנייד.",
       "observed": "יש מדרגות ושינוי מפלס בגישה לגשר ול־Bankside. סמנים קרובים בגילדהול עלולים לחפוף.",
-      "status": "open",
-      "resolution": "בדיקת המשך תועדה ב־CHECKPOINT.json וב־Q3_RENDER_CHECK.json. הממצא נשאר פתוח לפי רשימת החסמים במסלול.",
-      "verified_at": null
+      "status": "verified",
+      "resolution": "Separate Q4 reviewer verified normal daytime access and levels against existing remote closure evidence. The mobile aspect remains tracked separately in Q4-0001-MOBILE.",
+      "verified_at": "2027-01-01T14:00:43+00:00"
     },
     {
       "finding_id": "Q4-0002-ACCESS",
@@ -231,8 +231,8 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0001/Q3_RENDER_CHECK.json",
       "expected": "כל מספרי התחנות קריאים בתצוגת המפה הראשונית בנייד והדף נשאר בגבולות המסך.",
       "observed": "נמצאה חפיפה בין סמנים 2 / 3, 3 / 5, 4 / 5, 7 / 8.",
-      "status": "open",
-      "resolution": null,
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0001 בגרסה london-05c-v4 ברמת R2, כחריג לדרישת replay ולבדיקה חזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
       "verified_at": null
     },
     {
@@ -312,6 +312,32 @@
       "status": "accepted_risk",
       "resolution": "כותרת קוצרה; תצוגה סטטית עברה. נדרש אימות נייד 390×844 בפועל. שגיב אישר פרסום חד־פעמי של ROUTE-0009 בגרסה london-05c-v3 ברמת R2 ב־31 בדצמבר 2026 לפני בדיקה ידנית, שיבצע בעצמו. אין אישור R3, Q4 עצמאית או Q5 מלאה; החריג אינו חל על מסלולים או גרסאות אחרים. הראיות המקוונות נשמרו; בדיקת השטח/הביקורת העצמאית טרם בוצעה.",
       "verified_at": null
+    },
+    {
+      "finding_id": "Q4-0001-REPLAY",
+      "entry_id": "ROUTE-0001",
+      "base_commit": "0ffb79094e56ded5dce9293ce46352824e8df332",
+      "gate": "Q4",
+      "severity": "major",
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0001/Q4-INDEPENDENT-REVIEW-20270101.md",
+      "expected": "Non-blocked recorded measure-route replay for R3 per 05C execution prompt.",
+      "observed": "Existing raw OSRM/graph evidence does not satisfy newer provider envelope and complex-route elevation contract; actual exit 2.",
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0001 בגרסה london-05c-v4 ברמת R2, כחריג לדרישת replay ולבדיקה חזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
+      "verified_at": null
+    },
+    {
+      "finding_id": "Q4-0001-PRACTICAL",
+      "entry_id": "ROUTE-0001",
+      "base_commit": "0ffb79094e56ded5dce9293ce46352824e8df332",
+      "gate": "Q4",
+      "severity": "minor",
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0001/Q4-INDEPENDENT-REVIEW-20270101.md",
+      "expected": "Actionable visit-day, duration and bus 76 timing.",
+      "observed": "v4 had total budget but not individual allocations / visit-day guidance and missing ride/wait in copy.",
+      "status": "verified",
+      "resolution": "Independent Q5 reviewer confirmed all 8 visit estimates, conditional visit days, bus 76 timing and garden hours against existing route evidence; map geometry unchanged.",
+      "verified_at": "2027-01-01T14:01:26+00:00"
     }
   ]
 }

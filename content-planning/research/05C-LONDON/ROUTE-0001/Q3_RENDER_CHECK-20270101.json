@@ -1,0 +1,46 @@
+{
+  "date": "2027-01-01",
+  "scope": "ROUTE-0001 only",
+  "release_build": "pass",
+  "release_draft_exclusion": "pass",
+  "preview_build": "pass",
+  "static_html": {
+    "stops": 8,
+    "location_links": 8,
+    "walking_links": 0,
+    "checked_without_javascript": true
+  },
+  "route_schema_and_binding": "pass",
+  "station_link_endpoints_and_geometry": "pass",
+  "focused_tests": {
+    "python_route_locations": 4,
+    "node_walking_links": 6,
+    "all_passed": true
+  },
+  "mobile_render": {
+    "status": "blocked",
+    "reason": "Chromium binary unavailable; Playwright browser installation ECONNRESET; current visual marker overlap not reverified. Previous Q3_RENDER_CHECK.json retained. Cloud-browser access to unpublished local preview denied; no bypass."
+  },
+  "google_live_itinerary": "not_verified",
+  "r2": "pass_online",
+  "r3": "not_passed",
+  "q4": "independent_content_access_review_pass; overall_blocked_map_replay",
+  "q5": "independent_targeted_content_recheck_pass; overall_blocked_map_replay",
+  "v4_regression": {
+    "schema_binding_pages": "pass_without_warnings",
+    "isolated_preview_build": "pass",
+    "static_location_links": "8 of 8 match coordinates",
+    "walking_links": 0,
+    "marker_size": "16",
+    "scope": "changed page only; previous release build and focused tests retained"
+  },
+  "q5_regression": {
+    "schema_binding_pages": "pass",
+    "isolated_preview_build": "pass",
+    "geometry_unchanged": true,
+    "map_live": "user_pending",
+    "replay": "exit_2_unsupported_evidence"
+  },
+  "publication_exception": "ROUTE-0001:london-05c-v4:2027-01-01:manual-review",
+  "publication_approval": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0001 בגרסה london-05c-v4 ברמת R2, כחריג לדרישת replay ולבדיקה חזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים."
+}
