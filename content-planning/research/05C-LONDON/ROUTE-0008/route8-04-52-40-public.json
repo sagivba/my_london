@@ -1,0 +1,415 @@
+{
+  "checked_at": "2027-01-01",
+  "start": "52",
+  "end": "40",
+  "via": [],
+  "chosen": {
+    "profile": "foot",
+    "url": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-0.118142,51.497881;-0.1205447,51.4950224?steps=true&geometries=geojson&overview=full&continue_straight=false",
+    "requested_positions": [
+      [
+        -0.118142,
+        51.497881
+      ],
+      [
+        -0.1205447,
+        51.4950224
+      ]
+    ],
+    "response": {
+      "code": "Ok",
+      "routes": [
+        {
+          "legs": [
+            {
+              "steps": [
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        239
+                      ],
+                      "location": [
+                        -0.118142,
+                        51.497881
+                      ]
+                    },
+                    {
+                      "out": 1,
+                      "in": 0,
+                      "entry": [
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        60,
+                        225,
+                        330
+                      ],
+                      "location": [
+                        -0.118818,
+                        51.497633
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.118142,
+                        51.497881
+                      ],
+                      [
+                        -0.11855,
+                        51.497725
+                      ],
+                      [
+                        -0.118818,
+                        51.497633
+                      ],
+                      [
+                        -0.119034,
+                        51.497529
+                      ],
+                      [
+                        -0.119249,
+                        51.497406
+                      ],
+                      [
+                        -0.119405,
+                        51.497283
+                      ],
+                      [
+                        -0.119577,
+                        51.497106
+                      ],
+                      [
+                        -0.119733,
+                        51.496886
+                      ],
+                      [
+                        -0.120444,
+                        51.495856
+                      ],
+                      [
+                        -0.120526,
+                        51.495694
+                      ],
+                      [
+                        -0.120701,
+                        51.495195
+                      ],
+                      [
+                        -0.120735,
+                        51.495073
+                      ],
+                      [
+                        -0.120741,
+                        51.495012
+                      ],
+                      [
+                        -0.120733,
+                        51.494915
+                      ],
+                      [
+                        -0.120722,
+                        51.494843
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 239,
+                    "bearing_before": 0,
+                    "location": [
+                      -0.118142,
+                      51.497881
+                    ],
+                    "type": "depart"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 33.41,
+                  "duration": 320.5,
+                  "distance": 400.9
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 1,
+                      "in": 0,
+                      "entry": [
+                        false,
+                        true,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        0,
+                        75,
+                        165,
+                        255
+                      ],
+                      "location": [
+                        -0.120722,
+                        51.494843
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.120722,
+                        51.494843
+                      ],
+                      [
+                        -0.120603,
+                        51.494856
+                      ],
+                      [
+                        -0.120595,
+                        51.494857
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 78,
+                    "bearing_before": 174,
+                    "location": [
+                      -0.120722,
+                      51.494843
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0.9,
+                  "duration": 7.2,
+                  "distance": 9
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        15,
+                        105,
+                        255
+                      ],
+                      "location": [
+                        -0.120595,
+                        51.494857
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.120595,
+                        51.494857
+                      ],
+                      [
+                        -0.120574,
+                        51.494915
+                      ],
+                      [
+                        -0.120545,
+                        51.495022
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 11,
+                    "bearing_before": 78,
+                    "location": [
+                      -0.120595,
+                      51.494857
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 1.87,
+                  "duration": 15,
+                  "distance": 18.7
+                },
+                {
+                  "intersections": [
+                    {
+                      "in": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        195
+                      ],
+                      "location": [
+                        -0.120545,
+                        51.495022
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        -0.120545,
+                        51.495022
+                      ],
+                      [
+                        -0.120545,
+                        51.495022
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 8,
+                    "location": [
+                      -0.120545,
+                      51.495022
+                    ],
+                    "type": "arrive"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0,
+                  "duration": 0,
+                  "distance": 0
+                }
+              ],
+              "weight": 36.18,
+              "summary": "",
+              "duration": 342.7,
+              "distance": 428.6
+            }
+          ],
+          "weight_name": "routability",
+          "geometry": {
+            "coordinates": [
+              [
+                -0.118142,
+                51.497881
+              ],
+              [
+                -0.11855,
+                51.497725
+              ],
+              [
+                -0.118818,
+                51.497633
+              ],
+              [
+                -0.119034,
+                51.497529
+              ],
+              [
+                -0.119249,
+                51.497406
+              ],
+              [
+                -0.119405,
+                51.497283
+              ],
+              [
+                -0.119577,
+                51.497106
+              ],
+              [
+                -0.119733,
+                51.496886
+              ],
+              [
+                -0.120444,
+                51.495856
+              ],
+              [
+                -0.120526,
+                51.495694
+              ],
+              [
+                -0.120701,
+                51.495195
+              ],
+              [
+                -0.120735,
+                51.495073
+              ],
+              [
+                -0.120741,
+                51.495012
+              ],
+              [
+                -0.120733,
+                51.494915
+              ],
+              [
+                -0.120722,
+                51.494843
+              ],
+              [
+                -0.120603,
+                51.494856
+              ],
+              [
+                -0.120595,
+                51.494857
+              ],
+              [
+                -0.120574,
+                51.494915
+              ],
+              [
+                -0.120545,
+                51.495022
+              ]
+            ],
+            "type": "LineString"
+          },
+          "weight": 36.18,
+          "duration": 342.7,
+          "distance": 428.6
+        }
+      ],
+      "waypoints": [
+        {
+          "hint": "AcccngrHHJ4UAQAATQAAALEAAACnAQAAR_QEQjknEkEj_KlBtYNKQgkBAABKAAAAqgAAAJUBAAB3AAAAgjL-_5nLEQOCMv7_mcsRAwIArwMAAAAA",
+          "location": [
+            -0.118142,
+            51.497881
+          ],
+          "name": "",
+          "distance": 0
+        },
+        {
+          "hint": "BIRCk7W4aJ0AAAAAeQAAAAAAAABCAAAAAAAAAHguQUEAAAAAzrTTQAAAAABhAAAAAAAAADUAAAB3AAAAHyn-_27AEQMfKf7_bsARAwAA3wsAAAAAA4RCkwaEQpMAAAAAUgAAAAAAAAAAAAAAAAAAAFvFA0EAAAAAAAAAAAAAAABCAAAAAAAAAAAAAAB3AAAAHyn-_27AEQMfKf7_bsARAwAAbxYAAAAABYRCk8B_k5wAAAAADwAAAAAAAAAAAAAAAAAAAH8A4T8AAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAB3AAAAHyn-_27AEQMfKf7_bsARAwAAzwYAAAAA",
+          "location": [
+            -0.120545,
+            51.495022
+          ],
+          "name": "",
+          "distance": 0
+        }
+      ]
+    }
+  },
+  "access": "pending"
+}

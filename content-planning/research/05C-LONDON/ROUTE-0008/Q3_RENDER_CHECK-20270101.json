@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-01",
+  "status": "static_pass_live_deferred_under_owner_approval",
+  "release_sha256": "431315fb5a712cb389ca33c8eaecdd22acd75535fdeaf3daf34115ff9795830f",
+  "html_static": {
+    "stops": 5,
+    "segments": 6,
+    "locations": [
+      "https://www.google.com/maps/search/?api=1&query=51.507633%2C-0.100552",
+      "https://www.google.com/maps/search/?api=1&query=51.50736%2C-0.114731",
+      "https://www.google.com/maps/search/?api=1&query=51.497881%2C-0.118142",
+      "https://www.google.com/maps/search/?api=1&query=51.495022%2C-0.120545",
+      "https://www.google.com/maps/search/?api=1&query=51.495017%2C-0.120521"
+    ],
+    "automatic_walking_links": 0,
+    "location_links_available_without_js": true,
+    "marker_size": 16
+  },
+  "simulated_marker_fit": [
+    {
+      "assumed_canvas_width": 230,
+      "assumed_canvas_height": 256,
+      "fit_zoom": 13,
+      "predicted_16px_rect_overlap": [
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "assumed_canvas_width": 250,
+      "assumed_canvas_height": 256,
+      "fit_zoom": 13,
+      "predicted_16px_rect_overlap": [
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "assumed_canvas_width": 300,
+      "assumed_canvas_height": 256,
+      "fit_zoom": 13,
+      "predicted_16px_rect_overlap": [
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "assumed_canvas_width": 700,
+      "assumed_canvas_height": 400,
+      "fit_zoom": 14,
+      "predicted_16px_rect_overlap": [
+        [
+          4,
+          5
+        ]
+      ]
+    }
+  ],
+  "simulation_limit": "Approximate EPSG:3857 integer zoom and assumed canvas; not live viewport. Visual fit and browser-specific overlap not verified.",
+  "r3": "not_passed",
+  "publication_exception": "ROUTE-0008:london-05c-v3:2027-01-01:manual-review"
+}

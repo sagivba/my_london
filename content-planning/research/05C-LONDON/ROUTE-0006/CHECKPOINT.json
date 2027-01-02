@@ -2,55 +2,63 @@
   "route_id": "ROUTE-0006",
   "review_unit": "04",
   "variant": "04A",
-  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
-  "checked_at": "2026-12-30",
+  "base_commit": "dab6de4bde2d779f603d24c267dcf4b54deb5e45",
+  "checked_at": "2027-01-01",
   "verification_method": "online",
   "season": "spring",
-  "publication_status": "draft",
-  "maturity": "R1",
-  "full_walking_m": 4354.4,
-  "full_walking_s": 3485.3,
+  "publication_status": "published",
+  "maturity": "R2",
+  "full_walking_m": 3689.5,
+  "full_walking_s": 2955.4,
   "visit_minutes": 140,
   "transport_segments_included": true,
   "route_access_and_recheck": [
-    "המפה הרשמית של הגנים מסמנת את Studio Gate ואת Palace Gate. מפעיל הארמון מציע להגיע מ־Kensington High Street דרך Dial Walk או Broad Walk. חלופות הרחוב והשער עדיין דורשות מדידה מלאה בין נקודות הקצה של המסלול.",
-    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
-    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
-    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
-    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+    "ודאו Victoria Road Gate ו־Black Lion Gate פתוחים ביום הביקור והגיעו בשעות היום. במקרה סגירה סיימו במוזיאון העיצוב ואל תנסו מעבר סגור.",
+    "בדקו תצוגת מפה חזותית בנייד וטקסט/סדר הסמנים, בפרט Queensway ו־High Street Kensington.",
+    "הארמון עצמו דורש כרטיס; המסלול החיצוני אינו נכנס אל שטח בתשלום. בדקו סגירות במוזיאון ובארמון.",
+    "אין אימות נגישות ללא מדרגות; בדקו חציות בפועל, מדרכות ושיפועים בשטח.",
+    "בדקו שעות פתיחה, סגירות מקומיות, שילוט חציות ואירועים בתאריך הביקור. לא סיור שטח ולא אישור נגישות נטולת מדרגות."
   ],
   "points": {
     "HH": {
-      "lat": 51.500334,
-      "lon": -0.192361,
-      "label": "High Street Kensington"
+      "lat": 51.501019,
+      "lon": -0.192778,
+      "label": "High Street Kensington — public street entrance",
+      "osm_node": 391097332
     },
     "36": {
       "lat": 51.498399,
-      "lon": -0.203172,
-      "label": "בית לייטון"
+      "lon": -0.203172
     },
     "34": {
       "lat": 51.499806,
-      "lon": -0.199745,
-      "label": "מוזיאון העיצוב"
+      "lon": -0.199745
     },
     "35": {
       "lat": 51.505159,
       "lon": -0.187319,
-      "label": "ארמון קנזינגטון"
+      "label": "Kensington Palace — public outdoor approach",
+      "accuracy": "Outdoor public approach before paid admission; not the ticketed palace interiors."
+    },
+    "QW": {
+      "lat": 51.510338,
+      "lon": -0.187342,
+      "label": "Queensway — pavement outside street entrance",
+      "osm_node": 11926119620,
+      "accuracy": "Public pavement near entrance; original route end snapped 3.6 m from requested doorway, not interior."
     }
   },
   "segments": [
     {
       "start": "HH",
       "end": "36",
-      "distance_m": 1233.9,
-      "duration_s": 987.1,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/01-HH-36.json",
+      "distance_m": 859.3,
+      "duration_s": 689.5,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/route6-HH-public-Leighton.json",
       "access": "verified",
-      "baseline_walk_m": null,
-      "transit_review": "alternative_found"
+      "baseline_walk_m": 857.84,
+      "transit_review": "alternative_found",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0006/05C-REMOTE-CLOSURE-20270101.md"
     },
     {
       "start": "36",
@@ -59,44 +67,43 @@
       "duration_s": 397.9,
       "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/02-36-34.json",
       "access": "verified",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "baseline_walk_m": 493.92,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0006/05C-REMOTE-CLOSURE-20270101.md"
     },
     {
       "start": "34",
       "end": "35",
-      "distance_m": 1363,
-      "duration_s": 1090.3,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/03-34-35.json",
-      "access": "uncertain",
-      "baseline_walk_m": 1344,
-      "transit_review": "alternative_found"
+      "distance_m": 1635.4,
+      "duration_s": 1308.2,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/route6-design-victoria-broad.json",
+      "access": "verified",
+      "baseline_walk_m": 1364.49,
+      "transit_review": "alternative_found",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0006/05C-REMOTE-CLOSURE-20270101.md"
     },
     {
       "start": "35",
-      "end": "HH",
-      "distance_m": 1262.8,
-      "duration_s": 1010,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/04-35-HH.json",
-      "access": "uncertain",
-      "baseline_walk_m": 1252,
-      "transit_review": "pending"
+      "end": "QW",
+      "distance_m": 700.1,
+      "duration_s": 559.8,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/10C-palace-Queensway-candidate-router.json",
+      "access": "verified",
+      "baseline_walk_m": 699.91,
+      "transit_review": "no_practical_alternative",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0006/05C-REMOTE-CLOSURE-20270101.md"
     }
   ],
   "alternatives": {
     "04A-short": {
       "distance_m": 980.8,
       "duration_s": 784.5,
-      "evidence": "content-planning/research/05C-LONDON/ROUTE-0006/04A-short.json"
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0006/04A-short.json",
+      "status": "historical_superseded"
     }
   },
-  "google_directions_candidates": [
-    "https://www.google.com/maps/dir/?api=1&origin=51.500334%2C-0.192361&destination=51.498399%2C-0.203172&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.498399%2C-0.203172&destination=51.499806%2C-0.199745&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.499806%2C-0.199745&destination=51.505159%2C-0.187319&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.505159%2C-0.187319&destination=51.500334%2C-0.192361&travelmode=walking"
-  ],
-  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "google_directions_candidates": [],
+  "google_directions_status": "Location links only. Automatic walking instructions disabled.",
   "osm_anchors": {
     "34": {
       "original_position": [
@@ -104,7 +111,12 @@
         -0.1998052
       ],
       "map_label": "Design Museum public approach",
-      "osm_node": "7109009690"
+      "osm_node": "7109009690",
+      "published_position": [
+        51.499806,
+        -0.199745
+      ],
+      "published_anchor": "34"
     },
     "35": {
       "original_position": [
@@ -112,7 +124,12 @@
         -0.1873194
       ],
       "map_label": "Kensington Palace visitor approach",
-      "osm_node": "1699764574"
+      "osm_node": "1699764574",
+      "published_position": [
+        51.505159,
+        -0.187319
+      ],
+      "published_anchor": "Kensington Palace — public outdoor approach"
     },
     "36": {
       "original_position": [
@@ -120,7 +137,12 @@
         -0.203172
       ],
       "map_label": "Public pavement at 12 Holland Park Road",
-      "osm_node": null
+      "osm_node": null,
+      "published_position": [
+        51.498399,
+        -0.203172
+      ],
+      "published_anchor": "36"
     },
     "HH": {
       "original_position": [
@@ -128,20 +150,21 @@
         -0.19248
       ],
       "map_label": "High Street Kensington station",
-      "osm_node": null
+      "osm_node": null,
+      "published_position": [
+        51.501019,
+        -0.192778
+      ],
+      "published_anchor": "High Street Kensington — public street entrance"
     }
   },
-  "transit_review": "קו 9 עוצר ב־High Street Kensington וב־Kensington Palace. הוא עשוי לקצר את החזרה, בכפוף לשער היציאה מהגנים ולזמני ההמתנה.",
+  "transit_review": "- קו 9 מ־High Street Kensington F עד Warwick Gardens Z (מערבה): כ־313 מ׳ הליכה לתחנות ומהן, כ־3 דקות נסיעה ומרווח 10–13 דקות בשעות היום. חוסך כ־546 מ׳ הליכה, אך לא בהכרח זמן.\n- קו 9 מ־The Design Museum Y עד Kensington Palace M: כ־965 מ׳ הליכה לתחנות ומהן, כולל Victoria Road Gate ו־Broad Walk, כ־4 דקות נסיעה ומרווח 9–13 דקות. חוסך הליכה אך תלוי בפתיחת הגנים; אינו בהכרח מהיר יותר.\n- קו 70 מתחנת Kensington Palace N עד Queensway B: כ־705 מ׳ הליכה דרך Victoria Road Gate כולל גישה לתחנות, כ־9 דקות נסיעה ומרווח 10–13 דקות. אין יתרון לעומת כ־700 מ׳ הליכה ישירה ב־Broad Walk, ולכן ההליכה עדיפה. זמני התחבורה משוערים; בדקו TfL ביום הביקור.",
   "required_place_entries": [
     "PLACE-0036",
     "PLACE-0034",
     "PLACE-0035"
   ],
-  "remaining_blockers": [
-    "למדוד הלוך וחזור דרך Dial Walk או Broad Walk ולבדוק את מדיניות השער לשעות המסלול.",
-    "להשלים התאמת נקודות הקצה לקו הייחוס ואת חלופות התחבורה לשני הכיוונים.",
-    "לבדוק מחדש חפיפה בין סמני בית לייטון ומוזיאון העיצוב בנייד."
-  ],
+  "remaining_blockers": [],
   "followup_sources": [
     {
       "id": "ROUTE-0006-ROYAL-PARKS-STUDIO",
@@ -167,21 +190,22 @@
       "from_point": "HH",
       "to_point": "36",
       "boarding": "High Street Kensington F",
-      "alighting": "Warwick Gardens W",
+      "alighting": "Warwick Gardens Z (westbound)",
       "line": "9",
       "ride_minutes": 3,
       "headway_range_minutes": [
         10,
         13
       ],
-      "source_ref": "ROUTE-0006-TFL9-WARWICK",
-      "frequency_ref": "ROUTE-0006-TFL9-WARWICK",
-      "walk_m": 784.9,
-      "walk_s": 627.6,
+      "walk_m": 313,
+      "walk_measured_m": 305.5,
+      "walk_s_estimate": 250,
+      "source_ref": "ROUTE-0006-TFL9-WARWICK-WESTBOUND",
       "evidence": [
-        "content-planning/research/05C-LONDON/ROUTE-0006/05-bus-walk-station-stop.json",
-        "content-planning/research/05C-LONDON/ROUTE-0006/06-bus-walk-warwick-leighton.json"
-      ]
+        "route6-bus9-HH-F-connector.json",
+        "repo/content-planning/research/05C-LONDON/ROUTE-0006/06-bus-walk-warwick-leighton.json"
+      ],
+      "note": "Corrected label W to Z from TfL direction list; archived Warwick connector geometry was already on Z side. 2.05+4.70m platform offsets included conservatively."
     },
     {
       "from_point": "34",
@@ -194,53 +218,71 @@
         9,
         13
       ],
+      "walk_m": 965,
+      "walk_s_estimate": 772,
+      "walk_to_m_estimate": 284.25,
+      "walk_from_m_estimate": 677.95,
       "source_ref": "ROUTE-0006-TFL9-KENSINGTON",
-      "frequency_ref": "ROUTE-0006-TFL9-DESIGN-FREQUENCY",
-      "walk_m": 691.3,
-      "walk_s": 555.4,
       "evidence": [
-        "content-planning/research/05C-LONDON/ROUTE-0006/07-bus-walk-design-stop.json",
-        "content-planning/research/05C-LONDON/ROUTE-0006/08-bus-walk-palace-stop.json"
-      ]
+        "repo/content-planning/research/05C-LONDON/ROUTE-0006/07-bus-walk-design-stop.json",
+        "route6-design-victoria-broad.json",
+        "route6-PUBLIC-GRAPH-EVIDENCE-20270101.json"
+      ],
+      "note": "Old alighting geometry traversed carriageway/spur, discarded. Exact approximate OSM sidewalk graph M to named Victoria Road Gate 183.65m incl platform offset; measured Victoria to Palace along Broad Walk 494.3m. Boarding geometry uses road representation with sidewalks and 6.55m offset to actual platform."
     },
     {
       "from_point": "35",
-      "to_point": "HH",
+      "to_point": "QW",
       "boarding": "Kensington Palace N",
-      "alighting": "High Street Kensington F",
-      "line": "9",
-      "ride_minutes": null,
+      "alighting": "Queensway B",
+      "line": "70",
+      "ride_minutes": 9,
       "headway_range_minutes": [
         10,
         13
       ],
-      "source_ref": "ROUTE-0006-TFL9-KENSINGTON-RETURN",
-      "frequency_ref": "ROUTE-0006-TFL9-KENSINGTON-RETURN",
-      "walk_m": 984.4,
-      "walk_s": 787.4,
+      "walk_m": 705,
+      "walk_s_estimate": 564,
+      "source_ref": "ROUTE-0006-TFL70-QUEENSWAY",
       "evidence": [
-        "content-planning/research/05C-LONDON/ROUTE-0006/09-bus-walk-palace-westbound.json",
-        "content-planning/research/05C-LONDON/ROUTE-0006/05-bus-walk-station-stop.json"
+        "route6-design-victoria-broad.json",
+        "route6-bus70-queensway-connector.json",
+        "route6-PUBLIC-GRAPH-EVIDENCE-20270101.json"
       ],
-      "caveat": "המקטע בתחנה נמדד בכיוון ההפוך. נדרש לאמת את דרך הגישה בכיוון החזרה ואת משך הנסיעה."
+      "note": "Victoria reverse by measured 494.3m park path, then graph 149.11m to N including offset. Queensway B to street entrance 51.4m measured connector + 7.55m offset. ~702m total, rounded 705m. Since walk-only ~700m and bus adds wait/ride, not a practical saving; do not route via unverified unnamed shortcut gates."
     }
   ],
   "followup_quality": {
-    "checked_at": "2026-12-31",
-    "route_sha256": "53b7c0527e2e3a6c1f1f615aaa9544a4870b0b3ffa4db021032135227b5443fb",
-    "page_sha256": "a723dfc5a2a89decbaa5446f10f13a45486641757043fdcfcf1c910745f08d56",
+    "checked_at": "2027-01-01",
+    "route_sha256": "180f474455bc08010aa1ec144722c6d3510cdce7e612fccda2cd37a91d27e2f6",
+    "page_sha256": "7ebc7b520161cbfa6a0b913d9bc0247ec343bcec28ecb4ce42c7907e6617f06d",
     "walking_limit_m": 5000,
     "route_schema_and_staged_pages": "pass",
-    "q3_release": "pass_draft_exclusion",
-    "q3_render": "blocked",
-    "q4": "open",
-    "q5": "partial",
-    "r2": "blocked",
-    "r3": "blocked",
-    "q4_open_findings": [
-      "Q4-0006-STUDIO",
-      "Q4-0006-MOBILE"
-    ],
-    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0006/Q3_RENDER_CHECK.json"
+    "q3_release": "pass",
+    "q3_render": "static_pass; live map deferred",
+    "q4": "independent_access_pass; map/replay deferred",
+    "q5": "targeted_correction_pass; overall_not_passed",
+    "r2": "pass_online",
+    "r3": "not_passed",
+    "q4_open_findings": [],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0006/Q3_RENDER_CHECK-20270101.json",
+    "q4_accepted_risk_findings": [
+      "Q4-0006-MOBILE",
+      "Q4-0006-REPLAY"
+    ]
+  },
+  "publication_exception": "ROUTE-0006:london-05c-v3:2027-01-01:manual-review",
+  "human_approval": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0006 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
+  "remote_followup": "content-planning/research/05C-LONDON/ROUTE-0006/05C-REMOTE-CLOSURE-20270101.md",
+  "evidence_sha256": {
+    "content-planning/research/05C-LONDON/ROUTE-0006/route6-HH-public-Leighton.json": "681c2ab7249cd89170c4887e57466c704169d3f30edfc052512a362ccf173509",
+    "content-planning/research/05C-LONDON/ROUTE-0006/02-36-34.json": "d0c0ea75c88997e7c2e9c4d5df4261e4b286f4514bdacddda0f7b4461b214975",
+    "content-planning/research/05C-LONDON/ROUTE-0006/route6-design-victoria-broad.json": "5039e5726f6db37cd687cf77a2c4849550829e7bbd4fcf769f0433a4fc79737c",
+    "content-planning/research/05C-LONDON/ROUTE-0006/10C-palace-Queensway-candidate-router.json": "7a31d87cb9b54e593de12667ad12f7646559e7b2feaa885d285f4c8e5f4d3453",
+    "content-planning/research/05C-LONDON/ROUTE-0006/05C-REMOTE-CLOSURE-20270101.md": "fd515cceb4d151620e43e6317813be5e0d9ce044b368a9c7af191ad5931589b5",
+    "content-planning/research/05C-LONDON/ROUTE-0006/route6-PUBLIC-GRAPH-EVIDENCE-20270101.json": "24fc8d349a8c0515f6dce5acb3ac3468fffcaab76d9e7f8023bc347a2d7bbb5a",
+    "content-planning/research/05C-LONDON/ROUTE-0006/route6-bus9-HH-F-connector.json": "7d22b6597bbf3bd938233aeba32854d100da17ba439d6d69dfd3f13efd4443a1",
+    "content-planning/research/05C-LONDON/ROUTE-0006/route6-bus70-queensway-connector.json": "72d2cd13aa22a92704ddb05b1b76f5822287b19d455cd0dc408db9d9ed51ecc1",
+    "content-planning/research/05C-LONDON/ROUTE-0006/Q3_RENDER_CHECK-20270101.json": "e6b3e9835abff8f5b75c2a7e63396cf26d3fefe9d7961107cca918aab33f4b19"
   }
 }

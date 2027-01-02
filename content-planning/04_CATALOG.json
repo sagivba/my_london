@@ -2182,6 +2182,108 @@
       "url": "https://tfl.gov.uk/bus/timetable/11",
       "checked_at": "2027-01-01",
       "verified_claim": "Published line 11 stop timetable; compare walk and wait."
+    },
+    {
+      "id": "ROUTE-0003-SURFACE-OSM",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.1320,51.5070,-0.1120,51.5140",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Fresh OSM public walking graph; node/way continuity and exact endpoint baseline reviewed, see remote closure report."
+    },
+    {
+      "id": "ROUTE-0003-COURTAULD-ACCESS",
+      "url": "https://courtauld.ac.uk/gallery/plan-your-visit/accessibility/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator describes gallery doorway at Strand arches and optional interior accessible access. Not a guarantee in courtyard closure."
+    },
+    {
+      "id": "ROUTE-0006-SURFACE-OSM",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.205,51.497,-0.182,51.512",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Fresh OSM public walking graph; node/way continuity and exact endpoint baseline reviewed, see remote closure report."
+    },
+    {
+      "id": "ROUTE-0006-ROYAL-PARKS-GATE-MAP",
+      "url": "https://www.royalparks.org.uk/sites/default/files/2023-06/Kensington-Gdns-Map-English.pdf",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Official park map identifies Victoria Road Gate, Black Lion Gate and Broad Walk; park-wide gate hours separately documented."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-WARWICK-WESTBOUND",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490000110F&intervalId=0&selectedDate=daily",
+      "checked_at": "2027-01-01",
+      "verified_claim": "TfL timetable F toward Hammersmith, 3 min Warwick Gardens; line stop list identifies Warwick Gardens Z."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-WESTBOUND-STOP-LIST",
+      "url": "https://tfl.gov.uk/bus/timetable/9",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Westbound stop list High Street Kensington F then Warwick Gardens Z."
+    },
+    {
+      "id": "ROUTE-0006-TFL70-QUEENSWAY",
+      "url": "https://tfl.gov.uk/bus/timetable/70?fromId=490011761N&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Kensington Palace N to Queensway B; 9 min off-peak and 10–13 min headway in prior checked weekday timetable."
+    },
+    {
+      "id": "ROUTE-0008-SURFACE-OSM",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.123,51.503,-0.099,51.510",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Fresh OSM public walking graph; node/way continuity and exact endpoint baseline reviewed, see remote closure report."
+    },
+    {
+      "id": "ROUTE-0008-TFL381",
+      "url": "https://tfl.gov.uk/bus/timetable/381?fromId=490004063SL&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Weekday indicative route 381, boarding/alighting and headway; recheck day of visit."
+    },
+    {
+      "id": "ROUTE-0008-TFL77",
+      "url": "https://tfl.gov.uk/bus/timetable/77?fromId=490000254W&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Weekday indicative route 77, boarding/alighting and headway; recheck day of visit."
+    },
+    {
+      "id": "ROUTE-0008-TFL3",
+      "url": "https://tfl.gov.uk/bus/timetable/3?direction=outbound&fromId=490003384SA&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Weekday indicative route 3, boarding/alighting and headway; recheck day of visit."
+    },
+    {
+      "id": "ROUTE-0008-LIBRARY-CONTACT",
+      "url": "https://www.lambethpalacelibrary.info/contact/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-LIBRARY-USING",
+      "url": "https://www.lambethpalacelibrary.info/using-the-library/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-LIBRARY-ACCESSIBILITY",
+      "url": "https://www.lambethpalacelibrary.info/accessibilityinformation/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-GARDEN",
+      "url": "https://www.gardenmuseum.org.uk/visit/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-CROSSINGS",
+      "url": "https://love.lambeth.gov.uk/westminster-bridge-safety-2017/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-ALBERT-EMBANKMENT",
+      "url": "https://www.accessable.co.uk/london-south-bank/london-south-bank-streets-public-spaces-and-parks/access-guides/albert-embankment-between-lambeth-bridge-and-westminster-bridge",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
     }
   ],
   "entries": [
@@ -4202,22 +4304,22 @@
         "ROUTE-0003-OSM",
         "ROUTE-0003-SOMERSET-ACCESS",
         "ROUTE-0003-SOMERSET-CLOSURES",
-        "ROUTE-0003-TFL9-STRAND"
+        "ROUTE-0003-TFL9-STRAND",
+        "ROUTE-0003-SURFACE-OSM",
+        "ROUTE-0003-COURTAULD-ACCESS"
       ],
       "scope_id": "LONDON-ROUTES",
-      "research_status": "partial",
+      "research_status": "reviewed",
       "implementation_status": "implemented",
-      "maturity": "R1",
+      "maturity": "R2",
       "image_status": "not_applicable",
-      "publication_status": "draft",
-      "gaps": [
-        "החלופה בעת סגירת החצר מתועדת. להשלמת R2 יש לתאם בין עוגני שער Strand, החצר ודלת הגלריה ובין קו הייחוס למקטע הקצר.",
-        "סמני הגלריות וסמני סומרסט האוס וקורטולד חופפים במפה בנייד."
-      ],
-      "last_verified": "2026-12-30",
+      "publication_status": "published",
+      "gaps": [],
+      "last_verified": "2027-01-01",
       "species_group": null,
       "exceptional_species": false,
-      "exception_reason": null
+      "exception_reason": null,
+      "publication_exception": "ROUTE-0003:london-05c-v3:2027-01-01:manual-review"
     },
     {
       "id": "ROUTE-0004",
@@ -4319,23 +4421,25 @@
         "ROUTE-0006-TFL9-KENSINGTON",
         "ROUTE-0006-TFL9-WARWICK",
         "ROUTE-0006-TFL9-DESIGN-FREQUENCY",
-        "ROUTE-0006-TFL9-KENSINGTON-RETURN"
+        "ROUTE-0006-TFL9-KENSINGTON-RETURN",
+        "ROUTE-0006-SURFACE-OSM",
+        "ROUTE-0006-ROYAL-PARKS-GATE-MAP",
+        "ROUTE-0006-TFL9-WARWICK-WESTBOUND",
+        "ROUTE-0006-TFL9-WESTBOUND-STOP-LIST",
+        "ROUTE-0006-TFL70-QUEENSWAY"
       ],
       "scope_id": "LONDON-ROUTES",
-      "research_status": "partial",
+      "research_status": "reviewed",
       "implementation_status": "implemented",
-      "maturity": "R1",
+      "maturity": "R2",
       "image_status": "not_applicable",
-      "publication_status": "draft",
-      "gaps": [
-        "למדוד הלוך וחזור דרך Dial Walk או Broad Walk ולבדוק את מדיניות השער לשעות המסלול.",
-        "להשלים התאמת נקודות הקצה לקו הייחוס ואת חלופות התחבורה לשני הכיוונים.",
-        "לבדוק מחדש חפיפה בין סמני בית לייטון ומוזיאון העיצוב בנייד."
-      ],
-      "last_verified": "2026-12-30",
+      "publication_status": "published",
+      "gaps": [],
+      "last_verified": "2027-01-01",
       "species_group": null,
       "exceptional_species": false,
-      "exception_reason": null
+      "exception_reason": null,
+      "publication_exception": "ROUTE-0006:london-05c-v3:2027-01-01:manual-review"
     },
     {
       "id": "ROUTE-0007",
@@ -4399,24 +4503,30 @@
         "ROUTE-0008-OSRM",
         "ROUTE-0008-OSM",
         "ROUTE-0008-ACCESS-WESTMINSTER",
-        "ROUTE-0008-ACCESS-ST-THOMAS"
+        "ROUTE-0008-ACCESS-ST-THOMAS",
+        "ROUTE-0008-SURFACE-OSM",
+        "ROUTE-0008-TFL381",
+        "ROUTE-0008-TFL77",
+        "ROUTE-0008-TFL3",
+        "ROUTE-0008-LIBRARY-CONTACT",
+        "ROUTE-0008-LIBRARY-USING",
+        "ROUTE-0008-LIBRARY-ACCESSIBILITY",
+        "ROUTE-0008-GARDEN",
+        "ROUTE-0008-CROSSINGS",
+        "ROUTE-0008-ALBERT-EMBANKMENT"
       ],
       "scope_id": "LONDON-ROUTES",
-      "research_status": "partial",
+      "research_status": "reviewed",
       "implementation_status": "implemented",
-      "maturity": "R1",
+      "maturity": "R2",
       "image_status": "not_applicable",
-      "publication_status": "draft",
-      "gaps": [
-        "לאמת את חלופת הרחוב המלאה מ־BFI לספרייה ואת קו הייחוס של BFI–ספרייה, שבו הסטייה המדודה עולה על 200 מ׳.",
-        "להשלים חלופות תחבורה לכל מקטע ארוך ולבדוק חפיפה של שני סמני למבת׳.",
-        "לאמת מחדש את הכותרת לאחר פתרון הגלילה האופקית.",
-        "גלילה אופקית של כותרת הדף בתצוגת 390×844."
-      ],
-      "last_verified": "2026-12-30",
+      "publication_status": "published",
+      "gaps": [],
+      "last_verified": "2027-01-01",
       "species_group": null,
       "exceptional_species": false,
-      "exception_reason": null
+      "exception_reason": null,
+      "publication_exception": "ROUTE-0008:london-05c-v3:2027-01-01:manual-review"
     },
     {
       "id": "ROUTE-0009",

@@ -1,0 +1,4716 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.205,51.497,-0.182,51.512",
+  "checked_at": "2027-01-01",
+  "snapshot_sha256": "0dad11e0f295754d4182e2cc54ce4327dcc50297b094ff63bd62870461a28eb9",
+  "licence": "© OpenStreetMap contributors, ODbL",
+  "method": "Archived OSRM raw geometries only. OSM graph is independent approximate public mapped baseline with routed anchoring, segment vertex/quarterpoint sampling; foot=yes overrides private vehicle access only; excludes explicitly separate/no sidewalks unless foot explicitly allowed, indoors, cycleway without foot. Road centreline with separately unmapped sidewalk=both is cartographic representation, not instruction to walk in traffic. Baseline can admit named gated pedestrian segments and unknown gate paths, so use conservatively lower reference rather than claim their access. Public route uses independently corroborated named gates and marked crossings.",
+  "segments": {
+    "HH-36": {
+      "distance_m": 859.3,
+      "duration_s": 689.5,
+      "start": [
+        51.501019,
+        -0.192778
+      ],
+      "end": [
+        51.498399,
+        -0.203172
+      ],
+      "base": {
+        "distance_m": 857.84,
+        "network_distance_m": 857.77,
+        "start_snap": [
+          0.034086882389520186,
+          391097332,
+          8194227007,
+          1.8407806717578863,
+          0.0,
+          673482592
+        ],
+        "end_snap": [
+          0.03666924913536448,
+          254438566,
+          254438495,
+          59.458047603352455,
+          0.3200249680701276,
+          8364380
+        ],
+        "nodes": [
+          8194227007,
+          13131564808,
+          13131705539,
+          13131564807,
+          8194160534,
+          13131564806,
+          13131705544,
+          13131540291,
+          13131540290,
+          13131564828,
+          13131569271,
+          13131569280,
+          13131569281,
+          13131569272,
+          13131569282,
+          13131569283,
+          13131569286,
+          13131569287,
+          13131574753,
+          13131574752,
+          13131574754,
+          13131574755,
+          13131574765,
+          13131574761,
+          13131574766,
+          13131574764,
+          13131574762,
+          13156612179,
+          13131574763,
+          1351879191,
+          13156612184,
+          13156612183,
+          13227932421,
+          13227932422,
+          13227932423,
+          7965029593,
+          11158072318,
+          7965029599,
+          7965029595,
+          84840570,
+          84848617,
+          7742753540,
+          10906418686,
+          11158072317,
+          275529,
+          7432949096,
+          919629162,
+          25502543,
+          1305563735,
+          254438495
+        ],
+        "way_ids": [
+          881012640,
+          1428352284,
+          1428352284,
+          1428352283,
+          1428352283,
+          1428352285,
+          1428352285,
+          1428352285,
+          1428352294,
+          1428352294,
+          1428354551,
+          1428354551,
+          1428354551,
+          1428354558,
+          1428354558,
+          1428354559,
+          1428354559,
+          1428354559,
+          1428354559,
+          1428356263,
+          1428356263,
+          1428356267,
+          1428356267,
+          1428356267,
+          1428356267,
+          1428356267,
+          1428356267,
+          1428356267,
+          1428356269,
+          1428356269,
+          1431332895,
+          1441660136,
+          1441660136,
+          1441660137,
+          854061460,
+          854061466,
+          1203819324,
+          1203819324,
+          663502522,
+          794777680,
+          854061462,
+          663502518,
+          663502518,
+          1203819323,
+          8364379,
+          8364379,
+          8364379,
+          794318122,
+          8364380
+        ],
+        "points": [
+          [
+            51.5010334,
+            -0.1927918
+          ],
+          [
+            51.5008555,
+            -0.1932616
+          ],
+          [
+            51.5008347,
+            -0.1933061
+          ],
+          [
+            51.5008222,
+            -0.1933376
+          ],
+          [
+            51.5008008,
+            -0.1933959
+          ],
+          [
+            51.5007863,
+            -0.1934358
+          ],
+          [
+            51.5007827,
+            -0.1934462
+          ],
+          [
+            51.5004404,
+            -0.1944324
+          ],
+          [
+            51.5003179,
+            -0.1947844
+          ],
+          [
+            51.5002984,
+            -0.194842
+          ],
+          [
+            51.5002816,
+            -0.1948915
+          ],
+          [
+            51.5000671,
+            -0.1954826
+          ],
+          [
+            51.4999109,
+            -0.1959154
+          ],
+          [
+            51.4998915,
+            -0.1959413
+          ],
+          [
+            51.4998742,
+            -0.1959933
+          ],
+          [
+            51.4998541,
+            -0.1960538
+          ],
+          [
+            51.4998419,
+            -0.1961332
+          ],
+          [
+            51.4995727,
+            -0.1968798
+          ],
+          [
+            51.4994649,
+            -0.1971784
+          ],
+          [
+            51.4994344,
+            -0.1972236
+          ],
+          [
+            51.499415,
+            -0.1972756
+          ],
+          [
+            51.4994055,
+            -0.1973179
+          ],
+          [
+            51.499282,
+            -0.1977021
+          ],
+          [
+            51.4992432,
+            -0.1978216
+          ],
+          [
+            51.4991102,
+            -0.1981804
+          ],
+          [
+            51.4990432,
+            -0.1983214
+          ],
+          [
+            51.499006,
+            -0.1983866
+          ],
+          [
+            51.4989454,
+            -0.1984238
+          ],
+          [
+            51.4989412,
+            -0.1984442
+          ],
+          [
+            51.4989155,
+            -0.1985318
+          ],
+          [
+            51.4988942,
+            -0.1986043
+          ],
+          [
+            51.498888,
+            -0.198626
+          ],
+          [
+            51.4989039,
+            -0.1987042
+          ],
+          [
+            51.4986463,
+            -0.1997381
+          ],
+          [
+            51.4986667,
+            -0.1997534
+          ],
+          [
+            51.49872,
+            -0.1997899
+          ],
+          [
+            51.4986808,
+            -0.1999289
+          ],
+          [
+            51.4986774,
+            -0.1999409
+          ],
+          [
+            51.4987103,
+            -0.2000243
+          ],
+          [
+            51.4986251,
+            -0.2003393
+          ],
+          [
+            51.4985717,
+            -0.2005187
+          ],
+          [
+            51.4985331,
+            -0.2006317
+          ],
+          [
+            51.4984893,
+            -0.2007614
+          ],
+          [
+            51.4983903,
+            -0.2010482
+          ],
+          [
+            51.4983447,
+            -0.2011804
+          ],
+          [
+            51.4986023,
+            -0.2013977
+          ],
+          [
+            51.4987155,
+            -0.2014933
+          ],
+          [
+            51.4988515,
+            -0.2016101
+          ],
+          [
+            51.4987525,
+            -0.2021295
+          ],
+          [
+            51.4985788,
+            -0.202665
+          ]
+        ],
+        "way_tags": {
+          "854061460": {
+            "crossing": "traffic_signals",
+            "crossing:island": "no",
+            "crossing:markings": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "854061462": {
+            "cycleway": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "854061466": {
+            "cycleway:left": "no",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "oneway": "yes",
+            "ref": "A315",
+            "sidewalk": "both",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "1428352283": {
+            "crossing": "unmarked",
+            "crossing:island": "no",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "1428352284": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1428352285": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1431332895": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "881012640": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1428352294": {
+            "crossing": "marked",
+            "crossing:markings": "surface",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "1428356263": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "794318122": {
+            "highway": "residential",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Holland Park Road",
+            "ref:GB:usrn": "21700644",
+            "sidewalk": "both",
+            "sidewalk:both:surface": "paving_stones",
+            "surface": "asphalt"
+          },
+          "1428356267": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1428356269": {
+            "button_operated": "yes",
+            "crossing": "traffic_signals",
+            "crossing:island": "yes",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "663502518": {
+            "cycleway:left": "no",
+            "cycleway:right": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "sidewalk:both:surface": "paving_stones",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "663502522": {
+            "cycleway": "lane",
+            "highway": "primary",
+            "lanes": "2",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "1203819323": {
+            "cycleway:left": "lane",
+            "cycleway:right": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "sidewalk:both:surface": "paving_stones",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "1203819324": {
+            "cycleway:left": "lane",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "oneway": "yes",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "794777680": {
+            "cycleway": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "8364379": {
+            "highway": "residential",
+            "lit": "yes",
+            "mapillary": "495849842348957",
+            "maxspeed": "20 mph",
+            "name": "Melbury Road",
+            "rcn": "proposed",
+            "ref:GB:usrn": "21700653",
+            "sidewalk": "both",
+            "smoothness": "excellent",
+            "surface": "asphalt",
+            "survey:date": "2022-07-23"
+          },
+          "8364380": {
+            "highway": "residential",
+            "maxspeed": "20 mph",
+            "name": "Holland Park Road",
+            "ref:GB:usrn": "21700644",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "1441660136": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1441660137": {
+            "footway": "link",
+            "highway": "footway"
+          },
+          "1428354551": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "1428354558": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "1428354559": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        }
+      },
+      "selected_way_tags": {
+        "673482592": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "881012640": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1428370338": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1428352284": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1428352283": {
+          "crossing": "unmarked",
+          "crossing:island": "no",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "1428352285": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1428352294": {
+          "crossing": "marked",
+          "crossing:markings": "surface",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "741862106": {
+          "highway": "residential",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Adam and Eve Mews",
+          "oneway": "no",
+          "sidewalk": "both",
+          "source:width": "ARCore",
+          "surface": "asphalt",
+          "width": "2.6"
+        },
+        "1428354551": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1428354558": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "8392394": {
+          "highway": "residential",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Allen Street",
+          "sidewalk": "both",
+          "source:width": "ARCore",
+          "surface": "asphalt",
+          "width": "8.3"
+        },
+        "1428354559": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1428356262": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1428356263": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "1428356267": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1428356268": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1431332894": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1428356269": {
+          "button_operated": "yes",
+          "crossing": "traffic_signals",
+          "crossing:island": "yes",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1431332895": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1441660136": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1441660137": {
+          "footway": "link",
+          "highway": "footway"
+        },
+        "854061460": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "854061466": {
+          "cycleway:left": "no",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk": "both",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "1203819324": {
+          "cycleway:left": "lane",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "663502522": {
+          "cycleway": "lane",
+          "highway": "primary",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "10237131": {
+          "highway": "residential",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Edwardes Square",
+          "oneway": "yes",
+          "rcn": "proposed",
+          "surface": "asphalt"
+        },
+        "794777680": {
+          "cycleway": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "854061462": {
+          "cycleway": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "663502518": {
+          "cycleway:left": "no",
+          "cycleway:right": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "sidewalk:both:surface": "paving_stones",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "1203819323": {
+          "cycleway:left": "lane",
+          "cycleway:right": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "sidewalk:both:surface": "paving_stones",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "8364379": {
+          "highway": "residential",
+          "lit": "yes",
+          "mapillary": "495849842348957",
+          "maxspeed": "20 mph",
+          "name": "Melbury Road",
+          "rcn": "proposed",
+          "ref:GB:usrn": "21700653",
+          "sidewalk": "both",
+          "smoothness": "excellent",
+          "surface": "asphalt",
+          "survey:date": "2022-07-23"
+        },
+        "794694908": {
+          "highway": "service",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "794318122": {
+          "highway": "residential",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Holland Park Road",
+          "ref:GB:usrn": "21700644",
+          "sidewalk": "both",
+          "sidewalk:both:surface": "paving_stones",
+          "surface": "asphalt"
+        },
+        "8364380": {
+          "highway": "residential",
+          "maxspeed": "20 mph",
+          "name": "Holland Park Road",
+          "ref:GB:usrn": "21700644",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        }
+      },
+      "maxgap_m": 0.065,
+      "sample_count": 255,
+      "unmatched_samples": []
+    },
+    "36-34": {
+      "distance_m": 494.7,
+      "duration_s": 397.9,
+      "start": [
+        51.498399,
+        -0.203172
+      ],
+      "end": [
+        51.499806,
+        -0.199745
+      ],
+      "base": {
+        "distance_m": 493.92,
+        "network_distance_m": 493.84,
+        "start_snap": [
+          0.03666924913536448,
+          254438566,
+          254438495,
+          59.458047603352455,
+          0.3200249680701276,
+          8364380
+        ],
+        "end_snap": [
+          0.03857058347939706,
+          4591556856,
+          4591556857,
+          23.852103648144848,
+          0.9991671795516057,
+          463965493
+        ],
+        "nodes": [
+          254438495,
+          1305563735,
+          25502543,
+          919629162,
+          7432949096,
+          275529,
+          11158072317,
+          10906418686,
+          7742753540,
+          84848617,
+          84840570,
+          7965029595,
+          7965029598,
+          7965029594,
+          1351879193,
+          13227932425,
+          13227932424,
+          13227932426,
+          13227932428,
+          13227932427,
+          13156951417,
+          13156951416,
+          13156951415,
+          919629163,
+          919629151,
+          4591556850,
+          4591556851,
+          4591556855,
+          4591556856
+        ],
+        "way_ids": [
+          8364380,
+          794318122,
+          8364379,
+          8364379,
+          8364379,
+          1203819323,
+          663502518,
+          663502518,
+          854061462,
+          794777680,
+          663502522,
+          854061459,
+          854061459,
+          1203819325,
+          854061458,
+          1441660138,
+          1441660140,
+          1441660141,
+          1441660141,
+          1441660139,
+          1428356264,
+          1431361681,
+          1431361681,
+          59582305,
+          760257537,
+          760257538,
+          760257538,
+          463965493
+        ],
+        "points": [
+          [
+            51.4985788,
+            -0.202665
+          ],
+          [
+            51.4987525,
+            -0.2021295
+          ],
+          [
+            51.4988515,
+            -0.2016101
+          ],
+          [
+            51.4987155,
+            -0.2014933
+          ],
+          [
+            51.4986023,
+            -0.2013977
+          ],
+          [
+            51.4983447,
+            -0.2011804
+          ],
+          [
+            51.4983903,
+            -0.2010482
+          ],
+          [
+            51.4984893,
+            -0.2007614
+          ],
+          [
+            51.4985331,
+            -0.2006317
+          ],
+          [
+            51.4985717,
+            -0.2005187
+          ],
+          [
+            51.4986251,
+            -0.2003393
+          ],
+          [
+            51.4987103,
+            -0.2000243
+          ],
+          [
+            51.4987558,
+            -0.2000032
+          ],
+          [
+            51.49876,
+            -0.1999882
+          ],
+          [
+            51.4987755,
+            -0.1999316
+          ],
+          [
+            51.4987943,
+            -0.1999465
+          ],
+          [
+            51.4988045,
+            -0.1999526
+          ],
+          [
+            51.4989044,
+            -0.1995751
+          ],
+          [
+            51.4989171,
+            -0.1995249
+          ],
+          [
+            51.4989301,
+            -0.1994735
+          ],
+          [
+            51.4990477,
+            -0.1990111
+          ],
+          [
+            51.4991195,
+            -0.198774
+          ],
+          [
+            51.4991769,
+            -0.1988172
+          ],
+          [
+            51.4992317,
+            -0.1988573
+          ],
+          [
+            51.4996036,
+            -0.1991719
+          ],
+          [
+            51.4996392,
+            -0.1993684
+          ],
+          [
+            51.4996106,
+            -0.199487
+          ],
+          [
+            51.4995889,
+            -0.1995649
+          ],
+          [
+            51.499609,
+            -0.1996099
+          ]
+        ],
+        "way_tags": {
+          "760257537": {
+            "highway": "footway",
+            "surface": "asphalt"
+          },
+          "760257538": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1431361681": {
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "no",
+            "surface": "asphalt",
+            "wheelchair": "yes"
+          },
+          "854061458": {
+            "crossing": "traffic_signals",
+            "crossing:island": "no",
+            "crossing:markings": "yes",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "854061459": {
+            "cycleway:left": "lane",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "oneway": "yes",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "854061462": {
+            "cycleway": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "1428356264": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "794318122": {
+            "highway": "residential",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Holland Park Road",
+            "ref:GB:usrn": "21700644",
+            "sidewalk": "both",
+            "sidewalk:both:surface": "paving_stones",
+            "surface": "asphalt"
+          },
+          "463965493": {
+            "check_date:surface": "2025-05-05",
+            "highway": "footway",
+            "surface": "paving_stones",
+            "wheelchair": "yes"
+          },
+          "663502518": {
+            "cycleway:left": "no",
+            "cycleway:right": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "sidewalk:both:surface": "paving_stones",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "663502522": {
+            "cycleway": "lane",
+            "highway": "primary",
+            "lanes": "2",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "1203819323": {
+            "cycleway:left": "lane",
+            "cycleway:right": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "sidewalk:both:surface": "paving_stones",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "1203819325": {
+            "cycleway:left": "no",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "mapillary": "1977783089362738",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "oneway": "yes",
+            "ref": "A315",
+            "sidewalk:left": "yes",
+            "smoothness": "good",
+            "surface": "asphalt",
+            "survey:date": "2024-07-26"
+          },
+          "794777680": {
+            "cycleway": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "8364379": {
+            "highway": "residential",
+            "lit": "yes",
+            "mapillary": "495849842348957",
+            "maxspeed": "20 mph",
+            "name": "Melbury Road",
+            "rcn": "proposed",
+            "ref:GB:usrn": "21700653",
+            "sidewalk": "both",
+            "smoothness": "excellent",
+            "surface": "asphalt",
+            "survey:date": "2022-07-23"
+          },
+          "8364380": {
+            "highway": "residential",
+            "maxspeed": "20 mph",
+            "name": "Holland Park Road",
+            "ref:GB:usrn": "21700644",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "59582305": {
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "no",
+            "surface": "asphalt",
+            "wheelchair": "yes"
+          },
+          "1441660138": {
+            "footway": "link",
+            "highway": "footway"
+          },
+          "1441660139": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1441660140": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "1441660141": {
+            "footway": "crossing",
+            "highway": "footway"
+          }
+        }
+      },
+      "selected_way_tags": {
+        "8364380": {
+          "highway": "residential",
+          "maxspeed": "20 mph",
+          "name": "Holland Park Road",
+          "ref:GB:usrn": "21700644",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "794318122": {
+          "highway": "residential",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Holland Park Road",
+          "ref:GB:usrn": "21700644",
+          "sidewalk": "both",
+          "sidewalk:both:surface": "paving_stones",
+          "surface": "asphalt"
+        },
+        "8364379": {
+          "highway": "residential",
+          "lit": "yes",
+          "mapillary": "495849842348957",
+          "maxspeed": "20 mph",
+          "name": "Melbury Road",
+          "rcn": "proposed",
+          "ref:GB:usrn": "21700653",
+          "sidewalk": "both",
+          "smoothness": "excellent",
+          "surface": "asphalt",
+          "survey:date": "2022-07-23"
+        },
+        "794694908": {
+          "highway": "service",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "1203819323": {
+          "cycleway:left": "lane",
+          "cycleway:right": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "sidewalk:both:surface": "paving_stones",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "663502518": {
+          "cycleway:left": "no",
+          "cycleway:right": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "sidewalk:both:surface": "paving_stones",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "854061462": {
+          "cycleway": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "794777680": {
+          "cycleway": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "10237131": {
+          "highway": "residential",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Edwardes Square",
+          "oneway": "yes",
+          "rcn": "proposed",
+          "surface": "asphalt"
+        },
+        "663502522": {
+          "cycleway": "lane",
+          "highway": "primary",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "1203819324": {
+          "cycleway:left": "lane",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "854061459": {
+          "cycleway:left": "lane",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "1203819325": {
+          "cycleway:left": "no",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "mapillary": "1977783089362738",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk:left": "yes",
+          "smoothness": "good",
+          "surface": "asphalt",
+          "survey:date": "2024-07-26"
+        },
+        "854061458": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "yes",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "1441660138": {
+          "footway": "link",
+          "highway": "footway"
+        },
+        "1441660140": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1441660141": {
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "1441660139": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1428356264": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1431361681": {
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt",
+          "wheelchair": "yes"
+        },
+        "59582305": {
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt",
+          "wheelchair": "yes"
+        },
+        "760257537": {
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "760257538": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "463965493": {
+          "check_date:surface": "2025-05-05",
+          "highway": "footway",
+          "surface": "paving_stones",
+          "wheelchair": "yes"
+        }
+      },
+      "maxgap_m": 0.065,
+      "sample_count": 150,
+      "unmatched_samples": []
+    },
+    "34-35": {
+      "distance_m": 1635.4,
+      "duration_s": 1308.2,
+      "start": [
+        51.499806,
+        -0.199745
+      ],
+      "end": [
+        51.505159,
+        -0.187319
+      ],
+      "base": {
+        "distance_m": 1364.49,
+        "network_distance_m": 1364.45,
+        "start_snap": [
+          0.03857058347939706,
+          4591556856,
+          4591556857,
+          23.852103648144848,
+          0.9991671795516057,
+          463965493
+        ],
+        "end_snap": [
+          0.0030389340799324865,
+          13716792069,
+          1699764574,
+          2.739906533118174,
+          0.9891550608364912,
+          157718876
+        ],
+        "nodes": [
+          4591556856,
+          4591556855,
+          4591556851,
+          4591556850,
+          919629151,
+          919629163,
+          13156951415,
+          13156951416,
+          13131574760,
+          11158072327,
+          13131574758,
+          13131574757,
+          13131574756,
+          13131574751,
+          13131574750,
+          13131574749,
+          14433255766,
+          13131574748,
+          13131569285,
+          13131569284,
+          13131569274,
+          13131569275,
+          13131569273,
+          14433255776,
+          13131569270,
+          1351876707,
+          13131564827,
+          13131564826,
+          13131540292,
+          13131540294,
+          13131540293,
+          13131540299,
+          13131540295,
+          13131540296,
+          13131540297,
+          13131540300,
+          13131564801,
+          13131564802,
+          13131703127,
+          13131703147,
+          13131703128,
+          7849627949,
+          13131703129,
+          13131703131,
+          13131703132,
+          13131703133,
+          13131703134,
+          13131703135,
+          13131703136,
+          13131703137,
+          13131703143,
+          13131703145,
+          91807045,
+          13131703146,
+          8194324385,
+          13131811593,
+          8194324382,
+          1419066325,
+          13131811594,
+          13131897031,
+          13131811598,
+          13131811595,
+          13131811596,
+          13131811597,
+          13131811599,
+          13131811600,
+          13131853201,
+          13131840484,
+          13131840485,
+          13131840486,
+          13131840487,
+          14055202559,
+          13131840488,
+          14055202558,
+          13131840489,
+          13131840490,
+          13131840497,
+          13131840491,
+          14055202560,
+          13131840492,
+          13131840493,
+          13131840494,
+          11148908414,
+          13131840495,
+          13131840496,
+          7710485220,
+          20821094,
+          122712626,
+          90444219,
+          1699764453,
+          1699764475,
+          1699764527,
+          13716792068,
+          1699764543,
+          1699764550,
+          1699764556,
+          1699764576,
+          13716792069
+        ],
+        "way_ids": [
+          463965493,
+          760257538,
+          760257538,
+          760257537,
+          59582305,
+          1431361681,
+          1431361681,
+          1428356264,
+          1428356264,
+          1428356264,
+          1428356264,
+          1428356264,
+          1428356264,
+          1428356261,
+          1428356261,
+          1428354552,
+          1428354552,
+          1428354552,
+          1428354552,
+          1428354552,
+          1428354552,
+          1428354552,
+          1428354552,
+          1428354552,
+          1428352293,
+          1428352293,
+          1428352277,
+          1428352277,
+          1428352277,
+          1428352277,
+          1428352277,
+          1428352280,
+          1428352279,
+          1428352279,
+          1428352282,
+          1428352281,
+          1428352281,
+          1428352281,
+          1428352281,
+          1428370348,
+          1428370340,
+          1428370340,
+          1428370347,
+          1428370341,
+          1428370341,
+          1428370341,
+          1428370341,
+          1428370341,
+          1428370341,
+          1428370341,
+          1428370341,
+          1428370346,
+          1428370346,
+          881023274,
+          881023274,
+          1428388761,
+          808051084,
+          808051084,
+          1428384230,
+          1428384230,
+          1428384230,
+          1428384230,
+          1428384230,
+          1428384230,
+          1428384231,
+          1428384231,
+          1428385520,
+          1428385520,
+          1428385521,
+          1428385521,
+          1545275305,
+          1545275304,
+          1545275304,
+          1428385522,
+          1428385522,
+          1428385522,
+          1545275307,
+          1545275307,
+          1545275306,
+          1545275306,
+          1545275306,
+          1428385523,
+          1428385523,
+          1428385524,
+          3995502,
+          3995502,
+          10509597,
+          10509551,
+          10509823,
+          157718888,
+          157718888,
+          157718888,
+          157718888,
+          157718888,
+          157718888,
+          157718888,
+          157718876
+        ],
+        "points": [
+          [
+            51.499609,
+            -0.1996099
+          ],
+          [
+            51.4995889,
+            -0.1995649
+          ],
+          [
+            51.4996106,
+            -0.199487
+          ],
+          [
+            51.4996392,
+            -0.1993684
+          ],
+          [
+            51.4996036,
+            -0.1991719
+          ],
+          [
+            51.4992317,
+            -0.1988573
+          ],
+          [
+            51.4991769,
+            -0.1988172
+          ],
+          [
+            51.4991195,
+            -0.198774
+          ],
+          [
+            51.4991344,
+            -0.1987222
+          ],
+          [
+            51.4991879,
+            -0.1985327
+          ],
+          [
+            51.4993524,
+            -0.1980489
+          ],
+          [
+            51.4994011,
+            -0.1979119
+          ],
+          [
+            51.4994952,
+            -0.1976348
+          ],
+          [
+            51.4995237,
+            -0.1975999
+          ],
+          [
+            51.4995428,
+            -0.1975478
+          ],
+          [
+            51.4995697,
+            -0.1974682
+          ],
+          [
+            51.499584,
+            -0.1974389
+          ],
+          [
+            51.4995843,
+            -0.1974015
+          ],
+          [
+            51.4996935,
+            -0.1970944
+          ],
+          [
+            51.5000196,
+            -0.1961841
+          ],
+          [
+            51.5000906,
+            -0.1960052
+          ],
+          [
+            51.5002306,
+            -0.1956189
+          ],
+          [
+            51.5002523,
+            -0.195559
+          ],
+          [
+            51.5002745,
+            -0.1955232
+          ],
+          [
+            51.5002797,
+            -0.1955149
+          ],
+          [
+            51.5003033,
+            -0.1954525
+          ],
+          [
+            51.5003333,
+            -0.195373
+          ],
+          [
+            51.5003361,
+            -0.1953224
+          ],
+          [
+            51.5005642,
+            -0.1946655
+          ],
+          [
+            51.5005979,
+            -0.194568
+          ],
+          [
+            51.5006199,
+            -0.1945046
+          ],
+          [
+            51.5006371,
+            -0.19452
+          ],
+          [
+            51.5006424,
+            -0.194506
+          ],
+          [
+            51.5006629,
+            -0.194451
+          ],
+          [
+            51.50068,
+            -0.194405
+          ],
+          [
+            51.5006879,
+            -0.1943829
+          ],
+          [
+            51.5006735,
+            -0.1943698
+          ],
+          [
+            51.5010133,
+            -0.1934052
+          ],
+          [
+            51.501029,
+            -0.1933624
+          ],
+          [
+            51.5010537,
+            -0.1933632
+          ],
+          [
+            51.5010597,
+            -0.1933479
+          ],
+          [
+            51.5010722,
+            -0.1933159
+          ],
+          [
+            51.5010831,
+            -0.1932882
+          ],
+          [
+            51.5010913,
+            -0.1932659
+          ],
+          [
+            51.5010871,
+            -0.1932053
+          ],
+          [
+            51.5012722,
+            -0.19272
+          ],
+          [
+            51.5013531,
+            -0.1925447
+          ],
+          [
+            51.5014317,
+            -0.1924141
+          ],
+          [
+            51.5014533,
+            -0.1923576
+          ],
+          [
+            51.5016233,
+            -0.1919698
+          ],
+          [
+            51.5017931,
+            -0.1915528
+          ],
+          [
+            51.5019441,
+            -0.1912935
+          ],
+          [
+            51.5019578,
+            -0.1912693
+          ],
+          [
+            51.5019724,
+            -0.1912434
+          ],
+          [
+            51.5020191,
+            -0.1911586
+          ],
+          [
+            51.5020863,
+            -0.1910314
+          ],
+          [
+            51.5020929,
+            -0.1910056
+          ],
+          [
+            51.5021027,
+            -0.1909448
+          ],
+          [
+            51.5021092,
+            -0.1909044
+          ],
+          [
+            51.5021102,
+            -0.1908922
+          ],
+          [
+            51.5021064,
+            -0.190825
+          ],
+          [
+            51.5021551,
+            -0.1905136
+          ],
+          [
+            51.5022311,
+            -0.1898797
+          ],
+          [
+            51.5022487,
+            -0.189751
+          ],
+          [
+            51.5022716,
+            -0.1897295
+          ],
+          [
+            51.5022828,
+            -0.1896865
+          ],
+          [
+            51.5022946,
+            -0.1896415
+          ],
+          [
+            51.5023023,
+            -0.1895913
+          ],
+          [
+            51.5024562,
+            -0.1888375
+          ],
+          [
+            51.5024604,
+            -0.1887726
+          ],
+          [
+            51.5024636,
+            -0.1887233
+          ],
+          [
+            51.5024693,
+            -0.1886101
+          ],
+          [
+            51.5024699,
+            -0.1885984
+          ],
+          [
+            51.5024711,
+            -0.1885358
+          ],
+          [
+            51.502475,
+            -0.188328
+          ],
+          [
+            51.5024698,
+            -0.1881096
+          ],
+          [
+            51.5024605,
+            -0.1879787
+          ],
+          [
+            51.5024595,
+            -0.1879588
+          ],
+          [
+            51.5024589,
+            -0.187928
+          ],
+          [
+            51.5024585,
+            -0.18791
+          ],
+          [
+            51.5024487,
+            -0.1877209
+          ],
+          [
+            51.5024442,
+            -0.1876626
+          ],
+          [
+            51.5024353,
+            -0.1876054
+          ],
+          [
+            51.5024203,
+            -0.1875088
+          ],
+          [
+            51.5024119,
+            -0.1874486
+          ],
+          [
+            51.5024212,
+            -0.1874404
+          ],
+          [
+            51.5026017,
+            -0.1872821
+          ],
+          [
+            51.5033021,
+            -0.1867722
+          ],
+          [
+            51.5043095,
+            -0.1872183
+          ],
+          [
+            51.504352,
+            -0.1869039
+          ],
+          [
+            51.5043816,
+            -0.186924
+          ],
+          [
+            51.5048898,
+            -0.187147
+          ],
+          [
+            51.5049182,
+            -0.1871626
+          ],
+          [
+            51.5049713,
+            -0.1871898
+          ],
+          [
+            51.5050535,
+            -0.1872051
+          ],
+          [
+            51.505113,
+            -0.1871683
+          ],
+          [
+            51.50518,
+            -0.1872009
+          ],
+          [
+            51.5051657,
+            -0.1872814
+          ]
+        ],
+        "way_tags": {
+          "760257537": {
+            "highway": "footway",
+            "surface": "asphalt"
+          },
+          "760257538": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "808051084": {
+            "button_operated": "yes",
+            "crossing": "traffic_signals",
+            "crossing:island": "yes",
+            "crossing:markings": "dots",
+            "crossing_ref": "pelican",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1431361681": {
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "no",
+            "surface": "asphalt",
+            "wheelchair": "yes"
+          },
+          "1428352277": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "surface": "paving_stones"
+          },
+          "1428352279": {
+            "crossing": "marked",
+            "crossing:markings": "surface",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "1428352280": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "1428352281": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1428352282": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "1428388761": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "surface": "paving_stones"
+          },
+          "10509597": {
+            "created_by": "Potlatch 0.4b",
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "no",
+            "surface": "asphalt"
+          },
+          "1428370340": {
+            "button_operated": "yes",
+            "crossing": "traffic_signals",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "1428356261": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1428352293": {
+            "crossing": "traffic_signals",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "1428370341": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1428356264": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1545275305": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "good",
+            "surface": "paving_stones"
+          },
+          "1428370346": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "1428370347": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "1428370348": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "881023274": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1545275304": {
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1545275307": {
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1545275306": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "good",
+            "surface": "paving_stones"
+          },
+          "463965493": {
+            "check_date:surface": "2025-05-05",
+            "highway": "footway",
+            "surface": "paving_stones",
+            "wheelchair": "yes"
+          },
+          "157718876": {
+            "highway": "footway",
+            "surface": "asphalt"
+          },
+          "59582305": {
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "no",
+            "surface": "asphalt",
+            "wheelchair": "yes"
+          },
+          "1428384230": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1428384231": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "157718888": {
+            "highway": "footway",
+            "surface": "asphalt"
+          },
+          "3995502": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "10509551": {
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "no",
+            "surface": "asphalt"
+          },
+          "1428385520": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1428385521": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "surface": "sett"
+          },
+          "1428385522": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "good",
+            "surface": "paving_stones"
+          },
+          "1428385523": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "1428385524": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1428354552": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "10509823": {
+            "bicycle": "designated",
+            "foot": "yes",
+            "highway": "cycleway",
+            "lit": "yes",
+            "name": "Studio Walk",
+            "oneway": "no",
+            "segregated": "no",
+            "smoothness": "good",
+            "surface": "asphalt"
+          }
+        }
+      },
+      "selected_way_tags": {
+        "463965493": {
+          "check_date:surface": "2025-05-05",
+          "highway": "footway",
+          "surface": "paving_stones",
+          "wheelchair": "yes"
+        },
+        "760257538": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "760257537": {
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "59582305": {
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt",
+          "wheelchair": "yes"
+        },
+        "1431361681": {
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt",
+          "wheelchair": "yes"
+        },
+        "1428356264": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1428356265": {
+          "bicycle": "dismount",
+          "highway": "footway",
+          "horse": "permissive",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "113756633": {
+          "highway": "service",
+          "source": "OS;survey"
+        },
+        "1428356261": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "567401259": {
+          "highway": "residential",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Phillimore Gardens",
+          "oneway": "yes",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "1428354552": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1586950573": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1428352293": {
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "1428352277": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "1428352280": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1428352279": {
+          "crossing": "marked",
+          "crossing:markings": "surface",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "1428352282": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1428352281": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1428370339": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1428370348": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1428370340": {
+          "button_operated": "yes",
+          "crossing": "traffic_signals",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "1428370347": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1428370341": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1428370346": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "881023274": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1428388761": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "808051084": {
+          "button_operated": "yes",
+          "crossing": "traffic_signals",
+          "crossing:island": "yes",
+          "crossing:markings": "dots",
+          "crossing_ref": "pelican",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1428384230": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1428384231": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "25872870": {
+          "highway": "service",
+          "name": "Old Court Place",
+          "oneway": "no"
+        },
+        "1428385520": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1428385521": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "surface": "sett"
+        },
+        "570026301": {
+          "access": "private",
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "residential",
+          "lit": "yes",
+          "mapillary": "1555260111774878",
+          "maxspeed": "20 mph",
+          "motorcycle": "private",
+          "motor_vehicle": "private",
+          "name": "Palace Green",
+          "sidewalk": "both",
+          "surface": "sett",
+          "survey:date": "2024-07-26"
+        },
+        "1545275305": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "1545275304": {
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1428385522": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "1545275307": {
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1188142233": {
+          "covered": "yes",
+          "highway": "service",
+          "lit": "yes",
+          "service": "driveway"
+        },
+        "1545275306": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "1428385523": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "1428385524": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1316344425": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "617664062": {
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt"
+        },
+        "961264235": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "no",
+          "name": "The Broad Walk",
+          "segregated": "no",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "71797002": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "no",
+          "name": "The Broad Walk",
+          "segregated": "no",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "1116325868": {
+          "bicycle": "dismount",
+          "highway": "footway",
+          "lit": "no",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "157718881": {
+          "highway": "footway",
+          "lit": "no",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "1497711171": {
+          "area": "yes",
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "157718888": {
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "157718876": {
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      },
+      "maxgap_m": 0.056,
+      "sample_count": 530,
+      "unmatched_samples": []
+    },
+    "35-QW": {
+      "distance_m": 700.1,
+      "duration_s": 559.8,
+      "start": [
+        51.505159,
+        -0.187319
+      ],
+      "end": [
+        51.510338,
+        -0.187342
+      ],
+      "base": {
+        "distance_m": 699.91,
+        "network_distance_m": 699.85,
+        "start_snap": [
+          0.0030389340799324865,
+          13716792069,
+          1699764574,
+          2.739906533118174,
+          0.9891550608364912,
+          157718876
+        ],
+        "end_snap": [
+          0.057926883658638274,
+          9385780167,
+          9385780168,
+          28.874385126755794,
+          0.7290664163140177,
+          1017575445
+        ],
+        "nodes": [
+          13716792069,
+          1699764576,
+          1699764590,
+          1699764634,
+          13716792066,
+          1699764660,
+          3679143934,
+          3679143926,
+          20821075,
+          759784947,
+          727341604,
+          86118858,
+          759784922,
+          779634664,
+          20821078,
+          158685113,
+          298299459,
+          12065451664,
+          20821080,
+          4339560161,
+          9631097622,
+          5423773700,
+          6470767728,
+          13372292203,
+          2868258944,
+          13372292204,
+          9385780167
+        ],
+        "way_ids": [
+          157718876,
+          157718888,
+          157718884,
+          157718884,
+          157718884,
+          71797002,
+          71797002,
+          71797002,
+          71797002,
+          71797002,
+          71797002,
+          71797002,
+          71797002,
+          71797002,
+          562629006,
+          562629006,
+          562629006,
+          562629006,
+          562629006,
+          282880923,
+          282880923,
+          1017575444,
+          1017575444,
+          1458105185,
+          1017575445,
+          1017575445
+        ],
+        "points": [
+          [
+            51.5051657,
+            -0.1872814
+          ],
+          [
+            51.50518,
+            -0.1872009
+          ],
+          [
+            51.5052586,
+            -0.1872354
+          ],
+          [
+            51.505496,
+            -0.1861455
+          ],
+          [
+            51.5055424,
+            -0.1859726
+          ],
+          [
+            51.505582,
+            -0.1858256
+          ],
+          [
+            51.5056687,
+            -0.1858641
+          ],
+          [
+            51.5058816,
+            -0.185958
+          ],
+          [
+            51.5060325,
+            -0.1860246
+          ],
+          [
+            51.5061638,
+            -0.1860826
+          ],
+          [
+            51.5066919,
+            -0.1863158
+          ],
+          [
+            51.5069659,
+            -0.1864303
+          ],
+          [
+            51.5070433,
+            -0.186471
+          ],
+          [
+            51.5080651,
+            -0.1869223
+          ],
+          [
+            51.5081885,
+            -0.1869768
+          ],
+          [
+            51.5086496,
+            -0.1871805
+          ],
+          [
+            51.5090755,
+            -0.1873759
+          ],
+          [
+            51.5093219,
+            -0.1874779
+          ],
+          [
+            51.5098632,
+            -0.1877018
+          ],
+          [
+            51.5100961,
+            -0.1877996
+          ],
+          [
+            51.5101205,
+            -0.1878097
+          ],
+          [
+            51.5101388,
+            -0.1878172
+          ],
+          [
+            51.5102096,
+            -0.1878342
+          ],
+          [
+            51.5102627,
+            -0.1878469
+          ],
+          [
+            51.5102705,
+            -0.1878485
+          ],
+          [
+            51.5102888,
+            -0.1878528
+          ],
+          [
+            51.5103103,
+            -0.1876425
+          ]
+        ],
+        "way_tags": {
+          "1458105185": {
+            "foot": "designated",
+            "highway": "cycleway",
+            "lit": "yes",
+            "segregated": "no",
+            "surface": "paving_stones"
+          },
+          "157718884": {
+            "highway": "footway",
+            "lit": "no",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "157718888": {
+            "highway": "footway",
+            "surface": "asphalt"
+          },
+          "71797002": {
+            "bicycle": "yes",
+            "foot": "yes",
+            "highway": "pedestrian",
+            "lit": "no",
+            "name": "The Broad Walk",
+            "segregated": "no",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "562629006": {
+            "bicycle": "yes",
+            "foot": "designated",
+            "highway": "pedestrian",
+            "lit": "no",
+            "name": "The Broad Walk",
+            "oneway": "no",
+            "segregated": "no",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "1017575444": {
+            "bicycle": "designated",
+            "crossing": "traffic_signals",
+            "crossing:island": "yes",
+            "crossing:markings": "dots",
+            "crossing_ref": "toucan",
+            "crossing:signals": "yes",
+            "cycleway": "crossing",
+            "foot": "designated",
+            "highway": "cycleway",
+            "lit": "yes",
+            "oneway": "no",
+            "segregated": "no",
+            "surface": "asphalt"
+          },
+          "1017575445": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "Bayswater Road",
+            "name:etymology:wikidata": "Q41890",
+            "street:name": "Bayswater Road",
+            "surface": "paving_stones"
+          },
+          "282880923": {
+            "bicycle": "designated",
+            "foot": "designated",
+            "highway": "cycleway",
+            "lit": "yes",
+            "oneway": "no",
+            "segregated": "no",
+            "surface": "paving_stones"
+          },
+          "157718876": {
+            "highway": "footway",
+            "surface": "asphalt"
+          }
+        }
+      },
+      "selected_way_tags": {
+        "157718876": {
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "157718888": {
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "157718884": {
+          "highway": "footway",
+          "lit": "no",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "71797002": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "pedestrian",
+          "lit": "no",
+          "name": "The Broad Walk",
+          "segregated": "no",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "60688538": {
+          "highway": "footway",
+          "lit": "no",
+          "smoothness": "good",
+          "surface": "asphalt",
+          "width": "0.7 m"
+        },
+        "71796977": {
+          "bicycle": "no",
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "smoothness": "good",
+          "surface": "asphalt",
+          "width": "3 m"
+        },
+        "62441034": {
+          "highway": "footway",
+          "lit": "no",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "562629006": {
+          "bicycle": "yes",
+          "foot": "designated",
+          "highway": "pedestrian",
+          "lit": "no",
+          "name": "The Broad Walk",
+          "oneway": "no",
+          "segregated": "no",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "282880923": {
+          "bicycle": "designated",
+          "foot": "designated",
+          "highway": "cycleway",
+          "lit": "yes",
+          "oneway": "no",
+          "segregated": "no",
+          "surface": "paving_stones"
+        },
+        "1017575444": {
+          "bicycle": "designated",
+          "crossing": "traffic_signals",
+          "crossing:island": "yes",
+          "crossing:markings": "dots",
+          "crossing_ref": "toucan",
+          "crossing:signals": "yes",
+          "cycleway": "crossing",
+          "foot": "designated",
+          "highway": "cycleway",
+          "lit": "yes",
+          "oneway": "no",
+          "segregated": "no",
+          "surface": "asphalt"
+        },
+        "1458105185": {
+          "foot": "designated",
+          "highway": "cycleway",
+          "lit": "yes",
+          "segregated": "no",
+          "surface": "paving_stones"
+        },
+        "1017575445": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Bayswater Road",
+          "name:etymology:wikidata": "Q41890",
+          "street:name": "Bayswater Road",
+          "surface": "paving_stones"
+        },
+        "1458105183": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Bayswater Road",
+          "name:etymology:wikidata": "Q41890",
+          "street:name": "Bayswater Road",
+          "surface": "paving_stones"
+        }
+      },
+      "maxgap_m": 0.058,
+      "sample_count": 140,
+      "unmatched_samples": []
+    }
+  },
+  "transit_connectors": {
+    "route6-bus9-HH-F-connector.json": {
+      "distance_m": 68.9,
+      "duration_s": 57,
+      "start": [
+        51.501019,
+        -0.192778
+      ],
+      "end": [
+        51.501374,
+        -0.191996
+      ],
+      "base": {
+        "distance_m": 68.82,
+        "network_distance_m": 68.77,
+        "start_snap": [
+          0.034086882389520186,
+          391097332,
+          8194227007,
+          1.8407806717578863,
+          0.0,
+          673482592
+        ],
+        "end_snap": [
+          0.015312886346548815,
+          13131703142,
+          8194227005,
+          70.53153405195002,
+          0.33646732090181125,
+          881012640
+        ],
+        "nodes": [
+          8194227007,
+          8194227005
+        ],
+        "way_ids": [
+          881012640
+        ],
+        "points": [
+          [
+            51.5010334,
+            -0.1927918
+          ],
+          [
+            51.5011313,
+            -0.1925476
+          ]
+        ],
+        "way_tags": {
+          "881012640": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          }
+        }
+      },
+      "selected_way_tags": {
+        "673482592": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "881012640": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        }
+      },
+      "maxgap_m": 0.034,
+      "sample_count": 15,
+      "unmatched_samples": []
+    },
+    "repo/content-planning/research/05C-LONDON/ROUTE-0006/06-bus-walk-warwick-leighton.json": {
+      "distance_m": 236.6,
+      "duration_s": 189.2,
+      "start": [
+        51.497506,
+        -0.203157
+      ],
+      "end": [
+        51.498399,
+        -0.203172
+      ],
+      "base": {
+        "distance_m": 236.2,
+        "network_distance_m": 236.14,
+        "start_snap": [
+          0.031816658292666986,
+          7745971381,
+          12561071491,
+          33.64773627951262,
+          0.4757178830060073,
+          829934004
+        ],
+        "end_snap": [
+          0.03666924913536448,
+          254438566,
+          254438495,
+          59.458047603352455,
+          0.3200249680701276,
+          8364380
+        ],
+        "nodes": [
+          7745971381,
+          7745971378,
+          12561071490,
+          7745971376,
+          13162668212,
+          13162668213,
+          13162668214,
+          13162668215,
+          13162668216,
+          13162668217,
+          11158072315,
+          11158072314,
+          11158072313,
+          11158072312,
+          11158072311,
+          270712105,
+          11158072307,
+          11158072305,
+          276905953,
+          276905986,
+          254438494,
+          254438495
+        ],
+        "way_ids": [
+          829934004,
+          829934004,
+          1357176778,
+          1357176778,
+          1432056045,
+          1432056046,
+          1432056046,
+          1432056044,
+          1432056044,
+          1203819321,
+          1203819321,
+          1203819315,
+          1203819315,
+          1203819315,
+          1203819320,
+          1203819320,
+          1357176764,
+          25407961,
+          25407959,
+          24913368,
+          794694899
+        ],
+        "points": [
+          [
+            51.4975783,
+            -0.2029573
+          ],
+          [
+            51.4977024,
+            -0.2026107
+          ],
+          [
+            51.4977154,
+            -0.202575
+          ],
+          [
+            51.4977336,
+            -0.2025245
+          ],
+          [
+            51.4977502,
+            -0.2024786
+          ],
+          [
+            51.4977754,
+            -0.2024091
+          ],
+          [
+            51.4977875,
+            -0.2023757
+          ],
+          [
+            51.4977989,
+            -0.202344
+          ],
+          [
+            51.4979491,
+            -0.2019153
+          ],
+          [
+            51.497977,
+            -0.2019262
+          ],
+          [
+            51.4980029,
+            -0.2019485
+          ],
+          [
+            51.4980274,
+            -0.2019694
+          ],
+          [
+            51.4980405,
+            -0.2019803
+          ],
+          [
+            51.4980108,
+            -0.2020727
+          ],
+          [
+            51.4980244,
+            -0.202084
+          ],
+          [
+            51.4980559,
+            -0.2021092
+          ],
+          [
+            51.4980824,
+            -0.2021304
+          ],
+          [
+            51.4981027,
+            -0.2021481
+          ],
+          [
+            51.4982095,
+            -0.2022408
+          ],
+          [
+            51.4983038,
+            -0.2023215
+          ],
+          [
+            51.4983077,
+            -0.2024145
+          ],
+          [
+            51.4985788,
+            -0.202665
+          ]
+        ],
+        "way_tags": {
+          "24913368": {
+            "created_by": "Potlatch 0.9c",
+            "foot": "yes",
+            "highway": "footway"
+          },
+          "1357176778": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1432056044": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "1432056045": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "1432056046": {
+            "crossing": "unmarked",
+            "crossing:markings": "no",
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "25407961": {
+            "foot": "yes",
+            "highway": "footway"
+          },
+          "1203819315": {
+            "foot": "yes",
+            "footway": "traffic_island",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "good",
+            "surface": "paving_stones"
+          },
+          "829934004": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "Kensington High Street",
+            "surface": "paving_stones"
+          },
+          "794694899": {
+            "highway": "residential",
+            "maxspeed": "20 mph",
+            "name": "St Mary Abbots Terrace",
+            "note": "checked spelling on Road Sign - so ask OS to recheck their name",
+            "not:name": "St Mary Abbotts Terrace",
+            "ref:GB:usrn": "21700675",
+            "sidewalk": "both"
+          },
+          "25407959": {
+            "created_by": "Potlatch 0.9c",
+            "foot": "yes",
+            "highway": "steps"
+          },
+          "1203819320": {
+            "crossing": "traffic_signals",
+            "crossing:island": "no",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "foot": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1203819321": {
+            "crossing": "traffic_signals",
+            "crossing:island": "no",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "foot": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          },
+          "1357176764": {
+            "foot": "yes",
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        }
+      },
+      "selected_way_tags": {
+        "829934004": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Kensington High Street",
+          "surface": "paving_stones"
+        },
+        "1357176778": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "123520398": {
+          "highway": "residential",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Edwardes Square",
+          "oneway": "yes",
+          "rcn": "proposed",
+          "surface": "asphalt"
+        },
+        "1432056045": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1432056046": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "10237615": {
+          "highway": "residential",
+          "maxspeed": "20 mph",
+          "name": "Earl's Terrace",
+          "not:name": "Earls Terrace",
+          "oneway": "yes",
+          "surface": "asphalt"
+        },
+        "1432056044": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1203819321": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "foot": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1203819315": {
+          "foot": "yes",
+          "footway": "traffic_island",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "1203819320": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "foot": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1357176761": {
+          "cycleway": "no",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk": "left",
+          "sidewalk:left:surface": "paving_stones",
+          "surface": "asphalt"
+        },
+        "1357176764": {
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "25407961": {
+          "foot": "yes",
+          "highway": "footway"
+        },
+        "25407959": {
+          "created_by": "Potlatch 0.9c",
+          "foot": "yes",
+          "highway": "steps"
+        },
+        "24913368": {
+          "created_by": "Potlatch 0.9c",
+          "foot": "yes",
+          "highway": "footway"
+        },
+        "794694899": {
+          "highway": "residential",
+          "maxspeed": "20 mph",
+          "name": "St Mary Abbots Terrace",
+          "note": "checked spelling on Road Sign - so ask OS to recheck their name",
+          "not:name": "St Mary Abbotts Terrace",
+          "ref:GB:usrn": "21700675",
+          "sidewalk": "both"
+        },
+        "8364380": {
+          "highway": "residential",
+          "maxspeed": "20 mph",
+          "name": "Holland Park Road",
+          "ref:GB:usrn": "21700644",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        }
+      },
+      "maxgap_m": 0.059,
+      "sample_count": 115,
+      "unmatched_samples": []
+    },
+    "repo/content-planning/research/05C-LONDON/ROUTE-0006/07-bus-walk-design-stop.json": {
+      "distance_m": 277.7,
+      "duration_s": 224.5,
+      "start": [
+        51.499806,
+        -0.199745
+      ],
+      "end": [
+        51.498489,
+        -0.200761
+      ],
+      "base": {
+        "distance_m": 277.04,
+        "network_distance_m": 276.96,
+        "start_snap": [
+          0.03857058347939706,
+          4591556856,
+          4591556857,
+          23.852103648144848,
+          0.9991671795516057,
+          463965493
+        ],
+        "end_snap": [
+          0.042551951768291074,
+          10906418686,
+          7742753540,
+          10.224070205495174,
+          0.0008277414531181986,
+          663502518
+        ],
+        "nodes": [
+          4591556856,
+          4591556855,
+          4591556851,
+          4591556850,
+          919629151,
+          919629163,
+          13156951415,
+          13156951416,
+          13156951417,
+          13227932427,
+          13227932428,
+          13227932426,
+          13227932424,
+          13227932425,
+          1351879193,
+          7965029594,
+          7965029598,
+          7965029595,
+          84840570,
+          84848617,
+          7742753540
+        ],
+        "way_ids": [
+          463965493,
+          760257538,
+          760257538,
+          760257537,
+          59582305,
+          1431361681,
+          1431361681,
+          1428356264,
+          1441660139,
+          1441660141,
+          1441660141,
+          1441660140,
+          1441660138,
+          854061458,
+          1203819325,
+          854061459,
+          854061459,
+          663502522,
+          794777680,
+          854061462
+        ],
+        "points": [
+          [
+            51.499609,
+            -0.1996099
+          ],
+          [
+            51.4995889,
+            -0.1995649
+          ],
+          [
+            51.4996106,
+            -0.199487
+          ],
+          [
+            51.4996392,
+            -0.1993684
+          ],
+          [
+            51.4996036,
+            -0.1991719
+          ],
+          [
+            51.4992317,
+            -0.1988573
+          ],
+          [
+            51.4991769,
+            -0.1988172
+          ],
+          [
+            51.4991195,
+            -0.198774
+          ],
+          [
+            51.4990477,
+            -0.1990111
+          ],
+          [
+            51.4989301,
+            -0.1994735
+          ],
+          [
+            51.4989171,
+            -0.1995249
+          ],
+          [
+            51.4989044,
+            -0.1995751
+          ],
+          [
+            51.4988045,
+            -0.1999526
+          ],
+          [
+            51.4987943,
+            -0.1999465
+          ],
+          [
+            51.4987755,
+            -0.1999316
+          ],
+          [
+            51.49876,
+            -0.1999882
+          ],
+          [
+            51.4987558,
+            -0.2000032
+          ],
+          [
+            51.4987103,
+            -0.2000243
+          ],
+          [
+            51.4986251,
+            -0.2003393
+          ],
+          [
+            51.4985717,
+            -0.2005187
+          ],
+          [
+            51.4985331,
+            -0.2006317
+          ]
+        ],
+        "way_tags": {
+          "760257537": {
+            "highway": "footway",
+            "surface": "asphalt"
+          },
+          "760257538": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "59582305": {
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "no",
+            "surface": "asphalt",
+            "wheelchair": "yes"
+          },
+          "1428356264": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1441660138": {
+            "footway": "link",
+            "highway": "footway"
+          },
+          "1441660139": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes"
+          },
+          "1441660140": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          },
+          "1441660141": {
+            "footway": "crossing",
+            "highway": "footway"
+          },
+          "794777680": {
+            "cycleway": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "1431361681": {
+            "foot": "yes",
+            "highway": "footway",
+            "lit": "no",
+            "surface": "asphalt",
+            "wheelchair": "yes"
+          },
+          "854061458": {
+            "crossing": "traffic_signals",
+            "crossing:island": "no",
+            "crossing:markings": "yes",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "smoothness": "good",
+            "surface": "asphalt"
+          },
+          "854061459": {
+            "cycleway:left": "lane",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "oneway": "yes",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "463965493": {
+            "check_date:surface": "2025-05-05",
+            "highway": "footway",
+            "surface": "paving_stones",
+            "wheelchair": "yes"
+          },
+          "854061462": {
+            "cycleway": "lane",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "663502522": {
+            "cycleway": "lane",
+            "highway": "primary",
+            "lanes": "2",
+            "lit": "yes",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "ref": "A315",
+            "sidewalk": "both",
+            "surface": "asphalt"
+          },
+          "1203819325": {
+            "cycleway:left": "no",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "mapillary": "1977783089362738",
+            "maxspeed": "20 mph",
+            "name": "Kensington High Street",
+            "oneway": "yes",
+            "ref": "A315",
+            "sidewalk:left": "yes",
+            "smoothness": "good",
+            "surface": "asphalt",
+            "survey:date": "2024-07-26"
+          }
+        }
+      },
+      "selected_way_tags": {
+        "463965493": {
+          "check_date:surface": "2025-05-05",
+          "highway": "footway",
+          "surface": "paving_stones",
+          "wheelchair": "yes"
+        },
+        "760257538": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "760257537": {
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "59582305": {
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt",
+          "wheelchair": "yes"
+        },
+        "1431361681": {
+          "foot": "yes",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "asphalt",
+          "wheelchair": "yes"
+        },
+        "1428356264": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1441660139": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1441660141": {
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "1441660140": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "1441660138": {
+          "footway": "link",
+          "highway": "footway"
+        },
+        "854061458": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "yes",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "asphalt"
+        },
+        "1203819325": {
+          "cycleway:left": "no",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "mapillary": "1977783089362738",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk:left": "yes",
+          "smoothness": "good",
+          "surface": "asphalt",
+          "survey:date": "2024-07-26"
+        },
+        "854061459": {
+          "cycleway:left": "lane",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "1203819324": {
+          "cycleway:left": "lane",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "663502522": {
+          "cycleway": "lane",
+          "highway": "primary",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "10237131": {
+          "highway": "residential",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Edwardes Square",
+          "oneway": "yes",
+          "rcn": "proposed",
+          "surface": "asphalt"
+        },
+        "794777680": {
+          "cycleway": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "854061462": {
+          "cycleway": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "surface": "asphalt"
+        },
+        "663502518": {
+          "cycleway:left": "no",
+          "cycleway:right": "lane",
+          "highway": "primary",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington High Street",
+          "ref": "A315",
+          "sidewalk": "both",
+          "sidewalk:both:surface": "paving_stones",
+          "smoothness": "good",
+          "surface": "asphalt"
+        }
+      },
+      "maxgap_m": 0.062,
+      "sample_count": 110,
+      "unmatched_samples": []
+    },
+    "route6-bus70-queensway-connector.json": {
+      "distance_m": 51.4,
+      "duration_s": 41,
+      "start": [
+        51.510594,
+        -0.187035
+      ],
+      "end": [
+        51.510338,
+        -0.187342
+      ],
+      "base": {
+        "distance_m": 51.45,
+        "network_distance_m": 51.38,
+        "start_snap": [
+          0.007190823931866985,
+          534692974,
+          7038433832,
+          66.45171102881673,
+          0.26338768739768187,
+          822364724
+        ],
+        "end_snap": [
+          0.057926883658638274,
+          9385780167,
+          9385780168,
+          28.874385126755794,
+          0.7290664163140177,
+          1017575445
+        ],
+        "nodes": [
+          534692974,
+          9385780170,
+          13062103580,
+          9385780169,
+          9385780171,
+          9385780168
+        ],
+        "way_ids": [
+          1017575446,
+          1421392428,
+          1421392429,
+          1017575445,
+          1017575445
+        ],
+        "points": [
+          [
+            51.5104398,
+            -0.1869849
+          ],
+          [
+            51.5104353,
+            -0.1870287
+          ],
+          [
+            51.51043,
+            -0.1870899
+          ],
+          [
+            51.5103601,
+            -0.1870749
+          ],
+          [
+            51.5103513,
+            -0.1871983
+          ],
+          [
+            51.510349,
+            -0.1872305
+          ]
+        ],
+        "way_tags": {
+          "1017575445": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "Bayswater Road",
+            "name:etymology:wikidata": "Q41890",
+            "street:name": "Bayswater Road",
+            "surface": "paving_stones"
+          },
+          "1421392428": {
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "paving_stones"
+          },
+          "1421392429": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "name": "Queensway",
+            "name:etymology:wikidata": "Q9439",
+            "street:name": "Queensway",
+            "surface": "paving_stones"
+          },
+          "1017575446": {
+            "crossing": "traffic_signals",
+            "crossing:island": "no",
+            "crossing:markings": "dots",
+            "crossing:signals": "yes",
+            "footway": "crossing",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
+          }
+        }
+      },
+      "selected_way_tags": {
+        "822364724": {
+          "highway": "secondary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Queensway",
+          "name:etymology:wikidata": "Q9439",
+          "oneway": "yes",
+          "parking:both": "no",
+          "postal_code": "W2",
+          "ref": "B411",
+          "ref:GB:usrn": "8401512",
+          "sidewalk": "both",
+          "sidewalk:both:surface": "paving_stones",
+          "smoothness": "excellent",
+          "source:ref": "OS OpenData StreetView",
+          "surface": "asphalt",
+          "wikidata": "Q893322"
+        },
+        "1017575446": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        },
+        "1421392428": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1421392429": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Queensway",
+          "name:etymology:wikidata": "Q9439",
+          "street:name": "Queensway",
+          "surface": "paving_stones"
+        },
+        "1017575445": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "name": "Bayswater Road",
+          "name:etymology:wikidata": "Q41890",
+          "street:name": "Bayswater Road",
+          "surface": "paving_stones"
+        },
+        "1198847707": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        }
+      },
+      "maxgap_m": 0.058,
+      "sample_count": 35,
+      "unmatched_samples": []
+    }
+  },
+  "platforms": {
+    "469760810": {
+      "lat": 51.5013893,
+      "lon": -0.1920125,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "check_date:shelter": "2025-05-10",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "local_ref": "F",
+        "maxspeed": "20 mph",
+        "name": "High Street Kensington Station",
+        "naptan:AtcoCode": "490000110F",
+        "naptan:Bearing": "W",
+        "naptan:CommonName": "High Street Kensington",
+        "naptan:Indicator": "Stop F",
+        "naptan:Street": "KENSINGTON HIGH STREET",
+        "naptan:verified": "no",
+        "public_transport": "platform",
+        "ref": "56875",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    "469763261": {
+      "lat": 51.4975151,
+      "lon": -0.2032233,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "local_ref": "Z",
+        "maxspeed": "20 mph",
+        "name": "Warwick Gardens",
+        "naptan:AtcoCode": "490003106W",
+        "naptan:Bearing": "W",
+        "naptan:CommonName": "Warwick Gardens",
+        "naptan:Indicator": "Stop Z",
+        "naptan:Street": "KENSINGTON HIGH STREET",
+        "public_transport": "platform",
+        "ref": "50258",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    "469766598": {
+      "lat": 51.4985425,
+      "lon": -0.2008004,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "check_date:shelter": "2025-05-05",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "local_ref": "Y",
+        "maxspeed": "20 mph",
+        "name": "The Design Museum",
+        "naptan:AtcoCode": "490005528Y",
+        "naptan:Bearing": "E",
+        "naptan:CommonName": "Commonwealth Institute",
+        "naptan:Indicator": "Stop Y",
+        "naptan:Street": "KENSINGTON HIGH STREET",
+        "naptan:verified": "no",
+        "public_transport": "platform",
+        "ref": "53802",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    "469779510": {
+      "lat": 51.5024492,
+      "lon": -0.1882115,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "check_date:shelter": "2026-03-06",
+        "highway": "bus_stop",
+        "lit": "no",
+        "local_ref": "M",
+        "name": "Kensington Palace",
+        "naptan:AtcoCode": "490011761M",
+        "naptan:Bearing": "N",
+        "naptan:CommonName": "Kensington Palace",
+        "naptan:Indicator": "M",
+        "naptan:verified": "no",
+        "public_transport": "platform",
+        "ref": "56798",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    "469779511": {
+      "lat": 51.5022367,
+      "lon": -0.1876,
+      "tags": {
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "local_ref": "N",
+        "name": "Kensington Palace",
+        "naptan:AtcoCode": "490011761N",
+        "naptan:Bearing": "N",
+        "naptan:CommonName": "Kensington Palace",
+        "naptan:Indicator": "N",
+        "public_transport": "platform",
+        "ref": "74431",
+        "shelter": "no",
+        "tactile_paving": "no"
+      }
+    },
+    "469760543": {
+      "lat": 51.5105798,
+      "lon": -0.1871416,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "local_ref": "B",
+        "name": "Queensway Station",
+        "naptan:AtcoCode": "490000187B",
+        "naptan:Bearing": "N",
+        "naptan:CommonName": "Queensway",
+        "naptan:Indicator": "Stop B",
+        "naptan:Street": "QUEENSWAY",
+        "naptan:verified": "yes",
+        "public_transport": "platform",
+        "ref": "56516",
+        "route_ref": "70",
+        "shelter": "yes",
+        "source:ref": "naptan",
+        "tactile_paving": "no"
+      }
+    }
+  },
+  "selected_gate_nodes": {
+    "5838640801": {
+      "coords": [
+        51.5021855,
+        -0.1856629
+      ],
+      "tags": {
+        "barrier": "gate",
+        "name": "Victoria Road Gate",
+        "opening_hours": "Mo-Su 06:00-18:30",
+        "place": "locality"
+      }
+    },
+    "4339560161": {
+      "coords": [
+        51.5100961,
+        -0.1877996
+      ],
+      "tags": {
+        "barrier": "gate",
+        "maxwidth:physical": "2",
+        "name": "Black Lion Gate",
+        "place": "locality",
+        "wikidata": "Q26564921"
+      }
+    },
+    "391097332": {
+      "coords": [
+        51.5010193,
+        -0.1927779
+      ],
+      "tags": {
+        "entrance": "yes",
+        "source": "survey",
+        "wheelchair": "yes",
+        "wheelchair:description": "Wide step-free entrance"
+      }
+    },
+    "11926119620": {
+      "coords": [
+        51.5103697,
+        -0.1873504
+      ],
+      "tags": {
+        "railway": "subway_entrance"
+      }
+    }
+  },
+  "via_victoria_bus_graph": {
+    "M_to_gate": {
+      "distance_m": 183.65,
+      "network_distance_m": 181.09,
+      "start_snap": [
+        2.559794508335785,
+        13131840489,
+        13131840490,
+        15.146171782467214,
+        0.5398847180503762,
+        1428385522
+      ],
+      "end_snap": [
+        0.0,
+        5838640801,
+        20821099,
+        2.068976983380814,
+        0.0,
+        617664062
+      ],
+      "nodes": [
+        13131840490,
+        13131840497,
+        13131840491,
+        14055202560,
+        13131840492,
+        13131840493,
+        13131840494,
+        11148908414,
+        13131840495,
+        13131840496,
+        11151631735,
+        5838640802,
+        5838640803,
+        5838640801
+      ],
+      "way_ids": [
+        1428385522,
+        1545275307,
+        1545275307,
+        1545275306,
+        1545275306,
+        1545275306,
+        1428385523,
+        1428385523,
+        1428385524,
+        1428385524,
+        1316344425,
+        1316344425,
+        1316344425
+      ],
+      "points": [
+        [
+          51.5024698,
+          -0.1881096
+        ],
+        [
+          51.5024605,
+          -0.1879787
+        ],
+        [
+          51.5024595,
+          -0.1879588
+        ],
+        [
+          51.5024589,
+          -0.187928
+        ],
+        [
+          51.5024585,
+          -0.18791
+        ],
+        [
+          51.5024487,
+          -0.1877209
+        ],
+        [
+          51.5024442,
+          -0.1876626
+        ],
+        [
+          51.5024353,
+          -0.1876054
+        ],
+        [
+          51.5024203,
+          -0.1875088
+        ],
+        [
+          51.5024119,
+          -0.1874486
+        ],
+        [
+          51.5023806,
+          -0.1872077
+        ],
+        [
+          51.5022159,
+          -0.185987
+        ],
+        [
+          51.5021705,
+          -0.1856733
+        ],
+        [
+          51.5021855,
+          -0.1856629
+        ]
+      ],
+      "way_tags": {
+        "1316344425": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1545275306": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "1545275307": {
+          "footway": "crossing",
+          "highway": "footway",
+          "lit": "yes"
+        },
+        "1428385522": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "smoothness": "good",
+          "surface": "paving_stones"
+        },
+        "1428385523": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "1428385524": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes"
+        }
+      }
+    },
+    "N_to_gate": {
+      "distance_m": 149.11,
+      "network_distance_m": 148.84,
+      "start_snap": [
+        0.2708440379179054,
+        13131865506,
+        13131865507,
+        41.16976294470785,
+        0.254316205074095,
+        1428385525
+      ],
+      "end_snap": [
+        0.0,
+        5838640801,
+        20821099,
+        2.068976983380814,
+        0.0,
+        617664062
+      ],
+      "nodes": [
+        13131865507,
+        13131865508,
+        11151631712,
+        11148945864,
+        11120029567,
+        11148945865,
+        26389572,
+        11148945866,
+        11148960318,
+        27481196,
+        11120029568,
+        11151631727,
+        11120029572,
+        5838640802,
+        5838640803,
+        5838640801
+      ],
+      "way_ids": [
+        1428385525,
+        1202954621,
+        1202954622,
+        1202627585,
+        1202627584,
+        1202627584,
+        1202627584,
+        1202954624,
+        1202954624,
+        1202625844,
+        1202954631,
+        1202954630,
+        1202954632,
+        1316344425,
+        1316344425
+      ],
+      "points": [
+        [
+          51.5021851,
+          -0.1871648
+        ],
+        [
+          51.5021931,
+          -0.1871623
+        ],
+        [
+          51.50223,
+          -0.1871508
+        ],
+        [
+          51.5022247,
+          -0.1871112
+        ],
+        [
+          51.50226,
+          -0.187017
+        ],
+        [
+          51.5022544,
+          -0.1869671
+        ],
+        [
+          51.502238,
+          -0.186857
+        ],
+        [
+          51.5022021,
+          -0.1866082
+        ],
+        [
+          51.5021463,
+          -0.1862236
+        ],
+        [
+          51.5021374,
+          -0.1861628
+        ],
+        [
+          51.5021715,
+          -0.1860577
+        ],
+        [
+          51.5021638,
+          -0.186008
+        ],
+        [
+          51.5021932,
+          -0.1859964
+        ],
+        [
+          51.5022159,
+          -0.185987
+        ],
+        [
+          51.5021705,
+          -0.1856733
+        ],
+        [
+          51.5021855,
+          -0.1856629
+        ]
+      ],
+      "way_tags": {
+        "1202627584": {
+          "cycleway:both": "lane",
+          "cycleway:right:lane": "advisory",
+          "highway": "primary",
+          "lanes": "4",
+          "lanes:backward": "2",
+          "lanes:forward": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington Road",
+          "name:etymology:wikidata": "Q288781",
+          "ref": "A315",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "yes",
+          "surface": "asphalt",
+          "wikidata": "Q6391476"
+        },
+        "1202627585": {
+          "cycleway:left": "lane",
+          "highway": "primary",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington Road",
+          "name:etymology:wikidata": "Q288781",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk": "left",
+          "surface": "asphalt",
+          "wikidata": "Q6391476"
+        },
+        "1202954624": {
+          "cycleway:both": "lane",
+          "highway": "primary",
+          "lanes": "4",
+          "lanes:backward": "2",
+          "lanes:forward": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington Road",
+          "name:etymology:wikidata": "Q288781",
+          "ref": "A315",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "yes",
+          "surface": "asphalt",
+          "turn:lanes:forward": "through|right",
+          "wikidata": "Q6391476"
+        },
+        "1202954630": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "1202954631": {
+          "cycleway:left": "lane",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington Road",
+          "name:etymology:wikidata": "Q288781",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "no",
+          "surface": "asphalt",
+          "wikidata": "Q6391476"
+        },
+        "1202954632": {
+          "foot": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "no",
+          "surface": "paving_stones"
+        },
+        "1316344425": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1202625844": {
+          "cycleway:left": "lane",
+          "highway": "primary",
+          "lanes": "1",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington Road",
+          "name:etymology:wikidata": "Q288781",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "no",
+          "surface": "asphalt",
+          "wikidata": "Q6391476"
+        },
+        "1428385525": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "1202954621": {
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:markings": "dots",
+          "crossing_ref": "pelican",
+          "crossing:signals": "yes",
+          "footway": "crossing",
+          "highway": "footway",
+          "surface": "asphalt"
+        },
+        "1202954622": {
+          "cycleway": "no",
+          "highway": "primary",
+          "lanes": "2",
+          "lit": "yes",
+          "maxspeed": "20 mph",
+          "name": "Kensington Road",
+          "name:etymology:wikidata": "Q288781",
+          "oneway": "yes",
+          "ref": "A315",
+          "sidewalk": "left",
+          "surface": "asphalt",
+          "wikidata": "Q6391476"
+        }
+      }
+    },
+    "gate_to_palace_measured": {
+      "distance_m": 494.29999999999995,
+      "duration_s": 395.3,
+      "file": "route6-design-victoria-broad.json"
+    }
+  },
+  "transit": [
+    {
+      "from_point": "HH",
+      "to_point": "36",
+      "boarding": "High Street Kensington F",
+      "alighting": "Warwick Gardens Z (westbound)",
+      "line": "9",
+      "ride_minutes": 3,
+      "headway_range_minutes": [
+        10,
+        13
+      ],
+      "walk_m": 313,
+      "walk_measured_m": 305.5,
+      "walk_s_estimate": 250,
+      "source_ref": "ROUTE-0006-TFL9-WARWICK-WESTBOUND",
+      "evidence": [
+        "route6-bus9-HH-F-connector.json",
+        "repo/content-planning/research/05C-LONDON/ROUTE-0006/06-bus-walk-warwick-leighton.json"
+      ],
+      "note": "Corrected label W to Z from TfL direction list; archived Warwick connector geometry was already on Z side. 2.05+4.70m platform offsets included conservatively."
+    },
+    {
+      "from_point": "34",
+      "to_point": "35",
+      "boarding": "The Design Museum Y",
+      "alighting": "Kensington Palace M",
+      "line": "9",
+      "ride_minutes": 4,
+      "headway_range_minutes": [
+        9,
+        13
+      ],
+      "walk_m": 965,
+      "walk_s_estimate": 772,
+      "walk_to_m_estimate": 284.25,
+      "walk_from_m_estimate": 677.95,
+      "source_ref": "ROUTE-0006-TFL9-KENSINGTON",
+      "evidence": [
+        "repo/content-planning/research/05C-LONDON/ROUTE-0006/07-bus-walk-design-stop.json",
+        "route6-design-victoria-broad.json",
+        "route6-PUBLIC-GRAPH-EVIDENCE-20270101.json"
+      ],
+      "note": "Old alighting geometry traversed carriageway/spur, discarded. Exact approximate OSM sidewalk graph M to named Victoria Road Gate 183.65m incl platform offset; measured Victoria to Palace along Broad Walk 494.3m. Boarding geometry uses road representation with sidewalks and 6.55m offset to actual platform."
+    },
+    {
+      "from_point": "35",
+      "to_point": "QW",
+      "boarding": "Kensington Palace N",
+      "alighting": "Queensway B",
+      "line": "70",
+      "ride_minutes": 9,
+      "headway_range_minutes": [
+        10,
+        13
+      ],
+      "walk_m": 705,
+      "walk_s_estimate": 564,
+      "source_ref": "ROUTE-0006-TFL70-QUEENSWAY",
+      "evidence": [
+        "route6-design-victoria-broad.json",
+        "route6-bus70-queensway-connector.json",
+        "route6-PUBLIC-GRAPH-EVIDENCE-20270101.json"
+      ],
+      "note": "Victoria reverse by measured 494.3m park path, then graph 149.11m to N including offset. Queensway B to street entrance 51.4m measured connector + 7.55m offset. ~702m total, rounded 705m. Since walk-only ~700m and bus adds wait/ride, not a practical saving; do not route via unverified unnamed shortcut gates."
+    }
+  ]
+}

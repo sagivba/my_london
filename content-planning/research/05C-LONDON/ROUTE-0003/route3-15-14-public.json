@@ -1,0 +1,1066 @@
+{
+  "checked_at": "2027-01-01",
+  "profile": "foot",
+  "requested_positions": [
+    [
+      -0.1294864,
+      51.5084275
+    ],
+    [
+      -0.1292919,
+      51.5083621
+    ],
+    [
+      -0.1282345,
+      51.5084822
+    ],
+    [
+      -0.1273601,
+      51.5086908
+    ],
+    [
+      -0.1281082,
+      51.5095872
+    ]
+  ],
+  "url": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-0.1294864,51.5084275;-0.1292919,51.5083621;-0.1282345,51.5084822;-0.1273601,51.5086908;-0.1281082,51.5095872?steps=true&geometries=geojson&overview=full&continue_straight=false",
+  "response": {
+    "code": "Ok",
+    "routes": [
+      {
+        "legs": [
+          {
+            "steps": [
+              {
+                "intersections": [
+                  {
+                    "out": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      119
+                    ],
+                    "location": [
+                      -0.129486,
+                      51.508428
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.129486,
+                      51.508428
+                    ],
+                    [
+                      -0.129292,
+                      51.508362
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 119,
+                  "bearing_before": 0,
+                  "location": [
+                    -0.129486,
+                    51.508428
+                  ],
+                  "type": "depart"
+                },
+                "name": "",
+                "mode": "walking",
+                "weight": 1.28,
+                "duration": 12.3,
+                "distance": 15.3
+              },
+              {
+                "intersections": [
+                  {
+                    "in": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      299
+                    ],
+                    "location": [
+                      -0.129292,
+                      51.508362
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.129292,
+                      51.508362
+                    ],
+                    [
+                      -0.129292,
+                      51.508362
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 0,
+                  "bearing_before": 119,
+                  "location": [
+                    -0.129292,
+                    51.508362
+                  ],
+                  "type": "arrive"
+                },
+                "name": "",
+                "mode": "walking",
+                "weight": 0,
+                "duration": 0,
+                "distance": 0
+              }
+            ],
+            "weight": 1.28,
+            "summary": "",
+            "duration": 12.3,
+            "distance": 15.3
+          },
+          {
+            "steps": [
+              {
+                "intersections": [
+                  {
+                    "out": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      93
+                    ],
+                    "location": [
+                      -0.129292,
+                      51.508362
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.129292,
+                      51.508362
+                    ],
+                    [
+                      -0.129227,
+                      51.50836
+                    ],
+                    [
+                      -0.129176,
+                      51.508358
+                    ],
+                    [
+                      -0.12913,
+                      51.508352
+                    ],
+                    [
+                      -0.129077,
+                      51.508342
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 93,
+                  "bearing_before": 0,
+                  "location": [
+                    -0.129292,
+                    51.508362
+                  ],
+                  "type": "depart"
+                },
+                "name": "",
+                "mode": "walking",
+                "weight": 1.27,
+                "duration": 12.1,
+                "distance": 15.2
+              },
+              {
+                "intersections": [
+                  {
+                    "out": 0,
+                    "in": 3,
+                    "entry": [
+                      true,
+                      true,
+                      true,
+                      false,
+                      true
+                    ],
+                    "bearings": [
+                      75,
+                      135,
+                      225,
+                      285,
+                      345
+                    ],
+                    "location": [
+                      -0.129077,
+                      51.508342
+                    ]
+                  },
+                  {
+                    "out": 0,
+                    "in": 2,
+                    "entry": [
+                      true,
+                      true,
+                      false
+                    ],
+                    "bearings": [
+                      75,
+                      165,
+                      255
+                    ],
+                    "location": [
+                      -0.128722,
+                      51.508402
+                    ]
+                  },
+                  {
+                    "out": 0,
+                    "in": 1,
+                    "entry": [
+                      true,
+                      false,
+                      true
+                    ],
+                    "bearings": [
+                      75,
+                      255,
+                      345
+                    ],
+                    "location": [
+                      -0.128484,
+                      51.508441
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.129077,
+                      51.508342
+                    ],
+                    [
+                      -0.128976,
+                      51.508359
+                    ],
+                    [
+                      -0.128722,
+                      51.508402
+                    ],
+                    [
+                      -0.128484,
+                      51.508441
+                    ],
+                    [
+                      -0.128235,
+                      51.508482
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 74,
+                  "bearing_before": 99,
+                  "location": [
+                    -0.129077,
+                    51.508342
+                  ],
+                  "modifier": "slight left",
+                  "type": "fork"
+                },
+                "name": "Trafalgar Square",
+                "mode": "walking",
+                "weight": 5.04,
+                "duration": 48.4,
+                "distance": 60.5
+              },
+              {
+                "intersections": [
+                  {
+                    "in": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      255
+                    ],
+                    "location": [
+                      -0.128235,
+                      51.508482
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.128235,
+                      51.508482
+                    ],
+                    [
+                      -0.128235,
+                      51.508482
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 0,
+                  "bearing_before": 74,
+                  "location": [
+                    -0.128235,
+                    51.508482
+                  ],
+                  "type": "arrive"
+                },
+                "name": "Trafalgar Square",
+                "mode": "walking",
+                "weight": 0,
+                "duration": 0,
+                "distance": 0
+              }
+            ],
+            "weight": 6.31,
+            "summary": "Trafalgar Square",
+            "duration": 60.5,
+            "distance": 75.6
+          },
+          {
+            "steps": [
+              {
+                "intersections": [
+                  {
+                    "out": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      75
+                    ],
+                    "location": [
+                      -0.128235,
+                      51.508482
+                    ]
+                  },
+                  {
+                    "out": 0,
+                    "in": 1,
+                    "entry": [
+                      true,
+                      false,
+                      true
+                    ],
+                    "bearings": [
+                      75,
+                      255,
+                      345
+                    ],
+                    "location": [
+                      -0.12798,
+                      51.508524
+                    ]
+                  },
+                  {
+                    "out": 0,
+                    "in": 1,
+                    "entry": [
+                      true,
+                      false,
+                      true
+                    ],
+                    "bearings": [
+                      75,
+                      255,
+                      345
+                    ],
+                    "location": [
+                      -0.127791,
+                      51.508556
+                    ]
+                  },
+                  {
+                    "out": 0,
+                    "in": 2,
+                    "entry": [
+                      true,
+                      true,
+                      false
+                    ],
+                    "bearings": [
+                      75,
+                      165,
+                      255
+                    ],
+                    "location": [
+                      -0.127728,
+                      51.508566
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.128235,
+                      51.508482
+                    ],
+                    [
+                      -0.12798,
+                      51.508524
+                    ],
+                    [
+                      -0.127791,
+                      51.508556
+                    ],
+                    [
+                      -0.127728,
+                      51.508566
+                    ],
+                    [
+                      -0.127445,
+                      51.508612
+                    ],
+                    [
+                      -0.127407,
+                      51.508612
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 75,
+                  "bearing_before": 0,
+                  "location": [
+                    -0.128235,
+                    51.508482
+                  ],
+                  "type": "depart"
+                },
+                "name": "Trafalgar Square",
+                "mode": "walking",
+                "weight": 4.95,
+                "duration": 47.4,
+                "distance": 59.3
+              },
+              {
+                "intersections": [
+                  {
+                    "out": 0,
+                    "in": 3,
+                    "entry": [
+                      true,
+                      true,
+                      true,
+                      false
+                    ],
+                    "bearings": [
+                      15,
+                      105,
+                      180,
+                      255
+                    ],
+                    "location": [
+                      -0.127407,
+                      51.508612
+                    ]
+                  },
+                  {
+                    "out": 0,
+                    "in": 2,
+                    "entry": [
+                      true,
+                      true,
+                      false
+                    ],
+                    "bearings": [
+                      15,
+                      90,
+                      195
+                    ],
+                    "location": [
+                      -0.12739,
+                      51.508654
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.127407,
+                      51.508612
+                    ],
+                    [
+                      -0.12739,
+                      51.508654
+                    ],
+                    [
+                      -0.12736,
+                      51.508691
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 14,
+                  "bearing_before": 78,
+                  "location": [
+                    -0.127407,
+                    51.508612
+                  ],
+                  "modifier": "left",
+                  "type": "turn"
+                },
+                "name": "",
+                "mode": "walking",
+                "weight": 0.78,
+                "duration": 7.6,
+                "distance": 9.4
+              },
+              {
+                "intersections": [
+                  {
+                    "in": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      207
+                    ],
+                    "location": [
+                      -0.12736,
+                      51.508691
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.12736,
+                      51.508691
+                    ],
+                    [
+                      -0.12736,
+                      51.508691
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 0,
+                  "bearing_before": 27,
+                  "location": [
+                    -0.12736,
+                    51.508691
+                  ],
+                  "type": "arrive"
+                },
+                "name": "",
+                "mode": "walking",
+                "weight": 0,
+                "duration": 0,
+                "distance": 0
+              }
+            ],
+            "weight": 5.73,
+            "summary": "Trafalgar Square",
+            "duration": 55,
+            "distance": 68.8
+          },
+          {
+            "steps": [
+              {
+                "intersections": [
+                  {
+                    "out": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      16
+                    ],
+                    "location": [
+                      -0.12736,
+                      51.508691
+                    ]
+                  },
+                  {
+                    "out": 3,
+                    "in": 1,
+                    "entry": [
+                      true,
+                      false,
+                      true,
+                      true
+                    ],
+                    "bearings": [
+                      75,
+                      165,
+                      240,
+                      345
+                    ],
+                    "location": [
+                      -0.127379,
+                      51.509258
+                    ]
+                  },
+                  {
+                    "out": 3,
+                    "in": 1,
+                    "entry": [
+                      true,
+                      false,
+                      true,
+                      true
+                    ],
+                    "bearings": [
+                      75,
+                      150,
+                      255,
+                      315
+                    ],
+                    "location": [
+                      -0.127504,
+                      51.50945
+                    ]
+                  },
+                  {
+                    "out": 2,
+                    "in": 1,
+                    "entry": [
+                      true,
+                      false,
+                      true
+                    ],
+                    "bearings": [
+                      45,
+                      135,
+                      315
+                    ],
+                    "location": [
+                      -0.127584,
+                      51.50949
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.12736,
+                      51.508691
+                    ],
+                    [
+                      -0.127335,
+                      51.508746
+                    ],
+                    [
+                      -0.127313,
+                      51.508852
+                    ],
+                    [
+                      -0.127313,
+                      51.508994
+                    ],
+                    [
+                      -0.127379,
+                      51.509258
+                    ],
+                    [
+                      -0.12746,
+                      51.509415
+                    ],
+                    [
+                      -0.127504,
+                      51.50945
+                    ],
+                    [
+                      -0.127584,
+                      51.50949
+                    ],
+                    [
+                      -0.127866,
+                      51.509632
+                    ],
+                    [
+                      -0.127944,
+                      51.509707
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 16,
+                  "bearing_before": 0,
+                  "location": [
+                    -0.12736,
+                    51.508691
+                  ],
+                  "type": "depart"
+                },
+                "name": "",
+                "mode": "walking",
+                "weight": 10.78,
+                "duration": 103.5,
+                "distance": 129.3
+              },
+              {
+                "intersections": [
+                  {
+                    "out": 2,
+                    "in": 1,
+                    "entry": [
+                      true,
+                      false,
+                      true,
+                      true
+                    ],
+                    "bearings": [
+                      60,
+                      150,
+                      240,
+                      315
+                    ],
+                    "location": [
+                      -0.127944,
+                      51.509707
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.127944,
+                      51.509707
+                    ],
+                    [
+                      -0.128053,
+                      51.509672
+                    ],
+                    [
+                      -0.1281,
+                      51.509638
+                    ],
+                    [
+                      -0.12812,
+                      51.509619
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 237,
+                  "bearing_before": 326,
+                  "location": [
+                    -0.127944,
+                    51.509707
+                  ],
+                  "modifier": "left",
+                  "type": "turn"
+                },
+                "name": "",
+                "mode": "walking",
+                "weight": 1.37,
+                "duration": 12.8,
+                "distance": 16
+              },
+              {
+                "intersections": [
+                  {
+                    "out": 1,
+                    "in": 0,
+                    "entry": [
+                      false,
+                      true,
+                      true
+                    ],
+                    "bearings": [
+                      45,
+                      165,
+                      285
+                    ],
+                    "location": [
+                      -0.12812,
+                      51.509619
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.12812,
+                      51.509619
+                    ],
+                    [
+                      -0.128108,
+                      51.509587
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 165,
+                  "bearing_before": 223,
+                  "location": [
+                    -0.12812,
+                    51.509619
+                  ],
+                  "modifier": "left",
+                  "type": "turn"
+                },
+                "name": "",
+                "mode": "walking",
+                "weight": 0.3,
+                "duration": 2.9,
+                "distance": 3.7
+              },
+              {
+                "intersections": [
+                  {
+                    "in": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      347
+                    ],
+                    "location": [
+                      -0.128108,
+                      51.509587
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.128108,
+                      51.509587
+                    ],
+                    [
+                      -0.128108,
+                      51.509587
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 0,
+                  "bearing_before": 167,
+                  "location": [
+                    -0.128108,
+                    51.509587
+                  ],
+                  "type": "arrive"
+                },
+                "name": "",
+                "mode": "walking",
+                "weight": 0,
+                "duration": 0,
+                "distance": 0
+              }
+            ],
+            "weight": 12.45,
+            "summary": "",
+            "duration": 119.2,
+            "distance": 149
+          }
+        ],
+        "weight_name": "routability",
+        "geometry": {
+          "coordinates": [
+            [
+              -0.129486,
+              51.508428
+            ],
+            [
+              -0.129292,
+              51.508362
+            ],
+            [
+              -0.129227,
+              51.50836
+            ],
+            [
+              -0.129176,
+              51.508358
+            ],
+            [
+              -0.12913,
+              51.508352
+            ],
+            [
+              -0.129077,
+              51.508342
+            ],
+            [
+              -0.128976,
+              51.508359
+            ],
+            [
+              -0.128722,
+              51.508402
+            ],
+            [
+              -0.128484,
+              51.508441
+            ],
+            [
+              -0.128235,
+              51.508482
+            ],
+            [
+              -0.12798,
+              51.508524
+            ],
+            [
+              -0.127791,
+              51.508556
+            ],
+            [
+              -0.127728,
+              51.508566
+            ],
+            [
+              -0.127445,
+              51.508612
+            ],
+            [
+              -0.127407,
+              51.508612
+            ],
+            [
+              -0.12739,
+              51.508654
+            ],
+            [
+              -0.12736,
+              51.508691
+            ],
+            [
+              -0.127335,
+              51.508746
+            ],
+            [
+              -0.127313,
+              51.508852
+            ],
+            [
+              -0.127313,
+              51.508994
+            ],
+            [
+              -0.127379,
+              51.509258
+            ],
+            [
+              -0.12746,
+              51.509415
+            ],
+            [
+              -0.127504,
+              51.50945
+            ],
+            [
+              -0.127584,
+              51.50949
+            ],
+            [
+              -0.127866,
+              51.509632
+            ],
+            [
+              -0.127944,
+              51.509707
+            ],
+            [
+              -0.128053,
+              51.509672
+            ],
+            [
+              -0.1281,
+              51.509638
+            ],
+            [
+              -0.12812,
+              51.509619
+            ],
+            [
+              -0.128108,
+              51.509587
+            ]
+          ],
+          "type": "LineString"
+        },
+        "weight": 25.77,
+        "duration": 247,
+        "distance": 308.7
+      }
+    ],
+    "waypoints": [
+      {
+        "hint": "hNDajJ8Ic5CAAAAAAAAAAAAAAAAzAAAAemF1QQAAAAAAAAAAa2jCQHsAAAAAAAAAAAAAADEAAAB3AAAAMgb-_8z0EQMyBv7_zPQRAwAArxIAAAAA",
+        "location": [
+          -0.129486,
+          51.508428
+        ],
+        "name": "",
+        "distance": 0
+      },
+      {
+        "hint": "h9DajJ_Q85wAAAAAJgAAAAAAAABZAAAAAAAAAGKIkEAAAAAAdGoqQQAAAAAkAAAAAAAAAFUAAAB3AAAA9Ab-_4r0EQP0Bv7_ivQRAwAAzwUAAAAAhNDajJ8Ic5AAAAAAgAAAAAAAAAAzAAAAAAAAAHphdUEAAAAAa2jCQAAAAAB7AAAAAAAAADEAAAB3AAAA9Ab-_4r0EQP0Bv7_ivQRAwAArxIAAAAAhdDajKIIc5AAAAAAsQAAAAAAAAB3AAAAAAAAAFGwqUEAAAAAuM9kQQAAAACqAAAAAAAAAHIAAAB3AAAA9Ab-_4r0EQP0Bv7_ivQRAwAAjxUAAAAAhtDajBXsTZwAAAAARwAAAAAAAADuAAAAAAAAAF04CEEAAAAAYWvkQQAAAABEAAAAAAAAAOUAAAB3AAAA9Ab-_4r0EQP0Bv7_ivQRAwAAzw8AAAAABXSCgYjQ2owQAAAAAAAAADMAAAAAAAAA0K7uPwAAAABe78VAAAAAAA8AAAAAAAAAMgAAAAAAAAB3AAAA9Ab-_4r0EQP0Bv7_ivQRAwQAbxUAAAAA",
+        "location": [
+          -0.129292,
+          51.508362
+        ],
+        "name": "",
+        "distance": 0
+      },
+      {
+        "hint": "FCUAgIhsA50AAAAAmQAAAAAAAAAAAAAAAAAAAOhukkEAAAAAAAAAAAAAAACSAAAAAAAAAAAAAAB3AAAAFQv-_wL1EQMVC_7_AvURAwAAvwQAAAAAEyUAgCMJ-JwAAAAAlQAAAAAAAAAAAAAAAAAAAC78jkEAAAAAAAAAAAAAAACPAAAAAAAAAAAAAAB3AAAAFQv-_wL1EQMVC_7_AvURAwAA_w8AAAAAEiUAgJxMQJAAAAAAZwAAAAAAAACcAAAAAAAAAHnrREEAAAAACZqNQQAAAABiAAAAAAAAAI0AAAB3AAAAFQv-_wL1EQMVC_7_AvURAwAAXwoAAAAA",
+        "location": [
+          -0.128235,
+          51.508482
+        ],
+        "name": "Trafalgar Square / Trafalgar Square",
+        "distance": 0
+      },
+      {
+        "hint": "211jiaTo8ZYmAAAAAAAAAAAAAAAUAgAA3Z6TQAAAAAAAAAAA0Bx_QiUAAAAAAAAAAAAAAP4BAAB3AAAAgA7-_9P1EQOADv7_0_URAwAArwEAAAAA",
+        "location": [
+          -0.12736,
+          51.508691
+        ],
+        "name": "",
+        "distance": 0
+      },
+      {
+        "hint": "KnXPmbW1fZoAAAAAHgAAAAAAAAAAAAAAAAAAABkCakAAAAAAAAAAAAAAAAAdAAAAAAAAAAAAAAB3AAAAlAv-_1P5EQOUC_7_U_kRAwAArxUAAAAA",
+        "location": [
+          -0.128108,
+          51.509587
+        ],
+        "name": "",
+        "distance": 0
+      }
+    ]
+  }
+}

@@ -62,9 +62,9 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0003/CHECKPOINT.json",
       "expected": "השלמת ראיית גישה ודרך חלופית לימים שבהם המעבר סגור.",
       "observed": "החצר והמעברים תלויים בשערים ובהסדרי אירועים.",
-      "status": "open",
-      "resolution": "בדיקת המשך תועדה ב־CHECKPOINT.json וב־Q3_RENDER_CHECK.json. הממצא נשאר פתוח לפי רשימת החסמים במסלול.",
-      "verified_at": null
+      "status": "verified",
+      "resolution": "Independent Q4 public outdoor access review and focused Q5 corrections confirmed. See content-planning/research/05C-LONDON/ROUTE-0003/05C-REMOTE-CLOSURE-20270101.md",
+      "verified_at": "2027-01-01T21:35:16+00:00"
     },
     {
       "finding_id": "Q4-0004-CAMPUS",
@@ -127,9 +127,9 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0006/CHECKPOINT.json",
       "expected": "אימות השערים הספציפיים לאורך המסלול ובדיקת תחבורה מקומית.",
       "observed": "פורסמו שעות כלליות לגני קנזינגטון ל־2027. שעות Studio Walk והגישה בשער המסוים טרם הוצלבו.",
-      "status": "open",
-      "resolution": "בדיקת המשך תועדה ב־CHECKPOINT.json וב־Q3_RENDER_CHECK.json. הממצא נשאר פתוח לפי רשימת החסמים במסלול.",
-      "verified_at": null
+      "status": "verified",
+      "resolution": "Independent Q4 public outdoor access review and focused Q5 corrections confirmed. See content-planning/research/05C-LONDON/ROUTE-0006/05C-REMOTE-CLOSURE-20270101.md",
+      "verified_at": "2027-01-02T08:52:31+00:00"
     },
     {
       "finding_id": "Q4-0007-RGS",
@@ -179,9 +179,9 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0008/CHECKPOINT.json",
       "expected": "אימות מפלסים ומעבר, חלופת רחוב, תחבורה ובדיקת חפיפת סמנים.",
       "observed": "מסלול הנהר עובר שינוי מפלס ליד Westminster Bridge. בית השער ומוזיאון הגנים סמוכים מכדי להבטיח ששני הסמנים ייראו בנייד.",
-      "status": "open",
-      "resolution": "בדיקת המשך תועדה ב־CHECKPOINT.json וב־Q3_RENDER_CHECK.json. הממצא נשאר פתוח לפי רשימת החסמים במסלול.",
-      "verified_at": null
+      "status": "verified",
+      "resolution": "Independent Q4 public outdoor access review and focused Q5 corrections confirmed. See content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md",
+      "verified_at": "2027-01-02T08:52:31+00:00"
     },
     {
       "finding_id": "Q4-0009-PARK",
@@ -257,8 +257,8 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0003/Q3_RENDER_CHECK.json",
       "expected": "כל מספרי התחנות קריאים בתצוגת המפה הראשונית בנייד והדף נשאר בגבולות המסך.",
       "observed": "נמצאה חפיפה בין סמנים 1 / 2, 3 / 4.",
-      "status": "open",
-      "resolution": null,
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0003 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
       "verified_at": null
     },
     {
@@ -270,8 +270,8 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0006/Q3_RENDER_CHECK.json",
       "expected": "כל מספרי התחנות קריאים בתצוגת המפה הראשונית בנייד והדף נשאר בגבולות המסך.",
       "observed": "נמצאה חפיפה בין סמנים 1 / 2.",
-      "status": "open",
-      "resolution": null,
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0006 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
       "verified_at": null
     },
     {
@@ -296,8 +296,8 @@
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0008/Q3_RENDER_CHECK.json",
       "expected": "כל מספרי התחנות קריאים בתצוגת המפה הראשונית בנייד והדף נשאר בגבולות המסך.",
       "observed": "נמצאה חפיפה בין סמנים 4 / 5. נמצאה גלילה אופקית ברמת הדף לאחר טעינת המפה.",
-      "status": "open",
-      "resolution": null,
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0008 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
       "verified_at": null
     },
     {
@@ -350,6 +350,45 @@
       "observed": "measure-route exit 2: recorded provider unavailable or evidence version unsupported. Raw OSRM and separate mapped public baseline are retained; no full elevation profile.",
       "status": "accepted_risk",
       "resolution": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0002 בגרסה london-05c-v3 ברמת R2, כחריג לדרישת replay ופרופיל הגובה ולבדיקה החזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
+      "verified_at": null
+    },
+    {
+      "finding_id": "Q4-0003-REPLAY",
+      "entry_id": "ROUTE-0003",
+      "base_commit": "dab6de4bde2d779f603d24c267dcf4b54deb5e45",
+      "gate": "Q4",
+      "severity": "major",
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0003/05C-REMOTE-CLOSURE-20270101.md",
+      "expected": "Compatible recorded route replay and required elevation profile.",
+      "observed": "Previously saved raw OSRM footprints and separate mapped public baselines do not conform to recorded replay schema; elevation profile not verified.",
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0003 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
+      "verified_at": null
+    },
+    {
+      "finding_id": "Q4-0006-REPLAY",
+      "entry_id": "ROUTE-0006",
+      "base_commit": "dab6de4bde2d779f603d24c267dcf4b54deb5e45",
+      "gate": "Q4",
+      "severity": "major",
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0006/05C-REMOTE-CLOSURE-20270101.md",
+      "expected": "Compatible recorded route replay and required elevation profile.",
+      "observed": "Previously saved raw OSRM footprints and separate mapped public baselines do not conform to recorded replay schema; elevation profile not verified.",
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0006 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
+      "verified_at": null
+    },
+    {
+      "finding_id": "Q4-0008-REPLAY",
+      "entry_id": "ROUTE-0008",
+      "base_commit": "dab6de4bde2d779f603d24c267dcf4b54deb5e45",
+      "gate": "Q4",
+      "severity": "major",
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md",
+      "expected": "Compatible recorded route replay and required elevation profile.",
+      "observed": "Previously saved raw OSRM footprints and separate mapped public baselines do not conform to recorded replay schema; elevation profile not verified.",
+      "status": "accepted_risk",
+      "resolution": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0008 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
       "verified_at": null
     }
   ]

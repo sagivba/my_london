@@ -2,136 +2,107 @@
   "route_id": "ROUTE-0008",
   "review_unit": "05",
   "variant": "05",
-  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
-  "checked_at": "2026-12-30",
+  "base_commit": "dab6de4bde2d779f603d24c267dcf4b54deb5e45",
+  "checked_at": "2027-01-01",
   "verification_method": "online",
   "season": "spring",
-  "publication_status": "draft",
-  "maturity": "R1",
-  "full_walking_m": 4697.1,
-  "full_walking_s": 3764.7,
+  "publication_status": "published",
+  "maturity": "R2",
+  "full_walking_m": 4301.5,
+  "full_walking_s": 3445.8,
   "visit_minutes": 150,
   "transport_segments_included": true,
   "route_access_and_recheck": [
-    "מתחת ל־Westminster Bridge יש מעבר מן הטיילת הצפונית אל Albert Embankment. המעבר צר וחשוך. העלייה ממפלס הטיילת אל מפלס הגשר כוללת מדרגות. אם המעבר שמתחת לגשר סגור, אפשר לסיים ב־Waterloo.",
-    "הספרייה, בית השער ומוזיאון הגנים הם שלוש נקודות נפרדות. ההליכה אינה נכנסת למתחם הארמון.",
-    "חלק מהמקטעים דורשים קו ייחוס מזערי זהה בנקודות הקצה על רשת המעברים הציבוריים.",
-    "יש להשלים בדיקת חלופת תחבורה למקטעים מעל 500 מ׳, לרבות הליכה לתחנות, זמן המתנה ונסיעה.",
-    "קטעי גישה שסומנו במפה דורשים השלמת אישור מעבר.",
-    "נדרש אישור R3 ובקרת פרסום לפי Q4/Q5."
+    "בדקו מעבר הולכי רגל חיצוני ליד Blackfriars, חציות הרחוב המוסדרות ותצורת הכניסה ל־BFI.",
+    "בדקו פתיחת מוזיאון הגנים ואת נקודות התצפית הציבוריות ליד הארמון והספרייה; אין להיכנס לאזור פרטי.",
+    "שני סמני הארמון ומוזיאון הגנים כמעט חופפים; בדקו במפה בנייד.",
+    "בדקו שעות פתיחה, סגירות מקומיות, שילוט חציות ואירועים בתאריך הביקור. לא סיור שטח ולא אישור נגישות נטולת מדרגות."
   ],
   "points": {
     "BF": {
       "lat": 51.508215,
-      "lon": -0.104078,
-      "label": "Blackfriars, כניסת Bankside"
+      "lon": -0.104078
     },
     "37": {
       "lat": 51.507633,
-      "lon": -0.100552,
-      "label": "טייט מודרן"
-    },
-    "RB": {
-      "lat": 51.508621,
-      "lon": -0.105887,
-      "label": "RB"
-    },
-    "OX": {
-      "lat": 51.508457,
-      "lon": -0.108658,
-      "label": "OX"
+      "lon": -0.100552
     },
     "38": {
       "lat": 51.50736,
-      "lon": -0.114731,
-      "label": "המכון הבריטי לקולנוע"
-    },
-    "HJ": {
-      "lat": 51.505957,
-      "lon": -0.117975,
-      "label": "HJ"
-    },
-    "LE": {
-      "lat": 51.503136,
-      "lon": -0.119422,
-      "label": "LE"
-    },
-    "AE": {
-      "lat": 51.497598,
-      "lon": -0.120555,
-      "label": "AE"
+      "lon": -0.114731
     },
     "52": {
       "lat": 51.497881,
-      "lon": -0.118142,
-      "label": "ספריית ארמון למבת'"
+      "lon": -0.118142
     },
     "40": {
-      "lat": 51.495096,
-      "lon": -0.120548,
-      "label": "ארמון למבת'"
+      "lat": 51.495022,
+      "lon": -0.120545
     },
     "39": {
       "lat": 51.495017,
-      "lon": -0.120521,
-      "label": "מוזיאון הגנים"
+      "lon": -0.120521
     },
     "LN": {
       "lat": 51.49889,
-      "lon": -0.112135,
-      "label": "Lambeth North"
+      "lon": -0.112135
     }
   },
   "segments": [
     {
       "start": "BF",
       "end": "37",
-      "distance_m": 383.2,
-      "duration_s": 306.8,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/01-BF-37.json",
+      "distance_m": 389.7,
+      "duration_s": 312.1,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/route8-01-BF-37-public.json",
       "access": "verified",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "baseline_walk_m": 389.4,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md"
     },
     {
       "start": "37",
       "end": "38",
-      "distance_m": 1200.5,
-      "duration_s": 960.9,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/02-37-38.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "distance_m": 1276.5,
+      "duration_s": 1021.7,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/route8-02-37-38-public.json",
+      "access": "verified",
+      "baseline_walk_m": 1269.4,
+      "transit_review": "alternative_found",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md"
     },
     {
       "start": "38",
       "end": "52",
-      "distance_m": 1763.5,
-      "duration_s": 1411.1,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/03-38-52.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "pending"
+      "distance_m": 1301.8,
+      "duration_s": 1041.4,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/route8-03-38-52-public.json",
+      "access": "verified",
+      "baseline_walk_m": 1301.3,
+      "transit_review": "alternative_found",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md"
     },
     {
       "start": "52",
       "end": "40",
-      "distance_m": 436.8,
-      "duration_s": 349.4,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/04-52-40.json",
-      "access": "uncertain",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "distance_m": 428.6,
+      "duration_s": 342.7,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/route8-04-52-40-public.json",
+      "access": "verified",
+      "baseline_walk_m": 428.2,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md"
     },
     {
       "start": "40",
       "end": "39",
-      "distance_m": 10,
-      "duration_s": 10,
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/05-40-39.json",
+      "distance_m": 1.8,
+      "duration_s": 1.4,
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/route8-05-40-39-public.json",
       "access": "verified",
-      "baseline_walk_m": null,
-      "transit_review": "not_required"
+      "baseline_walk_m": 1.8,
+      "transit_review": "not_required",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md"
     },
     {
       "start": "39",
@@ -140,33 +111,28 @@
       "duration_s": 726.5,
       "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/06-39-LN.json",
       "access": "verified",
-      "baseline_walk_m": 786,
-      "transit_review": "pending"
+      "baseline_walk_m": 903.1,
+      "transit_review": "alternative_found",
+      "baseline_evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md"
     }
   ],
   "alternatives": {
     "05-short": {
       "distance_m": 1742.6,
       "duration_s": 1394.3,
-      "evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05-short.json"
+      "evidence": "content-planning/research/05C-LONDON/ROUTE-0008/05-short.json",
+      "status": "historical_superseded"
     },
     "westminster-street-candidate": {
       "distance_m": 1317.1,
       "duration_s": 1053.7,
       "full_route_candidate_m": 4250.7,
       "evidence": "content-planning/research/05C-LONDON/ROUTE-0008/07-street-bypass-candidate.json",
-      "status": "pending_access_review"
+      "status": "historical_superseded"
     }
   },
-  "google_directions_candidates": [
-    "https://www.google.com/maps/dir/?api=1&origin=51.508215%2C-0.104078&destination=51.507633%2C-0.100552&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.507633%2C-0.100552&destination=51.50736%2C-0.114731&travelmode=walking&waypoints=51.508621%2C-0.105887%7C51.508457%2C-0.108658",
-    "https://www.google.com/maps/dir/?api=1&origin=51.50736%2C-0.114731&destination=51.497881%2C-0.118142&travelmode=walking&waypoints=51.505957%2C-0.117975%7C51.503136%2C-0.119422%7C51.497598%2C-0.120555",
-    "https://www.google.com/maps/dir/?api=1&origin=51.497881%2C-0.118142&destination=51.495096%2C-0.120548&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.495096%2C-0.120548&destination=51.495017%2C-0.120521&travelmode=walking",
-    "https://www.google.com/maps/dir/?api=1&origin=51.495017%2C-0.120521&destination=51.49889%2C-0.112135&travelmode=walking"
-  ],
-  "google_directions_status": "Candidates only. Publication requires route/access review and checking the returned Google itinerary.",
+  "google_directions_candidates": [],
+  "google_directions_status": "Location links only. Automatic walking instructions disabled.",
   "osm_anchors": {
     "37": {
       "original_position": [
@@ -174,7 +140,12 @@
         -0.1005523
       ],
       "map_label": "Tate Modern Turbine Hall entrance from Holland Street",
-      "osm_node": "281135653"
+      "osm_node": "281135653",
+      "published_position": [
+        51.507633,
+        -0.100552
+      ],
+      "published_anchor": "37"
     },
     "38": {
       "original_position": [
@@ -182,7 +153,12 @@
         -0.1147305
       ],
       "map_label": "BFI Southbank riverside frontage near the Book Market",
-      "osm_node": "10111464425"
+      "osm_node": "10111464425",
+      "published_position": [
+        51.50736,
+        -0.114731
+      ],
+      "published_anchor": "38"
     },
     "39": {
       "original_position": [
@@ -190,7 +166,12 @@
         -0.1205211
       ],
       "map_label": "Garden Museum public approach next to Lambeth Palace forecourt",
-      "osm_node": "12572850416"
+      "osm_node": "12572850416",
+      "published_position": [
+        51.495017,
+        -0.120521
+      ],
+      "published_anchor": "39"
     },
     "40": {
       "original_position": [
@@ -198,7 +179,12 @@
         -0.12056
       ],
       "map_label": "Public pavement facing Lambeth Palace gatehouse",
-      "osm_node": null
+      "osm_node": null,
+      "published_position": [
+        51.495022,
+        -0.120545
+      ],
+      "published_anchor": "40"
     },
     "52": {
       "original_position": [
@@ -206,7 +192,12 @@
         -0.11816
       ],
       "map_label": "Public pavement north of Lambeth Palace Library frontage",
-      "osm_node": null
+      "osm_node": null,
+      "published_position": [
+        51.497881,
+        -0.118142
+      ],
+      "published_anchor": "52"
     },
     "LN": {
       "original_position": [
@@ -214,7 +205,12 @@
         -0.112135
       ],
       "map_label": "Lambeth North station",
-      "osm_node": "2574345453"
+      "osm_node": "2574345453",
+      "published_position": [
+        51.49889,
+        -0.112135
+      ],
+      "published_anchor": "LN"
     },
     "BF": {
       "original_position": [
@@ -222,7 +218,12 @@
         -0.104016
       ],
       "map_label": "Blackfriars rail station south entrance approach",
-      "osm_node": null
+      "osm_node": null,
+      "published_position": [
+        51.508215,
+        -0.104078
+      ],
+      "published_anchor": "BF"
     },
     "RB": {
       "original_position": [
@@ -230,7 +231,8 @@
         -0.105887
       ],
       "map_label": "Queen’s Walk west of Blackfriars Bridge",
-      "osm_node": null
+      "osm_node": null,
+      "status": "historical_not_selected"
     },
     "OX": {
       "original_position": [
@@ -238,7 +240,8 @@
         -0.108658
       ],
       "map_label": "Queen’s Walk, Oxo Tower Wharf",
-      "osm_node": null
+      "osm_node": null,
+      "status": "historical_not_selected"
     },
     "HJ": {
       "original_position": [
@@ -246,7 +249,8 @@
         -0.117975
       ],
       "map_label": "Queen’s Walk near Golden Jubilee Bridge",
-      "osm_node": null
+      "osm_node": null,
+      "status": "historical_not_selected"
     },
     "LE": {
       "original_position": [
@@ -254,7 +258,8 @@
         -0.119422
       ],
       "map_label": "Queen’s Walk at the London Eye",
-      "osm_node": null
+      "osm_node": null,
+      "status": "historical_not_selected"
     },
     "AE": {
       "original_position": [
@@ -262,10 +267,11 @@
         -0.120555
       ],
       "map_label": "Thames Path on Albert Embankment",
-      "osm_node": null
+      "osm_node": null,
+      "status": "historical_not_selected"
     }
   },
-  "transit_review": "אין תחבורה שנשארת על הטיילת. בדקו תחנת אוטובוס ב־Waterloo אם מדלגים על הליכת הנהר, או סיימו שם. הגישה לתחנת Lambeth North נמדדה בנפרד מהביקור בגדה.",
+  "transit_review": "חלופות למקרה של עייפות (הליכה לתחנות ומהן, המתנה משוערת ונסיעה, בהתאמה):\n\n- מטייט ל־BFI: קו 381, כ־903 מ׳, 0–14 דקות, 4 דקות.\n- מ־BFI לספרייה: קו 77, כ־667 מ׳, 0–11 דקות, 5 דקות.\n- ממוזיאון הגנים ל־Lambeth North: קו 3, כ־547 מ׳, 0–13 דקות, 2 דקות.\n\nההליכה המלאה עדיפה לחוויית הגדה; בדקו לוחות זמנים ושינויים ביום הביקור.",
   "required_place_entries": [
     "PLACE-0037",
     "PLACE-0038",
@@ -273,12 +279,7 @@
     "PLACE-0040",
     "PLACE-0039"
   ],
-  "remaining_blockers": [
-    "לאמת את חלופת הרחוב המלאה מ־BFI לספרייה ואת קו הייחוס של BFI–ספרייה, שבו הסטייה המדודה עולה על 200 מ׳.",
-    "להשלים חלופות תחבורה לכל מקטע ארוך ולבדוק חפיפה של שני סמני למבת׳.",
-    "לאמת מחדש את הכותרת לאחר פתרון הגלילה האופקית.",
-    "גלילה אופקית של כותרת הדף בתצוגת 390×844."
-  ],
+  "remaining_blockers": [],
   "followup_sources": [
     {
       "id": "ROUTE-0008-ACCESS-WESTMINSTER",
@@ -293,23 +294,273 @@
       "verified_claim": "מתועד שביל במפלס הרחוב מ־Westminster Bridge Road אל St Thomas’ Hospital."
     }
   ],
-  "followup_transit_evidence": [],
+  "followup_transit_evidence": [
+    {
+      "start": "37",
+      "end": "38",
+      "bus": "381",
+      "board": {
+        "node": 469765600,
+        "coordinates": [
+          51.5068672,
+          -0.1039406
+        ],
+        "tags": {
+          "bench": "yes",
+          "bin": "no",
+          "bus": "yes",
+          "highway": "bus_stop",
+          "lit": "yes",
+          "local_ref": "SL",
+          "name": "Blackfriars Road",
+          "naptan:AtcoCode": "490004063SL",
+          "naptan:Bearing": "W",
+          "naptan:CommonName": "Blackfriars Road",
+          "naptan:Indicator": "SL",
+          "naptan:Street": "SOUTHWARK STREET",
+          "naptan:verified": "yes",
+          "public_transport": "platform",
+          "ref": "76779",
+          "shelter": "no",
+          "tactile_paving": "no"
+        }
+      },
+      "alight": {
+        "node": 469785651,
+        "coordinates": [
+          51.5052536,
+          -0.1124669
+        ],
+        "tags": {
+          "bench": "yes",
+          "bin": "yes",
+          "bus": "yes",
+          "check_date:shelter": "2024-04-16",
+          "highway": "bus_stop",
+          "local_ref": "L",
+          "name": "Waterloo Road",
+          "naptan:AtcoCode": "490014275L",
+          "naptan:Bearing": "W",
+          "naptan:CommonName": "Waterloo Road Stamford St",
+          "naptan:Indicator": "Stop L",
+          "public_transport": "platform",
+          "ref": "57885",
+          "shelter": "yes"
+        }
+      },
+      "walk_to_m": 501.4,
+      "walk_from_m": 401.1,
+      "walk_to_min": 6.7,
+      "walk_from_min": 5.3,
+      "wait_min": [
+        0,
+        14
+      ],
+      "daytime_headway_min": [
+        10,
+        14
+      ],
+      "ride_min": 4,
+      "total_min": [
+        16.0,
+        30.0
+      ],
+      "pure_walk_min": 17.0,
+      "recommendation": "walking preferred; bus as fatigue option only, no reliable time saving and loss of riverside/streetscape",
+      "timetable": "https://tfl.gov.uk/bus/timetable/381?fromId=490004063SL&intervalId=0&selectedDate=mondaytothursday",
+      "frequency": "https://tfl.gov.uk/bus/timetable/381?fromId=490004063SL"
+    },
+    {
+      "start": "38",
+      "end": "52",
+      "bus": "77",
+      "board": {
+        "node": 469760389,
+        "coordinates": [
+          51.5035287,
+          -0.1151688
+        ],
+        "tags": {
+          "bench": "yes",
+          "bin": "yes",
+          "bus": "yes",
+          "covered": "no",
+          "highway": "bus_stop",
+          "lit": "yes",
+          "local_ref": "W",
+          "name": "Waterloo Station / York Road",
+          "naptan:AtcoCode": "490000254W",
+          "naptan:Bearing": "S",
+          "naptan:CommonName": "Waterloo",
+          "naptan:Indicator": "Stop W",
+          "naptan:Street": "YORK ROAD",
+          "public_transport": "platform",
+          "ref": "47028",
+          "shelter": "yes",
+          "tactile_paving": "no",
+          "wheelchair": "yes"
+        }
+      },
+      "alight": {
+        "node": 469782117,
+        "coordinates": [
+          51.4985144,
+          -0.1171921
+        ],
+        "tags": {
+          "bench": "yes",
+          "bin": "yes",
+          "bus": "yes",
+          "highway": "bus_stop",
+          "lit": "yes",
+          "local_ref": "B",
+          "name": "St Thomas' Hospital",
+          "naptan:AtcoCode": "490012954B",
+          "naptan:Bearing": "S",
+          "naptan:CommonName": "St.Thomas Hospital",
+          "naptan:Indicator": "B",
+          "naptan:Street": "LAMBETH PALACE ROAD",
+          "naptan:verified": "no",
+          "public_transport": "platform",
+          "ref": "53045",
+          "shelter": "yes",
+          "tactile_paving": "no"
+        }
+      },
+      "walk_to_m": 563.0,
+      "walk_from_m": 104.3,
+      "walk_to_min": 7.5,
+      "walk_from_min": 1.4,
+      "wait_min": [
+        0,
+        11
+      ],
+      "daytime_headway_min": [
+        7,
+        11
+      ],
+      "ride_min": 5,
+      "total_min": [
+        13.9,
+        24.9
+      ],
+      "pure_walk_min": 17.4,
+      "recommendation": "walking preferred; bus as fatigue option only, no reliable time saving and loss of riverside/streetscape",
+      "timetable": "https://tfl.gov.uk/bus/timetable/77?fromId=490000254W&intervalId=0&selectedDate=mondaytothursday",
+      "frequency": "https://tfl.gov.uk/bus/timetable/77?fromId=490000254W"
+    },
+    {
+      "start": "39",
+      "end": "LN",
+      "bus": "3",
+      "board": {
+        "node": 469773576,
+        "coordinates": [
+          51.494871,
+          -0.1189617
+        ],
+        "tags": {
+          "bench": "yes",
+          "bin": "no",
+          "bus": "yes",
+          "departures_board": "timetable",
+          "highway": "bus_stop",
+          "lit": "yes",
+          "local_ref": "SC",
+          "name": "Lambeth Palace",
+          "naptan:AtcoCode": "490008917E1",
+          "naptan:Bearing": "E",
+          "naptan:CommonName": "Lambeth Palace",
+          "naptan:Indicator": "Stop SC",
+          "naptan:Street": "LAMBETH ROAD",
+          "naptan:verified": "yes",
+          "public_transport": "platform",
+          "ref": "77108",
+          "shelter": "no",
+          "tactile_paving": "no"
+        }
+      },
+      "alight": {
+        "node": 317182570,
+        "coordinates": [
+          51.4962583,
+          -0.1126914
+        ],
+        "tags": {
+          "bench": "yes",
+          "bin": "no",
+          "bus": "yes",
+          "flag": "yes",
+          "highway": "bus_stop",
+          "lit": "yes",
+          "local_ref": "J",
+          "name": "Lambeth Road / Kennington Road",
+          "naptan:AtcoCode": "490008647E",
+          "naptan:Bearing": "E",
+          "naptan:CommonName": "Lambeth Road  Kennington Road",
+          "naptan:Indicator": "J",
+          "naptan:Street": "LAMBETH ROAD",
+          "naptan:verified": "yes",
+          "public_transport": "platform",
+          "ref": "57316",
+          "shelter": "yes",
+          "tactile_paving": "no"
+        }
+      },
+      "walk_to_m": 172.7,
+      "walk_from_m": 374.6,
+      "walk_to_min": 2.3,
+      "walk_from_min": 5.0,
+      "wait_min": [
+        0,
+        13
+      ],
+      "daytime_headway_min": [
+        10,
+        13
+      ],
+      "ride_min": 2,
+      "total_min": [
+        9.3,
+        22.3
+      ],
+      "pure_walk_min": 12.1,
+      "recommendation": "walking preferred; bus as fatigue option only, no reliable time saving and loss of riverside/streetscape",
+      "timetable": "https://tfl.gov.uk/bus/timetable/3?direction=outbound&fromId=490003384SA&intervalId=0&selectedDate=mondaytothursday",
+      "frequency": "https://tfl.gov.uk/bus/timetable/3?direction=outbound&fromId=490008917E1"
+    }
+  ],
   "followup_quality": {
-    "checked_at": "2026-12-31",
-    "route_sha256": "ddeb1b7218ebab4ef691c03df482550ce9355aee2080785b68ffba60dbdcd80e",
-    "page_sha256": "1e738dc33dcd7e419a2f190ef634ef35c55e0ea2e2d153bd5964236caec6ad61",
+    "checked_at": "2027-01-01",
+    "route_sha256": "280faf1ebf06bba30df7f0c315523f72ad904d753f783396c5b61316115de4f6",
+    "page_sha256": "9082efda391ad125a977554fd683d653d8b38293981e06ded4289bd196362b96",
     "walking_limit_m": 5000,
     "route_schema_and_staged_pages": "pass",
-    "q3_release": "pass_draft_exclusion",
-    "q3_render": "blocked",
-    "q4": "open",
-    "q5": "partial",
-    "r2": "blocked",
-    "r3": "blocked",
-    "q4_open_findings": [
-      "Q4-0008-LEVEL",
-      "Q4-0008-MOBILE"
-    ],
-    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0008/Q3_RENDER_CHECK.json"
+    "q3_release": "pass",
+    "q3_render": "static_pass; live map deferred",
+    "q4": "independent_access_pass; map/replay deferred",
+    "q5": "targeted_correction_pass; overall_not_passed",
+    "r2": "pass_online",
+    "r3": "not_passed",
+    "q4_open_findings": [],
+    "render_evidence": "content-planning/research/05C-LONDON/ROUTE-0008/Q3_RENDER_CHECK-20270101.json",
+    "q4_accepted_risk_findings": [
+      "Q4-0008-MOBILE",
+      "Q4-0008-REPLAY"
+    ]
+  },
+  "publication_exception": "ROUTE-0008:london-05c-v3:2027-01-01:manual-review",
+  "human_approval": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0008 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
+  "remote_followup": "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md",
+  "evidence_sha256": {
+    "content-planning/research/05C-LONDON/ROUTE-0008/route8-01-BF-37-public.json": "0305a0fb5d27ef70ca2ce7766c4c8d0d9dd2a2d4c905753e067eabcbaf829578",
+    "content-planning/research/05C-LONDON/ROUTE-0008/route8-02-37-38-public.json": "8f62936d1d400ea9cf6341c12d723ff4cbc75eed4c638b2873a2a2147d958a28",
+    "content-planning/research/05C-LONDON/ROUTE-0008/route8-03-38-52-public.json": "0c83567b7e49bb9e959860d8fac2ebeb70a5e8dff033fbb72d0252a922db9fbe",
+    "content-planning/research/05C-LONDON/ROUTE-0008/route8-04-52-40-public.json": "bb5f924436697d1ac9aa007a42d298218dc81ebe8cabfb7993e1fad58df202da",
+    "content-planning/research/05C-LONDON/ROUTE-0008/route8-05-40-39-public.json": "bd34e65eeb25a6dda32fb2d93dc7a4c93d55f526b8027cb55f598cac89fdbbbb",
+    "content-planning/research/05C-LONDON/ROUTE-0008/06-39-LN.json": "10c74362454783f7c8094903d20a5555f6f6239df4ae594ac2f0c09f50961b4b",
+    "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md": "66f0ce194fea4f3cd3ccadc48ae603f0964bafeae4eec609e4906461744bf76d",
+    "content-planning/research/05C-LONDON/ROUTE-0008/route8-q4-graph-transit-evidence.json": "fbced0f6b0896d5c3937d13a9adb18d8c5272f63611836f739c1859f9bfceb73",
+    "content-planning/research/05C-LONDON/ROUTE-0008/Q3_RENDER_CHECK-20270101.json": "e410d54763c7f7e33dc365658f4de255af5d050ebc25652a41e092d013d49516"
   }
 }

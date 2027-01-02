@@ -25,9 +25,11 @@
       {
         "route_id": "ROUTE-0003",
         "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0003/CHECKPOINT.json",
-        "full_walking_m": 2012.6,
-        "maturity": "R1",
-        "eligible": false
+        "full_walking_m": 1835.7,
+        "maturity": "R2",
+        "eligible": false,
+        "publication_status": "published",
+        "publication_exception": "ROUTE-0003:london-05c-v3:2027-01-01:manual-review"
       }
     ],
     "03": [
@@ -50,9 +52,11 @@
       {
         "route_id": "ROUTE-0006",
         "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0006/CHECKPOINT.json",
-        "full_walking_m": 4354.4,
-        "maturity": "R1",
-        "eligible": false
+        "full_walking_m": 3689.5,
+        "maturity": "R2",
+        "eligible": false,
+        "publication_status": "published",
+        "publication_exception": "ROUTE-0006:london-05c-v3:2027-01-01:manual-review"
       },
       {
         "route_id": "ROUTE-0007",
@@ -68,9 +72,11 @@
       {
         "route_id": "ROUTE-0008",
         "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0008/CHECKPOINT.json",
-        "full_walking_m": 4697.1,
-        "maturity": "R1",
-        "eligible": false
+        "full_walking_m": 4301.5,
+        "maturity": "R2",
+        "eligible": false,
+        "publication_status": "published",
+        "publication_exception": "ROUTE-0008:london-05c-v3:2027-01-01:manual-review"
       }
     ],
     "06": [
@@ -100,11 +106,7 @@
     "eligible": [
       "ROUTE-0005"
     ],
-    "pending": [
-      "ROUTE-0003",
-      "ROUTE-0006",
-      "ROUTE-0008"
-    ],
+    "pending": [],
     "max_walking_m": 4697.1,
     "publication": "approved_for_main",
     "git_state": "main_release",
@@ -120,19 +122,18 @@
       "ROUTE-0007",
       "ROUTE-0009",
       "ROUTE-0001",
-      "ROUTE-0002"
-    ],
-    "current_route": "ROUTE-0002",
-    "approval_pending": [],
-    "remaining_drafts": [
+      "ROUTE-0002",
       "ROUTE-0003",
       "ROUTE-0006",
       "ROUTE-0008"
     ],
-    "last_approved": "ROUTE-0002",
-    "last_approval": "שגיב אישר ב־1 בינואר 2027 פרסום חד־פעמי של ROUTE-0002 בגרסה london-05c-v3 ברמת R2, כחריג לדרישת replay ופרופיל הגובה ולבדיקה החזותית במפה, שאותה יבצע לאחר הפרסום. אין אישור R3 או Q4/Q5 כוללת; החריג אינו חל על מסלולים או גרסאות אחרים.",
-    "current_status": "ROUTE-0002 v3 owner-approved R2 publication; delivery verification pending",
-    "current_checkpoint": "content-planning/research/05C-LONDON/ROUTE-0002/CHECKPOINT.json",
+    "current_route": "ROUTE-0008",
+    "approval_pending": [],
+    "remaining_drafts": [],
+    "last_approved": "ROUTE-0008",
+    "last_approval": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0008 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
+    "current_status": "ROUTE-0008 v3 owner-approved R2 publication; delivery verification pending",
+    "current_checkpoint": "content-planning/research/05C-LONDON/ROUTE-0008/CHECKPOINT.json",
     "last_deployment": {
       "route_id": "ROUTE-0009",
       "revision": "london-05c-v3",
@@ -161,25 +162,25 @@
       },
       "ROUTE-0003": {
         "commit": "0ab523e35c946e1da88e309fc5181fa844e8d129",
-        "state": "R1 draft",
+        "state": "R2 owner-approved published",
         "candidate_m": 1927.4,
-        "finding": "Two changed public sidewalk endpoints measured; public access/crossings and baseline remain",
-        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0003/05C-ACCESS-ROUTE-0003-TARGETED-FOLLOWUP-20261231.md"
+        "finding": "Independent outdoor access verified; map/replay deferred by owner.",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0003/CHECKPOINT.json"
       },
       "ROUTE-0006": {
         "commit": "980bc7658c04a6335e7107583d7976cfeb9593da",
-        "state": "R1 draft",
+        "state": "R2 owner-approved published",
         "candidate_m": 4182.9,
         "rejected_m": 5148.6,
-        "finding": "Queensway exit candidate; check changed endpoints/access and transit",
-        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0006/05C-ACCESS-ROUTE-0006-TARGETED-FOLLOWUP-20261231.md"
+        "finding": "Independent outdoor access verified; map/replay deferred by owner.",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0006/CHECKPOINT.json"
       },
       "ROUTE-0008": {
         "commit": "2b903a622ad226b5159e7d98c0ccf835981b1bad",
-        "state": "R1 draft",
+        "state": "R2 owner-approved published",
         "candidate_m": 4276.1,
-        "finding": "Signalised street bypass measured; check remaining accesses and transit",
-        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0008/05C-ACCESS-ROUTE-0008-TARGETED-FOLLOWUP-20261231.md"
+        "finding": "Independent outdoor access verified; map/replay deferred by owner.",
+        "checkpoint": "content-planning/research/05C-LONDON/ROUTE-0008/CHECKPOINT.json"
       }
     }
   }

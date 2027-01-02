@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "ROUTE-0006",
-  "route_revision": "london-05c-v2",
-  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "route_revision": "london-05c-v3",
+  "base_commit": "dab6de4bde2d779f603d24c267dcf4b54deb5e45",
   "stops": [
     {
       "entry_id": "PLACE-0036",
@@ -10,8 +10,8 @@
         "lat": 51.498399,
         "lon": -0.203172,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0006-S36",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0006-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
       "visit_minutes": 60
     },
@@ -21,8 +21,8 @@
         "lat": 51.499806,
         "lon": -0.199745,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0006-S34",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0006-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
       "visit_minutes": 65
     },
@@ -32,8 +32,8 @@
         "lat": 51.505159,
         "lon": -0.187319,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0006-S35",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0006-SURFACE-OSM",
+        "accuracy": "Outdoor public approach before paid admission; not the ticketed palace interiors."
       },
       "visit_minutes": 15
     }
@@ -51,28 +51,28 @@
       "access": "verified",
       "transit_alternative": null,
       "transit_check": "not_required",
-      "baseline_walk_m": null,
+      "baseline_walk_m": 494,
       "detour_reason": null
     },
     {
       "from_id": "PLACE-0034",
       "to_id": "PLACE-0035",
       "mode": "walking",
-      "distance_m": 1363,
-      "duration_s": 1090,
+      "distance_m": 1635,
+      "duration_s": 1308,
       "source_ref": "ROUTE-0006-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/03-34-35.json",
-      "access": "uncertain",
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0006/route6-design-victoria-broad.json",
+      "access": "verified",
       "transit_alternative": {
         "source_ref": "ROUTE-0006-TFL9-KENSINGTON",
-        "walk_m": 691,
+        "walk_m": 965,
         "wait_s": 780,
         "ride_s": 240
       },
       "transit_check": "alternative_found",
-      "baseline_walk_m": 1344,
-      "detour_reason": null
+      "baseline_walk_m": 1364,
+      "detour_reason": "Use named Victoria Road Gate and Broad Walk with mapped signal/marked crossings, avoiding the shorter alternative through unnamed or access-limited gate paths. Conservative graph baseline 1364.49 m; selected +270.91 m and ~4 min."
     }
   ],
   "sources": [
@@ -159,33 +159,63 @@
       "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490011761N",
       "checked_at": "2026-12-31",
       "verified_claim": "קו 9 מתחנת Kensington Palace N. מרווח שירות ביום 10–13 דקות."
+    },
+    {
+      "id": "ROUTE-0006-SURFACE-OSM",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.205,51.497,-0.182,51.512",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Fresh OSM public walking graph; node/way continuity and exact endpoint baseline reviewed, see remote closure report."
+    },
+    {
+      "id": "ROUTE-0006-ROYAL-PARKS-GATE-MAP",
+      "url": "https://www.royalparks.org.uk/sites/default/files/2023-06/Kensington-Gdns-Map-English.pdf",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Official park map identifies Victoria Road Gate, Black Lion Gate and Broad Walk; park-wide gate hours separately documented."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-WARWICK-WESTBOUND",
+      "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490000110F&intervalId=0&selectedDate=daily",
+      "checked_at": "2027-01-01",
+      "verified_claim": "TfL timetable F toward Hammersmith, 3 min Warwick Gardens; line stop list identifies Warwick Gardens Z."
+    },
+    {
+      "id": "ROUTE-0006-TFL9-WESTBOUND-STOP-LIST",
+      "url": "https://tfl.gov.uk/bus/timetable/9",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Westbound stop list High Street Kensington F then Warwick Gardens Z."
+    },
+    {
+      "id": "ROUTE-0006-TFL70-QUEENSWAY",
+      "url": "https://tfl.gov.uk/bus/timetable/70?fromId=490011761N&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Kensington Palace N to Queensway B; 9 min off-peak and 10–13 min headway in prior checked weekday timetable."
     }
   ],
-  "walking_total_m": 1858,
-  "walking_total_s": 1488,
+  "walking_total_m": 2130,
+  "walking_total_s": 1706,
   "visit_total_minutes": 140,
   "transit_total_s": 0,
   "route_summary": "נתחיל בבית של הצייר פרדריק לייטון, נמשיך למוזיאון העיצוב ונסיים ליד ארמון קנזינגטון. כך עוברים מבית אמן שנבנה סביב אוספיו למוזיאון שבו חפצי היומיום עומדים במרכז.",
   "complexity": "complex",
   "extended_checks": [
     {
-      "check": "גישה, שינויי מפלס או מעבר מבוקר",
-      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0006/CHECKPOINT.json",
-      "status": "pending"
+      "check": "Independent online public outdoor access and crossing review; no step-free claim",
+      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0006/05C-REMOTE-CLOSURE-20270101.md",
+      "status": "verified"
     }
   ],
-  "material_blockers": [
-    "למדוד הלוך וחזור דרך Dial Walk או Broad Walk ולבדוק את מדיניות השער לשעות המסלול.",
-    "להשלים התאמת נקודות הקצה לקו הייחוס ואת חלופות התחבורה לשני הכיוונים.",
-    "לבדוק מחדש חפיפה בין סמני בית לייטון ומוזיאון העיצוב בנייד."
-  ],
+  "material_blockers": [],
   "recheck_before_visit": [
-    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
-    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+    "ודאו Victoria Road Gate ו־Black Lion Gate פתוחים ביום הביקור והגיעו בשעות היום. במקרה סגירה סיימו במוזיאון העיצוב ואל תנסו מעבר סגור.",
+    "בדקו תצוגת מפה חזותית בנייד וטקסט/סדר הסמנים, בפרט Queensway ו־High Street Kensington.",
+    "הארמון עצמו דורש כרטיס; המסלול החיצוני אינו נכנס אל שטח בתשלום. בדקו סגירות במוזיאון ובארמון.",
+    "אין אימות נגישות ללא מדרגות; בדקו חציות בפועל, מדרכות ושיפועים בשטח.",
+    "בדקו שעות פתיחה, סגירות מקומיות, שילוט חציות ואירועים בתאריך הביקור. לא סיור שטח ולא אישור נגישות נטולת מדרגות."
   ],
-  "maturity": "R1",
+  "maturity": "R2",
   "independent_qa": "pending",
-  "human_approval": null,
+  "human_approval": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0006 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
   "verification_method": "online",
-  "publication_status": "draft"
+  "publication_status": "published",
+  "publication_exception": "ROUTE-0006:london-05c-v3:2027-01-01:manual-review"
 }

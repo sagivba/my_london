@@ -1,0 +1,308 @@
+{
+  "checked_at": "2027-01-01",
+  "profile": "foot",
+  "requested_positions": [
+    [
+      -0.1871416,
+      51.5105798
+    ],
+    [
+      -0.187342,
+      51.510338
+    ]
+  ],
+  "url": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-0.1871416,51.5105798;-0.187342,51.510338?steps=true&geometries=geojson&overview=full&continue_straight=false",
+  "response": {
+    "code": "Ok",
+    "routes": [
+      {
+        "legs": [
+          {
+            "steps": [
+              {
+                "intersections": [
+                  {
+                    "out": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      169
+                    ],
+                    "location": [
+                      -0.187035,
+                      51.510594
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "maneuver": {
+                  "bearing_after": 169,
+                  "bearing_before": 0,
+                  "location": [
+                    -0.187035,
+                    51.510594
+                  ],
+                  "modifier": "right",
+                  "type": "depart"
+                },
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.187035,
+                      51.510594
+                    ],
+                    [
+                      -0.186985,
+                      51.51044
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "ref": "B411",
+                "name": "Queensway",
+                "mode": "walking",
+                "weight": 2.17,
+                "duration": 13.9,
+                "distance": 17.5
+              },
+              {
+                "intersections": [
+                  {
+                    "out": 2,
+                    "in": 3,
+                    "entry": [
+                      true,
+                      true,
+                      true,
+                      false
+                    ],
+                    "bearings": [
+                      75,
+                      165,
+                      255,
+                      345
+                    ],
+                    "location": [
+                      -0.186985,
+                      51.51044
+                    ]
+                  },
+                  {
+                    "out": 1,
+                    "in": 0,
+                    "entry": [
+                      false,
+                      true
+                    ],
+                    "bearings": [
+                      90,
+                      165
+                    ],
+                    "location": [
+                      -0.18709,
+                      51.51043
+                    ]
+                  },
+                  {
+                    "out": 0,
+                    "in": 1,
+                    "entry": [
+                      true,
+                      false
+                    ],
+                    "bearings": [
+                      270,
+                      345
+                    ],
+                    "location": [
+                      -0.187075,
+                      51.51036
+                    ]
+                  },
+                  {
+                    "out": 2,
+                    "in": 0,
+                    "entry": [
+                      false,
+                      true,
+                      true
+                    ],
+                    "bearings": [
+                      90,
+                      165,
+                      255
+                    ],
+                    "location": [
+                      -0.187198,
+                      51.510351
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.186985,
+                      51.51044
+                    ],
+                    [
+                      -0.187029,
+                      51.510435
+                    ],
+                    [
+                      -0.18709,
+                      51.51043
+                    ],
+                    [
+                      -0.187075,
+                      51.51036
+                    ],
+                    [
+                      -0.187198,
+                      51.510351
+                    ],
+                    [
+                      -0.187231,
+                      51.510349
+                    ],
+                    [
+                      -0.187342,
+                      51.510338
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 260,
+                  "bearing_before": 167,
+                  "location": [
+                    -0.186985,
+                    51.51044
+                  ],
+                  "modifier": "right",
+                  "type": "turn"
+                },
+                "name": "Bayswater Road",
+                "mode": "walking",
+                "weight": 2.82,
+                "duration": 27.1,
+                "distance": 33.9
+              },
+              {
+                "intersections": [
+                  {
+                    "in": 0,
+                    "entry": [
+                      true
+                    ],
+                    "bearings": [
+                      81
+                    ],
+                    "location": [
+                      -0.187342,
+                      51.510338
+                    ]
+                  }
+                ],
+                "driving_side": "right",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      -0.187342,
+                      51.510338
+                    ],
+                    [
+                      -0.187342,
+                      51.510338
+                    ]
+                  ],
+                  "type": "LineString"
+                },
+                "maneuver": {
+                  "bearing_after": 0,
+                  "bearing_before": 261,
+                  "location": [
+                    -0.187342,
+                    51.510338
+                  ],
+                  "type": "arrive"
+                },
+                "name": "Bayswater Road",
+                "mode": "walking",
+                "weight": 0,
+                "duration": 0,
+                "distance": 0
+              }
+            ],
+            "weight": 4.99,
+            "summary": "Queensway, Bayswater Road",
+            "duration": 41,
+            "distance": 51.4
+          }
+        ],
+        "weight_name": "routability",
+        "geometry": {
+          "coordinates": [
+            [
+              -0.187035,
+              51.510594
+            ],
+            [
+              -0.186985,
+              51.51044
+            ],
+            [
+              -0.187029,
+              51.510435
+            ],
+            [
+              -0.18709,
+              51.51043
+            ],
+            [
+              -0.187075,
+              51.51036
+            ],
+            [
+              -0.187198,
+              51.510351
+            ],
+            [
+              -0.187231,
+              51.510349
+            ],
+            [
+              -0.187342,
+              51.510338
+            ]
+          ],
+          "type": "LineString"
+        },
+        "weight": 4.99,
+        "duration": 41,
+        "distance": 51.4
+      }
+    ],
+    "waypoints": [
+      {
+        "hint": "PYVVgjCT8pHZAAAAZQIAAAAAAAAAAAAAbdqLQTrDQ0IAAAAAAAAAAIsAAACIAQAAAAAAAAAAAAB3AAAAZSX9_0L9EQP6JP3_NP0RAwAAzxUAAAAA",
+        "location": [
+          -0.187035,
+          51.510594
+        ],
+        "name": "Queensway",
+        "distance": 7.587666026
+      },
+      {
+        "hint": "NeQLl61CBJ5AAAAAsQAAABMAAAB7AAAA8pv5QCL4qEGvRBNAeytsQT4AAACpAAAAEgAAAHYAAAB3AAAAMiT9_0L8EQMyJP3_QvwRAwIAXxAAAAAA",
+        "location": [
+          -0.187342,
+          51.510338
+        ],
+        "name": "Bayswater Road",
+        "distance": 0
+      }
+    ]
+  }
+}

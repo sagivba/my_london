@@ -32,15 +32,17 @@ class EvidenceTests(unittest.TestCase):
         # Further exact revision: ROUTE-0009 london-05c-v3 owner exception.
         # ROUTE-0001 v4 owner-approved 2027-01-01 map/replay exception only.
         # ROUTE-0002 v3 owner-approved 2027-01-01 map/replay exception only.
+        # Further owner-approved exact v3 exception(s): ROUTE-0003.
+        # Further owner-approved exact v3 exception(s): ROUTE-0006, ROUTE-0008.
         # This is not a wildcard, a skipped file, or a new publication policy.
         approved_schema_revisions = {
             'SCHEMAS/04_CATALOG.schema.json': (
                 '401d27b6e361e5f266156c609cceca72879a4b181c529322e0e29cdb728d4711',
-                '3470fa14bda30529ed0a98cc67ed90079a5591674ce1d622626f9f6d719c5309',
+                '47591822c0c7f79b1dd8037b58d054c81755c925bebebeebc17df516268b085a',
             ),
             'SCHEMAS/05C_ROUTE.schema.json': (
                 '2d9a9bb42c89cfb85d631fed275250c5cca38c89a296921f34ee69477361404a',
-                '245c8bc53dc0234ee88c2dad471c54fa4046c4488c54b19be66e10d487b4c011',
+                'aa28a31c635fb03266cdda40c13c318b913fd78f673781cad3f63290b6d9b343',
             ),
         }
         for path, (original, _) in approved_schema_revisions.items():
@@ -147,6 +149,96 @@ class EvidenceTests(unittest.TestCase):
             publication_status='published', independent_qa='pending',
             human_approval='Synthetic owner approval',
             publication_exception='ROUTE-0002:london-05c-v3:2027-01-01:manual-review',
+            complexity='complex', extended_checks=[{
+                'check': 'Gate evidence', 'evidence_ref': 'evidence.json', 'status': 'verified'
+            }],
+        )
+        validator.validate(route)
+        for changes in (
+            {'id': 'ROUTE-0001'}, {'route_revision': 'london-05c-v5'},
+            {'route_revision': 'london-05c-v4'}, {'material_blockers': ['closed gate']},
+            {'human_approval': None}, {'extended_checks': []}, {'complexity': 'ordinary'},
+            {'publication_exception': 'ROUTE-0009:london-05c-v3:2026-12-31:manual-review'},
+        ):
+            with self.subTest(changes=changes):
+                self.assertFalse(validator.is_valid({**route, **changes}))
+        blocked = deepcopy(route)
+        blocked['legs'][0]['access'] = 'uncertain'
+        self.assertFalse(validator.is_valid(blocked))
+        no_exception = deepcopy(route)
+        del no_exception['publication_exception']
+        self.assertFalse(validator.is_valid(no_exception))
+
+    def test_route_0008_publication_exception_is_revision_scoped(self):
+        from jsonschema import Draft202012Validator
+        schema = read_json(ROOT / 'SCHEMAS/05C_ROUTE.schema.json')
+        validator = Draft202012Validator(schema)
+        route = fixture('05C_ROUTE')
+        route.update(
+            id='ROUTE-0008', route_revision='london-05c-v3', maturity='R2',
+            publication_status='published', independent_qa='pending',
+            human_approval='Synthetic owner approval',
+            publication_exception='ROUTE-0008:london-05c-v3:2027-01-01:manual-review',
+            complexity='complex', extended_checks=[{
+                'check': 'Gate evidence', 'evidence_ref': 'evidence.json', 'status': 'verified'
+            }],
+        )
+        validator.validate(route)
+        for changes in (
+            {'id': 'ROUTE-0001'}, {'route_revision': 'london-05c-v5'},
+            {'route_revision': 'london-05c-v4'}, {'material_blockers': ['closed gate']},
+            {'human_approval': None}, {'extended_checks': []}, {'complexity': 'ordinary'},
+            {'publication_exception': 'ROUTE-0009:london-05c-v3:2026-12-31:manual-review'},
+        ):
+            with self.subTest(changes=changes):
+                self.assertFalse(validator.is_valid({**route, **changes}))
+        blocked = deepcopy(route)
+        blocked['legs'][0]['access'] = 'uncertain'
+        self.assertFalse(validator.is_valid(blocked))
+        no_exception = deepcopy(route)
+        del no_exception['publication_exception']
+        self.assertFalse(validator.is_valid(no_exception))
+
+    def test_route_0006_publication_exception_is_revision_scoped(self):
+        from jsonschema import Draft202012Validator
+        schema = read_json(ROOT / 'SCHEMAS/05C_ROUTE.schema.json')
+        validator = Draft202012Validator(schema)
+        route = fixture('05C_ROUTE')
+        route.update(
+            id='ROUTE-0006', route_revision='london-05c-v3', maturity='R2',
+            publication_status='published', independent_qa='pending',
+            human_approval='Synthetic owner approval',
+            publication_exception='ROUTE-0006:london-05c-v3:2027-01-01:manual-review',
+            complexity='complex', extended_checks=[{
+                'check': 'Gate evidence', 'evidence_ref': 'evidence.json', 'status': 'verified'
+            }],
+        )
+        validator.validate(route)
+        for changes in (
+            {'id': 'ROUTE-0001'}, {'route_revision': 'london-05c-v5'},
+            {'route_revision': 'london-05c-v4'}, {'material_blockers': ['closed gate']},
+            {'human_approval': None}, {'extended_checks': []}, {'complexity': 'ordinary'},
+            {'publication_exception': 'ROUTE-0009:london-05c-v3:2026-12-31:manual-review'},
+        ):
+            with self.subTest(changes=changes):
+                self.assertFalse(validator.is_valid({**route, **changes}))
+        blocked = deepcopy(route)
+        blocked['legs'][0]['access'] = 'uncertain'
+        self.assertFalse(validator.is_valid(blocked))
+        no_exception = deepcopy(route)
+        del no_exception['publication_exception']
+        self.assertFalse(validator.is_valid(no_exception))
+
+    def test_route_0003_publication_exception_is_revision_scoped(self):
+        from jsonschema import Draft202012Validator
+        schema = read_json(ROOT / 'SCHEMAS/05C_ROUTE.schema.json')
+        validator = Draft202012Validator(schema)
+        route = fixture('05C_ROUTE')
+        route.update(
+            id='ROUTE-0003', route_revision='london-05c-v3', maturity='R2',
+            publication_status='published', independent_qa='pending',
+            human_approval='Synthetic owner approval',
+            publication_exception='ROUTE-0003:london-05c-v3:2027-01-01:manual-review',
             complexity='complex', extended_checks=[{
                 'check': 'Gate evidence', 'evidence_ref': 'evidence.json', 'status': 'verified'
             }],

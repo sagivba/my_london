@@ -1,52 +1,41 @@
 {
   "schema_version": 1,
   "id": "ROUTE-0003",
-  "route_revision": "london-05c-v2",
-  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "route_revision": "london-05c-v3",
+  "base_commit": "dab6de4bde2d779f603d24c267dcf4b54deb5e45",
   "stops": [
     {
       "entry_id": "PLACE-0015",
       "point": {
-        "lat": 51.508709,
-        "lon": -0.129534,
+        "lat": 51.5084275,
+        "lon": -0.1294864,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0003-S15",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0003-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
       "visit_minutes": 75
     },
     {
       "entry_id": "PLACE-0014",
       "point": {
-        "lat": 51.509587,
-        "lon": -0.128108,
+        "lat": 51.5095872,
+        "lon": -0.1281082,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0003-S14",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0003-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
       "visit_minutes": 45
     },
     {
       "entry_id": "PLACE-0017",
       "point": {
-        "lat": 51.511523,
-        "lon": -0.117378,
-        "point_type": "entrance",
-        "source_ref": "ROUTE-0003-S17",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "lat": 51.5117568,
+        "lon": -0.1176904,
+        "point_type": "viewpoint",
+        "source_ref": "ROUTE-0003-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
-      "visit_minutes": 15
-    },
-    {
-      "entry_id": "PLACE-0016",
-      "point": {
-        "lat": 51.511737,
-        "lon": -0.117677,
-        "point_type": "entrance",
-        "source_ref": "ROUTE-0003-S16",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
-      },
-      "visit_minutes": 60
+      "visit_minutes": 75
     }
   ],
   "legs": [
@@ -54,50 +43,35 @@
       "from_id": "PLACE-0015",
       "to_id": "PLACE-0014",
       "mode": "walking",
-      "distance_m": 338,
-      "duration_s": 271,
+      "distance_m": 309,
+      "duration_s": 247,
       "source_ref": "ROUTE-0003-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/02-15-14.json",
-      "access": "uncertain",
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/route3-15-14-public.json",
+      "access": "verified",
       "transit_alternative": null,
       "transit_check": "not_required",
-      "baseline_walk_m": 225,
+      "baseline_walk_m": 308,
       "detour_reason": null
     },
     {
       "from_id": "PLACE-0014",
       "to_id": "PLACE-0017",
       "mode": "walking",
-      "distance_m": 887,
-      "duration_s": 712,
+      "distance_m": 858,
+      "duration_s": 688,
       "source_ref": "ROUTE-0003-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/03-14-17.json",
-      "access": "uncertain",
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/route3-14-STR-signal.json",
+      "access": "verified",
       "transit_alternative": {
         "source_ref": "ROUTE-0003-TFL9-STRAND",
-        "walk_m": 521,
+        "walk_m": 510,
         "wait_s": 840,
         "ride_s": 300
       },
       "transit_check": "alternative_found",
-      "baseline_walk_m": 863,
-      "detour_reason": "הצמדת התוואי לטיילת הציבורית ולמעברים שהוגדרו מראש. אין להסתמך על קיצורי דרך של מנוע הניווט."
-    },
-    {
-      "from_id": "PLACE-0017",
-      "to_id": "PLACE-0016",
-      "mode": "walking",
-      "distance_m": 40,
-      "duration_s": 32,
-      "source_ref": "ROUTE-0003-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0003/04-17-16.json",
-      "access": "uncertain",
-      "transit_alternative": null,
-      "transit_check": "not_required",
-      "baseline_walk_m": null,
+      "baseline_walk_m": 857,
       "detour_reason": null
     }
   ],
@@ -161,32 +135,44 @@
       "url": "https://tfl.gov.uk/bus/timetable/9?fromId=490013766E",
       "checked_at": "2026-12-30",
       "verified_claim": "קו 9 מתחנת Charing Cross E ל־Aldwych E, כ־5 דקות מחוץ לשיא ומרווח של 10–14 דקות בשעות היום."
+    },
+    {
+      "id": "ROUTE-0003-SURFACE-OSM",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.1320,51.5070,-0.1120,51.5140",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Fresh OSM public walking graph; node/way continuity and exact endpoint baseline reviewed, see remote closure report."
+    },
+    {
+      "id": "ROUTE-0003-COURTAULD-ACCESS",
+      "url": "https://courtauld.ac.uk/gallery/plan-your-visit/accessibility/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator describes gallery doorway at Strand arches and optional interior accessible access. Not a guarantee in courtyard closure."
     }
   ],
-  "walking_total_m": 1265,
-  "walking_total_s": 1015,
+  "walking_total_m": 1167,
+  "walking_total_s": 935,
   "visit_total_minutes": 195,
   "transit_total_s": 0,
-  "route_summary": "נתחיל בציורים של הגלריה הלאומית, נמשיך לדיוקנאות שמאחורי הכיכר ונסיים בחצר סומרסט האוס ובקורטולד. בכל חלל בחרו מראש מה באתם לראות, כדי להותיר זמן למעבר בין האוספים.",
+  "route_summary": "נתחיל בגלריה הלאומית ונמשיך לגלריה הלאומית לפורטרטים ולנקודת הגישה הציבורית לסומרסט האוס; ביקור בחצר ובקורטולד מותנה בפתיחה.",
   "complexity": "complex",
   "extended_checks": [
     {
-      "check": "גישה, שינויי מפלס או מעבר מבוקר",
-      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0003/CHECKPOINT.json",
-      "status": "pending"
+      "check": "Independent online public outdoor access and crossing review; no step-free claim",
+      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0003/05C-REMOTE-CLOSURE-20270101.md",
+      "status": "verified"
     }
   ],
-  "material_blockers": [
-    "החלופה בעת סגירת החצר מתועדת. להשלמת R2 יש לתאם בין עוגני שער Strand, החצר ודלת הגלריה ובין קו הייחוס למקטע הקצר.",
-    "סמני הגלריות וסמני סומרסט האוס וקורטולד חופפים במפה בנייד."
-  ],
+  "material_blockers": [],
   "recheck_before_visit": [
-    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
-    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+    "סומרסט האוס וקורטולד: גישה משותפת מה־Strand. אין להניח שכניסת הגלריה פעילה כשהחצר סגורה; בדקו מול המפעיל ודלגו עליה אם הכניסה סגורה.",
+    "בגישה לגלריה הלאומית לפורטרטים יש חמש מדרגות חיצוניות.",
+    "Charing Cross ו־Temple אינן תחנות נטולות מדרגות.",
+    "בדקו שעות פתיחה, סגירות מקומיות, שילוט חציות ואירועים בתאריך הביקור. לא סיור שטח ולא אישור נגישות נטולת מדרגות."
   ],
-  "maturity": "R1",
+  "maturity": "R2",
   "independent_qa": "pending",
-  "human_approval": null,
+  "human_approval": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0003 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
   "verification_method": "online",
-  "publication_status": "draft"
+  "publication_status": "published",
+  "publication_exception": "ROUTE-0003:london-05c-v3:2027-01-01:manual-review"
 }

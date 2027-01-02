@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "ROUTE-0008",
-  "route_revision": "london-05c-v2",
-  "base_commit": "8109cc1e07dd0fee31c0b3cefd708c9df7a5ec08",
+  "route_revision": "london-05c-v3",
+  "base_commit": "dab6de4bde2d779f603d24c267dcf4b54deb5e45",
   "stops": [
     {
       "entry_id": "PLACE-0037",
@@ -10,8 +10,8 @@
         "lat": 51.507633,
         "lon": -0.100552,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0008-S37",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0008-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
       "visit_minutes": 70
     },
@@ -21,8 +21,8 @@
         "lat": 51.50736,
         "lon": -0.114731,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0008-S38",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0008-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
       "visit_minutes": 20
     },
@@ -32,19 +32,19 @@
         "lat": 51.497881,
         "lon": -0.118142,
         "point_type": "viewpoint",
-        "source_ref": "ROUTE-0008-S52",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0008-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
       "visit_minutes": 0
     },
     {
       "entry_id": "PLACE-0040",
       "point": {
-        "lat": 51.495096,
-        "lon": -0.120548,
+        "lat": 51.495022,
+        "lon": -0.120545,
         "point_type": "viewpoint",
-        "source_ref": "ROUTE-0008-S40",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0008-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
       "visit_minutes": 5
     },
@@ -54,8 +54,8 @@
         "lat": 51.495017,
         "lon": -0.120521,
         "point_type": "entrance",
-        "source_ref": "ROUTE-0008-S39",
-        "accuracy": "Public approach as routed, not surveyed. See corresponding OSRM input, snap and OSM anchor notes."
+        "source_ref": "ROUTE-0008-SURFACE-OSM",
+        "accuracy": "Public mapped approach, not field surveyed; see remote closure report."
       },
       "visit_minutes": 55
     }
@@ -65,60 +65,70 @@
       "from_id": "PLACE-0037",
       "to_id": "PLACE-0038",
       "mode": "walking",
-      "distance_m": 1201,
-      "duration_s": 961,
+      "distance_m": 1277,
+      "duration_s": 1022,
       "source_ref": "ROUTE-0008-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/02-37-38.json",
-      "access": "uncertain",
-      "transit_alternative": null,
-      "transit_check": "pending",
-      "baseline_walk_m": null,
-      "detour_reason": "הצמדת התוואי לטיילת הציבורית ולמעברים שהוגדרו מראש. אין להסתמך על קיצורי דרך של מנוע הניווט."
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/route8-02-37-38-public.json",
+      "access": "verified",
+      "transit_alternative": {
+        "source_ref": "ROUTE-0008-TFL381",
+        "walk_m": 902,
+        "wait_s": 840,
+        "ride_s": 240
+      },
+      "transit_check": "alternative_found",
+      "baseline_walk_m": 1269,
+      "detour_reason": null
     },
     {
       "from_id": "PLACE-0038",
       "to_id": "PLACE-0052",
       "mode": "walking",
-      "distance_m": 1764,
-      "duration_s": 1411,
+      "distance_m": 1302,
+      "duration_s": 1041,
       "source_ref": "ROUTE-0008-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/03-38-52.json",
-      "access": "uncertain",
-      "transit_alternative": null,
-      "transit_check": "pending",
-      "baseline_walk_m": null,
-      "detour_reason": "הצמדת התוואי לטיילת הציבורית ולמעברים שהוגדרו מראש. אין להסתמך על קיצורי דרך של מנוע הניווט."
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/route8-03-38-52-public.json",
+      "access": "verified",
+      "transit_alternative": {
+        "source_ref": "ROUTE-0008-TFL77",
+        "walk_m": 667,
+        "wait_s": 660,
+        "ride_s": 300
+      },
+      "transit_check": "alternative_found",
+      "baseline_walk_m": 1301,
+      "detour_reason": null
     },
     {
       "from_id": "PLACE-0052",
       "to_id": "PLACE-0040",
       "mode": "walking",
-      "distance_m": 437,
-      "duration_s": 349,
+      "distance_m": 429,
+      "duration_s": 343,
       "source_ref": "ROUTE-0008-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/04-52-40.json",
-      "access": "uncertain",
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/route8-04-52-40-public.json",
+      "access": "verified",
       "transit_alternative": null,
       "transit_check": "not_required",
-      "baseline_walk_m": null,
+      "baseline_walk_m": 428,
       "detour_reason": null
     },
     {
       "from_id": "PLACE-0040",
       "to_id": "PLACE-0039",
       "mode": "walking",
-      "distance_m": 10,
-      "duration_s": 10,
+      "distance_m": 2,
+      "duration_s": 1,
       "source_ref": "ROUTE-0008-OSRM",
-      "checked_at": "2026-12-30",
-      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/05-40-39.json",
+      "checked_at": "2027-01-01",
+      "geometry_ref": "content-planning/research/05C-LONDON/ROUTE-0008/route8-05-40-39-public.json",
       "access": "verified",
       "transit_alternative": null,
       "transit_check": "not_required",
-      "baseline_walk_m": null,
+      "baseline_walk_m": 2,
       "detour_reason": null
     }
   ],
@@ -200,34 +210,92 @@
       "url": "https://www.accessable.co.uk/guy-s-and-st-thomas-nhs-foundation-trust/st-thomas-hospital/access-guides/route-from-westminster-underground-station-to-st-thomas-hospital-main-entrance",
       "checked_at": "2026-12-30",
       "verified_claim": "מתועד שביל במפלס הרחוב מ־Westminster Bridge Road אל St Thomas’ Hospital."
+    },
+    {
+      "id": "ROUTE-0008-SURFACE-OSM",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.123,51.503,-0.099,51.510",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Fresh OSM public walking graph; node/way continuity and exact endpoint baseline reviewed, see remote closure report."
+    },
+    {
+      "id": "ROUTE-0008-TFL381",
+      "url": "https://tfl.gov.uk/bus/timetable/381?fromId=490004063SL&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Weekday indicative route 381, boarding/alighting and headway; recheck day of visit."
+    },
+    {
+      "id": "ROUTE-0008-TFL77",
+      "url": "https://tfl.gov.uk/bus/timetable/77?fromId=490000254W&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Weekday indicative route 77, boarding/alighting and headway; recheck day of visit."
+    },
+    {
+      "id": "ROUTE-0008-TFL3",
+      "url": "https://tfl.gov.uk/bus/timetable/3?direction=outbound&fromId=490003384SA&intervalId=0&selectedDate=mondaytothursday",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Weekday indicative route 3, boarding/alighting and headway; recheck day of visit."
+    },
+    {
+      "id": "ROUTE-0008-LIBRARY-CONTACT",
+      "url": "https://www.lambethpalacelibrary.info/contact/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-LIBRARY-USING",
+      "url": "https://www.lambethpalacelibrary.info/using-the-library/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-LIBRARY-ACCESSIBILITY",
+      "url": "https://www.lambethpalacelibrary.info/accessibilityinformation/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-GARDEN",
+      "url": "https://www.gardenmuseum.org.uk/visit/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-CROSSINGS",
+      "url": "https://love.lambeth.gov.uk/westminster-bridge-safety-2017/",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
+    },
+    {
+      "id": "ROUTE-0008-ALBERT-EMBANKMENT",
+      "url": "https://www.accessable.co.uk/london-south-bank/london-south-bank-streets-public-spaces-and-parks/access-guides/albert-embankment-between-lambeth-bridge-and-westminster-bridge",
+      "checked_at": "2027-01-01",
+      "verified_claim": "Operator or authority evidence for public exterior access and limitations."
     }
   ],
-  "walking_total_m": 3412,
-  "walking_total_s": 2731,
+  "walking_total_m": 3010,
+  "walking_total_s": 2407,
   "visit_total_minutes": 150,
   "transit_total_s": 0,
   "route_summary": "נתחיל באולם הטורבינות של טייט מודרן, נמשיך אל BFI לאורך הגדה ונגיע למוזיאון הגנים ליד שער ארמון למבת׳. תחנת הכוח, הקולנוע והכנסייה שהפכה למוזיאון נותנים שלושה שימושים שונים לבניינים על אותו נהר.",
   "complexity": "complex",
   "extended_checks": [
     {
-      "check": "גישה, שינויי מפלס או מעבר מבוקר",
-      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0008/CHECKPOINT.json",
-      "status": "pending"
+      "check": "Independent online public outdoor access and crossing review; no step-free claim",
+      "evidence_ref": "content-planning/research/05C-LONDON/ROUTE-0008/05C-REMOTE-CLOSURE-20270101.md",
+      "status": "verified"
     }
   ],
-  "material_blockers": [
-    "לאמת את חלופת הרחוב המלאה מ־BFI לספרייה ואת קו הייחוס של BFI–ספרייה, שבו הסטייה המדודה עולה על 200 מ׳.",
-    "להשלים חלופות תחבורה לכל מקטע ארוך ולבדוק חפיפה של שני סמני למבת׳.",
-    "לאמת מחדש את הכותרת לאחר פתרון הגלילה האופקית.",
-    "גלילה אופקית של כותרת הדף בתצוגת 390×844."
-  ],
+  "material_blockers": [],
   "recheck_before_visit": [
-    "שעות חריגות, הזמנות וכרטיסים ליום הביקור.",
-    "עבודות, אירועים וסגירות זמניות באתרי הביקור, במעברים ובתחבורה."
+    "בדקו מעבר הולכי רגל חיצוני ליד Blackfriars, חציות הרחוב המוסדרות ותצורת הכניסה ל־BFI.",
+    "בדקו פתיחת מוזיאון הגנים ואת נקודות התצפית הציבוריות ליד הארמון והספרייה; אין להיכנס לאזור פרטי.",
+    "שני סמני הארמון ומוזיאון הגנים כמעט חופפים; בדקו במפה בנייד.",
+    "בדקו שעות פתיחה, סגירות מקומיות, שילוט חציות ואירועים בתאריך הביקור. לא סיור שטח ולא אישור נגישות נטולת מדרגות."
   ],
-  "maturity": "R1",
+  "maturity": "R2",
   "independent_qa": "pending",
-  "human_approval": null,
+  "human_approval": "שגיב אישר מראש ב־1 בינואר 2027 פרסום מסלולים 0003, 0006 ו־0008 ברמת R2 בתנאי שהגישה הציבורית אומתה, ורק בדיקת המפה או חסמי אימות טכניים נותרו. חריג זה מוגבל ל־ROUTE-0008 גרסה london-05c-v3; מפה חזותית ו־replay/פרופיל גובה לא אושרו. אין אישור R3 ואין ויתור על חסם גישה או בטיחות.",
   "verification_method": "online",
-  "publication_status": "draft"
+  "publication_status": "published",
+  "publication_exception": "ROUTE-0008:london-05c-v3:2027-01-01:manual-review"
 }
